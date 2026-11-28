@@ -13,12 +13,13 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-11-28** — 3 new ports, catalogue now 514 games ([full day](findings/2026-11-28.md))
+**2026-11-28** — 4 new ports, catalogue now 515 games ([full day](findings/2026-11-28.md))
 
-- **Sleeping Dogs** (Xbox 360) — v1.0.1, released
+- **Sleeping Dogs** (Xbox 360) — v1.0.3, released
 - **Robert Ludlum's The Bourne Conspiracy** (Xbox 360) — v0.1.0, beta
-- **Call of Duty: Advanced Warfare** (Xbox 360) — v0.1.0, early
-- Updates: Sonic & SEGA All-Stars Racing gained an additional port (ssasr-nx v1.0.0)
+- **Call of Duty: Advanced Warfare** (Xbox 360) — v0.2.0, early
+- **Gears of War** (Xbox 360) — v1.0.0, released
+- Updates: Sonic & SEGA All-Stars Racing gained an additional port (ssasr-nx v1.0.0) · Sleeping Dogs → v1.0.3 · Call of Duty: Advanced Warfare → v0.2.0 · Max Payne 2 → v1.0.2 · NBA Street Vol. 2 → v1.1.1 · Heroes of Might and Magic IV → v0.5.3 · Zelda: The Minish Cap → v2.0.2 · X-Men Origins: Wolverine → v0.1.34f
 
 **2026-11-27** — 5 new ports, catalogue now 511 games ([full day](findings/2026-11-27.md))
 
@@ -93,6 +94,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-514-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-515-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
