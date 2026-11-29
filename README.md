@@ -13,13 +13,18 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-11-29** — 4 new ports, catalogue now 519 games ([full day](findings/2026-11-29.md))
+**2026-11-29** — 9 new ports, catalogue now 524 games ([full day](findings/2026-11-29.md))
 
 - **Devil May Cry 4 Refrain** (iOS) — v2.0.0, released
 - **Fight Night Champion** (Xbox 360) — source-build, released
 - **Splinter Cell: Blacklist** (Wii U) — v0.1.6, WIP
 - **Pharaoh + Cleopatra** (PC) — WIP, source-build
-- Updates: Call of Duty: Advanced Warfare → v0.3.0 · X-Men Origins: Wolverine → v0.1.34s (final) · Sonic Adventure gained an updated additional port (SonicAdventureRe-NX v1.0.0) · gtav-nx renderer now deko3d · Max Payne 2 v1.0.2 now ships a prebuilt NRO
+- **Psychonauts** (PC) — v0.5.2, released
+- **Import Tuner Challenge** (Xbox 360) — v0.5.0, released
+- **Tekken 6** (Xbox 360) — v1.0.1, released
+- **The Lord of the Rings: The Two Towers** (GameCube) — v0.1.0, released
+- **The Lord of the Rings: The Return of the King** (GameCube) — v0.1.0, WIP
+- Updates: Call of Duty: Advanced Warfare → v0.3.0 · X-Men Origins: Wolverine → v0.1.34s (final) · Sonic Adventure gained an updated additional port (SonicAdventureRe-NX v1.0.0) · gtav-nx renderer now deko3d · Max Payne 2 v1.0.2 now ships a prebuilt NRO · Splinter Cell: Blacklist → v0.4.0
 
 **2026-11-28** — 4 new ports, catalogue now 515 games ([full day](findings/2026-11-28.md))
 
@@ -94,6 +99,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-519-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-524-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
