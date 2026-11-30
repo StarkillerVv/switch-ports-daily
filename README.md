@@ -13,10 +13,31 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-11-30** — 1 new port, catalogue now 525 games ([full day](findings/2026-11-30.md))
+**2026-11-30** — 22 new ports, catalogue now 546 games ([full day](findings/2026-11-30.md))
 
 - **Watch Dogs** (Xbox 360) — WIP, source-build
-- Updates: Psychonauts gained an additional port (PsychoSW by i3sey, v0.2.0 prerelease) — the game still counts once
+- **Dungeon Hunter** (Android) — v0.1.0, released
+- **Dungeon Hunter 2** (Android) — v0.1.0, released
+- **Gangstar: Miami Vindication** (Android) — v0.1.0, released
+- **Modern Combat: Sandstorm** (Android) — v0.1.0, released
+- **Modern Combat 2: Black Pegasus** (Android) — v1.0.0, released
+- **Pivvot** (Android) — v0.9.0, released
+- **Ticket to Earth** (Android) — v1.0.0, released
+- **Poker Smash** (Xbox 360) — v1.0.0, released
+- **SSX 3** (Xbox) — v1.2.1, released
+- **The Beatles: Rock Band** (Xbox 360) — v1.0.0, released
+- **Sonic Rush** (Nintendo DS) — v0.5.0, released
+- **Phantasy Star Online Episode I & II Plus** (GameCube) — v1.1.1, released
+- **Pokémon Emerald** (GBA) — v0.5.0, released
+- **Touhou 20: Fossilized Wonders** (PC) — v1.00a-r1, released
+- **Dragon's Crown Pro** (PS4) — v1.0.0, released
+- **Resident Evil Outbreak** (PS2) — v1.0.0, released
+- **Twisted Metal: Black** (PS2) — v1.0.0, released
+- **Teenage Mutant Ninja Turtles (2003)** (Xbox) — source-build, released
+- **Just Cause 2** (Xbox 360) — WIP, source-build
+- **F-Zero GX** (GameCube) — WIP, source-build
+- **Tony Hawk's Underground 2** (Xbox) — pre-release, source-build
+- Updates: Psychonauts and Pokémon Stadium each gained an additional port — both games still count once · NBA Street Vol. 2 → v1.2.0 · Star Fox Adventures → v1.0.6 · Sly Cooper (SafeHouse) → v0.4.165 · Sonic Dream Team (aks796) → v1.0.2
 
 **2026-11-29** — 9 new ports, catalogue now 524 games ([full day](findings/2026-11-29.md))
 
@@ -97,6 +118,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-525-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-546-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
