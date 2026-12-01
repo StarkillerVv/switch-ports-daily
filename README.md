@@ -13,6 +13,11 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-01** — 1 new port, catalogue now 547 games ([full day](findings/2026-12-01.md))
+
+- **Knuckles' Chaotix** (Sega 32X) — v1.0.3, released
+- Updates: NBA Street Vol. 2 → v1.2.4 · Jet Set Radio Future Unleashed → v0.5.7-switch
+
 **2026-11-30** — 22 new ports, catalogue now 546 games ([full day](findings/2026-11-30.md))
 
 - **Watch Dogs** (Xbox 360) — WIP, source-build
@@ -52,13 +57,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **The Lord of the Rings: The Return of the King** (GameCube) — v0.1.0, WIP
 - Updates: Call of Duty: Advanced Warfare → v0.3.0 · X-Men Origins: Wolverine → v0.1.34s (final) · Sonic Adventure gained an updated additional port (SonicAdventureRe-NX v1.0.0) · gtav-nx renderer now deko3d · Max Payne 2 v1.0.2 now ships a prebuilt NRO · Splinter Cell: Blacklist → v0.4.0
 
-**2026-11-28** — 4 new ports, catalogue now 515 games ([full day](findings/2026-11-28.md))
-
-- **Sleeping Dogs** (Xbox 360) — v1.0.3, released
-- **Robert Ludlum's The Bourne Conspiracy** (Xbox 360) — v0.1.0, beta
-- **Call of Duty: Advanced Warfare** (Xbox 360) — v0.2.0, early
-- **Gears of War** (Xbox 360) — v1.0.0, released
-- Updates: Sonic & SEGA All-Stars Racing gained an additional port (ssasr-nx v1.0.0) · Sleeping Dogs → v1.0.3 · Call of Duty: Advanced Warfare → v0.2.0 · Max Payne 2 → v1.0.2 · NBA Street Vol. 2 → v1.1.1 · Heroes of Might and Magic IV → v0.5.3 · Zelda: The Minish Cap → v2.0.2 · X-Men Origins: Wolverine → v0.1.34f
+- [2026-11-28](findings/2026-11-28.md) — 4 new ports; catalogue 515 games
 
 - [2026-11-27](findings/2026-11-27.md) — 5 new ports; catalogue 511 games
 
@@ -118,6 +117,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-546-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-547-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
