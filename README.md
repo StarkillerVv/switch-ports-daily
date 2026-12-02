@@ -13,10 +13,12 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-02** — 1 new port, catalogue now 549 games ([full day](findings/2026-12-02.md))
+**2026-12-02** — 3 new ports, catalogue now 551 games ([full day](findings/2026-12-02.md))
 
 - **Hero of Sparta** (Android) — v0.1.0, released
-- Updates: Manhunt (second port) → v1.2.0 · Gears of War → v1.0.1 · DmC: Devil May Cry → v1.0.1 · Call of Duty: Black Ops II gained an additional port (still counts once)
+- **Call of Duty: Modern Warfare 3** (Xbox 360) — v0.1.0, released (plus an additional port by BanhMi93P, v1.0.1 — still counts once)
+- **WWE 2K14** (Xbox 360) — v1.0.1, released
+- Updates: Manhunt (second port) → v1.2.0 · Gears of War → v1.0.1 · DmC: Devil May Cry → v1.0.1 · Sleeping Dogs → v1.0.6 · Crash Tag Team Racing → v0.1.0 release · Call of Duty: Black Ops II gained an additional port (still counts once)
 
 **2026-12-01** — 2 new ports, catalogue now 548 games ([full day](findings/2026-12-01.md))
 
@@ -112,6 +114,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-549-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-551-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
