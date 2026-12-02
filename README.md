@@ -13,6 +13,11 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-02** — 1 new port, catalogue now 549 games ([full day](findings/2026-12-02.md))
+
+- **Hero of Sparta** (Android) — v0.1.0, released
+- Updates: Manhunt (second port) → v1.2.0 · Gears of War → v1.0.1 · DmC: Devil May Cry → v1.0.1 · Call of Duty: Black Ops II gained an additional port (still counts once)
+
 **2026-12-01** — 2 new ports, catalogue now 548 games ([full day](findings/2026-12-01.md))
 
 - **Knuckles' Chaotix** (Sega 32X) — v1.0.3, released
@@ -45,18 +50,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Tony Hawk's Underground 2** (Xbox) — pre-release, source-build
 - Updates: Psychonauts and Pokémon Stadium each gained an additional port — both games still count once · NBA Street Vol. 2 → v1.2.0 · Star Fox Adventures → v1.0.6 · Sly Cooper (SafeHouse) → v0.4.165 · Sonic Dream Team (aks796) → v1.0.2
 
-**2026-11-29** — 9 new ports, catalogue now 524 games ([full day](findings/2026-11-29.md))
-
-- **Devil May Cry 4 Refrain** (iOS) — v2.0.0, released
-- **Fight Night Champion** (Xbox 360) — source-build, released
-- **Splinter Cell: Blacklist** (Wii U) — v0.1.6, WIP
-- **Pharaoh + Cleopatra** (PC) — WIP, source-build
-- **Psychonauts** (PC) — v0.5.2, released
-- **Import Tuner Challenge** (Xbox 360) — v0.5.0, released
-- **Tekken 6** (Xbox 360) — v1.0.1, released
-- **The Lord of the Rings: The Two Towers** (GameCube) — v0.1.0, released
-- **The Lord of the Rings: The Return of the King** (GameCube) — v0.1.0, WIP
-- Updates: Call of Duty: Advanced Warfare → v0.3.0 · X-Men Origins: Wolverine → v0.1.34s (final) · Sonic Adventure gained an updated additional port (SonicAdventureRe-NX v1.0.0) · gtav-nx renderer now deko3d · Max Payne 2 v1.0.2 now ships a prebuilt NRO · Splinter Cell: Blacklist → v0.4.0
+- [2026-11-29](findings/2026-11-29.md) — 9 new ports; catalogue 524 games
 
 - [2026-11-28](findings/2026-11-28.md) — 4 new ports; catalogue 515 games
 
@@ -118,6 +112,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-548-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-549-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
