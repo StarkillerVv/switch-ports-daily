@@ -13,6 +13,12 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-03** — 2 new ports, catalogue now 553 games ([full day](findings/2026-12-03.md))
+
+- **Demon's Souls** (PS3) — Public Preview, released
+- **N.O.V.A. — Near Orbit Vanguard Alliance** (Android) — v1.0.0, released
+- Updates: Animal Crossing (GameCube) → v1.0.2 · Call of Duty: Black Ops II Requiem port → 0.4.3
+
 **2026-12-02** — 3 new ports, catalogue now 551 games ([full day](findings/2026-12-02.md))
 
 - **Hero of Sparta** (Android) — v0.1.0, released
@@ -26,31 +32,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Futurama** (Xbox) — v1.1.0, released
 - Updates: NBA Street Vol. 2 → v1.2.5 · Jet Set Radio Future Unleashed → v0.5.7-switch · Sleeping Dogs → v1.0.5
 
-**2026-11-30** — 22 new ports, catalogue now 546 games ([full day](findings/2026-11-30.md))
-
-- **Watch Dogs** (Xbox 360) — WIP, source-build
-- **Dungeon Hunter** (Android) — v0.1.0, released
-- **Dungeon Hunter 2** (Android) — v0.1.0, released
-- **Gangstar: Miami Vindication** (Android) — v0.1.0, released
-- **Modern Combat: Sandstorm** (Android) — v0.1.0, released
-- **Modern Combat 2: Black Pegasus** (Android) — v1.0.0, released
-- **Pivvot** (Android) — v0.9.0, released
-- **Ticket to Earth** (Android) — v1.0.0, released
-- **Poker Smash** (Xbox 360) — v1.0.0, released
-- **SSX 3** (Xbox) — v1.2.1, released
-- **The Beatles: Rock Band** (Xbox 360) — v1.0.0, released
-- **Sonic Rush** (Nintendo DS) — v0.5.0, released
-- **Phantasy Star Online Episode I & II Plus** (GameCube) — v1.1.1, released
-- **Pokémon Emerald** (GBA) — v0.5.0, released
-- **Touhou 20: Fossilized Wonders** (PC) — v1.00a-r1, released
-- **Dragon's Crown Pro** (PS4) — v1.0.0, released
-- **Resident Evil Outbreak** (PS2) — v1.0.0, released
-- **Twisted Metal: Black** (PS2) — v1.0.0, released
-- **Teenage Mutant Ninja Turtles (2003)** (Xbox) — source-build, released
-- **Just Cause 2** (Xbox 360) — WIP, source-build
-- **F-Zero GX** (GameCube) — WIP, source-build
-- **Tony Hawk's Underground 2** (Xbox) — pre-release, source-build
-- Updates: Psychonauts and Pokémon Stadium each gained an additional port — both games still count once · NBA Street Vol. 2 → v1.2.0 · Star Fox Adventures → v1.0.6 · Sly Cooper (SafeHouse) → v0.4.165 · Sonic Dream Team (aks796) → v1.0.2
+- [2026-11-30](findings/2026-11-30.md) — 22 new ports; catalogue 546 games
 
 - [2026-11-29](findings/2026-11-29.md) — 9 new ports; catalogue 524 games
 
