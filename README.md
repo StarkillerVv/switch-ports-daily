@@ -13,11 +13,12 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-03** — 2 new ports, catalogue now 553 games ([full day](findings/2026-12-03.md))
+**2026-12-03** — 3 new ports, catalogue now 554 games ([full day](findings/2026-12-03.md))
 
 - **Demon's Souls** (PS3) — Public Preview, released
 - **N.O.V.A. — Near Orbit Vanguard Alliance** (Android) — v1.0.0, released
-- Updates: Animal Crossing (GameCube) → v1.0.2 · Call of Duty: Black Ops II Requiem port → 0.4.3
+- **The Elder Scrolls IV: Oblivion** (Xbox 360) — v0.1.23, released (plus an additional port by Jorgespfear, v1.0.1 — still counts once)
+- Updates: Animal Crossing (GameCube) → v1.0.2 · Call of Duty: Black Ops II Requiem port → 0.4.3 · Final Fantasy XIII-2 gained an additional port (recomp-nx v1.0.0) · Kid Icarus: Uprising → v0.3.5
 
 **2026-12-02** — 3 new ports, catalogue now 551 games ([full day](findings/2026-12-02.md))
 
@@ -96,6 +97,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-551-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-554-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
