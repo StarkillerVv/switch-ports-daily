@@ -47,7 +47,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - [2026-11-23](findings/2026-11-23.md) — 14 new ports; catalogue 491 games
 - [2026-11-21](findings/2026-11-21.md) — 4 new ports; catalogue 463 games
 
-- Week 47 (Mon Nov 16 – Sun Nov 22) — 299 new ports; catalogue 477 games
+- Week 47 (Mon Nov 16 – Sun Nov 22) — 32 new ports; catalogue 477 games
 - Week 46 (Mon Nov 09 – Sun Nov 15) — 1 new port; catalogue 115 games
 
 ## Before you install anything
