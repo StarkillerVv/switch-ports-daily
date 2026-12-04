@@ -13,13 +13,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-04** — 4 new ports, catalogue now 558 games ([full day](findings/2026-12-04.md))
+**2026-12-04** — 5 new ports, catalogue now 559 games ([full day](findings/2026-12-04.md))
 
 - **Sonic Pocket Adventure** (Neo Geo Pocket Color) — v0.1.1, released
 - **Adventure Time: Card Wars Kingdom** (Android) — v1.0, released
 - **Project Gotham Racing 3** (Xbox 360) — v1.0.0, released
 - **Sonic Adventure DX** (PC) — v1.0, released
-- Updates: Adventure Time: Card Wars → v1.2 · Half-Life 2 → v1.0.6 · The Elder Scrolls IV: Oblivion additional port (NoXblivion) → v1.0.2 · Sonic 3 A.I.R. gained an additional port (fm360/sonic3air v26.03.28.0-switch-rel2)
+- **Madagascar: Escape 2 Africa** (Xbox 360) — v1.0.2, released
+- Updates: Adventure Time: Card Wars → v1.2 · Half-Life 2 → v1.0.6 · The Elder Scrolls IV: Oblivion additional port (NoXblivion) → v1.0.2 · Sonic 3 A.I.R. gained an additional port (fm360/sonic3air v26.03.28.0-switch-rel2) · Fallout: New Vegas — released via FNV-NX v1.0 (additional port) · Need for Speed: Carbon (Kaays) → v1.0.1 · Scooby-Doo! Night of 100 Frights additional port → v0.0.1 release
 
 **2026-12-03** — 3 new ports, catalogue now 554 games ([full day](findings/2026-12-03.md))
 
@@ -86,6 +87,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-558-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-559-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
