@@ -13,6 +13,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-04** — 4 new ports, catalogue now 558 games ([full day](findings/2026-12-04.md))
+
+- **Sonic Pocket Adventure** (Neo Geo Pocket Color) — v0.1.1, released
+- **Adventure Time: Card Wars Kingdom** (Android) — v1.0, released
+- **Project Gotham Racing 3** (Xbox 360) — v1.0.0, released
+- **Sonic Adventure DX** (PC) — v1.0, released
+- Updates: Adventure Time: Card Wars → v1.2 · Half-Life 2 → v1.0.6 · The Elder Scrolls IV: Oblivion additional port (NoXblivion) → v1.0.2 · Sonic 3 A.I.R. gained an additional port (fm360/sonic3air v26.03.28.0-switch-rel2)
+
 **2026-12-03** — 3 new ports, catalogue now 554 games ([full day](findings/2026-12-03.md))
 
 - **Demon's Souls** (PS3) — Public Preview, released
@@ -27,38 +35,19 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **WWE 2K14** (Xbox 360) — v1.0.1, released
 - Updates: Manhunt (second port) → v1.2.0 · Gears of War → v1.0.1 · DmC: Devil May Cry → v1.0.1 · Sleeping Dogs → v1.0.6 · Crash Tag Team Racing → v0.1.0 release · Call of Duty: Black Ops II gained an additional port (still counts once)
 
-**2026-12-01** — 2 new ports, catalogue now 548 games ([full day](findings/2026-12-01.md))
-
-- **Knuckles' Chaotix** (Sega 32X) — v1.0.3, released
-- **Futurama** (Xbox) — v1.1.0, released
-- Updates: NBA Street Vol. 2 → v1.2.5 · Jet Set Radio Future Unleashed → v0.5.7-switch · Sleeping Dogs → v1.0.5
-
+- [2026-12-01](findings/2026-12-01.md) — 2 new ports; catalogue 548 games
 - [2026-11-30](findings/2026-11-30.md) — 22 new ports; catalogue 546 games
-
 - [2026-11-29](findings/2026-11-29.md) — 9 new ports; catalogue 524 games
-
 - [2026-11-28](findings/2026-11-28.md) — 4 new ports; catalogue 515 games
-
 - [2026-11-27](findings/2026-11-27.md) — 5 new ports; catalogue 511 games
-
 - [2026-11-26](findings/2026-11-26.md) — 4 new ports; catalogue 506 games
 
 - [2026-11-25](findings/2026-11-25.md) — 10 new ports; catalogue 502 games
-
 - [2026-11-24](findings/2026-11-24.md) — 1 new port; catalogue 492 games
-
 - [2026-11-23](findings/2026-11-23.md) — 14 new ports; catalogue 491 games
-
-- [2026-11-22](findings/2026-11-22.md) — 14 new ports; catalogue 477 games
-
 - [2026-11-21](findings/2026-11-21.md) — 4 new ports; catalogue 463 games
 
-
-- [2026-11-18](findings/2026-11-18.md) — 11 new ports; catalogue 188 games
-
-- [2026-11-15](findings/2026-11-15.md) — 32 new ports; catalogue 147 games
-- [2026-11-13](findings/2026-11-13.md) — baseline catalogue; 114 games
-- Week 47 (Mon Nov 16 – Sun Nov 22) — 32 new ports; catalogue 477 games
+- Week 47 (Mon Nov 16 – Sun Nov 22) — 299 new ports; catalogue 477 games
 - Week 46 (Mon Nov 09 – Sun Nov 15) — 1 new port; catalogue 115 games
 
 ## Before you install anything
@@ -97,6 +86,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-554-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-558-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
