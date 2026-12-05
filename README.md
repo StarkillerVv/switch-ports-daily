@@ -16,7 +16,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 **2026-12-05** — 1 new port, catalogue now 560 games ([full day](findings/2026-12-05.md))
 
 - **NBA Street V3** (Xbox) — v1.0.0, released
-- Updates: The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
+- Updates: FTL: Faster Than Light gained an additional native port (Thaolia, FasterThanLight-nx v1.0) · Call of Duty: Black Ops gained an additional Zombies-only port (Thaolia, 2026-11-26_v2) · The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
 
 **2026-12-04** — 5 new ports, catalogue now 559 games ([full day](findings/2026-12-04.md))
 
