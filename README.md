@@ -13,6 +13,11 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-05** — 1 new port, catalogue now 560 games ([full day](findings/2026-12-05.md))
+
+- **NBA Street V3** (Xbox) — v1.0.0, released
+- Updates: The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
+
 **2026-12-04** — 5 new ports, catalogue now 559 games ([full day](findings/2026-12-04.md))
 
 - **Sonic Pocket Adventure** (Neo Geo Pocket Color) — v0.1.1, released
@@ -29,12 +34,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **The Elder Scrolls IV: Oblivion** (Xbox 360) — v0.1.23, released (plus an additional port by Jorgespfear, v1.0.1 — still counts once)
 - Updates: Animal Crossing (GameCube) → v1.0.2 · Call of Duty: Black Ops II Requiem port → 0.4.3 · Final Fantasy XIII-2 gained an additional port (recomp-nx v1.0.0) · Kid Icarus: Uprising → v0.3.5
 
-**2026-12-02** — 3 new ports, catalogue now 551 games ([full day](findings/2026-12-02.md))
-
-- **Hero of Sparta** (Android) — v0.1.0, released
-- **Call of Duty: Modern Warfare 3** (Xbox 360) — v0.1.0, released (plus an additional port by BanhMi93P, v1.0.1 — still counts once)
-- **WWE 2K14** (Xbox 360) — v1.0.1, released
-- Updates: Manhunt (second port) → v1.2.0 · Gears of War → v1.0.1 · DmC: Devil May Cry → v1.0.1 · Sleeping Dogs → v1.0.6 · Crash Tag Team Racing → v0.1.0 release · Call of Duty: Black Ops II gained an additional port (still counts once)
+- [2026-12-02](findings/2026-12-02.md) — 3 new ports; catalogue 551 games
 
 - [2026-12-01](findings/2026-12-01.md) — 2 new ports; catalogue 548 games
 - [2026-11-30](findings/2026-11-30.md) — 22 new ports; catalogue 546 games
@@ -87,6 +87,6 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-559-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-560-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
