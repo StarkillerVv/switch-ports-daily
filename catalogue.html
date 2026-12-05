@@ -550,6 +550,100 @@
         .facts dt { margin-top: 5px; white-space: normal; }
         .facts dt:first-child { margin-top: 0; }
       }
+
+      /* ===== Catalogue views (Playable / Timeline / Table / Authors / Stats) ===== */
+      .viewbar {
+        display: flex; flex-wrap: wrap; gap: 8px;
+        margin: 18px 0 4px;
+      }
+      .view-btn {
+        font: inherit; font-size: 15px; font-weight: 600; line-height: 1.15;
+        background: var(--bg-raised); color: var(--ink);
+        border: 1px solid var(--line); border-radius: 999px;
+        padding: 10px 18px; min-height: 44px; cursor: pointer;
+        box-shadow: var(--shadow);
+      }
+      .view-btn:hover { border-color: var(--ink-3); }
+      .view-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+      body.alt-view-on .cat-section { display: none !important; }
+      body.alt-view-on #noResults { display: none !important; }
+      .alt-view { margin-top: 22px; }
+      .alt-view[hidden] { display: none; }
+      .view-count { font-size: 14px; font-weight: 600; color: var(--ink-2); margin: 2px 0 12px; }
+      .tl-group { margin-bottom: 22px; }
+      .tl-group h3 {
+        font-family: "Barlow Condensed", sans-serif; font-size: 22px; font-weight: 600;
+        margin: 0 0 8px; text-transform: capitalize;
+      }
+      .tl-group h3 .tl-count { color: var(--ink-3); font-size: 16px; }
+      .tl-list { display: flex; flex-direction: column; gap: 6px; }
+      .tl-row {
+        display: flex; align-items: center; gap: 10px; width: 100%;
+        font: inherit; font-size: 15px; text-align: left;
+        background: var(--bg-raised); color: var(--ink);
+        border: 1px solid var(--line); border-radius: 8px;
+        padding: 9px 13px; min-height: 44px; cursor: pointer; box-shadow: var(--shadow);
+      }
+      .tl-row:hover { border-color: var(--ink-3); }
+      .tl-date { font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3); flex: none; }
+      .tl-title { font-weight: 600; flex: 1 1 auto; min-width: 0; }
+      .tl-pill {
+        font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 500;
+        letter-spacing: .03em; text-transform: uppercase;
+        padding: 3px 8px; border-radius: 4px; flex: none;
+        background: var(--neutral-bg); color: var(--ink-2);
+      }
+      .tl-pill.st-released { background: var(--ok-bg); color: var(--ok); }
+      .tl-pill.st-testing { background: var(--warn-bg); color: var(--warn); }
+      .tl-pill.st-planned { background: var(--info-bg); color: var(--info); }
+      .tl-pill.st-cancelled { background: var(--bad-bg); color: var(--bad); }
+      .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-raised); box-shadow: var(--shadow); }
+      table.tbl { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14.5px; }
+      .tbl th, .tbl td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+      .tbl thead th { background: var(--bg-sunken); padding: 4px 6px; }
+      .tbl tbody tr:last-child td { border-bottom: 0; }
+      .th-sort {
+        font: inherit; font-size: 13px; font-weight: 700; letter-spacing: .02em;
+        background: transparent; border: 0; color: var(--ink);
+        padding: 8px 6px; min-height: 44px; cursor: pointer; width: 100%; text-align: left;
+      }
+      .th-sort .th-arrow { color: var(--accent-ink); }
+      .tbl-game {
+        font: inherit; font-size: 14.5px; font-weight: 600; text-align: left;
+        background: transparent; border: 0; color: var(--accent-ink);
+        padding: 2px 0; min-height: 0; cursor: pointer;
+      }
+      .tbl-game:hover { text-decoration: underline; }
+      .sort-hint { font-size: 13.5px; color: var(--ink-3); margin: 0 0 10px; }
+      .author-total { font-size: 15px; font-weight: 600; color: var(--ink-2); margin: 0 0 12px; }
+      .author-list { display: flex; flex-direction: column; gap: 6px; }
+      .author-row {
+        display: flex; align-items: center; gap: 10px; width: 100%;
+        font: inherit; font-size: 15px; text-align: left;
+        background: var(--bg-raised); color: var(--ink);
+        border: 1px solid var(--line); border-radius: 8px;
+        padding: 9px 13px; min-height: 44px; cursor: pointer; box-shadow: var(--shadow);
+      }
+      .author-row:hover { border-color: var(--ink-3); }
+      .author-name { font-weight: 600; flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+      .author-count { font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3); flex: none; }
+      .stats-block { margin-bottom: 26px; }
+      .stats-block h3 {
+        font-family: "Barlow Condensed", sans-serif; font-size: 22px; font-weight: 600; margin: 0 0 10px;
+      }
+      .stats-total {
+        font-family: "Barlow Condensed", sans-serif; font-size: 44px; font-weight: 700; line-height: 1;
+      }
+      .stats-total span { font-family: "Barlow", sans-serif; font-size: 15px; font-weight: 500; color: var(--ink-2); margin-left: 8px; }
+      .bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
+      .bar-label { flex: 0 0 34%; max-width: 300px; font-size: 14px; color: var(--ink-2); overflow-wrap: anywhere; }
+      .bar-track { flex: 1 1 auto; height: 14px; background: var(--bg-sunken); border-radius: 4px; overflow: hidden; }
+      .bar-fill { height: 100%; background: var(--accent); border-radius: 4px; min-width: 2px; }
+      .bar-num { font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 600; flex: none; min-width: 3ch; text-align: right; }
+      @media (max-width: 640px) {
+        .bar-label { flex-basis: 42%; }
+        .tl-row { flex-wrap: wrap; }
+      }
     </style>
   </head>
   <body>
@@ -699,12 +793,34 @@
 
       <div class="no-results" id="noResults" data-i18n="noResults">No port matches that search. Try a shorter name — or check Cancelled / none.</div>
 
+
+      <div class="viewbar" id="viewBar" role="group" aria-label="Catalogue views">
+        <button type="button" class="view-btn" data-view="cards" aria-pressed="true" data-i18n="viewCards">Cards</button>
+        <button type="button" class="view-btn" data-view="playable" aria-pressed="false" data-i18n="viewPlayable">Playable now</button>
+        <button type="button" class="view-btn" data-view="timeline" aria-pressed="false" data-i18n="viewTimeline">Timeline</button>
+        <button type="button" class="view-btn" data-view="table" aria-pressed="false" data-i18n="viewTable">Table</button>
+        <button type="button" class="view-btn" data-view="authors" aria-pressed="false" data-i18n="viewAuthors">Authors</button>
+        <button type="button" class="view-btn" data-view="stats" aria-pressed="false" data-i18n="viewStats">Stats</button>
+      </div>
+
+      <div id="altViews" hidden>
+        <div class="alt-view" id="view-playable" hidden>
+          <p class="section-note" data-i18n="playableNote">Only ports confirmed completable or fully playable — early, partial, WIP, source-build-only and untested ports are not listed here.</p>
+          <p class="view-count" id="playableCount"></p>
+          <div class="grid" id="playableGrid"></div>
+        </div>
+        <div class="alt-view" id="view-timeline" hidden></div>
+        <div class="alt-view" id="view-table" hidden></div>
+        <div class="alt-view" id="view-authors" hidden></div>
+        <div class="alt-view" id="view-stats" hidden></div>
+      </div>
+
       <!-- ============ 1. ROCKSTAR ============ -->
       <section data-section id="catalogue-results" tabindex="-1">
         <h2 data-i18n="sec01h"><span class="n">01</span> Rockstar &amp; open-world — released</h2>
         <p class="section-note" data-i18n="sec01n">Rockstar ports — from the GTA III decomp to the 2026 loaders and recomps.</p>
         <div class="grid">
-          <article class="card" data-cat="rockstar" data-group="rockstar" data-console="ps2 pc" data-search="grand theft auto iii gta 3 re3 decompilation graber agraber 2020" id="port-grand-theft-auto-iii" data-status="released">
+          <article class="card" data-cat="rockstar" data-group="rockstar" data-console="ps2 pc" data-search="grand theft auto iii gta 3 re3 decompilation graber agraber 2020" id="port-grand-theft-auto-iii" data-playable="1" data-status="released">
             <h3>Grand Theft Auto III</h3>
             <div class="badges"><span class="badge">Decompilation · re3</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -788,7 +904,7 @@
             <div class="src"><span>Sources</span><a href="https://github.com/NaGaa95/max_nx_v2.1.131">github.com/NaGaa95/max_nx_v2.1.131</a><span>[GB]</span></div>
           </article>
 
-          <article class="card" data-cat="rockstar" data-group="rockstar" data-console="xbox" data-search="max payne 2 the fall of max payne mpayne2-nx mp2-nx maafeu xbox deko3d" id="port-max-payne-2-the-fall-of-max-payne" data-status="released" data-added="2026-11-25">
+          <article class="card" data-cat="rockstar" data-group="rockstar" data-console="xbox" data-search="max payne 2 the fall of max payne mpayne2-nx mp2-nx maafeu xbox deko3d" id="port-max-payne-2-the-fall-of-max-payne" data-playable="1" data-status="released" data-added="2026-11-25">
             <h3>Max Payne 2: The Fall of Max Payne</h3>
             <div class="badges"><span class="badge">Native port</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -1458,7 +1574,7 @@
           </article>
         </div>
                 <div class="grid" style="margin-top:12px;">
-          <article class="card" data-cat="decomp" data-group="sega" data-console="mobile genesis" data-search="sonic hedgehog 1 2013 rsdkv4 rubberduckycooly heyjoeway decompilation" id="port-sonic-the-hedgehog-2013" data-status="released">
+          <article class="card" data-cat="decomp" data-group="sega" data-console="mobile genesis" data-search="sonic hedgehog 1 2013 rsdkv4 rubberduckycooly heyjoeway decompilation" id="port-sonic-the-hedgehog-2013" data-playable="1" data-status="released">
             <h3>Sonic the Hedgehog (2013)</h3>
             <div class="badges"><span class="badge">Decompilation · RSDKv4</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -1469,7 +1585,7 @@
             <p>Decompilation (RSDKv4) · “playable, almost perfectly” (2021) · own Data.rsdk.</p>
           </article>
 
-          <article class="card" data-cat="decomp" data-group="sega" data-console="mobile genesis" data-search="sonic hedgehog 2 2013 rsdkv4 rubberduckycooly heyjoeway decompilation" id="port-sonic-the-hedgehog-2-2013" data-status="released">
+          <article class="card" data-cat="decomp" data-group="sega" data-console="mobile genesis" data-search="sonic hedgehog 2 2013 rsdkv4 rubberduckycooly heyjoeway decompilation" id="port-sonic-the-hedgehog-2-2013" data-playable="1" data-status="released">
             <h3>Sonic the Hedgehog 2 (2013)</h3>
             <div class="badges"><span class="badge">Decompilation · RSDKv4</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -2027,7 +2143,7 @@
             <p>Also listed pre-release in GameBrew — no completable build verified.</p>
             <p><strong>Additional port — g-brrzzn (return-to-castle-nx):</strong> v1.0.0, 25 Nov 2026, released — an iortcw-based native port; single-player campaign, 60 FPS handheld per its README. Own game files required. <a href="https://github.com/g-brrzzn/return-to-castle-nx">github.com/g-brrzzn/return-to-castle-nx</a></p>
           </article>
-          <article class="card" data-cat="pc" data-group="id" data-console="pc" data-search="quake 4 openq4 vlplay-games source port pc 2005" id="port-quake-4" data-status="released" data-added="2026-11-16">
+          <article class="card" data-cat="pc" data-group="id" data-console="pc" data-search="quake 4 openq4 vlplay-games source port pc 2005" id="port-quake-4" data-playable="1" data-status="released" data-added="2026-11-16">
             <h3>Quake 4</h3>
             <div class="badges"><span class="badge">Source port of the openQ4 engine</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -2120,7 +2236,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/HDErick/OpenBLOPS-NX">github.com/HDErick/OpenBLOPS-NX</a></div>
           </article>
 
-          <article class="card" data-cat="recomp" data-group="cod" data-console="xbox360" data-search="call of duty modern warfare 2 cod6-nx greeniesparkles mw2nx kyokoxdev rexglue static recompilation xbox 360 iw4l iw4l-nx" id="port-call-of-duty-modern-warfare-2" data-status="released" data-added="2026-11-15">
+          <article class="card" data-cat="recomp" data-group="cod" data-console="xbox360" data-search="call of duty modern warfare 2 cod6-nx greeniesparkles mw2nx kyokoxdev rexglue static recompilation xbox 360 iw4l iw4l-nx" id="port-call-of-duty-modern-warfare-2" data-playable="1" data-status="released" data-added="2026-11-15">
             <h3>Call of Duty: Modern Warfare 2</h3>
             <div class="badges"><span class="badge">Static recompilation · ReXGlue</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -2705,7 +2821,7 @@
             </dl>
             <div class="src"><span>Source</span><span>[SP]</span></div>
           </article>
-          <article class="card" data-cat="pc" data-console="pc" data-search="yume nikki easyrpg electr0whale rpg maker nro nsp github scrub" id="port-yume-nikki" data-status="released" data-added="2026-11-15">
+          <article class="card" data-cat="pc" data-console="pc" data-search="yume nikki easyrpg electr0whale rpg maker nro nsp github scrub" id="port-yume-nikki" data-playable="1" data-status="released" data-added="2026-11-15">
             <h3>Yume Nikki</h3>
             <div class="badges"><span class="badge">EasyRPG engine port</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -2716,7 +2832,7 @@
             <p>playable, NRO + NSP. GitHub scrub find — in none of the master catalogues</p>
             <div class="src"><span>Source</span><a href="https://github.com/Electr0Whale/nx-yumenikki">github.com/Electr0Whale/nx-yumenikki</a></div>
           </article>
-          <article class="card" data-cat="pc" data-console="pc" data-search="your turn to die yttd sukalibur9 nx.js loader rpg maker mv pc" id="port-your-turn-to-die" data-status="released" data-added="2026-11-17">
+          <article class="card" data-cat="pc" data-console="pc" data-search="your turn to die yttd sukalibur9 nx.js loader rpg maker mv pc" id="port-your-turn-to-die" data-playable="1" data-status="released" data-added="2026-11-17">
             <h3>Your Turn to Die</h3>
             <div class="badges"><span class="badge">Nx.js loader port</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -2727,7 +2843,7 @@
             <p>playable</p>
             <div class="src"><span>Source</span><a href="https://github.com/sukalibur9/yttd-nx">github.com/sukalibur9/yttd-nx</a></div>
           </article>
-          <article class="card" data-cat="pc" data-console="pc" data-search="amsterdoom davidstolk source port pc 2000 nro github scrub" id="port-amsterdoom" data-status="released" data-added="2026-11-15">
+          <article class="card" data-cat="pc" data-console="pc" data-search="amsterdoom davidstolk source port pc 2000 nro github scrub" id="port-amsterdoom" data-playable="1" data-status="released" data-added="2026-11-15">
             <h3>Amsterdoom</h3>
             <div class="badges"><span class="badge">Source port</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -2748,7 +2864,7 @@
             <p>engine reimplementation (WoodyRE, GPLv3) — experimental Switch build (woodyre.nro), v1.0.11 (latest 1.0.12); requires your own PC CD. Catch-up addition: pre-existing AllRecomps entry (profile verified 27 October 2026), absent from the catalogue until now — not a new release</p>
             <div class="src"><span>Source</span><a href="https://github.com/jjmhalew/WoodyRE">github.com/jjmhalew/WoodyRE</a><span>[AR]</span></div>
           </article>
-          <article class="card" data-cat="pc" data-console="pc" data-search="death rally drally vlplay-games source port dos 1996 v1.2.0" id="port-death-rally" data-status="released" data-added="2026-11-16">
+          <article class="card" data-cat="pc" data-console="pc" data-search="death rally drally vlplay-games source port dos 1996 v1.2.0" id="port-death-rally" data-playable="1" data-status="released" data-added="2026-11-16">
             <h3>Death Rally</h3>
             <div class="badges"><span class="badge">Source port of the dRally engine</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -3640,7 +3756,7 @@
             <div class="src"><span>Sources</span><span>[SP] [AR]</span></div>
           </article>
 
-          <article class="card" data-cat="android" data-console="android" data-search="ftl faster than light ipad arm64 android loader Thaolia FasterThanLight-nx Project Wormhole" id="port-ftl-faster-than-light" data-status="released">
+          <article class="card" data-cat="android" data-console="android" data-search="ftl faster than light ipad arm64 android loader Thaolia FasterThanLight-nx Project Wormhole" id="port-ftl-faster-than-light" data-playable="1" data-status="released">
             <h3>FTL: Faster Than Light</h3>
             <div class="badges"><span class="badge">Android loader</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -4136,7 +4252,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/simplePsyduck/SoulCalibur_nx">github.com/simplePsyduck/SoulCalibur_nx</a></div>
           </article>
 
-          <article class="card" data-cat="android" data-console="android" data-search="amateur surgeon 3 amateursurgeon3_nx simplepsyduck android wrapper android32" id="port-amateur-surgeon-3" data-status="released" data-added="2026-11-19">
+          <article class="card" data-cat="android" data-console="android" data-search="amateur surgeon 3 amateursurgeon3_nx simplepsyduck android wrapper android32" id="port-amateur-surgeon-3" data-playable="1" data-status="released" data-added="2026-11-19">
             <h3>Amateur Surgeon 3</h3>
             <div class="badges"><span class="badge">Android wrapper · android32 (32-bit)</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -5680,7 +5796,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/sixtyeightk/AODX-Recomp">github.com/sixtyeightk/AODX-Recomp</a><span>[SP]</span></div>
           </article>
 
-          <article class="card" data-cat="recomp" data-console="vita ps2" data-search="god of war gow-collection-nx gerisson1996 ps vita ps2 static recompilation vitart vulkan" id="port-god-of-war" data-status="released" data-added="2026-11-16">
+          <article class="card" data-cat="recomp" data-console="vita ps2" data-search="god of war gow-collection-nx gerisson1996 ps vita ps2 static recompilation vitart vulkan" id="port-god-of-war" data-playable="1" data-status="released" data-added="2026-11-16">
             <h3>God of War</h3>
             <div class="badges"><span class="badge">Static recompilation · vitaRT</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -5692,7 +5808,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/gerisson1996/gow-collection-nx">github.com/gerisson1996/gow-collection-nx</a></div>
           </article>
 
-          <article class="card" data-cat="recomp" data-console="vita ps2" data-search="god of war ii gow-collection-nx gerisson1996 ps vita ps2 static recompilation vitart vulkan" id="port-god-of-war-ii" data-status="released" data-added="2026-11-16">
+          <article class="card" data-cat="recomp" data-console="vita ps2" data-search="god of war ii gow-collection-nx gerisson1996 ps vita ps2 static recompilation vitart vulkan" id="port-god-of-war-ii" data-playable="1" data-status="released" data-added="2026-11-16">
             <h3>God of War II</h3>
             <div class="badges"><span class="badge">Static recompilation · vitaRT</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -5751,7 +5867,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/BanhMi93P/deadpool-nx">github.com/BanhMi93P/deadpool-nx</a></div>
           </article>
 
-          <article class="card" data-cat="recomp" data-console="xbox" data-search="spider-man 2 spiderman2-2004-nx santibros xbox static recompilation 2004" id="port-spider-man-2" data-status="released" data-added="2026-11-19">
+          <article class="card" data-cat="recomp" data-console="xbox" data-search="spider-man 2 spiderman2-2004-nx santibros xbox static recompilation 2004" id="port-spider-man-2" data-playable="1" data-status="released" data-added="2026-11-19">
             <h3>Spider-Man 2</h3>
             <div class="badges"><span class="badge">Static recompilation</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -5872,7 +5988,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/brickyup/raging-blast-2-switch">github.com/brickyup/raging-blast-2-switch</a></div>
           </article>
 
-          <article class="card" data-cat="recomp" data-console="xbox" data-search="nba street vol 2 streetv2-nx sbananz xboxrecomp static recompilation xbox 2003" id="port-nba-street-vol-2" data-status="released" data-added="2026-11-27">
+          <article class="card" data-cat="recomp" data-console="xbox" data-search="nba street vol 2 streetv2-nx sbananz xboxrecomp static recompilation xbox 2003" id="port-nba-street-vol-2" data-playable="1" data-status="released" data-added="2026-11-27">
             <h3>NBA Street Vol. 2</h3>
             <div class="badges"><span class="badge">Static recompilation · xboxrecomp</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -5884,7 +6000,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/sBananz/STREETV2-NX">github.com/sBananz/STREETV2-NX</a></div>
           </article>
 
-          <article class="card" data-cat="recomp" data-console="xbox" data-search="nba street v3 streetv3nx sbananz nbastreet3 xboxrecomp static recompilation xbox 2005" id="port-nba-street-v3" data-status="released" data-added="2026-12-05">
+          <article class="card" data-cat="recomp" data-console="xbox" data-search="nba street v3 streetv3nx sbananz nbastreet3 xboxrecomp static recompilation xbox 2005" id="port-nba-street-v3" data-playable="1" data-status="released" data-added="2026-12-05">
             <h3>NBA Street V3</h3>
             <div class="badges"><span class="badge">Static recompilation · xboxrecomp</span><span class="badge status-released">Released · playable</span></div>
             <dl class="facts">
@@ -6052,7 +6168,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/LoLrD/tmnt-nx">github.com/LoLrD/tmnt-nx</a></div>
           </article>
 
-          <article class="card" data-cat="recomp" data-console="xbox" data-search="futurama futurama_nx marmota94 hiburn8 futurama-the-game-the-recomp decompilation native port xbox 2003 deko3d" id="port-futurama" data-status="released" data-added="2026-12-01">
+          <article class="card" data-cat="recomp" data-console="xbox" data-search="futurama futurama_nx marmota94 hiburn8 futurama-the-game-the-recomp decompilation native port xbox 2003 deko3d" id="port-futurama" data-playable="1" data-status="released" data-added="2026-12-01">
             <h3>Futurama</h3>
             <div class="badges"><span class="badge">Native port · decompilation</span><span class="badge status-released">Released</span></div>
             <dl class="facts">
@@ -6950,6 +7066,30 @@
       window.I18N = {
         en: {
           skip: "Skip to results",
+          viewCards: "Cards",
+          viewPlayable: "Playable now",
+          viewTimeline: "Timeline",
+          viewTable: "Table",
+          viewAuthors: "Authors",
+          viewStats: "Stats",
+          playableNote: "Only ports confirmed completable or fully playable — early, partial, WIP, source-build-only and untested ports are not listed here.",
+          authorsTotalTpl: "{n} distinct authors",
+          tlEarlier: "Earlier additions",
+          colGame: "Game",
+          colSystem: "Original system",
+          colGroupCat: "Group / Category",
+          colStatus: "Status",
+          colAuthor: "Author",
+          statsTotal: "Total games",
+          statsByStatus: "By status",
+          statsBySystem: "By original system — top 10",
+          statsByGroup: "By publisher group",
+          statsByCat: "By type",
+          statsByMonth: "Additions by month",
+          statsTopAuthors: "Top 10 authors",
+          portsTpl: "{n} ports",
+          sortHint: "Select a column heading to sort the table.",
+          viewsLabel: "Catalogue views",
           tid: "UNOFFICIAL / HOMEBREW PORTS ONLY · MODDED SWITCH (ATMOSPHÈRE) REQUIRED · BRING YOUR OWN GAME FILES · EVERY LEGITIMATE PORT IS FREE",
           title: "All games ported to <span class=\"nx\">Switch</span>",
           docTitle: "All Games Ported to Switch — the complete catalogue of unofficial ports",
@@ -7018,6 +7158,30 @@
         },
         fr: {
           skip: "Aller aux résultats",
+          viewCards: "Cartes",
+          viewPlayable: "Jouables maintenant",
+          viewTimeline: "Chronologie",
+          viewTable: "Tableau",
+          viewAuthors: "Auteurs",
+          viewStats: "Statistiques",
+          playableNote: "Uniquement les ports confirmés terminables ou entièrement jouables — les ports précoces, partiels, en développement, à compiler soi-même ou non testés ne figurent pas ici.",
+          authorsTotalTpl: "{n} auteurs distincts",
+          tlEarlier: "Ajouts antérieurs",
+          colGame: "Jeu",
+          colSystem: "Système d'origine",
+          colGroupCat: "Groupe / Catégorie",
+          colStatus: "Statut",
+          colAuthor: "Auteur",
+          statsTotal: "Total de jeux",
+          statsByStatus: "Par statut",
+          statsBySystem: "Par système d'origine — top 10",
+          statsByGroup: "Par groupe d'éditeurs",
+          statsByCat: "Par type",
+          statsByMonth: "Ajouts par mois",
+          statsTopAuthors: "Top 10 des auteurs",
+          portsTpl: "{n} ports",
+          sortHint: "Sélectionnez un en-tête de colonne pour trier le tableau.",
+          viewsLabel: "Vues du catalogue",
           tid: "PORTAGES NON OFFICIELS / HOMEBREW UNIQUEMENT · SWITCH MODIFIÉE (ATMOSPHÈRE) REQUISE · APPORTEZ VOS PROPRES FICHIERS DE JEU · TOUT PORTAGE LÉGITIME EST GRATUIT",
           title: "Tous les jeux portés sur <span class=\"nx\">Switch</span>",
           docTitle: "Tous les jeux portés sur Switch — le catalogue complet des portages non officiels",
@@ -7086,6 +7250,30 @@
         },
         es: {
           skip: "Saltar a los resultados",
+          viewCards: "Tarjetas",
+          viewPlayable: "Jugables ahora",
+          viewTimeline: "Cronología",
+          viewTable: "Tabla",
+          viewAuthors: "Autores",
+          viewStats: "Estadísticas",
+          playableNote: "Solo ports confirmados como completables o totalmente jugables — los ports tempranos, parciales, en desarrollo, solo de código fuente o sin probar no aparecen aquí.",
+          authorsTotalTpl: "{n} autores distintos",
+          tlEarlier: "Añadidos anteriores",
+          colGame: "Juego",
+          colSystem: "Sistema original",
+          colGroupCat: "Grupo / Categoría",
+          colStatus: "Estado",
+          colAuthor: "Autor",
+          statsTotal: "Total de juegos",
+          statsByStatus: "Por estado",
+          statsBySystem: "Por sistema original — top 10",
+          statsByGroup: "Por grupo editorial",
+          statsByCat: "Por tipo",
+          statsByMonth: "Añadidos por mes",
+          statsTopAuthors: "Top 10 de autores",
+          portsTpl: "{n} ports",
+          sortHint: "Seleccione el encabezado de una columna para ordenar la tabla.",
+          viewsLabel: "Vistas del catálogo",
           tid: "SOLO PORTS NO OFICIALES / HOMEBREW · SE REQUIERE SWITCH MODIFICADA (ATMOSPHÈRE) · TRAE TUS PROPIOS ARCHIVOS DEL JUEGO · TODO PORT LEGÍTIMO ES GRATIS",
           title: "Todos los juegos portados a <span class=\"nx\">Switch</span>",
           docTitle: "Todos los juegos portados a Switch — el catálogo completo de ports no oficiales",
@@ -7154,6 +7342,30 @@
         },
         de: {
           skip: "Zu den Ergebnissen springen",
+          viewCards: "Karten",
+          viewPlayable: "Jetzt spielbar",
+          viewTimeline: "Zeitleiste",
+          viewTable: "Tabelle",
+          viewAuthors: "Autoren",
+          viewStats: "Statistiken",
+          playableNote: "Nur Ports, die als durchspielbar oder vollständig spielbar bestätigt sind — frühe, teilweise, in Entwicklung befindliche, nur als Quellcode verfügbare oder ungetestete Ports sind hier nicht aufgeführt.",
+          authorsTotalTpl: "{n} verschiedene Autoren",
+          tlEarlier: "Frühere Ergänzungen",
+          colGame: "Spiel",
+          colSystem: "Originalsystem",
+          colGroupCat: "Gruppe / Kategorie",
+          colStatus: "Status",
+          colAuthor: "Autor",
+          statsTotal: "Spiele gesamt",
+          statsByStatus: "Nach Status",
+          statsBySystem: "Nach Originalsystem — Top 10",
+          statsByGroup: "Nach Publisher-Gruppe",
+          statsByCat: "Nach Typ",
+          statsByMonth: "Ergänzungen pro Monat",
+          statsTopAuthors: "Top 10 Autoren",
+          portsTpl: "{n} Ports",
+          sortHint: "Wählen Sie eine Spaltenüberschrift, um die Tabelle zu sortieren.",
+          viewsLabel: "Katalogansichten",
           tid: "NUR INOFFIZIELLE / HOMEBREW-PORTS · MODIFIZIERTE SWITCH (ATMOSPHÈRE) ERFORDERLICH · EIGENE SPIELDATEIEN MITBRINGEN · JEDER LEGITIME PORT IST KOSTENLOS",
           title: "Alle Spiele, portiert auf die <span class=\"nx\">Switch</span>",
           docTitle: "Alle auf die Switch portierten Spiele — der komplette Katalog inoffizieller Ports",
@@ -7222,6 +7434,30 @@
         },
         it: {
           skip: "Vai ai risultati",
+          viewCards: "Schede",
+          viewPlayable: "Giocabili ora",
+          viewTimeline: "Cronologia",
+          viewTable: "Tabella",
+          viewAuthors: "Autori",
+          viewStats: "Statistiche",
+          playableNote: "Solo port confermati come completabili o interamente giocabili — i port preliminari, parziali, in sviluppo, solo da codice sorgente o non testati non sono elencati qui.",
+          authorsTotalTpl: "{n} autori distinti",
+          tlEarlier: "Aggiunte precedenti",
+          colGame: "Gioco",
+          colSystem: "Sistema originale",
+          colGroupCat: "Gruppo / Categoria",
+          colStatus: "Stato",
+          colAuthor: "Autore",
+          statsTotal: "Giochi totali",
+          statsByStatus: "Per stato",
+          statsBySystem: "Per sistema originale — top 10",
+          statsByGroup: "Per gruppo editoriale",
+          statsByCat: "Per tipo",
+          statsByMonth: "Aggiunte per mese",
+          statsTopAuthors: "Top 10 autori",
+          portsTpl: "{n} port",
+          sortHint: "Seleziona l'intestazione di una colonna per ordinare la tabella.",
+          viewsLabel: "Viste del catalogo",
           tid: "SOLO PORT NON UFFICIALI / HOMEBREW · SWITCH MODIFICATA (ATMOSPHÈRE) RICHIESTA · PORTA I TUOI FILE DI GIOCO · OGNI PORT LEGITTIMO È GRATUITO",
           title: "Tutti i giochi portati su <span class=\"nx\">Switch</span>",
           docTitle: "Tutti i giochi portati su Switch — il catalogo completo dei port non ufficiali",
@@ -7290,6 +7526,30 @@
         },
         pt: {
           skip: "Saltar para os resultados",
+          viewCards: "Cartões",
+          viewPlayable: "Jogáveis agora",
+          viewTimeline: "Linha do tempo",
+          viewTable: "Tabela",
+          viewAuthors: "Autores",
+          viewStats: "Estatísticas",
+          playableNote: "Apenas ports confirmados como concluíveis ou totalmente jogáveis — ports iniciais, parciais, em desenvolvimento, apenas em código-fonte ou não testados não estão listados aqui.",
+          authorsTotalTpl: "{n} autores distintos",
+          tlEarlier: "Adições anteriores",
+          colGame: "Jogo",
+          colSystem: "Sistema original",
+          colGroupCat: "Grupo / Categoria",
+          colStatus: "Estado",
+          colAuthor: "Autor",
+          statsTotal: "Total de jogos",
+          statsByStatus: "Por estado",
+          statsBySystem: "Por sistema original — top 10",
+          statsByGroup: "Por grupo de editoras",
+          statsByCat: "Por tipo",
+          statsByMonth: "Adições por mês",
+          statsTopAuthors: "Top 10 autores",
+          portsTpl: "{n} ports",
+          sortHint: "Selecione o cabeçalho de uma coluna para ordenar a tabela.",
+          viewsLabel: "Vistas do catálogo",
           tid: "APENAS PORTS NÃO OFICIAIS / HOMEBREW · SWITCH MODIFICADO (ATMOSPHÈRE) NECESSÁRIO · TRAGA OS SEUS PRÓPRIOS FICHEIROS DO JOGO · TODO O PORT LEGÍTIMO É GRÁTIS",
           title: "Todos os jogos portados para a <span class=\"nx\">Switch</span>",
           docTitle: "Todos os jogos portados para a Switch — o catálogo completo de ports não oficiais",
@@ -7358,6 +7618,30 @@
         },
         ja: {
           skip: "結果へスキップ",
+          viewCards: "カード",
+          viewPlayable: "今すぐプレイ可能",
+          viewTimeline: "タイムライン",
+          viewTable: "テーブル",
+          viewAuthors: "作者",
+          viewStats: "統計",
+          playableNote: "クリア可能または完全プレイ可能と確認された移植のみ — 早期版、部分的なもの、開発中、ソースビルドのみ、未テストの移植は含まれません。",
+          authorsTotalTpl: "{n} 人の作者",
+          tlEarlier: "それ以前の追加",
+          colGame: "ゲーム",
+          colSystem: "元のシステム",
+          colGroupCat: "グループ / カテゴリ",
+          colStatus: "ステータス",
+          colAuthor: "作者",
+          statsTotal: "ゲーム総数",
+          statsByStatus: "ステータス別",
+          statsBySystem: "元のシステム別 — トップ10",
+          statsByGroup: "パブリッシャーグループ別",
+          statsByCat: "タイプ別",
+          statsByMonth: "月別追加数",
+          statsTopAuthors: "作者トップ10",
+          portsTpl: "{n} 件の移植",
+          sortHint: "列の見出しを選択するとテーブルを並べ替えられます。",
+          viewsLabel: "カタログ表示",
           tid: "非公式 / 自作ポートのみ · 改造済み Switch（ATMOSPHÈRE）が必要 · ゲームファイルは自分で用意 · 正規のポートはすべて無料",
           title: "Switch に移植された全ゲーム",
           docTitle: "Switch に移植されたすべてのゲーム — 非公式ポートの完全カタログ",
@@ -7426,6 +7710,30 @@
         },
         ru: {
           skip: "Перейти к результатам",
+          viewCards: "Карточки",
+          viewPlayable: "Доступны сейчас",
+          viewTimeline: "Хронология",
+          viewTable: "Таблица",
+          viewAuthors: "Авторы",
+          viewStats: "Статистика",
+          playableNote: "Только порты, подтверждённо проходимые или полностью играбельные — ранние, частичные, находящиеся в разработке, доступные только из исходников или непроверенные порты здесь не указаны.",
+          authorsTotalTpl: "Всего авторов: {n}",
+          tlEarlier: "Более ранние добавления",
+          colGame: "Игра",
+          colSystem: "Исходная система",
+          colGroupCat: "Группа / Категория",
+          colStatus: "Статус",
+          colAuthor: "Автор",
+          statsTotal: "Всего игр",
+          statsByStatus: "По статусу",
+          statsBySystem: "По исходной системе — топ 10",
+          statsByGroup: "По группе издателей",
+          statsByCat: "По типу",
+          statsByMonth: "Добавления по месяцам",
+          statsTopAuthors: "Топ 10 авторов",
+          portsTpl: "Портов: {n}",
+          sortHint: "Выберите заголовок столбца, чтобы отсортировать таблицу.",
+          viewsLabel: "Виды каталога",
           tid: "ТОЛЬКО НЕОФИЦИАЛЬНЫЕ / HOMEBREW-ПОРТЫ · НУЖНА МОДИФИЦИРОВАННАЯ SWITCH (ATMOSPHÈRE) · ФАЙЛЫ ИГРЫ — СВОИ · КАЖДЫЙ ЛЕГАЛЬНЫЙ ПОРТ БЕСПЛАТЕН",
           title: "Все игры, портированные на <span class=\"nx\">Switch</span>",
           docTitle: "Все игры, портированные на Switch — полный каталог неофициальных портов",
@@ -7494,6 +7802,30 @@
         },
         uk: {
           skip: "Перейти до результатів",
+          viewCards: "Картки",
+          viewPlayable: "Доступні зараз",
+          viewTimeline: "Хронологія",
+          viewTable: "Таблиця",
+          viewAuthors: "Автори",
+          viewStats: "Статистика",
+          playableNote: "Лише порти, підтверджено прохідні або повністю грабельні — ранні, часткові, у розробці, лише з вихідного коду або неперевірені порти тут не вказані.",
+          authorsTotalTpl: "Усього авторів: {n}",
+          tlEarlier: "Раніші додавання",
+          colGame: "Гра",
+          colSystem: "Початкова система",
+          colGroupCat: "Група / Категорія",
+          colStatus: "Статус",
+          colAuthor: "Автор",
+          statsTotal: "Усього ігор",
+          statsByStatus: "За статусом",
+          statsBySystem: "За початковою системою — топ 10",
+          statsByGroup: "За групою видавців",
+          statsByCat: "За типом",
+          statsByMonth: "Додавання за місяцями",
+          statsTopAuthors: "Топ 10 авторів",
+          portsTpl: "Портів: {n}",
+          sortHint: "Виберіть заголовок стовпця, щоб відсортувати таблицю.",
+          viewsLabel: "Види каталогу",
           tid: "ЛИШЕ НЕОФІЦІЙНІ / HOMEBREW-ПОРТИ · ПОТРІБНА МОДИФІКОВАНА SWITCH (ATMOSPHÈRE) · ФАЙЛИ ГРИ — ВЛАСНІ · КОЖЕН ЛЕГАЛЬНИЙ ПОРТ БЕЗКОШТОВНИЙ",
           title: "Усі ігри, портовані на <span class=\"nx\">Switch</span>",
           docTitle: "Усі ігри, портовані на Switch — повний каталог неофіційних портів",
@@ -7562,6 +7894,30 @@
         },
         pl: {
           skip: "Przejdź do wyników",
+          viewCards: "Karty",
+          viewPlayable: "Grywalne teraz",
+          viewTimeline: "Oś czasu",
+          viewTable: "Tabela",
+          viewAuthors: "Autorzy",
+          viewStats: "Statystyki",
+          playableNote: "Tylko porty potwierdzone jako możliwe do ukończenia lub w pełni grywalne — porty wczesne, częściowe, w produkcji, tylko do zbudowania ze źródeł lub nieprzetestowane nie są tu wymienione.",
+          authorsTotalTpl: "{n} różnych autorów",
+          tlEarlier: "Wcześniejsze dodatki",
+          colGame: "Gra",
+          colSystem: "System oryginalny",
+          colGroupCat: "Grupa / Kategoria",
+          colStatus: "Status",
+          colAuthor: "Autor",
+          statsTotal: "Łączna liczba gier",
+          statsByStatus: "Według statusu",
+          statsBySystem: "Według systemu oryginalnego — top 10",
+          statsByGroup: "Według grupy wydawców",
+          statsByCat: "Według typu",
+          statsByMonth: "Dodatki według miesięcy",
+          statsTopAuthors: "Top 10 autorów",
+          portsTpl: "{n} portów",
+          sortHint: "Wybierz nagłówek kolumny, aby posortować tabelę.",
+          viewsLabel: "Widoki katalogu",
           tid: "TYLKO PORTY NIEOFICJALNE / HOMEBREW · WYMAGANY ZMODYFIKOWANY SWITCH (ATMOSPHÈRE) · PRZYNIEŚ WŁASNE PLIKI GRY · KAŻDY LEGALNY PORT JEST DARMOWY",
           title: "Wszystkie gry przeniesione na <span class=\"nx\">Switch</span>",
           docTitle: "Wszystkie gry przeniesione na Switch — pełny katalog nieoficjalnych portów",
@@ -7630,6 +7986,30 @@
         },
         nl: {
           skip: "Naar de resultaten",
+          viewCards: "Kaarten",
+          viewPlayable: "Nu speelbaar",
+          viewTimeline: "Tijdlijn",
+          viewTable: "Tabel",
+          viewAuthors: "Auteurs",
+          viewStats: "Statistieken",
+          playableNote: "Alleen ports die bevestigd uitspeelbaar of volledig speelbaar zijn — vroege, gedeeltelijke, in ontwikkeling zijnde, alleen-als-broncode of ongeteste ports staan hier niet.",
+          authorsTotalTpl: "{n} verschillende auteurs",
+          tlEarlier: "Eerdere toevoegingen",
+          colGame: "Spel",
+          colSystem: "Oorspronkelijk systeem",
+          colGroupCat: "Groep / Categorie",
+          colStatus: "Status",
+          colAuthor: "Auteur",
+          statsTotal: "Totaal aantal spellen",
+          statsByStatus: "Per status",
+          statsBySystem: "Per oorspronkelijk systeem — top 10",
+          statsByGroup: "Per uitgeversgroep",
+          statsByCat: "Per type",
+          statsByMonth: "Toevoegingen per maand",
+          statsTopAuthors: "Top 10 auteurs",
+          portsTpl: "{n} ports",
+          sortHint: "Selecteer een kolomkop om de tabel te sorteren.",
+          viewsLabel: "Catalogusweergaven",
           tid: "ALLEEN ONOFFICIËLE / HOMEBREW-PORTS · GEMODDE SWITCH (ATMOSPHÈRE) VEREIST · BRENG JE EIGEN SPELBESTANDEN MEE · ELKE LEGITIEME PORT IS GRATIS",
           title: "Alle games geport naar de <span class=\"nx\">Switch</span>",
           docTitle: "Alle games die naar de Switch zijn geport — de complete catalogus van onofficiële ports",
@@ -7698,6 +8078,30 @@
         },
         tr: {
           skip: "Sonuçlara atla",
+          viewCards: "Kartlar",
+          viewPlayable: "Şimdi oynanabilir",
+          viewTimeline: "Zaman çizelgesi",
+          viewTable: "Tablo",
+          viewAuthors: "Yazarlar",
+          viewStats: "İstatistikler",
+          playableNote: "Yalnızca bitirilebilir veya tamamen oynanabilir olduğu onaylanmış portlar — erken, kısmi, geliştirme aşamasındaki, yalnızca kaynak kodlu veya test edilmemiş portlar burada listelenmez.",
+          authorsTotalTpl: "{n} farklı yazar",
+          tlEarlier: "Daha eski eklemeler",
+          colGame: "Oyun",
+          colSystem: "Özgün sistem",
+          colGroupCat: "Grup / Kategori",
+          colStatus: "Durum",
+          colAuthor: "Yazar",
+          statsTotal: "Toplam oyun",
+          statsByStatus: "Duruma göre",
+          statsBySystem: "Özgün sisteme göre — ilk 10",
+          statsByGroup: "Yayıncı grubuna göre",
+          statsByCat: "Türe göre",
+          statsByMonth: "Aylara göre eklemeler",
+          statsTopAuthors: "İlk 10 yazar",
+          portsTpl: "{n} port",
+          sortHint: "Tabloyu sıralamak için bir sütun başlığı seçin.",
+          viewsLabel: "Katalog görünümleri",
           tid: "YALNIZCA RESMİ OLMAYAN / HOMEBREW PORTLAR · MODLU SWITCH (ATMOSPHÈRE) GEREKLİ · KENDİ OYUN DOSYALARINIZI GETİRİN · HER MEŞRU PORT ÜCRETSİZDİR",
           title: "Switch'e port edilen tüm oyunlar",
           docTitle: "Switch'e port edilen tüm oyunlar — resmi olmayan portların eksiksiz kataloğu",
@@ -7766,6 +8170,30 @@
         },
         ko: {
           skip: "결과로 건너뛰기",
+          viewCards: "카드",
+          viewPlayable: "지금 플레이 가능",
+          viewTimeline: "타임라인",
+          viewTable: "표",
+          viewAuthors: "제작자",
+          viewStats: "통계",
+          playableNote: "완주 가능하거나 완전히 플레이 가능하다고 확인된 이식작만 표시합니다 — 초기 버전, 부분적, 개발 중, 소스 빌드 전용 또는 미검증 이식작은 포함되지 않습니다.",
+          authorsTotalTpl: "총 {n}명의 제작자",
+          tlEarlier: "이전 추가 항목",
+          colGame: "게임",
+          colSystem: "원본 시스템",
+          colGroupCat: "그룹 / 카테고리",
+          colStatus: "상태",
+          colAuthor: "제작자",
+          statsTotal: "전체 게임",
+          statsByStatus: "상태별",
+          statsBySystem: "원본 시스템별 — 상위 10",
+          statsByGroup: "퍼블리셔 그룹별",
+          statsByCat: "유형별",
+          statsByMonth: "월별 추가",
+          statsTopAuthors: "제작자 상위 10",
+          portsTpl: "{n}개 이식작",
+          sortHint: "열 제목을 선택하면 표가 정렬됩니다.",
+          viewsLabel: "카탈로그 보기",
           tid: "비공식 / 홈브루 포트만 · 개조된 Switch(ATMOSPHÈRE) 필요 · 게임 파일은 직접 준비 · 정식 포트는 모두 무료",
           title: "Switch로 이식된 모든 게임",
           docTitle: "Switch로 이식된 모든 게임 — 비공식 포트의 전체 카탈로그",
@@ -7834,6 +8262,30 @@
         },
         zh: {
           skip: "跳到结果",
+          viewCards: "卡片",
+          viewPlayable: "现在可玩",
+          viewTimeline: "时间线",
+          viewTable: "表格",
+          viewAuthors: "作者",
+          viewStats: "统计",
+          playableNote: "仅列出已确认可通关或可完整游玩的移植 — 早期、部分、开发中、仅源代码构建或未经测试的移植不在此列。",
+          authorsTotalTpl: "共 {n} 位作者",
+          tlEarlier: "更早的添加",
+          colGame: "游戏",
+          colSystem: "原系统",
+          colGroupCat: "分组 / 类别",
+          colStatus: "状态",
+          colAuthor: "作者",
+          statsTotal: "游戏总数",
+          statsByStatus: "按状态",
+          statsBySystem: "按原系统 — 前 10",
+          statsByGroup: "按发行商分组",
+          statsByCat: "按类型",
+          statsByMonth: "按月添加",
+          statsTopAuthors: "作者前 10",
+          portsTpl: "{n} 个移植",
+          sortHint: "选择列标题可对表格排序。",
+          viewsLabel: "目录视图",
           tid: "仅非官方 / 自制移植 · 需要改机 Switch（ATMOSPHÈRE）· 自备游戏文件 · 所有正規移植均免费",
           title: "所有移植到 <span class=\"nx\">Switch</span> 的游戏",
           docTitle: "所有移植到 Switch 的游戏 — 非官方移植的完整目录",
@@ -7902,6 +8354,30 @@
         },
         ar: {
           skip: "تخطَّ إلى النتائج",
+          viewCards: "البطاقات",
+          viewPlayable: "قابل للعب الآن",
+          viewTimeline: "الخط الزمني",
+          viewTable: "جدول",
+          viewAuthors: "المؤلفون",
+          viewStats: "الإحصائيات",
+          playableNote: "فقط المنافذ المؤكد أنها قابلة للإنهاء أو قابلة للعب بالكامل — المنافذ المبكرة أو الجزئية أو قيد التطوير أو المتاحة كمصدر فقط أو غير المختبرة غير مدرجة هنا.",
+          authorsTotalTpl: "{n} مؤلفًا مختلفًا",
+          tlEarlier: "إضافات أقدم",
+          colGame: "اللعبة",
+          colSystem: "النظام الأصلي",
+          colGroupCat: "المجموعة / الفئة",
+          colStatus: "الحالة",
+          colAuthor: "المؤلف",
+          statsTotal: "إجمالي الألعاب",
+          statsByStatus: "حسب الحالة",
+          statsBySystem: "حسب النظام الأصلي — أفضل 10",
+          statsByGroup: "حسب مجموعة الناشرين",
+          statsByCat: "حسب النوع",
+          statsByMonth: "الإضافات حسب الشهر",
+          statsTopAuthors: "أفضل 10 مؤلفين",
+          portsTpl: "{n} منفذًا",
+          sortHint: "اختر عنوان عمود لفرز الجدول.",
+          viewsLabel: "عروض الكتالوج",
           tid: "منافذ غير رسمية / HOMEBREW فقط · يلزم Switch معدّلة (ATMOSPHÈRE) · أحضر ملفات لعبتك بنفسك · كل منفذ شرعي مجاني",
           title: "كل الألعاب المنقولة إلى <span class=\"nx\">Switch</span>",
           docTitle: "كل الألعاب المنقولة إلى Switch — الكتالوج الكامل للمنافذ غير الرسمية",
@@ -8561,6 +9037,383 @@
         var saved = null;
         try { saved = localStorage.getItem("sp-lang"); } catch (e) { saved = null; }
         applyLanguage(saved && window.I18N[saved] ? saved : "en");
+      })();
+    </script>
+
+    <script>
+      /* Catalogue views — Playable now, Timeline, Table, Authors, Stats.
+         Every view is generated from the live card DOM at load, so daily
+         content edits flow into all of them automatically. The Cards view
+         is the original page, untouched. */
+      (function () {
+        var tr = function (k) { return window.__tr ? window.__tr(k) : k; };
+        var q = document.getElementById('q');
+        var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-cat]'));
+        if (!cards.length) return;
+
+        /* ---------- data extraction from the cards ---------- */
+        function cardTitle(c) { var h = c.querySelector('h3'); return h ? h.textContent.replace(/\s+/g, ' ').trim() : ''; }
+        function authorLine(c) {
+          var dts = c.querySelectorAll('dt');
+          for (var i = 0; i < dts.length; i++) {
+            var lab = (dts[i].getAttribute('data-en-text') || dts[i].textContent || '').trim();
+            if (lab === 'Author' || lab === 'Authors') {
+              var dd = dts[i].nextElementSibling;
+              if (dd && dd.tagName === 'DD') return dd.textContent.replace(/\s+/g, ' ').trim();
+            }
+          }
+          return '';
+        }
+        function splitAuthors(line) {
+          if (!line) return [];
+          var seen = {}, out = [];
+          line.split(/\s*,\s*|\s+&\s+|\s+and\s+/).forEach(function (p) {
+            p = p.trim();
+            if (p && !seen[p]) { seen[p] = 1; out.push(p); }
+          });
+          return out;
+        }
+        var consoleLabels = {};
+        document.querySelectorAll('.chip[data-console-filter]').forEach(function (ch) {
+          var k = ch.getAttribute('data-console-filter');
+          if (k && k !== 'all') consoleLabels[k] = (ch.getAttribute('data-en-text') || ch.textContent || k).trim();
+        });
+        var groupLabels = {};
+        document.querySelectorAll('.chip[data-group-filter]').forEach(function (ch) {
+          var k = ch.getAttribute('data-group-filter');
+          if (k && k !== 'all') groupLabels[k] = (ch.getAttribute('data-en-text') || ch.textContent || k).trim();
+        });
+        function consoleLabel(tok) { return consoleLabels[tok] || tok.toUpperCase(); }
+        function groupLabel(g) { return groupLabels[g] || g; }
+        function catLabel(cat) {
+          var keys = { decomp: 'chipDecomp', pc: 'chipPc', android: 'chipAndroid', recomp: 'chipRecomp', wip: 'chipWip', cancelled: 'chipCancelled' };
+          if (keys[cat]) return tr(keys[cat]);
+          if (groupLabels[cat]) return groupLabels[cat];
+          return cat;
+        }
+        function statusLabel(s) {
+          var keys = { released: 'chipReleased', wip: 'chipWipStatus', cancelled: 'chipCancelledStatus' };
+          return tr(keys[s] || 'chipReleased');
+        }
+        function pillInfo(c) {
+          var badges = c.querySelectorAll('.badge');
+          for (var i = 0; i < badges.length; i++) {
+            var m = /status-([a-z]+)/.exec(badges[i].className);
+            if (m) return { cls: 'st-' + m[1], text: badges[i].textContent.replace(/\s+/g, ' ').trim() };
+          }
+          var s = c.getAttribute('data-status');
+          return { cls: s === 'wip' ? 'st-planned' : (s === 'cancelled' ? 'st-cancelled' : 'st-released'), text: statusLabel(s) };
+        }
+
+        var records = cards.map(function (c) {
+          var line = authorLine(c);
+          return {
+            id: c.id, el: c, title: cardTitle(c),
+            status: c.getAttribute('data-status') || '',
+            added: c.getAttribute('data-added') || '',
+            consoles: (c.getAttribute('data-console') || '').split(/\s+/).filter(Boolean),
+            group: c.getAttribute('data-group') || '',
+            cat: c.getAttribute('data-cat') || '',
+            playable: c.getAttribute('data-playable') === '1',
+            authorLine: line, authors: splitAuthors(line)
+          };
+        });
+        var byId = {};
+        records.forEach(function (r) { byId[r.id] = r; });
+
+        var authorCounts = {};
+        records.forEach(function (r) { r.authors.forEach(function (a) { authorCounts[a] = (authorCounts[a] || 0) + 1; }); });
+        var authorList = Object.keys(authorCounts).map(function (a) { return { name: a, count: authorCounts[a] }; })
+          .sort(function (x, y) { return y.count - x.count || x.name.localeCompare(y.name); });
+
+        /* ---------- view switching ---------- */
+        var viewBtns = Array.prototype.slice.call(document.querySelectorAll('.view-btn'));
+        var altViews = document.getElementById('altViews');
+        var viewBar = document.getElementById('viewBar');
+        Array.prototype.slice.call(document.querySelectorAll('section')).forEach(function (s) {
+          if (!s.classList.contains('recent-section')) s.classList.add('cat-section');
+        });
+        var homes = [], playableMoved = false;
+        function movePlayable() {
+          if (playableMoved) return;
+          playableMoved = true;
+          var grid = document.getElementById('playableGrid');
+          records.forEach(function (r) {
+            if (r.playable) homes.push({ el: r.el, parent: r.el.parentNode, next: r.el.nextSibling });
+          });
+          homes.forEach(function (h) { grid.appendChild(h.el); });
+        }
+        function restorePlayable() {
+          if (!playableMoved) return;
+          playableMoved = false;
+          for (var i = homes.length - 1; i >= 0; i--) {
+            var h = homes[i];
+            if (h.next && h.next.parentNode === h.parent) h.parent.insertBefore(h.el, h.next);
+            else h.parent.appendChild(h.el);
+          }
+          homes = [];
+        }
+        function setView(name) {
+          viewBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-view') === name ? 'true' : 'false'); });
+          if (name === 'playable') movePlayable(); else restorePlayable();
+          document.body.classList.toggle('alt-view-on', name !== 'cards');
+          altViews.hidden = name === 'cards';
+          ['playable', 'timeline', 'table', 'authors', 'stats'].forEach(function (v) {
+            document.getElementById('view-' + v).hidden = v !== name;
+          });
+          if (name === 'cards' && q) q.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+        viewBtns.forEach(function (b) {
+          b.addEventListener('click', function () { setView(b.getAttribute('data-view')); });
+        });
+
+        /* ---------- jump to a card (mirrors the Recently added behaviour) ---------- */
+        function clearFiltersUI() {
+          var a = document.querySelector('#mergedChips .chip[data-filter="all"]'); if (a) a.click();
+          var c = document.querySelector('.chip[data-console-filter="all"]'); if (c) c.click();
+          var s = document.querySelector('.chip[data-status-filter="all"]'); if (s) s.click();
+          if (q) { q.value = ''; q.dispatchEvent(new Event('input', { bubbles: true })); }
+        }
+        function jumpToCard(id) {
+          var card = document.getElementById(id);
+          if (!card) return;
+          setView('cards');
+          if (card.classList.contains('hidden-card')) clearFiltersUI();
+          var region = card.querySelector('.card-details');
+          var btn = card.querySelector('.show-more');
+          if (region && region.hidden && btn) btn.click();
+          var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+          card.classList.remove('is-highlighted');
+          void card.offsetWidth;
+          card.classList.add('is-highlighted');
+          if (!card.hasAttribute('tabindex')) card.setAttribute('tabindex', '-1');
+          window.setTimeout(function () { try { card.focus({ preventScroll: true }); } catch (e) { /* best effort */ } }, reduce ? 60 : 450);
+          window.setTimeout(function () { card.classList.remove('is-highlighted'); }, 2600);
+          if (history && history.replaceState) { try { history.replaceState(null, '', '#' + id); } catch (e) { /* sandboxed iframe may refuse */ } }
+        }
+        function showAuthor(name) {
+          setView('cards');
+          if (q) { q.value = name; q.dispatchEvent(new Event('input', { bubbles: true })); }
+          var first = document.getElementById('catalogue-results');
+          if (first) first.scrollIntoView({ block: 'start' });
+        }
+
+        /* ---------- shared builders ---------- */
+        function el(tag, cls, text) {
+          var n = document.createElement(tag);
+          if (cls) n.className = cls;
+          if (text != null) n.textContent = text;
+          return n;
+        }
+        var LOCALES = { en: 'en', fr: 'fr', es: 'es', de: 'de', it: 'it', pt: 'pt', ja: 'ja', ru: 'ru', uk: 'uk', pl: 'pl', nl: 'nl', tr: 'tr', ko: 'ko', zh: 'zh-CN', ar: 'ar' };
+        function monthLabel(ym) {
+          var p = ym.split('-');
+          try {
+            return new Intl.DateTimeFormat(LOCALES[window.__lang] || 'en', { month: 'long', year: 'numeric' }).format(new Date(+p[0], +p[1] - 1, 1));
+          } catch (e) { return ym; }
+        }
+        function portsText(n) { return tr('portsTpl').replace('{n}', n); }
+
+        /* ---------- Playable now ---------- */
+        function renderPlayableMeta() {
+          var n = records.filter(function (r) { return r.playable; }).length;
+          document.getElementById('playableCount').textContent = portsText(n);
+        }
+
+        /* ---------- Timeline ---------- */
+        function renderTimeline() {
+          var host = document.getElementById('view-timeline');
+          host.textContent = '';
+          var groups = {}, months = [];
+          records.forEach(function (r) {
+            var key = r.added ? r.added.slice(0, 7) : '';
+            if (!groups[key]) { groups[key] = []; if (key) months.push(key); }
+            groups[key].push(r);
+          });
+          months.sort(); months.reverse();
+          if (groups['']) months.push('');
+          months.forEach(function (key) {
+            var rows = groups[key].slice().sort(function (a, b) { return a.added < b.added ? 1 : (a.added > b.added ? -1 : 0); });
+            var g = el('div', 'tl-group');
+            var h = el('h3', null, key ? monthLabel(key) : tr('tlEarlier'));
+            h.appendChild(document.createTextNode(' '));
+            h.appendChild(el('span', 'tl-count', '· ' + portsText(rows.length)));
+            g.appendChild(h);
+            var list = el('div', 'tl-list');
+            rows.forEach(function (r) {
+              var b = el('button', 'tl-row'); b.type = 'button';
+              if (r.added) b.appendChild(el('span', 'tl-date', r.added));
+              b.appendChild(el('span', 'tl-title', r.title));
+              var pill = pillInfo(r.el);
+              b.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
+              b.addEventListener('click', function () { jumpToCard(r.id); });
+              list.appendChild(b);
+            });
+            g.appendChild(list);
+            host.appendChild(g);
+          });
+        }
+
+        /* ---------- Table ---------- */
+        var sortState = { key: 'title', dir: 1 };
+        function rowValues(r) {
+          return {
+            title: r.title,
+            system: r.consoles.map(consoleLabel).join(' / '),
+            groupcat: r.group ? groupLabel(r.group) : catLabel(r.cat),
+            status: statusLabel(r.status),
+            author: r.authorLine
+          };
+        }
+        function renderTable() {
+          var host = document.getElementById('view-table');
+          host.textContent = '';
+          host.appendChild(el('p', 'sort-hint', tr('sortHint')));
+          var cols = [
+            { key: 'title', label: tr('colGame') },
+            { key: 'system', label: tr('colSystem') },
+            { key: 'groupcat', label: tr('colGroupCat') },
+            { key: 'status', label: tr('colStatus') },
+            { key: 'author', label: tr('colAuthor') }
+          ];
+          var wrap = el('div', 'tbl-wrap');
+          var table = el('table', 'tbl');
+          var thead = el('thead'); var htr = el('tr');
+          cols.forEach(function (c) {
+            var th = el('th');
+            th.setAttribute('aria-sort', sortState.key === c.key ? (sortState.dir === 1 ? 'ascending' : 'descending') : 'none');
+            var b = el('button', 'th-sort'); b.type = 'button';
+            b.appendChild(document.createTextNode(c.label));
+            if (sortState.key === c.key) b.appendChild(el('span', 'th-arrow', sortState.dir === 1 ? ' ↑' : ' ↓'));
+            b.addEventListener('click', function () {
+              if (sortState.key === c.key) sortState.dir = -sortState.dir;
+              else { sortState.key = c.key; sortState.dir = 1; }
+              renderTable();
+            });
+            th.appendChild(b); htr.appendChild(th);
+          });
+          thead.appendChild(htr); table.appendChild(thead);
+          var tbody = el('tbody');
+          var sorted = records.slice().sort(function (a, b) {
+            var va = rowValues(a)[sortState.key], vb = rowValues(b)[sortState.key];
+            return va.localeCompare(vb) * sortState.dir;
+          });
+          sorted.forEach(function (r) {
+            var v = rowValues(r);
+            var trEl = el('tr');
+            var td0 = el('td');
+            var gb = el('button', 'tbl-game', r.title); gb.type = 'button';
+            gb.addEventListener('click', function () { jumpToCard(r.id); });
+            td0.appendChild(gb); trEl.appendChild(td0);
+            trEl.appendChild(el('td', null, v.system || '—'));
+            trEl.appendChild(el('td', null, v.groupcat || '—'));
+            var tdS = el('td');
+            var pill = pillInfo(r.el);
+            tdS.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
+            trEl.appendChild(tdS);
+            trEl.appendChild(el('td', null, v.author || '—'));
+            tbody.appendChild(trEl);
+          });
+          table.appendChild(tbody);
+          wrap.appendChild(table);
+          host.appendChild(wrap);
+        }
+
+        /* ---------- Authors ---------- */
+        function renderAuthors() {
+          var host = document.getElementById('view-authors');
+          host.textContent = '';
+          host.appendChild(el('p', 'author-total', tr('authorsTotalTpl').replace('{n}', authorList.length)));
+          var list = el('div', 'author-list');
+          authorList.forEach(function (a) {
+            var b = el('button', 'author-row'); b.type = 'button';
+            b.appendChild(el('span', 'author-name', a.name));
+            b.appendChild(el('span', 'author-count', portsText(a.count)));
+            b.addEventListener('click', function () { showAuthor(a.name); });
+            list.appendChild(b);
+          });
+          host.appendChild(list);
+        }
+
+        /* ---------- Stats ---------- */
+        function barRow(label, count, max, color) {
+          var row = el('div', 'bar-row');
+          row.appendChild(el('span', 'bar-label', label));
+          var track = el('div', 'bar-track');
+          var fill = el('div', 'bar-fill');
+          fill.style.width = (max > 0 ? Math.max(2, Math.round(count / max * 100)) : 0) + '%';
+          if (color) fill.style.background = color;
+          track.appendChild(fill);
+          row.appendChild(track);
+          row.appendChild(el('span', 'bar-num', String(count)));
+          return row;
+        }
+        function barBlock(host, heading, pairs) {
+          var block = el('div', 'stats-block');
+          block.appendChild(el('h3', null, heading));
+          var max = 0;
+          pairs.forEach(function (p) { if (p[1] > max) max = p[1]; });
+          pairs.forEach(function (p) { block.appendChild(barRow(p[0], p[1], max, p[2])); });
+          host.appendChild(block);
+        }
+        function countBy(list, fn) {
+          var m = {};
+          list.forEach(function (r) { fn(r).forEach(function (k) { if (k) m[k] = (m[k] || 0) + 1; }); });
+          return Object.keys(m).map(function (k) { return [k, m[k]]; })
+            .sort(function (a, b) { return b[1] - a[1] || a[0].localeCompare(b[0]); });
+        }
+        function renderStats() {
+          var host = document.getElementById('view-stats');
+          host.textContent = '';
+          var total = el('div', 'stats-block');
+          var big = el('div', 'stats-total', String(records.length));
+          big.appendChild(el('span', null, tr('statsTotal')));
+          total.appendChild(big);
+          host.appendChild(total);
+
+          var statusPairs = ['released', 'wip', 'cancelled'].map(function (s) {
+            var n = records.filter(function (r) { return r.status === s; }).length;
+            var color = s === 'released' ? 'var(--ok)' : (s === 'wip' ? 'var(--warn)' : 'var(--bad)');
+            return [statusLabel(s), n, color];
+          });
+          barBlock(host, tr('statsByStatus'), statusPairs);
+
+          var sysPairs = countBy(records, function (r) { return r.consoles; }).slice(0, 10)
+            .map(function (p) { return [consoleLabel(p[0]), p[1]]; });
+          barBlock(host, tr('statsBySystem'), sysPairs);
+
+          var groupPairs = countBy(records, function (r) { return r.group ? [r.group] : []; })
+            .map(function (p) { return [groupLabel(p[0]), p[1]]; });
+          barBlock(host, tr('statsByGroup'), groupPairs);
+
+          var catPairs = countBy(records, function (r) { return [r.cat]; })
+            .map(function (p) { return [catLabel(p[0]), p[1]]; });
+          barBlock(host, tr('statsByCat'), catPairs);
+
+          var monthPairs = countBy(records, function (r) { return r.added ? [r.added.slice(0, 7)] : []; })
+            .sort(function (a, b) { return a[0] < b[0] ? 1 : -1; })
+            .map(function (p) { return [monthLabel(p[0]), p[1]]; });
+          barBlock(host, tr('statsByMonth'), monthPairs);
+
+          barBlock(host, tr('statsTopAuthors'), authorList.slice(0, 10).map(function (a) { return [a.name, a.count]; }));
+        }
+
+        /* ---------- render + language tracking ---------- */
+        function renderAll() {
+          if (viewBar) viewBar.setAttribute('aria-label', tr('viewsLabel'));
+          renderPlayableMeta();
+          renderTimeline();
+          renderTable();
+          renderAuthors();
+          renderStats();
+        }
+        renderAll();
+        var renderedLang = window.__lang || 'en';
+        if (q) q.addEventListener('input', function () {
+          var now = window.__lang || 'en';
+          if (now !== renderedLang) { renderedLang = now; renderAll(); }
+        });
       })();
     </script>
 

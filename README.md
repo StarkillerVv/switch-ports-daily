@@ -71,6 +71,18 @@ Two to know: **GTA IV is WIP** (conflicting reports — not finished), and **GTA
 
 Missing a port, or an entry is wrong? [Open an issue](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose) — one form to **add a port**, one for a **modification / correction**. Include a link to the port itself so it can be verified.
 
+## For port authors
+
+Your port is listed here? Add this badge to your repo's README:
+
+[![Listed in All Games Ported to Switch](https://img.shields.io/badge/Listed%20in-All%20Games%20Ported%20to%20Switch-blue)](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
+
+```markdown
+[![Listed in All Games Ported to Switch](https://img.shields.io/badge/Listed%20in-All%20Games%20Ported%20to%20Switch-blue)](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
+```
+
+Missing a port — yours or someone else's? Open an [add-a-port request](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose). Submissions are checked twice a day.
+
 ## Sources checked twice a day (5am & 5pm ET)
 
 - [SwitchPorts](https://github.com/robzilla10001/switchports)
