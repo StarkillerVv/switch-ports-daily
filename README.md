@@ -13,10 +13,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-05** — 1 new port, catalogue now 560 games ([full day](findings/2026-12-05.md))
+**2026-12-05** — 5 new ports, catalogue now 564 games ([full day](findings/2026-12-05.md))
 
 - **NBA Street V3** (Xbox) — v1.0.0, released
-- Updates: FTL: Faster Than Light gained an additional native port (Thaolia, FasterThanLight-nx v1.0) · Call of Duty: Black Ops gained an additional Zombies-only port (Thaolia, 2026-11-26_v2) · The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
+- **UFC Undisputed 3** (Xbox 360) — v0.136.0, early/WIP
+- **Heroes of Might and Magic V** (PC) — v1.0.0, released
+- **The Legend of Zelda: Phantom Hourglass** (Nintendo DS) — source-build, WIP
+- **Zombie Infection** (iOS/iPad) — source-build, WIP
+- Updates: FTL: Faster Than Light gained an additional native port (Thaolia, FasterThanLight-nx v1.0) · Call of Duty: Black Ops gained an additional Zombies-only port (Thaolia, 2026-11-26_v2) · Dark Souls II: Scholar of the First Sin gained an additional port (liartes, ds2-nx v0.0.5) · Max Payne gained an additional port (maafeu, MPayne-nx v0.1.48) · The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
 
 **2026-12-04** — 5 new ports, catalogue now 559 games ([full day](findings/2026-12-04.md))
 
@@ -99,6 +103,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-560-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-564-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
