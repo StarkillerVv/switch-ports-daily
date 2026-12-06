@@ -13,6 +13,11 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-06** — 1 new port, catalogue now 565 games ([full day](findings/2026-12-06.md))
+
+- **Monster Hunter 4 Ultimate** (Nintendo 3DS) — source-build, WIP
+- Updates: Super Mario 64 (Ghostship) gained an additional port (Parm-1, ghostship-deko3d switch-deko3d-3.0.0-r1)
+
 **2026-12-05** — 5 new ports, catalogue now 564 games ([full day](findings/2026-12-05.md))
 
 - **NBA Street V3** (Xbox) — v1.0.0, released
@@ -31,12 +36,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Madagascar: Escape 2 Africa** (Xbox 360) — v1.0.2, released
 - Updates: Adventure Time: Card Wars → v1.2 · Half-Life 2 → v1.0.6 · The Elder Scrolls IV: Oblivion additional port (NoXblivion) → v1.0.2 · Sonic 3 A.I.R. gained an additional port (fm360/sonic3air v26.03.28.0-switch-rel2) · Fallout: New Vegas — released via FNV-NX v1.0 (additional port) · Need for Speed: Carbon (Kaays) → v1.0.1 · Scooby-Doo! Night of 100 Frights additional port → v0.0.1 release
 
-**2026-12-03** — 3 new ports, catalogue now 554 games ([full day](findings/2026-12-03.md))
-
-- **Demon's Souls** (PS3) — Public Preview, released
-- **N.O.V.A. — Near Orbit Vanguard Alliance** (Android) — v1.0.0, released
-- **The Elder Scrolls IV: Oblivion** (Xbox 360) — v0.1.23, released (plus an additional port by Jorgespfear, v1.0.1 — still counts once)
-- Updates: Animal Crossing (GameCube) → v1.0.2 · Call of Duty: Black Ops II Requiem port → 0.4.3 · Final Fantasy XIII-2 gained an additional port (recomp-nx v1.0.0) · Kid Icarus: Uprising → v0.3.5
+- [2026-12-03](findings/2026-12-03.md) — 3 new ports; catalogue 554 games
 
 - [2026-12-02](findings/2026-12-02.md) — 3 new ports; catalogue 551 games
 
@@ -103,6 +103,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-564-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-565-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
