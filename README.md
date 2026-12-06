@@ -13,10 +13,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-06** — 1 new port, catalogue now 565 games ([full day](findings/2026-12-06.md))
+**2026-12-06** — 5 new ports, catalogue now 569 games ([full day](findings/2026-12-06.md))
 
 - **Monster Hunter 4 Ultimate** (Nintendo 3DS) — source-build, WIP
-- Updates: Super Mario 64 (Ghostship) gained an additional port (Parm-1, ghostship-deko3d switch-deko3d-3.0.0-r1)
+- **Tekken: Dark Resurrection** (PSP) — v1.0.0, source-build
+- **Brothers in Arms 2: Global Front HD** (Android) — v1.0.0, released
+- **TimeSplitters: Future Perfect** (Xbox) — source-build, WIP
+- **Brütal Legend** (PC) — source-build, WIP
+- Updates: Super Mario 64 (Ghostship) gained an additional port (Parm-1, ghostship-deko3d switch-deko3d-3.0.0-r1) · Spider-Man 2 → v0.5.1 · Kid Icarus: Uprising → v0.3.8 · Final Fantasy XIII-2 (additional port) → v1.0.1 · Scooby-Doo! Night of 100 Frights (additional port) → v0.1.2 · Mystical Ninja Starring Goemon → v1.3.1-alpha.1 · SSX 3 → v1.2.2 · New Super Mario Bros. Wii (fourth port) → v1.4.0 · UFC Undisputed 3 → v0.141.0 · Medabots: Rokusho / Metabee Version → v0.3.0 · Psychonauts → v0.5.6 · Splinter Cell: Pandora Tomorrow → v0.4.0
 
 **2026-12-05** — 5 new ports, catalogue now 564 games ([full day](findings/2026-12-05.md))
 
@@ -103,6 +107,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-565-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-569-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
