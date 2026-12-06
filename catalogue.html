@@ -9237,6 +9237,12 @@
         var viewBtns = Array.prototype.slice.call(document.querySelectorAll('.view-btn'));
         var altViews = document.getElementById('altViews');
         var viewBar = document.getElementById('viewBar');
+        // The slim scroll-up search lives in the filter script's scope, so
+        // look the elements up again here — referencing that script's local
+        // variables would throw and abort setView before the chosen view
+        // is ever unhidden.
+        var stickyBar = document.getElementById('stickySearch');
+        var stickyQ = document.getElementById('q2');
         Array.prototype.slice.call(document.querySelectorAll('section')).forEach(function (s) {
           if (!s.classList.contains('recent-section')) s.classList.add('cat-section');
         });
