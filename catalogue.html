@@ -570,10 +570,9 @@
 
       /* ===== Catalogue views (Playable / Timeline / Table / Authors / Stats) =====
          The page's main navigation: one segmented control — a single
-         pill-shaped bar under the header, sticky at the top of the viewport
-         (above the scroll-up slim search, which yields behind it). */
+         pill-shaped bar under the header. It stays in place at the top of
+         the page and scrolls away with the header; it never sticks. */
       .viewbar {
-        position: sticky; top: 8px; z-index: 46;
         display: flex; flex-wrap: wrap; gap: 2px;
         margin: 18px 0 6px;
         padding: 4px;
@@ -597,6 +596,16 @@
       }
       body.alt-view-on .cat-section { display: none !important; }
       body.alt-view-on #noResults { display: none !important; }
+      /* Cards-only chrome: the status key, Recently added, every filter
+         (search, category/group, original-system and status rows) plus the
+         floating Filters button and the slim scroll-up search belong to the
+         Cards view only. Switching to any other view hides them; switching
+         back to Cards shows them again exactly as they were. */
+      body.alt-view-on .status-key,
+      body.alt-view-on .recent-section,
+      body.alt-view-on .filterbar,
+      body.alt-view-on .filters-fab,
+      body.alt-view-on .sticky-search { display: none !important; }
       .alt-view { margin-top: 22px; }
       .alt-view[hidden] { display: none; }
       .view-count { font-size: 14px; font-weight: 600; color: var(--ink-2); margin: 2px 0 12px; }
@@ -8537,20 +8546,27 @@
         var items = Array.prototype.slice.call(document.querySelectorAll('.card[data-cat]'));
         // Header stats: computed from the card data at load, so they can
         // never go stale. The static HTML values are only a pre-JS fallback.
+        // "Added in the last 7 days" is counted back from today, the
+        // viewer's own clock (new Date()): cards whose data-added date
+        // falls within the last 7 days from today. The count drops as
+        // days pass with no new cards — that is what "last 7 days" means.
         (function () {
           var released = 0, wip = 0, recent = 0;
+          var parseAdded = function (a) {
+            if (!a) return null;
+            var p = a.split('-');
+            if (p.length !== 3) return null;
+            return new Date(+p[0], +p[1] - 1, +p[2]);
+          };
           var nowD = new Date();
           var todayD = new Date(nowD.getFullYear(), nowD.getMonth(), nowD.getDate());
           items.forEach(function (c) {
             if (c.getAttribute('data-status') === 'released') released++;
             if (c.getAttribute('data-status') === 'wip') wip++;
-            var a = c.getAttribute('data-added');
-            if (a) {
-              var p = a.split('-');
-              if (p.length === 3) {
-                var diff = Math.round((todayD - new Date(+p[0], +p[1] - 1, +p[2])) / 86400000);
-                if (diff >= 0 && diff < 7) recent++;
-              }
+            var d = parseAdded(c.getAttribute('data-added'));
+            if (d) {
+              var diff = Math.round((todayD - d) / 86400000);
+              if (diff >= 0 && diff < 7) recent++;
             }
           });
           var setStat = function (id, n) { var el = document.getElementById(id); if (el) el.textContent = n; };
@@ -8799,7 +8815,9 @@
             var y = window.pageYOffset || 0;
             var dy = y - lastY;
             var pastFilters = filterbar.getBoundingClientRect().bottom <= 0;
-            if (!pastFilters || dy > 0) {
+            if (document.body.classList.contains('alt-view-on')) {
+              setSticky(false);
+            } else if (!pastFilters || dy > 0) {
               setSticky(false);
             } else if (dy < 0) {
               setSticky(true);
@@ -9246,6 +9264,14 @@
           viewBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-view') === name ? 'true' : 'false'); });
           if (name === 'playable') movePlayable(); else restorePlayable();
           document.body.classList.toggle('alt-view-on', name !== 'cards');
+          // The slim scroll-up search is Cards-only: drop it the moment
+          // another view is chosen (its scroll handler keeps it down while
+          // the alt view is on, and it works again on Cards).
+          if (name !== 'cards' && stickyBar) {
+            stickyBar.classList.remove('ss-visible');
+            stickyBar.setAttribute('aria-hidden', 'true');
+            if (stickyQ) stickyQ.tabIndex = -1;
+          }
           altViews.hidden = name === 'cards';
           ['playable', 'timeline', 'table', 'authors', 'stats'].forEach(function (v) {
             document.getElementById('view-' + v).hidden = v !== name;
