@@ -13,6 +13,13 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-07** — 4 new ports, catalogue now 573 games ([full day](findings/2026-12-07.md))
+
+- **Rainbow Six: Shadow Vanguard** (Android) — v1.0.0, released
+- **Harry Potter and the Prisoner of Azkaban** (PC) — v0.1.0, source-build
+- **Splinter Cell: Conviction** (Android) — v0.0.1, WIP
+- **Iron Man 2** (iOS) — WIP
+
 **2026-12-06** — 5 new ports, catalogue now 569 games ([full day](findings/2026-12-06.md))
 
 - **Monster Hunter 4 Ultimate** (Nintendo 3DS) — source-build, WIP
@@ -31,14 +38,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Zombie Infection** (iOS/iPad) — source-build, WIP
 - Updates: FTL: Faster Than Light gained an additional native port (Thaolia, FasterThanLight-nx v1.0) · Call of Duty: Black Ops gained an additional Zombies-only port (Thaolia, 2026-11-26_v2) · Dark Souls II: Scholar of the First Sin gained an additional port (liartes, ds2-nx v0.0.5) · Max Payne gained an additional port (maafeu, MPayne-nx v0.1.48) · The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
 
-**2026-12-04** — 5 new ports, catalogue now 559 games ([full day](findings/2026-12-04.md))
-
-- **Sonic Pocket Adventure** (Neo Geo Pocket Color) — v0.1.1, released
-- **Adventure Time: Card Wars Kingdom** (Android) — v1.0, released
-- **Project Gotham Racing 3** (Xbox 360) — v1.0.0, released
-- **Sonic Adventure DX** (PC) — v1.0, released
-- **Madagascar: Escape 2 Africa** (Xbox 360) — v1.0.2, released
-- Updates: Adventure Time: Card Wars → v1.2 · Half-Life 2 → v1.0.6 · The Elder Scrolls IV: Oblivion additional port (NoXblivion) → v1.0.2 · Sonic 3 A.I.R. gained an additional port (fm360/sonic3air v26.03.28.0-switch-rel2) · Fallout: New Vegas — released via FNV-NX v1.0 (additional port) · Need for Speed: Carbon (Kaays) → v1.0.1 · Scooby-Doo! Night of 100 Frights additional port → v0.0.1 release
+- [2026-12-04](findings/2026-12-04.md) — 5 new ports; catalogue 559 games
 
 - [2026-12-03](findings/2026-12-03.md) — 3 new ports; catalogue 554 games
 
@@ -107,6 +107,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-569-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-573-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
