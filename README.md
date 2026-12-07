@@ -13,12 +13,21 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-07** — 4 new ports, catalogue now 573 games ([full day](findings/2026-12-07.md))
+**2026-12-07** — 12 new ports, catalogue now 581 games ([full day](findings/2026-12-07.md))
 
 - **Rainbow Six: Shadow Vanguard** (Android) — v1.0.0, released
 - **Harry Potter and the Prisoner of Azkaban** (PC) — v0.1.0, source-build
 - **Splinter Cell: Conviction** (Android) — v0.0.1, WIP
 - **Iron Man 2** (iOS) — WIP
+- **Fallout 3** (Xbox 360) — v1.0.1, released
+- **Need for Speed: Pro Street** (Xbox 360) — v0.5.0, released
+- **Beat Banger** (PC) — v4.7, released (pre-alpha)
+- **Angry Birds Seasons** (Android) — v1.0.0, released
+- **Angry Birds Rio** (Android) — v1.0.0, released
+- **Angry Birds Star Wars** (Android) — v1.0.0, released
+- **To Heart** (PC) — v0.2 nightly, WIP
+- **Friday Night Funkin' — Switch Funkin'** (PC) — v1.0.4, released
+- Updates: Illusion of Gaia attributed (mrOt4, babel-recomp v1.0.1, hardware-tested start to finish) · Gears of War 2 own-repo link (VasilkovND) · Granny author/repo filled (xflipperkast) · Halo: Combat Evolved port renamed SlipstreamCE
 
 **2026-12-06** — 5 new ports, catalogue now 569 games ([full day](findings/2026-12-06.md))
 
@@ -38,6 +47,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Zombie Infection** (iOS/iPad) — source-build, WIP
 - Updates: FTL: Faster Than Light gained an additional native port (Thaolia, FasterThanLight-nx v1.0) · Call of Duty: Black Ops gained an additional Zombies-only port (Thaolia, 2026-11-26_v2) · Dark Souls II: Scholar of the First Sin gained an additional port (liartes, ds2-nx v0.0.5) · Max Payne gained an additional port (maafeu, MPayne-nx v0.1.48) · The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
 
+
 - [2026-12-04](findings/2026-12-04.md) — 5 new ports; catalogue 559 games
 
 - [2026-12-03](findings/2026-12-03.md) — 3 new ports; catalogue 554 games
@@ -46,16 +56,9 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 - [2026-12-01](findings/2026-12-01.md) — 2 new ports; catalogue 548 games
 - [2026-11-30](findings/2026-11-30.md) — 22 new ports; catalogue 546 games
-- [2026-11-29](findings/2026-11-29.md) — 9 new ports; catalogue 524 games
-- [2026-11-28](findings/2026-11-28.md) — 4 new ports; catalogue 515 games
-- [2026-11-27](findings/2026-11-27.md) — 5 new ports; catalogue 511 games
-- [2026-11-26](findings/2026-11-26.md) — 4 new ports; catalogue 506 games
 
-- [2026-11-25](findings/2026-11-25.md) — 10 new ports; catalogue 502 games
-- [2026-11-24](findings/2026-11-24.md) — 1 new port; catalogue 492 games
-- [2026-11-23](findings/2026-11-23.md) — 14 new ports; catalogue 491 games
-- [2026-11-21](findings/2026-11-21.md) — 4 new ports; catalogue 463 games
 
+- Week 48 (Mon Nov 23 – Sun Nov 29) — 47 new ports; catalogue 524 games
 - Week 47 (Mon Nov 16 – Sun Nov 22) — 32 new ports; catalogue 477 games
 - Week 46 (Mon Nov 09 – Sun Nov 15) — 1 new port; catalogue 115 games
 
@@ -107,6 +110,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-573-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-581-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
