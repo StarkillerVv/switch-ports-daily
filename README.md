@@ -13,7 +13,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-08** — 24 new ports, catalogue now 604 games ([full day](findings/2026-12-08.md))
+**2026-12-08** — 38 new ports, catalogue now 618 games ([full day](findings/2026-12-08.md))
 
 - **Castlevania: The Adventure ReBirth** (WiiWare) — v0.2.0, released
 - **Contra ReBirth** (WiiWare) — v0.2.0, released
@@ -39,7 +39,21 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Backstab HD** (Android) — WIP, source-build
 - **The Powder Toy** (PC) — v1.0, released
 - **Plumber's Don't Wear Ties** (PC) — v0.2, released
-- Updates: Kid Icarus: Uprising → v0.3.9 (repo renamed UprisingRecompiled) · Mass Effect 2, The Amazing Spider-Man 2 and Ultimate Spider-Man: Total Mayhem identified (VibePorter / boraeskicioglu) · 13 additional ports noted (Sonic Heroes, Quake II, SegaSonic, Sleeping Dogs, Sonic & SEGA All-Stars Racing, Sonic 3 A.I.R., Sonic 4 Episode II, Sonic CD, Super Mario 64 Co-op, Super Mario War, Wolfenstein 3D, GTA: San Andreas, Demon's Souls unverified) · Demon's Souls → v0.2 · Beat Banger → v5.8 · Fallout 3 → v1.0.2 · Rainbow Six: Shadow Vanguard → v1.0.1 · Knuckles' Chaotix → v1.0.4 · Splinter Cell: Pandora Tomorrow → v0.4.1 · TimeShift first GitHub release · Mario Kart: Double Dash!! → v2.0.8 · Minecraft: Java Edition (Horizon NX) → v2.2.2 · Dragon Ball Z: Budokai Tenkaichi 3 → v2.2.2 · Sonic Riders → v0.13.5 · The Wind Waker HD → v1.3.0 · 16 additional ports noted (Diablo, NFS: Pro Street, Phantom Hourglass, Symphony of the Night, Liero, Legend of Sword and Fairy, Super Mario War, Tyrian, Beat Banger, Dark Souls II, Eldritch, God of War, Jak and Daxter, Halo: CE, Quake, Half-Life unverified) · Sleeping Dogs gained the SDNX additional port · Sonic the Hedgehog 4: Episode II's two cards merged into one
+- **Psi-Ops: The Mindgate Conspiracy** (Xbox) — v0.1.0, released
+- **9Dragons** (PC) — v1.0.0, released
+- **Gangstar: West Coast Hustle** (Android) — v0.1.0, released
+- **Super Mario Kart** (SNES) — v0.2.0, released
+- **Super Mario 3D Land** (Nintendo 3DS) — v1.0.1, released
+- **Jet Force Gemini** (N64) — WIP, source-build
+- **Majin and the Forsaken Kingdom** (Xbox 360) — WIP
+- **Mario Strikers Charged** (Wii) — v1.2.6, released
+- **Euphoria HD** (PC) — WIP, source-build
+- **SuperTux** (PC) — v0.1.1b, released
+- **Sonic the Hedgehog SMS Remake** (PC fangame) — v1.9.2, released
+- **Sonic the Hedgehog 2 SMS Remake** (PC fangame) — v2.9.2, released
+- **Sonic Time Twisted** (PC fangame) — v1.1.2.1, released
+- **Pokémon Black and White** (Nintendo DS) — v0.2.9, WIP (unverified)
+- Updates: NieR Gestalt → v1.0.1 released · GTA IV (GTA4NX) → v158 build · Super Paper Mario → v0.5.3 · Phantasy Star Online Episode I & II Plus → v1.2.0 · Jak additional port → v1.1.0 · GoldenEye 007 gained an additional port · Alien vs Predator Gold and Unreal linked to their own repos · Kid Icarus: Uprising → v0.3.9 (repo renamed UprisingRecompiled) · Mass Effect 2, The Amazing Spider-Man 2 and Ultimate Spider-Man: Total Mayhem identified (VibePorter / boraeskicioglu) · 13 additional ports noted (Sonic Heroes, Quake II, SegaSonic, Sleeping Dogs, Sonic & SEGA All-Stars Racing, Sonic 3 A.I.R., Sonic 4 Episode II, Sonic CD, Super Mario 64 Co-op, Super Mario War, Wolfenstein 3D, GTA: San Andreas, Demon's Souls unverified) · Demon's Souls → v0.2 · Beat Banger → v5.8 · Fallout 3 → v1.0.2 · Rainbow Six: Shadow Vanguard → v1.0.1 · Knuckles' Chaotix → v1.0.4 · Splinter Cell: Pandora Tomorrow → v0.4.1 · TimeShift first GitHub release · Mario Kart: Double Dash!! → v2.0.8 · Minecraft: Java Edition (Horizon NX) → v2.2.2 · Dragon Ball Z: Budokai Tenkaichi 3 → v2.2.2 · Sonic Riders → v0.13.5 · The Wind Waker HD → v1.3.0 · 16 additional ports noted (Diablo, NFS: Pro Street, Phantom Hourglass, Symphony of the Night, Liero, Legend of Sword and Fairy, Super Mario War, Tyrian, Beat Banger, Dark Souls II, Eldritch, God of War, Jak and Daxter, Halo: CE, Quake, Half-Life unverified) · Sleeping Dogs gained the SDNX additional port · Sonic the Hedgehog 4: Episode II's two cards merged into one
 
 **2026-12-07** — 12 new ports, catalogue now 581 games ([full day](findings/2026-12-07.md))
 
