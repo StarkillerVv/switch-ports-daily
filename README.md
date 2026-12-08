@@ -13,6 +13,25 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-08** — 15 new ports, catalogue now 595 games ([full day](findings/2026-12-08.md))
+
+- **Castlevania: The Adventure ReBirth** (WiiWare) — v0.2.0, released
+- **Contra ReBirth** (WiiWare) — v0.2.0, released
+- **Gradius ReBirth** (WiiWare) — v0.6.1, released
+- **Summer Carnival '92: Recca** (NES) — WIP, source-build
+- **Prince of Persia: The Sands of Time** (Xbox) — v1.0, released
+- **Prince of Persia 2: The Shadow and the Flame** (DOS) — v1.0.0, released
+- **Barnyard** (PC) — v0.90.0, released
+- **FIFA Street (2012)** (Xbox 360) — v0.91.0, released
+- **Secret of Evermore** (SNES) — v1.1.0, released
+- **Kingdom Hearts 358/2 Days** (Nintendo DS) — v0.1.0-beta, WIP
+- **Star Wars Rogue Squadron II: Rogue Leader** (GameCube) — v0.2.0, released
+- **TimeSplitters 2** (Xbox) — build-08, WIP
+- **Forsaken** (PC) — source-build, WIP
+- **Hydra Castle Labyrinth** (PC) — source-build, WIP
+- **Pro Evolution Soccer 6** (PSP) — v1.0, released
+- Updates: Demon's Souls → v0.2 · Beat Banger → v5.8 · Fallout 3 → v1.0.2 · Rainbow Six: Shadow Vanguard → v1.0.1 · Knuckles' Chaotix → v1.0.4 · Splinter Cell: Pandora Tomorrow → v0.4.1 · TimeShift first GitHub release · Mario Kart: Double Dash!! → v2.0.8 · Minecraft: Java Edition (Horizon NX) → v2.2.2 · Dragon Ball Z: Budokai Tenkaichi 3 → v2.2.2 · Sonic Riders → v0.13.5 · The Wind Waker HD → v1.3.0 · 16 additional ports noted (Diablo, NFS: Pro Street, Phantom Hourglass, Symphony of the Night, Liero, Legend of Sword and Fairy, Super Mario War, Tyrian, Beat Banger, Dark Souls II, Eldritch, God of War, Jak and Daxter, Halo: CE, Quake, Half-Life unverified) · Sleeping Dogs gained the SDNX additional port · Sonic the Hedgehog 4: Episode II's two cards merged into one
+
 **2026-12-07** — 12 new ports, catalogue now 581 games ([full day](findings/2026-12-07.md))
 
 - **Rainbow Six: Shadow Vanguard** (Android) — v1.0.0, released
@@ -38,15 +57,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Brütal Legend** (PC) — source-build, WIP
 - Updates: Super Mario 64 (Ghostship) gained an additional port (Parm-1, ghostship-deko3d switch-deko3d-3.0.0-r1) · Spider-Man 2 → v0.5.1 · Kid Icarus: Uprising → v0.3.8 · Final Fantasy XIII-2 (additional port) → v1.0.1 · Scooby-Doo! Night of 100 Frights (additional port) → v0.1.2 · Mystical Ninja Starring Goemon → v1.3.1-alpha.1 · SSX 3 → v1.2.2 · New Super Mario Bros. Wii (fourth port) → v1.4.0 · UFC Undisputed 3 → v0.141.0 · Medabots: Rokusho / Metabee Version → v0.3.0 · Psychonauts → v0.5.6 · Splinter Cell: Pandora Tomorrow → v0.4.0
 
-**2026-12-05** — 5 new ports, catalogue now 564 games ([full day](findings/2026-12-05.md))
-
-- **NBA Street V3** (Xbox) — v1.0.0, released
-- **UFC Undisputed 3** (Xbox 360) — v0.136.0, early/WIP
-- **Heroes of Might and Magic V** (PC) — v1.0.0, released
-- **The Legend of Zelda: Phantom Hourglass** (Nintendo DS) — source-build, WIP
-- **Zombie Infection** (iOS/iPad) — source-build, WIP
-- Updates: FTL: Faster Than Light gained an additional native port (Thaolia, FasterThanLight-nx v1.0) · Call of Duty: Black Ops gained an additional Zombies-only port (Thaolia, 2026-11-26_v2) · Dark Souls II: Scholar of the First Sin gained an additional port (liartes, ds2-nx v0.0.5) · Max Payne gained an additional port (maafeu, MPayne-nx v0.1.48) · The Legend of Zelda: Twilight Princess gained an additional port (Alek's Ultimate NX Edition v1.1.6) · Scooby-Doo! Night of 100 Frights additional port (Eladerino) → v0.1.1 · New Super Mario Bros. Wii fourth port (timschneeb) → v1.3.0 · GTA IV (kabba536 GTA4NX) → v75-performance / v128-quality-540p-preview builds
-
+- [2026-12-05](findings/2026-12-05.md) — 5 new ports; catalogue 564 games
 
 - [2026-12-04](findings/2026-12-04.md) — 5 new ports; catalogue 559 games
 
@@ -55,9 +66,9 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - [2026-12-02](findings/2026-12-02.md) — 3 new ports; catalogue 551 games
 
 - [2026-12-01](findings/2026-12-01.md) — 2 new ports; catalogue 548 games
-- [2026-11-30](findings/2026-11-30.md) — 22 new ports; catalogue 546 games
 
 
+- Week 49 (Mon Nov 30 – Sun Dec 6) — 45 new ports; catalogue 569 games (Nov 30 folded into this line; Dec 1–6 are still listed day by day above)
 - Week 48 (Mon Nov 23 – Sun Nov 29) — 47 new ports; catalogue 524 games
 - Week 47 (Mon Nov 16 – Sun Nov 22) — 32 new ports; catalogue 477 games
 - Week 46 (Mon Nov 09 – Sun Nov 15) — 1 new port; catalogue 115 games
@@ -110,6 +121,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-581-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-595-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
