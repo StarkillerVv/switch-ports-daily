@@ -13,7 +13,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-08** — 15 new ports, catalogue now 595 games ([full day](findings/2026-12-08.md))
+**2026-12-08** — 24 new ports, catalogue now 604 games ([full day](findings/2026-12-08.md))
 
 - **Castlevania: The Adventure ReBirth** (WiiWare) — v0.2.0, released
 - **Contra ReBirth** (WiiWare) — v0.2.0, released
@@ -30,7 +30,16 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Forsaken** (PC) — source-build, WIP
 - **Hydra Castle Labyrinth** (PC) — source-build, WIP
 - **Pro Evolution Soccer 6** (PSP) — v1.0, released
-- Updates: Demon's Souls → v0.2 · Beat Banger → v5.8 · Fallout 3 → v1.0.2 · Rainbow Six: Shadow Vanguard → v1.0.1 · Knuckles' Chaotix → v1.0.4 · Splinter Cell: Pandora Tomorrow → v0.4.1 · TimeShift first GitHub release · Mario Kart: Double Dash!! → v2.0.8 · Minecraft: Java Edition (Horizon NX) → v2.2.2 · Dragon Ball Z: Budokai Tenkaichi 3 → v2.2.2 · Sonic Riders → v0.13.5 · The Wind Waker HD → v1.3.0 · 16 additional ports noted (Diablo, NFS: Pro Street, Phantom Hourglass, Symphony of the Night, Liero, Legend of Sword and Fairy, Super Mario War, Tyrian, Beat Banger, Dark Souls II, Eldritch, God of War, Jak and Daxter, Halo: CE, Quake, Half-Life unverified) · Sleeping Dogs gained the SDNX additional port · Sonic the Hedgehog 4: Episode II's two cards merged into one
+- **Kane & Lynch: Dead Men** (Xbox 360) — v1.0.0, released
+- **Sonic R** (PC) — v1.0.1, released
+- **Gran Turismo 4** (PS2) — v0.4.2, released (early)
+- **Mirror's Edge** (Xbox 360) — v1.4.0, released (early)
+- **Street Fighter IV** (Xbox 360) — v0.1.0, released (early)
+- **World of Warcraft: Wrath of the Lich King (WoWee client)** (PC) — WIP, source-build
+- **Backstab HD** (Android) — WIP, source-build
+- **The Powder Toy** (PC) — v1.0, released
+- **Plumber's Don't Wear Ties** (PC) — v0.2, released
+- Updates: Kid Icarus: Uprising → v0.3.9 (repo renamed UprisingRecompiled) · Mass Effect 2, The Amazing Spider-Man 2 and Ultimate Spider-Man: Total Mayhem identified (VibePorter / boraeskicioglu) · 13 additional ports noted (Sonic Heroes, Quake II, SegaSonic, Sleeping Dogs, Sonic & SEGA All-Stars Racing, Sonic 3 A.I.R., Sonic 4 Episode II, Sonic CD, Super Mario 64 Co-op, Super Mario War, Wolfenstein 3D, GTA: San Andreas, Demon's Souls unverified) · Demon's Souls → v0.2 · Beat Banger → v5.8 · Fallout 3 → v1.0.2 · Rainbow Six: Shadow Vanguard → v1.0.1 · Knuckles' Chaotix → v1.0.4 · Splinter Cell: Pandora Tomorrow → v0.4.1 · TimeShift first GitHub release · Mario Kart: Double Dash!! → v2.0.8 · Minecraft: Java Edition (Horizon NX) → v2.2.2 · Dragon Ball Z: Budokai Tenkaichi 3 → v2.2.2 · Sonic Riders → v0.13.5 · The Wind Waker HD → v1.3.0 · 16 additional ports noted (Diablo, NFS: Pro Street, Phantom Hourglass, Symphony of the Night, Liero, Legend of Sword and Fairy, Super Mario War, Tyrian, Beat Banger, Dark Souls II, Eldritch, God of War, Jak and Daxter, Halo: CE, Quake, Half-Life unverified) · Sleeping Dogs gained the SDNX additional port · Sonic the Hedgehog 4: Episode II's two cards merged into one
 
 **2026-12-07** — 12 new ports, catalogue now 581 games ([full day](findings/2026-12-07.md))
 
@@ -121,6 +130,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-595-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-604-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
