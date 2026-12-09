@@ -41,10 +41,6 @@
         --new-ink: #ffffff;
         --focus: #8a2e02;
         --shadow: 0 1px 2px rgba(16, 20, 24, .06), 0 4px 14px rgba(16, 20, 24, .05);
-        --hm-1: #f2c398;
-        --hm-2: #e9964f;
-        --hm-3: #dd6f1e;
-        --hm-4: #a84304;
       }
       @media (prefers-color-scheme: dark) {
         :root {
@@ -71,10 +67,6 @@
           --new-ink: #241100;
           --focus: #ffa25e;
           --shadow: 0 1px 2px rgba(0,0,0,.35), 0 4px 14px rgba(0,0,0,.3);
-          --hm-1: #4a2a12;
-          --hm-2: #7c4215;
-          --hm-3: #c06616;
-          --hm-4: #ff7d2e;
         }
       }
       * { box-sizing: border-box; }
@@ -270,7 +262,11 @@
       .port-row .badge-new { margin-left: 8px; vertical-align: 1px; }
 
       /* Recently added */
-      .recent-section { margin-top: 26px; }
+      .recent-panel > h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 27px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em;
+        margin: 0 0 4px;
+      }
       .recent-groups { display: flex; flex-direction: column; gap: 14px; }
       .recent-group h3 {
         margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--ink-2);
@@ -587,7 +583,7 @@
         .facts dt:first-child { margin-top: 0; }
       }
 
-      /* ===== Catalogue views (Top 100 / Timeline / Table / Authors / Stats) =====
+      /* ===== Catalogue views (Top 100 / Recently added / Table / Authors / Stats / Updates) =====
          The page's main navigation: one segmented control — a single
          pill-shaped bar under the header. It stays in place at the top of
          the page and scrolls away with the header; it never sticks. */
@@ -615,13 +611,12 @@
       }
       body.alt-view-on .cat-section { display: none !important; }
       body.alt-view-on #noResults { display: none !important; }
-      /* Cards-only chrome: the status key, Recently added, every filter
+      /* Cards-only chrome: the status key, every filter
          (search, category/group, original-system and status rows) plus the
          floating Filters button and the slim scroll-up search belong to the
          Cards view only. Switching to any other view hides them; switching
          back to Cards shows them again exactly as they were. */
       body.alt-view-on .status-key,
-      body.alt-view-on .recent-section,
       body.alt-view-on .filterbar,
       body.alt-view-on .filters-fab,
       body.alt-view-on .sticky-search { display: none !important; }
@@ -716,7 +711,7 @@
       .bar-track { flex: 1 1 auto; height: 14px; background: var(--bg-sunken); border-radius: 4px; overflow: hidden; }
       .bar-fill { height: 100%; background: var(--accent); border-radius: 4px; min-width: 2px; }
       .bar-num { font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 600; flex: none; min-width: 3ch; text-align: right; }
-      /* Top 100 by GitHub stars: ranked rows reusing the timeline row shell */
+      /* Top 100 by GitHub stars: ranked rows reusing the shared row shell */
       .rank-num {
         font-family: "Barlow Condensed", sans-serif; font-size: 21px; font-weight: 700;
         color: var(--accent-ink); flex: none; min-width: 2.1ch; text-align: right; line-height: 1;
@@ -739,61 +734,6 @@
         font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3);
         text-align: left; overflow-wrap: anywhere; line-height: 1.45;
       }
-      /* Timeline: GitHub-style first-release heatmap on top, then a visual
-         timeline — a vertical line with one marker per month, sized by
-         how many ports first released that month. The heatmap scrolls inside its
-         own container only; the page itself never scrolls sideways. */
-      .hm { margin-bottom: 34px; }
-      .hm h3 {
-        font-family: "Barlow Condensed", sans-serif; font-size: 22px; font-weight: 600; margin: 0 0 4px;
-      }
-      .hm-note { color: var(--ink-2); font-size: 14.5px; margin: 0 0 12px; max-width: 82ch; }
-      .hm-scroll { overflow-x: auto; padding-bottom: 6px; }
-      .hm-inner { position: relative; width: max-content; max-width: none; }
-      .hm-main { margin-left: 36px; }
-      .hm-months { position: relative; height: 24px; }
-      .hm-month {
-        position: absolute; top: 0;
-        font: inherit; font-size: 12.5px; font-weight: 600; line-height: 1.3;
-        color: var(--accent-ink); background: none; border: 0;
-        padding: 3px 2px; min-height: 0; cursor: pointer; white-space: nowrap;
-      }
-      .hm-month:hover { text-decoration: underline; }
-      .hm-wdays { position: absolute; left: 0; top: 24px; width: 32px; }
-      .hm-wday {
-        position: absolute; left: 0;
-        font-size: 10.5px; line-height: 12px; color: var(--ink-3); white-space: nowrap;
-      }
-      .hm-grid { display: flex; gap: 3px; }
-      .hm-col { display: flex; flex-direction: column; gap: 3px; }
-      .hm-cell {
-        width: 12px; height: 12px; min-height: 0; padding: 0; flex: none;
-        border: 0; border-radius: 2.5px; background: var(--bg-sunken); cursor: pointer;
-      }
-      .hm-cell.l1 { background: var(--hm-1); }
-      .hm-cell.l2 { background: var(--hm-2); }
-      .hm-cell.l3 { background: var(--hm-3); }
-      .hm-cell.l4 { background: var(--hm-4); }
-      .hm-cell:hover { outline: 2px solid var(--ink-3); outline-offset: 0; }
-      .hm-cell.is-pad { background: transparent; cursor: default; }
-      .hm-cell.is-pad:hover { outline: none; }
-      .hm-legend {
-        display: flex; align-items: center; gap: 4px; justify-content: flex-end;
-        font-size: 12px; color: var(--ink-3); margin-top: 8px;
-      }
-      .hm-legend .hm-cell { cursor: default; }
-      .hm-legend .hm-cell:hover { outline: none; }
-      .vt { position: relative; }
-      .vt::before {
-        content: ""; position: absolute; left: 17px; top: 12px; bottom: 12px;
-        width: 2px; background: var(--line); border-radius: 2px;
-      }
-      .vt-group { position: relative; padding-left: 48px; margin-bottom: 26px; scroll-margin-top: 18px; }
-      .vt-dot {
-        position: absolute; left: 18px; top: 5px; transform: translateX(-50%);
-        border-radius: 50%; background: var(--accent);
-        border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--line); z-index: 1;
-      }
       .tl-cover {
         flex: none; width: 30px; height: 40px; object-fit: contain;
         background: var(--bg-sunken);
@@ -810,9 +750,6 @@
       .tl-cover-none {
         flex: none; width: 30px; height: 40px;
         border: 1px dashed var(--line); border-radius: 3px;
-      }
-      @media (max-width: 640px) {
-        .vt-group { padding-left: 42px; }
       }
       @media (max-width: 640px) {
         .top-repo { max-width: 100%; order: 4; flex-basis: 100%; white-space: normal; overflow-wrap: anywhere; }
@@ -864,7 +801,7 @@
       <div class="viewbar" id="viewBar" role="group" aria-label="Catalogue views">
         <button type="button" class="view-btn" data-view="cards" aria-pressed="true" data-i18n="viewCards">Cards</button>
         <button type="button" class="view-btn" data-view="top100" aria-pressed="false" data-i18n="viewTop100">Top 100</button>
-        <button type="button" class="view-btn" data-view="timeline" aria-pressed="false" data-i18n="viewTimeline">Timeline</button>
+        <button type="button" class="view-btn" data-view="recent" aria-pressed="false" data-i18n="recentHeading">Recently added</button>
         <button type="button" class="view-btn" data-view="table" aria-pressed="false" data-i18n="viewTable">Table</button>
         <button type="button" class="view-btn" data-view="authors" aria-pressed="false" data-i18n="viewAuthors">Authors</button>
         <button type="button" class="view-btn" data-view="stats" aria-pressed="false" data-i18n="viewStats">Stats</button>
@@ -880,51 +817,6 @@
           </ul>
           <p data-i18n="keyNote">A port counts as playable only when its first full release ships. Early builds are listed so you can follow them, and their label moves up on its own when a full release lands.</p>
         </div>
-
-      <section class="recent-section" aria-labelledby="recentHeading">
-        <h2 id="recentHeading" data-i18n="recentHeading">Recently added</h2>
-        <p class="section-note" data-i18n="recentNote">Ports added by the two most recent daily checks — 8 December and 7 December 2026. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge in the catalogue below.</p>
-        <div class="recent-groups">
-          <div class="recent-group">
-            <h3 data-i18n="recentDate1">8 December 2026 <span class="recent-date-note" data-i18n="recentAdd1">— 14 additions</span></h3>
-            <ul class="recent-list">
-              <li><a class="recent-chip" href="#port-psi-ops-the-mindgate-conspiracy" data-recent-target="port-psi-ops-the-mindgate-conspiracy">Psi-Ops: The Mindgate Conspiracy <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-9dragons" data-recent-target="port-9dragons">9Dragons <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-gangstar-west-coast-hustle" data-recent-target="port-gangstar-west-coast-hustle">Gangstar: West Coast Hustle <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-super-mario-kart" data-recent-target="port-super-mario-kart">Super Mario Kart <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-super-mario-3d-land" data-recent-target="port-super-mario-3d-land">Super Mario 3D Land <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-jet-force-gemini" data-recent-target="port-jet-force-gemini">Jet Force Gemini <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-majin-and-the-forsaken-kingdom" data-recent-target="port-majin-and-the-forsaken-kingdom">Majin and the Forsaken Kingdom <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-mario-strikers-charged" data-recent-target="port-mario-strikers-charged">Mario Strikers Charged <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-euphoria-hd" data-recent-target="port-euphoria-hd">Euphoria HD <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-supertux" data-recent-target="port-supertux">SuperTux <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-sonic-the-hedgehog-sms-remake" data-recent-target="port-sonic-the-hedgehog-sms-remake">Sonic the Hedgehog SMS Remake <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-sonic-the-hedgehog-2-sms-remake" data-recent-target="port-sonic-the-hedgehog-2-sms-remake">Sonic the Hedgehog 2 SMS Remake <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-sonic-time-twisted" data-recent-target="port-sonic-time-twisted">Sonic Time Twisted <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-pokemon-black-and-white" data-recent-target="port-pokemon-black-and-white">Pokémon Black and White <span class="recent-new">NEW</span></a></li>
-            </ul>
-          </div>
-          <div class="recent-group">
-            <h3 data-i18n="recentDate2">7 December 2026 <span class="recent-date-note" data-i18n="recentAdd2">— 12 additions</span></h3>
-            <ul class="recent-list">
-              <li><a class="recent-chip" href="#port-rainbow-six-shadow-vanguard" data-recent-target="port-rainbow-six-shadow-vanguard">Rainbow Six: Shadow Vanguard <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-harry-potter-and-the-prisoner-of-azkaban" data-recent-target="port-harry-potter-and-the-prisoner-of-azkaban">Harry Potter and the Prisoner of Azkaban <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-splinter-cell-conviction" data-recent-target="port-splinter-cell-conviction">Splinter Cell: Conviction <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-iron-man-2" data-recent-target="port-iron-man-2">Iron Man 2 <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-fallout-3" data-recent-target="port-fallout-3">Fallout 3 <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-need-for-speed-pro-street" data-recent-target="port-need-for-speed-pro-street">Need for Speed: Pro Street <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-beat-banger" data-recent-target="port-beat-banger">Beat Banger <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-angry-birds-seasons" data-recent-target="port-angry-birds-seasons">Angry Birds Seasons <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-angry-birds-rio" data-recent-target="port-angry-birds-rio">Angry Birds Rio <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-angry-birds-star-wars" data-recent-target="port-angry-birds-star-wars">Angry Birds Star Wars <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-to-heart" data-recent-target="port-to-heart">To Heart <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-friday-night-funkin-switch-funkin" data-recent-target="port-friday-night-funkin-switch-funkin">Friday Night Funkin' — Switch Funkin' <span class="recent-new">NEW</span></a></li>
-            </ul>
-          </div>
-          
-
-        </div>
-      </section>
 
       <div class="filterbar" id="filters">
         <div class="filter-row" role="group" aria-label="Search and filter by category">
@@ -1017,7 +909,52 @@
           <p class="view-count" id="top100Count"></p>
           <div class="tl-list" id="top100List"></div>
         </div>
-        <div class="alt-view" id="view-timeline" hidden></div>
+        <div class="alt-view" id="view-recent" hidden>
+        <div class="recent-panel">
+        <h2 id="recentHeading" data-i18n="recentHeading">Recently added</h2>
+        <p class="section-note" data-i18n="recentNote">Ports added by the two most recent daily checks — 8 December and 7 December 2026. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge on their catalogue entry.</p>
+        <div class="recent-groups">
+          <div class="recent-group">
+            <h3 data-i18n="recentDate1">8 December 2026 <span class="recent-date-note" data-i18n="recentAdd1">— 14 additions</span></h3>
+            <ul class="recent-list">
+              <li><a class="recent-chip" href="#port-psi-ops-the-mindgate-conspiracy" data-recent-target="port-psi-ops-the-mindgate-conspiracy">Psi-Ops: The Mindgate Conspiracy <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-9dragons" data-recent-target="port-9dragons">9Dragons <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-gangstar-west-coast-hustle" data-recent-target="port-gangstar-west-coast-hustle">Gangstar: West Coast Hustle <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-super-mario-kart" data-recent-target="port-super-mario-kart">Super Mario Kart <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-super-mario-3d-land" data-recent-target="port-super-mario-3d-land">Super Mario 3D Land <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-jet-force-gemini" data-recent-target="port-jet-force-gemini">Jet Force Gemini <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-majin-and-the-forsaken-kingdom" data-recent-target="port-majin-and-the-forsaken-kingdom">Majin and the Forsaken Kingdom <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-mario-strikers-charged" data-recent-target="port-mario-strikers-charged">Mario Strikers Charged <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-euphoria-hd" data-recent-target="port-euphoria-hd">Euphoria HD <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-supertux" data-recent-target="port-supertux">SuperTux <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-sonic-the-hedgehog-sms-remake" data-recent-target="port-sonic-the-hedgehog-sms-remake">Sonic the Hedgehog SMS Remake <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-sonic-the-hedgehog-2-sms-remake" data-recent-target="port-sonic-the-hedgehog-2-sms-remake">Sonic the Hedgehog 2 SMS Remake <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-sonic-time-twisted" data-recent-target="port-sonic-time-twisted">Sonic Time Twisted <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-pokemon-black-and-white" data-recent-target="port-pokemon-black-and-white">Pokémon Black and White <span class="recent-new">NEW</span></a></li>
+            </ul>
+          </div>
+          <div class="recent-group">
+            <h3 data-i18n="recentDate2">7 December 2026 <span class="recent-date-note" data-i18n="recentAdd2">— 12 additions</span></h3>
+            <ul class="recent-list">
+              <li><a class="recent-chip" href="#port-rainbow-six-shadow-vanguard" data-recent-target="port-rainbow-six-shadow-vanguard">Rainbow Six: Shadow Vanguard <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-harry-potter-and-the-prisoner-of-azkaban" data-recent-target="port-harry-potter-and-the-prisoner-of-azkaban">Harry Potter and the Prisoner of Azkaban <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-splinter-cell-conviction" data-recent-target="port-splinter-cell-conviction">Splinter Cell: Conviction <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-iron-man-2" data-recent-target="port-iron-man-2">Iron Man 2 <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-fallout-3" data-recent-target="port-fallout-3">Fallout 3 <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-need-for-speed-pro-street" data-recent-target="port-need-for-speed-pro-street">Need for Speed: Pro Street <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-beat-banger" data-recent-target="port-beat-banger">Beat Banger <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-angry-birds-seasons" data-recent-target="port-angry-birds-seasons">Angry Birds Seasons <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-angry-birds-rio" data-recent-target="port-angry-birds-rio">Angry Birds Rio <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-angry-birds-star-wars" data-recent-target="port-angry-birds-star-wars">Angry Birds Star Wars <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-to-heart" data-recent-target="port-to-heart">To Heart <span class="recent-new">NEW</span></a></li>
+              <li><a class="recent-chip" href="#port-friday-night-funkin-switch-funkin" data-recent-target="port-friday-night-funkin-switch-funkin">Friday Night Funkin' — Switch Funkin' <span class="recent-new">NEW</span></a></li>
+            </ul>
+          </div>
+          
+
+        </div>
+        </div>
+      </div>
         <div class="alt-view" id="view-table" hidden></div>
         <div class="alt-view" id="view-authors" hidden></div>
         <div class="alt-view" id="view-stats" hidden></div>
@@ -7998,7 +7935,6 @@
           skip: "Skip to results",
           viewCards: "Cards",
           viewTop100: "Top 100",
-          viewTimeline: "Timeline",
           viewTable: "Table",
           viewAuthors: "Authors",
           viewStats: "Stats",
@@ -8013,10 +7949,6 @@
           updatesNote: "Every port with a recorded update date, most recently updated first. Select a game to jump to its catalogue entry.",
           top100Note: "The 100 most-starred games on GitHub. Stars are counted per game: when a game has more than one port repository, the stars of all its repositories are added together — each row shows the combined total, with every repository's own count listed below it. Star counts checked 6 December 2026 — games without a GitHub repository are not ranked, and ties are ordered by title.",
           authorsTotalTpl: "{n} distinct authors",
-          tlEarlier: "No release date",
-          tlHeatTitle: "First releases per day",
-          tlHeatNote: "Every square is one day, from the earliest first release to the latest. Darker squares mean more ports had their first release that day. Select a square or a month name to jump to that month below. Ports with no known release date are grouped at the end, under No release date.",
-          hmLess: "Less", hmMore: "More", hmNone: "no releases",
           colGame: "Game",
           colSystem: "Original system",
           colGroupCat: "Group / Category",
@@ -8048,7 +7980,7 @@
           keyCancelled: "Cancelled, or no port exists.",
           keyNote: "A port counts as playable only when its first full release ships. Early builds are listed so you can follow them, and their label moves up on its own when a full release lands.",
           recentHeading: "Recently added",
-          recentNote: "Ports added by the two most recent daily checks — 8 December and 7 December 2026. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge in the catalogue below.",
+          recentNote: "Ports added by the two most recent daily checks — 8 December and 7 December 2026. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge on their catalogue entry.",
           recentDate1: "8 December 2026", recentAdd1: "— 14 additions",
           recentDate2: "7 December 2026", recentAdd2: "— 12 additions",
           searchLabel: "Search by game, author or original system",
@@ -8105,7 +8037,6 @@
           skip: "Aller aux résultats",
           viewCards: "Cartes",
           viewTop100: "Top 100",
-          viewTimeline: "Chronologie",
           viewTable: "Tableau",
           viewAuthors: "Auteurs",
           viewStats: "Statistiques",
@@ -8120,10 +8051,6 @@
           updatesNote: "Tous les portages avec une date de mise à jour enregistrée, du plus récemment mis à jour au plus ancien. Sélectionnez un jeu pour aller à sa fiche du catalogue.",
           top100Note: "Les 100 jeux les plus étoilés sur GitHub. Les étoiles sont comptées par jeu : quand un jeu a plusieurs dépôts de port, les étoiles de tous ses dépôts sont additionnées — chaque ligne affiche le total combiné, avec le nombre de chaque dépôt indiqué en dessous. Nombre d'étoiles vérifié le 6 décembre 2026 — les jeux sans dépôt GitHub ne sont pas classés, et les égalités sont départagées par titre.",
           authorsTotalTpl: "{n} auteurs distincts",
-          tlEarlier: "Sans date de sortie",
-          tlHeatTitle: "Premières sorties par jour",
-          tlHeatNote: "Chaque carré représente un jour, de la première sortie la plus ancienne à la plus récente. Plus le carré est foncé, plus il y a eu de premières sorties ce jour-là. Sélectionnez un carré ou un nom de mois pour passer à ce mois ci-dessous. Les ports sans date de sortie connue sont regroupés à la fin, sous Sans date de sortie.",
-          hmLess: "Moins", hmMore: "Plus", hmNone: "aucune sortie",
           colGame: "Jeu",
           colSystem: "Système d'origine",
           colGroupCat: "Groupe / Catégorie",
@@ -8212,7 +8139,6 @@
           skip: "Saltar a los resultados",
           viewCards: "Tarjetas",
           viewTop100: "Top 100",
-          viewTimeline: "Cronología",
           viewTable: "Tabla",
           viewAuthors: "Autores",
           viewStats: "Estadísticas",
@@ -8227,10 +8153,6 @@
           updatesNote: "Todos los ports con una fecha de actualización registrada, del actualizado más recientemente al más antiguo. Seleccione un juego para ir a su ficha del catálogo.",
           top100Note: "Los 100 juegos con más estrellas en GitHub. Las estrellas se cuentan por juego: cuando un juego tiene más de un repositorio de port, las estrellas de todos sus repositorios se suman — cada fila muestra el total combinado, con el recuento de cada repositorio debajo. Recuento verificado el 6 de diciembre de 2026 — los juegos sin repositorio en GitHub no se clasifican y los empates se ordenan por título.",
           authorsTotalTpl: "{n} autores distintos",
-          tlEarlier: "Sin fecha de lanzamiento",
-          tlHeatTitle: "Primeros lanzamientos por día",
-          tlHeatNote: "Cada cuadrado es un día, desde el primer lanzamiento más antiguo hasta el más reciente. Cuanto más oscuro el cuadrado, más ports tuvieron su primer lanzamiento ese día. Seleccione un cuadrado o el nombre de un mes para saltar a ese mes más abajo. Los ports sin fecha de lanzamiento conocida se agrupan al final, en Sin fecha de lanzamiento.",
-          hmLess: "Menos", hmMore: "Más", hmNone: "sin lanzamientos",
           colGame: "Juego",
           colSystem: "Sistema original",
           colGroupCat: "Grupo / Categoría",
@@ -8319,7 +8241,6 @@
           skip: "Zu den Ergebnissen springen",
           viewCards: "Karten",
           viewTop100: "Top 100",
-          viewTimeline: "Zeitleiste",
           viewTable: "Tabelle",
           viewAuthors: "Autoren",
           viewStats: "Statistiken",
@@ -8334,10 +8255,6 @@
           updatesNote: "Jeder Port mit einem erfassten Aktualisierungsdatum, zuletzt aktualisierte zuerst. Wählen Sie ein Spiel, um zu seinem Katalogeintrag zu springen.",
           top100Note: "Die 100 Spiele mit den meisten GitHub-Sternen. Sterne werden pro Spiel gezählt: Hat ein Spiel mehr als ein Port-Repository, werden die Sterne aller seiner Repositorys addiert — jede Zeile zeigt die Gesamtsumme, darunter die Sternzahl jedes einzelnen Repositorys. Sternzahlen geprüft am 6. Dezember 2026 — Spiele ohne GitHub-Repository werden nicht gewertet, Gleichstände werden nach Titel sortiert.",
           authorsTotalTpl: "{n} verschiedene Autoren",
-          tlEarlier: "Kein Veröffentlichungsdatum",
-          tlHeatTitle: "Erstveröffentlichungen pro Tag",
-          tlHeatNote: "Jedes Quadrat ist ein Tag, von der ältesten Erstveröffentlichung bis zur neuesten. Je dunkler das Quadrat, desto mehr Ports hatten an diesem Tag ihre Erstveröffentlichung. Wählen Sie ein Quadrat oder einen Monatsnamen, um unten zu diesem Monat zu springen. Ports ohne bekanntes Veröffentlichungsdatum sind am Ende unter Kein Veröffentlichungsdatum gruppiert.",
-          hmLess: "Weniger", hmMore: "Mehr", hmNone: "keine Veröffentlichungen",
           colGame: "Spiel",
           colSystem: "Originalsystem",
           colGroupCat: "Gruppe / Kategorie",
@@ -8426,7 +8343,6 @@
           skip: "Vai ai risultati",
           viewCards: "Schede",
           viewTop100: "Top 100",
-          viewTimeline: "Cronologia",
           viewTable: "Tabella",
           viewAuthors: "Autori",
           viewStats: "Statistiche",
@@ -8441,10 +8357,6 @@
           updatesNote: "Ogni port con una data di aggiornamento registrata, dal più recentemente aggiornato al meno recente. Seleziona un gioco per andare alla sua scheda nel catalogo.",
           top100Note: "I 100 giochi con più stelle su GitHub. Le stelle sono contate per gioco: quando un gioco ha più di un repository di port, le stelle di tutti i suoi repository vengono sommate — ogni riga mostra il totale combinato, con il conteggio di ciascun repository indicato sotto. Conteggio verificato il 6 dicembre 2026 — i giochi senza repository GitHub non sono classificati e i pari merito sono ordinati per titolo.",
           authorsTotalTpl: "{n} autori distinti",
-          tlEarlier: "Nessuna data di uscita",
-          tlHeatTitle: "Prime uscite per giorno",
-          tlHeatNote: "Ogni quadrato è un giorno, dalla prima uscita più vecchia alla più recente. Più il quadrato è scuro, più port hanno avuto la loro prima uscita quel giorno. Seleziona un quadrato o un nome di mese per passare a quel mese qui sotto. I port senza una data di uscita nota sono raggruppati alla fine, sotto Nessuna data di uscita.",
-          hmLess: "Meno", hmMore: "Più", hmNone: "nessuna uscita",
           colGame: "Gioco",
           colSystem: "Sistema originale",
           colGroupCat: "Gruppo / Categoria",
@@ -8533,7 +8445,6 @@
           skip: "Saltar para os resultados",
           viewCards: "Cartões",
           viewTop100: "Top 100",
-          viewTimeline: "Linha do tempo",
           viewTable: "Tabela",
           viewAuthors: "Autores",
           viewStats: "Estatísticas",
@@ -8548,10 +8459,6 @@
           updatesNote: "Todos os ports com uma data de atualização registada, do atualizado mais recentemente para o mais antigo. Selecione um jogo para ir para a sua entrada no catálogo.",
           top100Note: "Os 100 jogos com mais estrelas no GitHub. As estrelas são contadas por jogo: quando um jogo tem mais de um repositório de port, as estrelas de todos os seus repositórios são somadas — cada linha mostra o total combinado, com a contagem de cada repositório indicada abaixo. Contagem verificada a 6 de dezembro de 2026 — jogos sem repositório no GitHub não são classificados e os empates são ordenados por título.",
           authorsTotalTpl: "{n} autores distintos",
-          tlEarlier: "Sem data de lançamento",
-          tlHeatTitle: "Primeiros lançamentos por dia",
-          tlHeatNote: "Cada quadrado é um dia, do primeiro lançamento mais antigo ao mais recente. Quanto mais escuro o quadrado, mais ports tiveram seu primeiro lançamento nesse dia. Selecione um quadrado ou um nome de mês para saltar para esse mês abaixo. Os ports sem data de lançamento conhecida ficam agrupados no final, em Sem data de lançamento.",
-          hmLess: "Menos", hmMore: "Mais", hmNone: "sem lançamentos",
           colGame: "Jogo",
           colSystem: "Sistema original",
           colGroupCat: "Grupo / Categoria",
@@ -8640,7 +8547,6 @@
           skip: "結果へスキップ",
           viewCards: "カード",
           viewTop100: "トップ100",
-          viewTimeline: "タイムライン",
           viewTable: "テーブル",
           viewAuthors: "作者",
           viewStats: "統計",
@@ -8655,10 +8561,6 @@
           updatesNote: "更新日が記録されているすべての移植作品を、最近更新された順に表示します。ゲームを選択するとカタログの項目に移動します。",
           top100Note: "GitHubで最もスターの多いゲーム100作品。スターはゲーム単位で集計します：1つのゲームに複数の移植リポジトリがある場合、それらすべてのスター数を合計します — 各行には合計が表示され、その下に各リポジトリ個別のスター数が並びます。スター数は2026年12月6日に確認 — GitHubリポジトリのないゲームは対象外で、同数の場合はタイトル順です。",
           authorsTotalTpl: "{n} 人の作者",
-          tlEarlier: "リリース日なし",
-          tlHeatTitle: "1日ごとの初回リリース数",
-          tlHeatNote: "各マスが1日を表し、最も古い初回リリースから最新のものまでを表示します。色が濃いほど、その日に初回リリースされた移植が多いことを示します。マスまたは月名を選択すると、下のその月へ移動します。リリース日が不明な移植は、最後に「リリース日なし」としてまとめています。",
-          hmLess: "少ない", hmMore: "多い", hmNone: "リリースなし",
           colGame: "ゲーム",
           colSystem: "元のシステム",
           colGroupCat: "グループ / カテゴリ",
@@ -8747,7 +8649,6 @@
           skip: "Перейти к результатам",
           viewCards: "Карточки",
           viewTop100: "Топ-100",
-          viewTimeline: "Хронология",
           viewTable: "Таблица",
           viewAuthors: "Авторы",
           viewStats: "Статистика",
@@ -8762,10 +8663,6 @@
           updatesNote: "Все порты с записанной датой обновления, сначала недавно обновлённые. Выберите игру, чтобы перейти к её записи в каталоге.",
           top100Note: "100 игр с наибольшим числом звёзд на GitHub. Звёзды считаются по играм: если у игры несколько репозиториев портов, звёзды всех её репозиториев суммируются — в каждой строке показан общий итог, а под ним — число звёзд каждого репозитория. Количество звёзд проверено 6 декабря 2026 года — игры без репозитория на GitHub не учитываются, при равенстве порядок определяется по названию.",
           authorsTotalTpl: "Всего авторов: {n}",
-          tlEarlier: "Нет даты выпуска",
-          tlHeatTitle: "Первые выпуски по дням",
-          tlHeatNote: "Каждый квадрат — один день, от самого раннего первого выпуска до самого недавнего. Чем темнее квадрат, тем больше портов впервые вышло в этот день. Выберите квадрат или название месяца, чтобы перейти к этому месяцу ниже. Порты без известной даты выпуска сгруппированы в конце, в разделе Нет даты выпуска.",
-          hmLess: "Меньше", hmMore: "Больше", hmNone: "нет выпусков",
           colGame: "Игра",
           colSystem: "Исходная система",
           colGroupCat: "Группа / Категория",
@@ -8854,7 +8751,6 @@
           skip: "Перейти до результатів",
           viewCards: "Картки",
           viewTop100: "Топ-100",
-          viewTimeline: "Хронологія",
           viewTable: "Таблиця",
           viewAuthors: "Автори",
           viewStats: "Статистика",
@@ -8869,10 +8765,6 @@
           updatesNote: "Усі порти із записаною датою оновлення, спочатку нещодавно оновлені. Виберіть гру, щоб перейти до її запису в каталозі.",
           top100Note: "100 ігор із найбільшою кількістю зірок на GitHub. Зірки рахуються за іграми: якщо гра має кілька репозиторіїв портів, зірки всіх її репозиторіїв додаються — у кожному рядку показано загальний підсумок, а під ним — кількість зірок кожного репозиторію. Кількість зірок перевірено 6 грудня 2026 року — ігри без репозиторію на GitHub не враховуються, за рівності порядок визначається за назвою.",
           authorsTotalTpl: "Усього авторів: {n}",
-          tlEarlier: "Немає дати випуску",
-          tlHeatTitle: "Перші випуски за днями",
-          tlHeatNote: "Кожен квадрат — один день, від найдавнішого першого випуску до найновішого. Що темніший квадрат, то більше портів уперше вийшло того дня. Виберіть квадрат або назву місяця, щоб перейти до цього місяця нижче. Порти без відомої дати випуску згруповано в кінці, у розділі Немає дати випуску.",
-          hmLess: "Менше", hmMore: "Більше", hmNone: "немає випусків",
           colGame: "Гра",
           colSystem: "Початкова система",
           colGroupCat: "Група / Категорія",
@@ -8961,7 +8853,6 @@
           skip: "Przejdź do wyników",
           viewCards: "Karty",
           viewTop100: "Top 100",
-          viewTimeline: "Oś czasu",
           viewTable: "Tabela",
           viewAuthors: "Autorzy",
           viewStats: "Statystyki",
@@ -8976,10 +8867,6 @@
           updatesNote: "Wszystkie porty z zapisaną datą aktualizacji, od ostatnio aktualizowanych. Wybierz grę, aby przejść do jej wpisu w katalogu.",
           top100Note: "100 gier z największą liczbą gwiazdek na GitHubie. Gwiazdki liczone są na grę: gdy gra ma więcej niż jedno repozytorium portu, gwiazdki wszystkich jej repozytoriów są sumowane — każdy wiersz pokazuje łączną sumę, a pod nią liczbę gwiazdek każdego repozytorium. Liczbę gwiazdek sprawdzono 6 grudnia 2026 r. — gry bez repozytorium na GitHubie nie są uwzględniane, a remisy rozstrzyga kolejność alfabetyczna tytułów.",
           authorsTotalTpl: "{n} różnych autorów",
-          tlEarlier: "Brak daty wydania",
-          tlHeatTitle: "Pierwsze wydania według dni",
-          tlHeatNote: "Każdy kwadrat to jeden dzień, od najstarszego pierwszego wydania do najnowszego. Im ciemniejszy kwadrat, tym więcej portów miało tego dnia swoje pierwsze wydanie. Wybierz kwadrat lub nazwę miesiąca, aby przejść do tego miesiąca poniżej. Porty bez znanej daty wydania są pogrupowane na końcu, w sekcji Brak daty wydania.",
-          hmLess: "Mniej", hmMore: "Więcej", hmNone: "brak wydań",
           colGame: "Gra",
           colSystem: "System oryginalny",
           colGroupCat: "Grupa / Kategoria",
@@ -9068,7 +8955,6 @@
           skip: "Naar de resultaten",
           viewCards: "Kaarten",
           viewTop100: "Top 100",
-          viewTimeline: "Tijdlijn",
           viewTable: "Tabel",
           viewAuthors: "Auteurs",
           viewStats: "Statistieken",
@@ -9083,10 +8969,6 @@
           updatesNote: "Elke port met een geregistreerde updatedatum, meest recent bijgewerkt eerst. Selecteer een game om naar het catalogusitem te gaan.",
           top100Note: "De 100 games met de meeste GitHub-sterren. Sterren worden per game geteld: heeft een game meer dan één port-repository, dan worden de sterren van al zijn repositories bij elkaar opgeteld — elke rij toont het gecombineerde totaal, met daaronder het aantal sterren van elke repository afzonderlijk. Aantal sterren gecontroleerd op 6 december 2026 — games zonder GitHub-repository worden niet gerangschikt en bij gelijke stand telt de titelvolgorde.",
           authorsTotalTpl: "{n} verschillende auteurs",
-          tlEarlier: "Geen releasedatum",
-          tlHeatTitle: "Eerste releases per dag",
-          tlHeatNote: "Elk vierkantje is één dag, van de oudste eerste release tot de nieuwste. Hoe donkerder het vierkantje, hoe meer ports die dag hun eerste release hadden. Selecteer een vierkantje of een maandnaam om hieronder naar die maand te springen. Ports zonder bekende releasedatum staan aan het einde gegroepeerd, onder Geen releasedatum.",
-          hmLess: "Minder", hmMore: "Meer", hmNone: "geen releases",
           colGame: "Spel",
           colSystem: "Oorspronkelijk systeem",
           colGroupCat: "Groep / Categorie",
@@ -9175,7 +9057,6 @@
           skip: "Sonuçlara atla",
           viewCards: "Kartlar",
           viewTop100: "Top 100",
-          viewTimeline: "Zaman çizelgesi",
           viewTable: "Tablo",
           viewAuthors: "Yazarlar",
           viewStats: "İstatistikler",
@@ -9190,10 +9071,6 @@
           updatesNote: "Kaydedilmiş bir güncelleme tarihi olan tüm portlar, en son güncellenen önce. Katalog kaydına gitmek için bir oyun seçin.",
           top100Note: "GitHub'da en çok yıldız alan 100 oyun. Yıldızlar oyun başına sayılır: bir oyunun birden fazla port deposu varsa, tüm depolarının yıldızları toplanır — her satırda birleşik toplam, altında ise her deponun kendi yıldız sayısı gösterilir. Yıldız sayıları 6 Aralık 2026'da kontrol edildi — GitHub deposu olmayan oyunlar sıralanmaz, eşitlikte başlık sırası geçerlidir.",
           authorsTotalTpl: "{n} farklı yazar",
-          tlEarlier: "Yayın tarihi yok",
-          tlHeatTitle: "Günlük ilk yayınlar",
-          tlHeatNote: "Her kare bir gündür; en eski ilk yayından en yenisine kadar. Kare ne kadar koyuysa o gün o kadar çok port ilk kez yayınlanmış demektir. Bir kareyi veya ay adını seçerseniz aşağıdaki o aya atlarsınız. Bilinen bir yayın tarihi olmayan portlar sonda, Yayın tarihi yok başlığı altında gruplandırılmıştır.",
-          hmLess: "Az", hmMore: "Çok", hmNone: "yayın yok",
           colGame: "Oyun",
           colSystem: "Özgün sistem",
           colGroupCat: "Grup / Kategori",
@@ -9282,7 +9159,6 @@
           skip: "결과로 건너뛰기",
           viewCards: "카드",
           viewTop100: "톱 100",
-          viewTimeline: "타임라인",
           viewTable: "표",
           viewAuthors: "제작자",
           viewStats: "통계",
@@ -9297,10 +9173,6 @@
           updatesNote: "기록된 업데이트 날짜가 있는 모든 포트를 최근 업데이트순으로 표시합니다. 게임을 선택하면 카탈로그 항목으로 이동합니다.",
           top100Note: "GitHub에서 스타가 가장 많은 게임 100개. 스타는 게임 단위로 합산합니다: 한 게임에 포트 저장소가 여러 개 있으면 모든 저장소의 스타를 더합니다 — 각 행에는 합산된 총합이, 그 아래에는 각 저장소의 스타 수가 표시됩니다. 스타 수는 2026년 12월 6일에 확인했으며, GitHub 저장소가 없는 게임은 제외되고 동점인 경우 제목순으로 정렬합니다.",
           authorsTotalTpl: "총 {n}명의 제작자",
-          tlEarlier: "출시일 없음",
-          tlHeatTitle: "일별 첫 출시 현황",
-          tlHeatNote: "각 칸은 하루를 나타내며, 가장 오래된 첫 출시부터 가장 최근 출시까지 표시합니다. 칸이 진할수록 그날 처음 출시된 포트가 많다는 뜻입니다. 칸이나 월 이름을 선택하면 아래의 해당 월로 이동합니다. 출시일을 알 수 없는 포트는 마지막에 '출시일 없음'으로 묶여 있습니다.",
-          hmLess: "적음", hmMore: "많음", hmNone: "출시 없음",
           colGame: "게임",
           colSystem: "원본 시스템",
           colGroupCat: "그룹 / 카테고리",
@@ -9389,7 +9261,6 @@
           skip: "跳到结果",
           viewCards: "卡片",
           viewTop100: "前 100 名",
-          viewTimeline: "时间线",
           viewTable: "表格",
           viewAuthors: "作者",
           viewStats: "统计",
@@ -9404,10 +9275,6 @@
           updatesNote: "所有有记录更新日期的移植作品，按最近更新排序。选择一款游戏即可跳转到其目录条目。",
           top100Note: "GitHub 上星标最多的 100 款游戏。星标按游戏计算：当一款游戏有多个移植仓库时，其所有仓库的星标数相加 — 每行显示合并后的总数，下方列出每个仓库各自的星标数。星标数于 2026 年 12 月 6 日核查 — 没有 GitHub 仓库的游戏不参与排名，同分时按标题排序。",
           authorsTotalTpl: "共 {n} 位作者",
-          tlEarlier: "无发布日期",
-          tlHeatTitle: "每日首次发布数量",
-          tlHeatNote: "每个方块代表一天，从最早的首次发布到最近的一次。方块颜色越深，表示当天首次发布的移植越多。选择一个方块或月份名称即可跳转到下方对应的月份。发布日期不明的移植会归在最后的“无发布日期”一组。",
-          hmLess: "少", hmMore: "多", hmNone: "无发布",
           colGame: "游戏",
           colSystem: "原系统",
           colGroupCat: "分组 / 类别",
@@ -9496,7 +9363,6 @@
           skip: "تخطَّ إلى النتائج",
           viewCards: "البطاقات",
           viewTop100: "أفضل 100",
-          viewTimeline: "الخط الزمني",
           viewTable: "جدول",
           viewAuthors: "المؤلفون",
           viewStats: "الإحصائيات",
@@ -9511,10 +9377,6 @@
           updatesNote: "كل منفذ له تاريخ تحديث مسجل، مرتب من الأحدث تحديثًا. اختر لعبة للانتقال إلى إدخالها في الكتالوج.",
           top100Note: "أكثر 100 لعبة نجومًا على GitHub. تُحسب النجوم لكل لعبة: عندما يكون للعبة أكثر من مستودع منفذ واحد، تُجمع نجوم جميع مستودعاتها معًا — يعرض كل صف المجموع الكلي، وتحته عدد نجوم كل مستودع على حدة. تم التحقق من أعداد النجوم في 6 ديسمبر 2026 — الألعاب التي ليس لها مستودع على GitHub غير مصنفة، وعند التعادل يكون الترتيب حسب العنوان.",
           authorsTotalTpl: "{n} مؤلفًا مختلفًا",
-          tlEarlier: "لا تاريخ إصدار",
-          tlHeatTitle: "الإصدارات الأولى حسب اليوم",
-          tlHeatNote: "كل مربع يمثل يومًا واحدًا، من أقدم إصدار أول إلى أحدثها. كلما كان المربع أغمق، زاد عدد المنافذ التي صدرت لأول مرة في ذلك اليوم. اختر مربعًا أو اسم شهر للانتقال إلى ذلك الشهر أدناه. المنافذ التي لا يُعرف تاريخ إصدارها مجمعة في النهاية، تحت لا تاريخ إصدار.",
-          hmLess: "أقل", hmMore: "أكثر", hmNone: "لا إصدارات",
           colGame: "اللعبة",
           colSystem: "النظام الأصلي",
           colGroupCat: "المجموعة / الفئة",
@@ -9804,7 +9666,6 @@
             if (ok) visible++;
           });
           sections.forEach(function (s) {
-            if (s.classList.contains('recent-section')) return;
             var any = s.querySelector('.card[data-cat]:not(.hidden-card)');
             // Sections without filterable items (caveats) stay visible only on "all" with no term.
             if (!s.hasAttribute('data-section')) {
@@ -9902,6 +9763,10 @@
             var target = document.getElementById(link.getAttribute('data-recent-target'));
             if (!target) return;
             ev.preventDefault();
+            if (document.body.classList.contains('alt-view-on')) {
+              var cardsBtn = document.querySelector('.view-btn[data-view="cards"]');
+              if (cardsBtn) cardsBtn.click();
+            }
             if (target.classList.contains('hidden-card')) clearFilters();
             expandCard(target);
             var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -10282,7 +10147,7 @@
     </script>
 
     <script>
-      /* Catalogue views — Top 100, Timeline, Table, Authors, Stats.
+      /* Catalogue views — Top 100, Recently added, Table, Authors, Stats, Updates.
          Every view is generated from the live card DOM at load, so daily
          content edits flow into all of them automatically. The Cards view
          is the original page, untouched. */
@@ -10426,7 +10291,7 @@
         var stickyBar = document.getElementById('stickySearch');
         var stickyQ = document.getElementById('q2');
         Array.prototype.slice.call(document.querySelectorAll('section')).forEach(function (s) {
-          if (!s.classList.contains('recent-section')) s.classList.add('cat-section');
+          s.classList.add('cat-section');
         });
         function setView(name) {
           viewBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-view') === name ? 'true' : 'false'); });
@@ -10440,7 +10305,7 @@
             if (stickyQ) stickyQ.tabIndex = -1;
           }
           altViews.hidden = name === 'cards';
-          ['top100', 'timeline', 'table', 'authors', 'stats', 'updates'].forEach(function (v) {
+          ['top100', 'recent', 'table', 'authors', 'stats', 'updates'].forEach(function (v) {
             document.getElementById('view-' + v).hidden = v !== name;
           });
           if (name === 'cards' && q) q.dispatchEvent(new Event('input', { bubbles: true }));
@@ -10550,164 +10415,6 @@
             b.addEventListener('click', function () { jumpToCard(r.id); });
             host.appendChild(b);
           });
-        }
-
-        /* ---------- Timeline: first-release heatmap + visual timeline ---------- */
-        function scrollToMonth(ym) {
-          var t = document.getElementById('tl-month-' + ym);
-          if (!t) return;
-          var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-          t.classList.remove('is-highlighted');
-          void t.offsetWidth;
-          t.classList.add('is-highlighted');
-          window.setTimeout(function () { t.classList.remove('is-highlighted'); }, 2600);
-        }
-        function renderTimeline() {
-          var host = document.getElementById('view-timeline');
-          host.textContent = '';
-          /* The timeline runs on each port's FIRST release date
-             (data-first, baked in at build time: the earliest release
-             of the game's repos on GitHub or GitLab; for source-only
-             ports the repo's publication or first tag; otherwise the
-             release date documented on the card itself) — never the
-             date the catalogue added it. Ports with no known release
-             date fall into the undated group at the end. */
-          var groups = {}, months = [], perDay = {}, monthCounts = {};
-          records.forEach(function (r) {
-            var key = r.first ? r.first.slice(0, 7) : '';
-            if (!groups[key]) { groups[key] = []; if (key) months.push(key); }
-            groups[key].push(r);
-            if (r.first) {
-              perDay[r.first] = (perDay[r.first] || 0) + 1;
-              monthCounts[key] = (monthCounts[key] || 0) + 1;
-            }
-          });
-          months.sort(); months.reverse();
-          if (groups['']) months.push('');
-
-          /* --- GitHub-style heatmap: one cell per day, weeks as columns,
-             weekdays (Sun–Sat) as rows, darkness = first releases that day --- */
-          var datedDays = Object.keys(perDay).sort();
-          if (datedDays.length) {
-            var parseD = function (s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); };
-            var fmtD = function (d) {
-              function pad(n) { return (n < 10 ? '0' : '') + n; }
-              return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
-            };
-            var maxDay = 0;
-            datedDays.forEach(function (d) { if (perDay[d] > maxDay) maxDay = perDay[d]; });
-            var start = parseD(datedDays[0]); start.setDate(start.getDate() - start.getDay());
-            var end = parseD(datedDays[datedDays.length - 1]); end.setDate(end.getDate() + (6 - end.getDay()));
-            var cols = [], cur = new Date(start);
-            while (cur <= end) {
-              var col = [];
-              for (var i = 0; i < 7; i++) { col.push(fmtD(cur)); cur.setDate(cur.getDate() + 1); }
-              cols.push(col);
-            }
-            var hm = el('div', 'hm');
-            hm.appendChild(el('h3', null, tr('tlHeatTitle')));
-            hm.appendChild(el('p', 'hm-note', tr('tlHeatNote')));
-            var scroll = el('div', 'hm-scroll');
-            var inner = el('div', 'hm-inner');
-            var wdays = el('div', 'hm-wdays'); wdays.setAttribute('aria-hidden', 'true');
-            [1, 3, 5].forEach(function (row) {
-              var d = new Date(start); d.setDate(d.getDate() + row);
-              var lab = '';
-              try { lab = new Intl.DateTimeFormat(LOCALES[window.__lang] || 'en', { weekday: 'short' }).format(d); } catch (e) { lab = ''; }
-              var s = el('span', 'hm-wday', lab);
-              s.style.top = (row * 15) + 'px';
-              wdays.appendChild(s);
-            });
-            inner.appendChild(wdays);
-            var main = el('div', 'hm-main');
-            var mrow = el('div', 'hm-months');
-            cols.forEach(function (colDates, ci) {
-              var labelYm = null;
-              colDates.forEach(function (iso) { if (iso.slice(8) === '01') labelYm = iso.slice(0, 7); });
-              if (ci === 0 && !labelYm) labelYm = datedDays[0].slice(0, 7);
-              if (!labelYm) return;
-              var mb = el('button', 'hm-month', monthShort(labelYm)); mb.type = 'button';
-              mb.style.left = (ci * 15) + 'px';
-              mb.setAttribute('aria-label', monthLabel(labelYm) + ' · ' + portsText(monthCounts[labelYm] || 0));
-              (function (ym) { mb.addEventListener('click', function () { scrollToMonth(ym); }); })(labelYm);
-              mrow.appendChild(mb);
-            });
-            main.appendChild(mrow);
-            var grid = el('div', 'hm-grid');
-            cols.forEach(function (colDates) {
-              var colEl = el('div', 'hm-col');
-              colDates.forEach(function (iso) {
-                if (iso < datedDays[0] || iso > datedDays[datedDays.length - 1]) {
-                  var pad = el('span', 'hm-cell is-pad'); pad.setAttribute('aria-hidden', 'true');
-                  colEl.appendChild(pad);
-                  return;
-                }
-                var n = perDay[iso] || 0;
-                var lvl = !n ? '' : (n / maxDay <= 0.25 ? ' l1' : (n / maxDay <= 0.5 ? ' l2' : (n / maxDay <= 0.75 ? ' l3' : ' l4')));
-                var cell = el('button', 'hm-cell' + lvl); cell.type = 'button';
-                cell.setAttribute('aria-label', dayLabel(iso) + ' — ' + (n ? portsText(n) : tr('hmNone')));
-                cell.title = dayLabel(iso) + ' — ' + (n ? portsText(n) : tr('hmNone'));
-                (function (ym) { cell.addEventListener('click', function () { scrollToMonth(ym); }); })(iso.slice(0, 7));
-                colEl.appendChild(cell);
-              });
-              grid.appendChild(colEl);
-            });
-            main.appendChild(grid);
-            var legend = el('div', 'hm-legend');
-            legend.appendChild(el('span', null, tr('hmLess')));
-            ['', ' l1', ' l2', ' l3', ' l4'].forEach(function (l) {
-              var sw = el('span', 'hm-cell' + l); sw.setAttribute('aria-hidden', 'true');
-              legend.appendChild(sw);
-            });
-            legend.appendChild(el('span', null, tr('hmMore')));
-            main.appendChild(legend);
-            inner.appendChild(main);
-            scroll.appendChild(inner);
-            hm.appendChild(scroll);
-            host.appendChild(hm);
-          }
-
-          /* --- Visual timeline: vertical line, one marker per month,
-             sized by that month's first-release count --- */
-          var vt = el('div', 'vt');
-          var maxCount = 0;
-          months.forEach(function (k) { if (groups[k].length > maxCount) maxCount = groups[k].length; });
-          months.forEach(function (key) {
-            var rows = groups[key].slice().sort(function (a, b) { return a.first < b.first ? 1 : (a.first > b.first ? -1 : 0); });
-            var g = el('div', 'tl-group vt-group');
-            g.id = 'tl-month-' + (key || 'nodate');
-            var size = Math.round(12 + 18 * Math.sqrt(rows.length / (maxCount || 1)));
-            var dot = el('span', 'vt-dot'); dot.setAttribute('aria-hidden', 'true');
-            dot.style.width = size + 'px'; dot.style.height = size + 'px';
-            g.appendChild(dot);
-            var h = el('h3', null, key ? monthLabel(key) : tr('tlEarlier'));
-            h.appendChild(document.createTextNode(' '));
-            h.appendChild(el('span', 'tl-count', '· ' + portsText(rows.length)));
-            g.appendChild(h);
-            var list = el('div', 'tl-list');
-            rows.forEach(function (r) {
-              var b = el('button', 'tl-row'); b.type = 'button';
-              if (r.cover) {
-                var im = document.createElement('img');
-                im.className = 'tl-cover'; im.src = r.cover; im.alt = '';
-                im.width = 30; im.height = 40; im.loading = 'lazy'; im.decoding = 'async';
-                b.appendChild(im);
-              } else {
-                var ph = el('span', 'tl-cover-none'); ph.setAttribute('aria-hidden', 'true');
-                b.appendChild(ph);
-              }
-              if (r.first) b.appendChild(el('span', 'tl-date', r.first));
-              b.appendChild(el('span', 'tl-title', r.title));
-              var pill = pillInfo(r.el);
-              b.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
-              b.addEventListener('click', function () { jumpToCard(r.id); });
-              list.appendChild(b);
-            });
-            g.appendChild(list);
-            vt.appendChild(g);
-          });
-          host.appendChild(vt);
         }
 
         /* ---------- Table ---------- */
@@ -11001,7 +10708,6 @@
         function renderAll() {
           if (viewBar) viewBar.setAttribute('aria-label', tr('viewsLabel'));
           renderTop100();
-          renderTimeline();
           renderTable();
           renderAuthors();
           renderStats();
