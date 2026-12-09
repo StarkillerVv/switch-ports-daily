@@ -290,6 +290,51 @@
         letter-spacing: .06em; padding: 2px 6px; border-radius: 4px;
         background: var(--new-bg); color: var(--new-ink);
       }
+      /* Recently added — rolling week groups generated from data-added:
+         a week heading, then one day group per day inside it */
+      .recent-week > h3 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 24px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em;
+        margin: 0 0 10px;
+      }
+      .recent-week > h3 .recent-week-count {
+        font-family: "Barlow", sans-serif; font-size: 14px; font-weight: 500;
+        text-transform: none; letter-spacing: 0; color: var(--ink-3);
+      }
+      .recent-week .recent-group { margin-bottom: 14px; }
+      .recent-week .recent-group:last-child { margin-bottom: 0; }
+      .recent-group h4 {
+        margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--ink-2);
+      }
+      .recent-group h4 .recent-date-note { font-weight: 500; color: var(--ink-3); }
+      .recent-empty { color: var(--ink-2); font-size: 15px; margin: 0; }
+
+      /* Collapsible filters: search stays visible; sort and the Filters
+         toggle sit on their own row; the chip rows live in the panel */
+      .filters-toggle {
+        display: inline-flex; align-items: center; gap: 7px;
+        font: inherit; font-size: 14.5px; font-weight: 600;
+        background: var(--chip-bg); color: var(--ink);
+        border: 1px solid var(--line); border-radius: 6px;
+        padding: 6px 12px; cursor: pointer; min-height: 2.25rem;
+      }
+      .filters-toggle:hover { border-color: var(--ink-3); }
+      .filters-toggle .filters-chevron { font-size: 11px; color: var(--ink-3); transition: transform .15s ease; }
+      .filters-toggle[aria-expanded="true"] .filters-chevron { transform: rotate(180deg); }
+      @media (prefers-reduced-motion: reduce) { .filters-toggle .filters-chevron { transition: none; } }
+      .filters-count {
+        font-family: "IBM Plex Mono", monospace; font-size: 12.5px; font-weight: 600;
+        color: var(--accent-ink);
+      }
+      .filters-panel { padding-top: 10px; }
+      .filters-panel[hidden] { display: none; }
+      .clear-filters {
+        font: inherit; font-size: 14px; font-weight: 700;
+        color: var(--accent-ink); background: none; border: 0;
+        padding: 6px 4px; min-height: 2.25rem; cursor: pointer;
+        text-decoration: underline; text-underline-offset: 3px;
+      }
+      .filter-row.sort-row { flex-direction: row; flex-wrap: wrap; align-items: center; }
 
       /* Jump highlight for Recently added targets */
       @keyframes target-highlight {
@@ -819,12 +864,31 @@
         </div>
 
       <div class="filterbar" id="filters">
-        <div class="filter-row" role="group" aria-label="Search and filter by category">
+        <div class="filter-row search-row" role="group" aria-label="Search and filter by category">
           <label class="visually-hidden" for="q" data-i18n="searchLabel">Search by game, author or original system</label>
           <div class="search">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
             <input id="q" type="search" placeholder="Search by game, author or original system…" aria-label="Search by game, author or original system" />
           </div>
+        </div>
+        <div class="filter-row sort-row" role="group" aria-labelledby="sortLabel">
+          <label class="filter-label" id="sortLabel" for="sortSelect" data-i18n="sortLabel">Sort</label>
+          <select class="sort-select" id="sortSelect">
+            <option value="default" data-i18n="sortDefault">Default</option>
+            <option value="added" data-i18n="sortAdded">Newest added</option>
+            <option value="released" data-i18n="sortReleased">Newest release</option>
+            <option value="updated" data-i18n="sortUpdated">Recently updated</option>
+            <option value="stars" data-i18n="sortStars">Most stars</option>
+            <option value="name" data-i18n="sortName">Name A-Z</option>
+          </select>
+          <button type="button" class="filters-toggle" id="filtersToggle" aria-expanded="false" aria-controls="filtersPanel">
+            <span data-i18n="filtersBtn">Filters</span>
+            <span class="filters-count" id="filtersActiveCount" hidden></span>
+            <span class="filters-chevron" aria-hidden="true">▾</span>
+          </button>
+        </div>
+        <div class="filters-panel" id="filtersPanel" hidden>
+        <div class="filter-row cat-row" role="group" aria-label="Search and filter by category">
           <div class="chips" id="mergedChips">
           <button class="chip" data-filter="all" aria-pressed="true">All</button>
           <button class="chip chip-group" data-group-filter="rockstar" aria-pressed="false">Rockstar</button>
@@ -884,16 +948,9 @@
           <button class="chip chip-status" data-status-filter="cancelled" aria-pressed="false">Cancelled</button>
           </div>
         </div>
-        <div class="filter-row sort-row" role="group" aria-labelledby="sortLabel">
-          <label class="filter-label" id="sortLabel" for="sortSelect" data-i18n="sortLabel">Sort</label>
-          <select class="sort-select" id="sortSelect">
-            <option value="default" data-i18n="sortDefault">Default</option>
-            <option value="added" data-i18n="sortAdded">Newest added</option>
-            <option value="released" data-i18n="sortReleased">Newest release</option>
-            <option value="updated" data-i18n="sortUpdated">Recently updated</option>
-            <option value="stars" data-i18n="sortStars">Most stars</option>
-            <option value="name" data-i18n="sortName">Name A-Z</option>
-          </select>
+        <div class="filter-row clear-row">
+          <button type="button" class="clear-filters" id="clearFiltersBtn" data-i18n="clearFilters">Clear all filters</button>
+        </div>
         </div>
         <div class="count-row">
           <p class="result-count" id="resultCount" aria-live="polite" aria-atomic="true"></p>
@@ -912,47 +969,9 @@
         <div class="alt-view" id="view-recent" hidden>
         <div class="recent-panel">
         <h2 id="recentHeading" data-i18n="recentHeading">Recently added</h2>
-        <p class="section-note" data-i18n="recentNote">Ports added by the two most recent daily checks — 8 December and 7 December 2026. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge on their catalogue entry.</p>
-        <div class="recent-groups">
-          <div class="recent-group">
-            <h3 data-i18n="recentDate1">8 December 2026 <span class="recent-date-note" data-i18n="recentAdd1">— 14 additions</span></h3>
-            <ul class="recent-list">
-              <li><a class="recent-chip" href="#port-psi-ops-the-mindgate-conspiracy" data-recent-target="port-psi-ops-the-mindgate-conspiracy">Psi-Ops: The Mindgate Conspiracy <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-9dragons" data-recent-target="port-9dragons">9Dragons <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-gangstar-west-coast-hustle" data-recent-target="port-gangstar-west-coast-hustle">Gangstar: West Coast Hustle <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-super-mario-kart" data-recent-target="port-super-mario-kart">Super Mario Kart <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-super-mario-3d-land" data-recent-target="port-super-mario-3d-land">Super Mario 3D Land <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-jet-force-gemini" data-recent-target="port-jet-force-gemini">Jet Force Gemini <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-majin-and-the-forsaken-kingdom" data-recent-target="port-majin-and-the-forsaken-kingdom">Majin and the Forsaken Kingdom <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-mario-strikers-charged" data-recent-target="port-mario-strikers-charged">Mario Strikers Charged <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-euphoria-hd" data-recent-target="port-euphoria-hd">Euphoria HD <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-supertux" data-recent-target="port-supertux">SuperTux <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-sonic-the-hedgehog-sms-remake" data-recent-target="port-sonic-the-hedgehog-sms-remake">Sonic the Hedgehog SMS Remake <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-sonic-the-hedgehog-2-sms-remake" data-recent-target="port-sonic-the-hedgehog-2-sms-remake">Sonic the Hedgehog 2 SMS Remake <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-sonic-time-twisted" data-recent-target="port-sonic-time-twisted">Sonic Time Twisted <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-pokemon-black-and-white" data-recent-target="port-pokemon-black-and-white">Pokémon Black and White <span class="recent-new">NEW</span></a></li>
-            </ul>
-          </div>
-          <div class="recent-group">
-            <h3 data-i18n="recentDate2">7 December 2026 <span class="recent-date-note" data-i18n="recentAdd2">— 12 additions</span></h3>
-            <ul class="recent-list">
-              <li><a class="recent-chip" href="#port-rainbow-six-shadow-vanguard" data-recent-target="port-rainbow-six-shadow-vanguard">Rainbow Six: Shadow Vanguard <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-harry-potter-and-the-prisoner-of-azkaban" data-recent-target="port-harry-potter-and-the-prisoner-of-azkaban">Harry Potter and the Prisoner of Azkaban <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-splinter-cell-conviction" data-recent-target="port-splinter-cell-conviction">Splinter Cell: Conviction <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-iron-man-2" data-recent-target="port-iron-man-2">Iron Man 2 <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-fallout-3" data-recent-target="port-fallout-3">Fallout 3 <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-need-for-speed-pro-street" data-recent-target="port-need-for-speed-pro-street">Need for Speed: Pro Street <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-beat-banger" data-recent-target="port-beat-banger">Beat Banger <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-angry-birds-seasons" data-recent-target="port-angry-birds-seasons">Angry Birds Seasons <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-angry-birds-rio" data-recent-target="port-angry-birds-rio">Angry Birds Rio <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-angry-birds-star-wars" data-recent-target="port-angry-birds-star-wars">Angry Birds Star Wars <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-to-heart" data-recent-target="port-to-heart">To Heart <span class="recent-new">NEW</span></a></li>
-              <li><a class="recent-chip" href="#port-friday-night-funkin-switch-funkin" data-recent-target="port-friday-night-funkin-switch-funkin">Friday Night Funkin' — Switch Funkin' <span class="recent-new">NEW</span></a></li>
-            </ul>
-          </div>
-          
-
-        </div>
+        <p class="section-note" data-i18n="recentNote">Ports added to the catalogue in the last 30 days, grouped by week and then by day, newest first. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge on their catalogue entry.</p>
+        <p class="view-count" id="recentCount"></p>
+        <div class="recent-groups" id="recentGroups"></div>
         </div>
       </div>
         <div class="alt-view" id="view-table" hidden></div>
@@ -7980,9 +7999,10 @@
           keyCancelled: "Cancelled, or no port exists.",
           keyNote: "A port counts as playable only when its first full release ships. Early builds are listed so you can follow them, and their label moves up on its own when a full release lands.",
           recentHeading: "Recently added",
-          recentNote: "Ports added by the two most recent daily checks — 8 December and 7 December 2026. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge on their catalogue entry.",
-          recentDate1: "8 December 2026", recentAdd1: "— 14 additions",
-          recentDate2: "7 December 2026", recentAdd2: "— 12 additions",
+          recentNote: "Ports added to the catalogue in the last 30 days, grouped by week and then by day, newest first. Select a title to jump straight to its entry. Entries added in the last 7 days also carry a NEW badge on their catalogue entry.",
+          recentWeek1: "Last 7 days", recentWeek2: "8–14 days ago",
+          recentWeek3: "15–21 days ago", recentWeek4: "22–30 days ago",
+          additionsTpl: "{n} additions", recentEmpty: "Nothing has been added in the last 30 days.",
           searchLabel: "Search by game, author or original system",
           searchPlaceholder: "Search by game, author or original system…",
           catGroup: "Search and filter by category",
@@ -7996,7 +8016,7 @@
           expandAll: "Expand all", collapseAll: "Collapse all",
           showMore: "Show more", showLess: "Show less",
           noResults: "No port matches that search. Try a shorter name — or check Cancelled / none.",
-          fabFilters: "Filters", fabAria: "Back to search and filters",
+          fabFilters: "Filters", filtersBtn: "Filters", clearFilters: "Clear all filters", fabAria: "Back to search and filters",
           countTpl: "Showing {v} of {t} catalogue entries", countFilter: " for this filter",
           foundTpl: "{n} found",
           sec01h: "Rockstar & open-world — released",
@@ -8082,9 +8102,10 @@
           keyCancelled: "annulé, ou aucun portage n'existe.",
           keyNote: "Un portage ne compte comme jouable que lorsque sa première version finale sort. Les versions anticipées sont listées pour que vous puissiez les suivre, et leur étiquette monte d'elle-même quand une version finale arrive.",
           recentHeading: "Récemment ajoutés",
-          recentNote: "Portages ajoutés lors des deux dernières vérifications quotidiennes — 8 décembre et 7 décembre 2026. Choisissez un titre pour aller directement à sa fiche. Les entrées ajoutées dans les 7 derniers jours portent aussi un badge NEW dans le catalogue ci-dessous.",
-          recentDate1: "8 décembre 2026", recentAdd1: "— 14 ajouts",
-          recentDate2: "7 décembre 2026", recentAdd2: "— 12 ajouts",
+          recentNote: "Portages ajoutés au catalogue au cours des 30 derniers jours, regroupés par semaine puis par jour, du plus récent au plus ancien. Choisissez un titre pour aller directement à sa fiche. Les entrées ajoutées dans les 7 derniers jours portent aussi un badge NEW dans le catalogue.",
+          recentWeek1: "7 derniers jours", recentWeek2: "Il y a 8 à 14 jours",
+          recentWeek3: "Il y a 15 à 21 jours", recentWeek4: "Il y a 22 à 30 jours",
+          additionsTpl: "{n} ajouts", recentEmpty: "Rien n'a été ajouté au cours des 30 derniers jours.",
           searchLabel: "Rechercher par jeu, auteur ou système d'origine",
           searchPlaceholder: "Rechercher un jeu…",
           catGroup: "Recherche et filtre par catégorie",
@@ -8098,7 +8119,7 @@
           expandAll: "Tout déplier", collapseAll: "Tout replier",
           showMore: "Afficher plus", showLess: "Afficher moins",
           noResults: "Aucun portage ne correspond à cette recherche. Essayez un nom plus court — ou regardez dans Annulé / aucun.",
-          fabFilters: "Filtres", fabAria: "Retour à la recherche et aux filtres",
+          fabFilters: "Filtres", filtersBtn: "Filtres", clearFilters: "Effacer tous les filtres", fabAria: "Retour à la recherche et aux filtres",
           countTpl: "Affichage de {v} entrées sur {t} du catalogue", countFilter: " pour ce filtre",
           foundTpl: "{n} trouvés",
           sec01h: "Rockstar & monde ouvert — sortis",
@@ -8184,9 +8205,10 @@
           keyCancelled: "cancelado, o no existe ningún port.",
           keyNote: "Un port solo cuenta como jugable cuando sale su primera versión final. Las versiones anticipadas se listan para que puedas seguirlas, y su etiqueta sube sola cuando llega una versión final.",
           recentHeading: "Añadidos recientemente",
-          recentNote: "Ports añadidos en las dos últimas comprobaciones diarias — 8 de diciembre y 7 de diciembre de 2026. Elige un título para ir directamente a su ficha. Las entradas añadidas en los últimos 7 días también llevan una insignia NEW en el catálogo de abajo.",
-          recentDate1: "8 de diciembre de 2026", recentAdd1: "— 14 novedades",
-          recentDate2: "7 de diciembre de 2026", recentAdd2: "— 12 novedades",
+          recentNote: "Ports añadidos al catálogo en los últimos 30 días, agrupados por semana y luego por día, del más reciente al más antiguo. Elige un título para ir directamente a su ficha. Las entradas añadidas en los últimos 7 días también llevan una insignia NEW en el catálogo.",
+          recentWeek1: "Últimos 7 días", recentWeek2: "Hace 8–14 días",
+          recentWeek3: "Hace 15–21 días", recentWeek4: "Hace 22–30 días",
+          additionsTpl: "{n} novedades", recentEmpty: "No se ha añadido nada en los últimos 30 días.",
           searchLabel: "Buscar por juego, autor o sistema original",
           searchPlaceholder: "Buscar un juego…",
           catGroup: "Buscar y filtrar por categoría",
@@ -8200,7 +8222,7 @@
           expandAll: "Expandir todo", collapseAll: "Contraer todo",
           showMore: "Mostrar más", showLess: "Mostrar menos",
           noResults: "Ningún port coincide con esa búsqueda. Prueba un nombre más corto — o mira en Cancelado / ninguno.",
-          fabFilters: "Filtros", fabAria: "Volver a la búsqueda y los filtros",
+          fabFilters: "Filtros", filtersBtn: "Filtros", clearFilters: "Borrar todos los filtros", fabAria: "Volver a la búsqueda y los filtros",
           countTpl: "Mostrando {v} de {t} entradas del catálogo", countFilter: " para este filtro",
           foundTpl: "{n} encontrados",
           sec01h: "Rockstar y mundo abierto — publicados",
@@ -8286,9 +8308,10 @@
           keyCancelled: "abgebrochen, oder es existiert kein Port.",
           keyNote: "Ein Port zählt erst als spielbar, wenn seine erste Vollversion erscheint. Frühe Builds sind aufgeführt, damit du sie verfolgen kannst, und ihr Label steigt von selbst, sobald eine Vollversion erscheint.",
           recentHeading: "Zuletzt hinzugefügt",
-          recentNote: "Ports aus den beiden letzten täglichen Prüfungen — 8. Dezember und 7. Dezember 2026. Wähle einen Titel, um direkt zu seinem Eintrag zu springen. Einträge der letzten 7 Tage tragen im Katalog unten außerdem ein NEW-Badge.",
-          recentDate1: "8. Dezember 2026", recentAdd1: "— 14 Neuzugänge",
-          recentDate2: "7. Dezember 2026", recentAdd2: "— 12 Neuzugänge",
+          recentNote: "Ports, die in den letzten 30 Tagen in den Katalog aufgenommen wurden, gruppiert nach Woche und dann nach Tag, neueste zuerst. Wähle einen Titel, um direkt zu seinem Eintrag zu springen. Einträge der letzten 7 Tage tragen im Katalog außerdem ein NEW-Badge.",
+          recentWeek1: "Letzte 7 Tage", recentWeek2: "Vor 8–14 Tagen",
+          recentWeek3: "Vor 15–21 Tagen", recentWeek4: "Vor 22–30 Tagen",
+          additionsTpl: "{n} Neuzugänge", recentEmpty: "In den letzten 30 Tagen wurde nichts hinzugefügt.",
           searchLabel: "Nach Spiel, Autor oder Originalsystem suchen",
           searchPlaceholder: "Ein Spiel suchen…",
           catGroup: "Suchen und nach Kategorie filtern",
@@ -8302,7 +8325,7 @@
           expandAll: "Alle aufklappen", collapseAll: "Alle zuklappen",
           showMore: "Mehr anzeigen", showLess: "Weniger anzeigen",
           noResults: "Kein Port entspricht dieser Suche. Versuche einen kürzeren Namen — oder sieh unter Abgebrochen / keine nach.",
-          fabFilters: "Filter", fabAria: "Zurück zu Suche und Filtern",
+          fabFilters: "Filter", filtersBtn: "Filter", clearFilters: "Alle Filter zurücksetzen", fabAria: "Zurück zu Suche und Filtern",
           countTpl: "{v} von {t} Katalogeinträgen angezeigt", countFilter: " für diesen Filter",
           foundTpl: "{n} gefunden",
           sec01h: "Rockstar & Open World — veröffentlicht",
@@ -8388,9 +8411,10 @@
           keyCancelled: "annullato, oppure non esiste alcun port.",
           keyNote: "Un port conta come giocabile solo quando esce la sua prima versione completa. Le build anticipate sono elencate per poterle seguire, e la loro etichetta sale da sola quando arriva una versione completa.",
           recentHeading: "Aggiunti di recente",
-          recentNote: "Port aggiunti negli ultimi due controlli giornalieri — 8 dicembre e 7 dicembre 2026. Scegli un titolo per andare direttamente alla sua scheda. Le voci aggiunte negli ultimi 7 giorni hanno anche un badge NEW nel catalogo qui sotto.",
-          recentDate1: "8 dicembre 2026", recentAdd1: "— 14 aggiunte",
-          recentDate2: "7 dicembre 2026", recentAdd2: "— 12 aggiunte",
+          recentNote: "Port aggiunti al catalogo negli ultimi 30 giorni, raggruppati per settimana e poi per giorno, dal più recente. Scegli un titolo per andare direttamente alla sua scheda. Le voci aggiunte negli ultimi 7 giorni hanno anche un badge NEW nel catalogo.",
+          recentWeek1: "Ultimi 7 giorni", recentWeek2: "8–14 giorni fa",
+          recentWeek3: "15–21 giorni fa", recentWeek4: "22–30 giorni fa",
+          additionsTpl: "{n} aggiunte", recentEmpty: "Negli ultimi 30 giorni non è stato aggiunto nulla.",
           searchLabel: "Cerca per gioco, autore o sistema originale",
           searchPlaceholder: "Cerca un gioco…",
           catGroup: "Cerca e filtra per categoria",
@@ -8404,7 +8428,7 @@
           expandAll: "Espandi tutto", collapseAll: "Comprimi tutto",
           showMore: "Mostra di più", showLess: "Mostra meno",
           noResults: "Nessun port corrisponde a questa ricerca. Prova un nome più corto — oppure controlla Annullato / nessuno.",
-          fabFilters: "Filtri", fabAria: "Torna a ricerca e filtri",
+          fabFilters: "Filtri", filtersBtn: "Filtri", clearFilters: "Cancella tutti i filtri", fabAria: "Torna a ricerca e filtri",
           countTpl: "Visualizzate {v} di {t} voci del catalogo", countFilter: " per questo filtro",
           foundTpl: "{n} trovati",
           sec01h: "Rockstar e open-world — pubblicati",
@@ -8490,9 +8514,10 @@
           keyCancelled: "cancelado, ou não existe nenhum port.",
           keyNote: "Um port só conta como jogável quando a sua primeira versão final é lançada. As builds antecipadas estão listadas para as poderes acompanhar, e o rótulo sobe sozinho quando chega uma versão final.",
           recentHeading: "Adicionados recentemente",
-          recentNote: "Ports adicionados nas duas verificações diárias mais recentes — 8 de dezembro e 7 de dezembro de 2026. Escolha um título para ir diretamente à sua ficha. As entradas adicionadas nos últimos 7 dias também têm um emblema NEW no catálogo abaixo.",
-          recentDate1: "8 de dezembro de 2026", recentAdd1: "— 14 adições",
-          recentDate2: "7 de dezembro de 2026", recentAdd2: "— 12 adições",
+          recentNote: "Ports adicionados ao catálogo nos últimos 30 dias, agrupados por semana e depois por dia, do mais recente para o mais antigo. Escolha um título para ir diretamente à sua ficha. As entradas adicionadas nos últimos 7 dias também têm um emblema NEW no catálogo.",
+          recentWeek1: "Últimos 7 dias", recentWeek2: "Há 8–14 dias",
+          recentWeek3: "Há 15–21 dias", recentWeek4: "Há 22–30 dias",
+          additionsTpl: "{n} adições", recentEmpty: "Nada foi adicionado nos últimos 30 dias.",
           searchLabel: "Pesquisar por jogo, autor ou sistema original",
           searchPlaceholder: "Pesquisar um jogo…",
           catGroup: "Pesquisar e filtrar por categoria",
@@ -8506,7 +8531,7 @@
           expandAll: "Expandir tudo", collapseAll: "Recolher tudo",
           showMore: "Mostrar mais", showLess: "Mostrar menos",
           noResults: "Nenhum port corresponde a esta pesquisa. Tente um nome mais curto — ou veja Cancelado / nenhum.",
-          fabFilters: "Filtros", fabAria: "Voltar à pesquisa e aos filtros",
+          fabFilters: "Filtros", filtersBtn: "Filtros", clearFilters: "Limpar todos os filtros", fabAria: "Voltar à pesquisa e aos filtros",
           countTpl: "A mostrar {v} de {t} entradas do catálogo", countFilter: " para este filtro",
           foundTpl: "{n} encontrados",
           sec01h: "Rockstar e mundo aberto — lançados",
@@ -8592,9 +8617,10 @@
           keyCancelled: "中止された、またはポートが存在しない。",
           keyNote: "ポートがプレイ可能として数えられるのは、最初の正式リリースが出たときだけです。初期ビルドは進捗を追えるよう掲載しており、正式リリースが出ればラベルは自動で上がります。",
           recentHeading: "最近追加されたもの",
-          recentNote: "直近 2 回の日次チェック（2026 年 12 月 8 日と 12 月 7 日）で追加されたポート。タイトルを選ぶとその項目へ直接ジャンプします。過去 7 日以内に追加された項目には、下のカタログで NEW バッジも付きます。",
-          recentDate1: "2026 年 12 月 8 日", recentAdd1: "— 14 件追加",
-          recentDate2: "2026 年 12 月 7 日", recentAdd2: "— 12 件追加",
+          recentNote: "過去 30 日間にカタログへ追加されたポートを、週ごと、次に日ごとに、新しい順にまとめています。タイトルを選ぶとその項目へ直接ジャンプします。過去 7 日以内に追加された項目には、カタログで NEW バッジも付きます。",
+          recentWeek1: "過去 7 日間", recentWeek2: "8～14 日前",
+          recentWeek3: "15～21 日前", recentWeek4: "22～30 日前",
+          additionsTpl: "{n} 件追加", recentEmpty: "過去 30 日間に追加されたものはありません。",
           searchLabel: "ゲーム、作者、元のシステムで検索",
           searchPlaceholder: "ゲームを検索…",
           catGroup: "カテゴリで検索・絞り込み",
@@ -8608,7 +8634,7 @@
           expandAll: "すべて展開", collapseAll: "すべて折りたたむ",
           showMore: "もっと見る", showLess: "閉じる",
           noResults: "その検索に一致するポートはありません。短い名前で試すか、「中止 / なし」を確認してください。",
-          fabFilters: "フィルター", fabAria: "検索とフィルターに戻る",
+          fabFilters: "フィルター", filtersBtn: "フィルター", clearFilters: "すべてのフィルターをクリア", fabAria: "検索とフィルターに戻る",
           countTpl: "カタログ {t} 件中 {v} 件を表示", countFilter: "（このフィルター）",
           foundTpl: "{n} 件",
           sec01h: "Rockstar＆オープンワールド — 公開済み",
@@ -8694,9 +8720,10 @@
           keyCancelled: "отменён, или порта не существует.",
           keyNote: "Порт считается играбельным только когда выходит его первый полный релиз. Ранние сборки приведены, чтобы вы могли за ними следить, а их метка поднимется сама, когда выйдет полный релиз.",
           recentHeading: "Недавно добавленные",
-          recentNote: "Порты, добавленные по итогам двух последних ежедневных проверок — 8 декабря и 7 декабря 2026 года. Выберите название, чтобы перейти прямо к его записи. Записи, добавленные за последние 7 дней, также имеют значок NEW в каталоге ниже.",
-          recentDate1: "8 декабря 2026 г.", recentAdd1: "— 14 добавлений",
-          recentDate2: "7 декабря 2026 г.", recentAdd2: "— 12 добавлений",
+          recentNote: "Порты, добавленные в каталог за последние 30 дней, сгруппированы по неделям, а затем по дням, сначала самые новые. Выберите название, чтобы перейти прямо к его записи. Записи, добавленные за последние 7 дней, также имеют значок NEW в каталоге.",
+          recentWeek1: "Последние 7 дней", recentWeek2: "8–14 дней назад",
+          recentWeek3: "15–21 день назад", recentWeek4: "22–30 дней назад",
+          additionsTpl: "{n} добавлений", recentEmpty: "За последние 30 дней ничего не было добавлено.",
           searchLabel: "Поиск по игре, автору или исходной системе",
           searchPlaceholder: "Найти игру…",
           catGroup: "Поиск и фильтр по категориям",
@@ -8710,7 +8737,7 @@
           expandAll: "Развернуть всё", collapseAll: "Свернуть всё",
           showMore: "Показать ещё", showLess: "Скрыть",
           noResults: "Ни один порт не соответствует этому поиску. Попробуйте более короткое название — или посмотрите «Отменено / нет».",
-          fabFilters: "Фильтры", fabAria: "Назад к поиску и фильтрам",
+          fabFilters: "Фильтры", filtersBtn: "Фильтры", clearFilters: "Сбросить все фильтры", fabAria: "Назад к поиску и фильтрам",
           countTpl: "Показано {v} из {t} записей каталога", countFilter: " по этому фильтру",
           foundTpl: "Найдено: {n}",
           sec01h: "Rockstar и открытый мир — выпущено",
@@ -8796,9 +8823,10 @@
           keyCancelled: "скасовано, або порту не існує.",
           keyNote: "Порт вважається грабельним лише коли виходить його перший повний реліз. Ранні збірки наведено, щоб ви могли за ними стежити, а їхня позначка підніметься сама, коли вийде повний реліз.",
           recentHeading: "Нещодавно додані",
-          recentNote: "Порти, додані за підсумками двох останніх щоденних перевірок — 8 грудня і 7 грудня 2026 року. Виберіть назву, щоб перейти просто до її запису. Записи, додані за останні 7 днів, також мають значок NEW у каталозі нижче.",
-          recentDate1: "8 грудня 2026 р.", recentAdd1: "— 14 додавань",
-          recentDate2: "7 грудня 2026 р.", recentAdd2: "— 12 додавань",
+          recentNote: "Порти, додані до каталогу за останні 30 днів, згруповані за тижнями, а потім за днями, спочатку найновіші. Виберіть назву, щоб перейти просто до її запису. Записи, додані за останні 7 днів, також мають значок NEW у каталозі.",
+          recentWeek1: "Останні 7 днів", recentWeek2: "8–14 днів тому",
+          recentWeek3: "15–21 день тому", recentWeek4: "22–30 днів тому",
+          additionsTpl: "{n} додавань", recentEmpty: "За останні 30 днів нічого не було додано.",
           searchLabel: "Пошук за грою, автором або вихідною системою",
           searchPlaceholder: "Знайти гру…",
           catGroup: "Пошук і фільтр за категоріями",
@@ -8812,7 +8840,7 @@
           expandAll: "Розгорнути все", collapseAll: "Згорнути все",
           showMore: "Показати ще", showLess: "Приховати",
           noResults: "Жоден порт не відповідає цьому пошуку. Спробуйте коротшу назву — або подивіться «Скасовано / немає».",
-          fabFilters: "Фільтри", fabAria: "Назад до пошуку та фільтрів",
+          fabFilters: "Фільтри", filtersBtn: "Фільтри", clearFilters: "Скинути всі фільтри", fabAria: "Назад до пошуку та фільтрів",
           countTpl: "Показано {v} з {t} записів каталогу", countFilter: " за цим фільтром",
           foundTpl: "Знайдено: {n}",
           sec01h: "Rockstar і відкритий світ — випущено",
@@ -8898,9 +8926,10 @@
           keyCancelled: "anulowany, albo port nie istnieje.",
           keyNote: "Port liczy się jako grywalny dopiero, gdy ukaże się jego pierwsze pełne wydanie. Wczesne kompilacje są wymienione, aby można było je śledzić, a ich etykieta podnosi się sama, gdy pojawi się pełne wydanie.",
           recentHeading: "Ostatnio dodane",
-          recentNote: "Porty dodane w dwóch ostatnich codziennych sprawdzeniach — 8 grudnia i 7 grudnia 2026 r. Wybierz tytuł, aby przejść prosto do jego wpisu. Wpisy dodane w ostatnich 7 dniach mają też odznakę NEW w katalogu poniżej.",
-          recentDate1: "8 grudnia 2026 r.", recentAdd1: "— 14 dodatków",
-          recentDate2: "7 grudnia 2026 r.", recentAdd2: "— 12 dodatków",
+          recentNote: "Porty dodane do katalogu w ciągu ostatnich 30 dni, pogrupowane według tygodnia, a potem dnia, od najnowszych. Wybierz tytuł, aby przejść prosto do jego wpisu. Wpisy dodane w ostatnich 7 dniach mają też odznakę NEW w katalogu.",
+          recentWeek1: "Ostatnie 7 dni", recentWeek2: "8–14 dni temu",
+          recentWeek3: "15–21 dni temu", recentWeek4: "22–30 dni temu",
+          additionsTpl: "{n} dodatków", recentEmpty: "W ciągu ostatnich 30 dni nic nie zostało dodane.",
           searchLabel: "Szukaj po grze, autorze lub systemie oryginalnym",
           searchPlaceholder: "Szukaj gry…",
           catGroup: "Szukaj i filtruj po kategorii",
@@ -8914,7 +8943,7 @@
           expandAll: "Rozwiń wszystko", collapseAll: "Zwiń wszystko",
           showMore: "Pokaż więcej", showLess: "Pokaż mniej",
           noResults: "Żaden port nie pasuje do tego wyszukiwania. Spróbuj krótszej nazwy — albo sprawdź Anulowane / brak.",
-          fabFilters: "Filtry", fabAria: "Wróć do wyszukiwania i filtrów",
+          fabFilters: "Filtry", filtersBtn: "Filtry", clearFilters: "Wyczyść wszystkie filtry", fabAria: "Wróć do wyszukiwania i filtrów",
           countTpl: "Wyświetlono {v} z {t} wpisów katalogu", countFilter: " dla tego filtra",
           foundTpl: "Znaleziono: {n}",
           sec01h: "Rockstar i otwarty świat — wydane",
@@ -9000,9 +9029,10 @@
           keyCancelled: "geannuleerd, of er bestaat geen port.",
           keyNote: "Een port telt pas als speelbaar wanneer de eerste volledige release verschijnt. Vroege builds staan vermeld zodat je ze kunt volgen, en hun label schuift vanzelf omhoog zodra een volledige release uitkomt.",
           recentHeading: "Onlangs toegevoegd",
-          recentNote: "Ports toegevoegd bij de twee meest recente dagelijkse controles — 8 december en 7 december 2026. Kies een titel om direct naar het item te springen. Items van de laatste 7 dagen hebben in de catalogus hieronder ook een NEW-badge.",
-          recentDate1: "8 december 2026", recentAdd1: "— 14 toevoegingen",
-          recentDate2: "7 december 2026", recentAdd2: "— 12 toevoegingen",
+          recentNote: "Ports die in de laatste 30 dagen aan de catalogus zijn toegevoegd, gegroepeerd per week en daarna per dag, nieuwste eerst. Kies een titel om direct naar het item te springen. Items van de laatste 7 dagen hebben in de catalogus ook een NEW-badge.",
+          recentWeek1: "Laatste 7 dagen", recentWeek2: "8–14 dagen geleden",
+          recentWeek3: "15–21 dagen geleden", recentWeek4: "22–30 dagen geleden",
+          additionsTpl: "{n} toevoegingen", recentEmpty: "Er is in de laatste 30 dagen niets toegevoegd.",
           searchLabel: "Zoek op game, auteur of origineel systeem",
           searchPlaceholder: "Zoek een game…",
           catGroup: "Zoeken en filteren op categorie",
@@ -9016,7 +9046,7 @@
           expandAll: "Alles uitklappen", collapseAll: "Alles inklappen",
           showMore: "Meer tonen", showLess: "Minder tonen",
           noResults: "Geen port komt overeen met die zoekopdracht. Probeer een kortere naam — of kijk bij Geannuleerd / geen.",
-          fabFilters: "Filters", fabAria: "Terug naar zoeken en filters",
+          fabFilters: "Filters", filtersBtn: "Filters", clearFilters: "Alle filters wissen", fabAria: "Terug naar zoeken en filters",
           countTpl: "{v} van {t} catalogusitems weergegeven", countFilter: " voor dit filter",
           foundTpl: "{n} gevonden",
           sec01h: "Rockstar & open wereld — uitgebracht",
@@ -9102,9 +9132,10 @@
           keyCancelled: "iptal edildi ya da port mevcut değil.",
           keyNote: "Bir port, yalnızca ilk tam sürümü çıktığında oynanabilir sayılır. Erken sürümler takip edebilmeniz için listelenir ve tam sürüm çıktığında etiketleri kendiliğinden yükselir.",
           recentHeading: "Son eklenenler",
-          recentNote: "En son iki günlük kontrolde eklenen portlar — 8 Aralık ve 7 Aralık 2026. Bir başlık seçin, doğrudan kaydına gidin. Son 7 günde eklenen kayıtlar aşağıdaki katalogda NEW rozeti de taşır.",
-          recentDate1: "8 Aralık 2026", recentAdd1: "— 14 ekleme",
-          recentDate2: "7 Aralık 2026", recentAdd2: "— 12 ekleme",
+          recentNote: "Son 30 günde kataloğa eklenen portlar; önce haftaya, sonra güne göre gruplandırılmış, en yeniden eskiye sıralanmıştır. Bir başlık seçin, doğrudan kaydına gidin. Son 7 günde eklenen kayıtlar katalogda NEW rozeti de taşır.",
+          recentWeek1: "Son 7 gün", recentWeek2: "8–14 gün önce",
+          recentWeek3: "15–21 gün önce", recentWeek4: "22–30 gün önce",
+          additionsTpl: "{n} ekleme", recentEmpty: "Son 30 günde hiçbir şey eklenmedi.",
           searchLabel: "Oyuna, yazara veya özgün sisteme göre ara",
           searchPlaceholder: "Bir oyun ara…",
           catGroup: "Kategoriye göre ara ve filtrele",
@@ -9118,7 +9149,7 @@
           expandAll: "Tümünü genişlet", collapseAll: "Tümünü daralt",
           showMore: "Daha fazla göster", showLess: "Daha az göster",
           noResults: "Bu aramayla eşleşen port yok. Daha kısa bir ad deneyin — ya da İptal / yok bölümüne bakın.",
-          fabFilters: "Filtreler", fabAria: "Arama ve filtrelere dön",
+          fabFilters: "Filtreler", filtersBtn: "Filtreler", clearFilters: "Tüm filtreleri temizle", fabAria: "Arama ve filtrelere dön",
           countTpl: "Katalogdaki {t} kayıttan {v} tanesi gösteriliyor", countFilter: " bu filtre için",
           foundTpl: "{n} bulundu",
           sec01h: "Rockstar ve açık dünya — yayımlandı",
@@ -9204,9 +9235,10 @@
           keyCancelled: "취소됐거나 포트가 존재하지 않음.",
           keyNote: "포트는 첫 정식 출시가 나올 때만 플레이 가능으로 셉니다. 초기 빌드는 진행 상황을 따라갈 수 있도록 목록에 올렸고, 정식 출시가 나오면 라벨이 저절로 올라갑니다.",
           recentHeading: "최근 추가됨",
-          recentNote: "가장 최근 두 번의 일일 점검(2026년 12월 8일과 12월 7일)에서 추가된 포트입니다. 제목을 선택하면 해당 항목으로 바로 이동합니다. 최근 7일 이내에 추가된 항목은 아래 카탈로그에서 NEW 배지도 표시됩니다.",
-          recentDate1: "2026년 12월 8일", recentAdd1: "— 14개 추가",
-          recentDate2: "2026년 12월 7일", recentAdd2: "— 12개 추가",
+          recentNote: "최근 30일 동안 카탈로그에 추가된 포트를 주 단위, 그다음 일 단위로 묶어 최신순으로 정렬했습니다. 제목을 선택하면 해당 항목으로 바로 이동합니다. 최근 7일 이내에 추가된 항목은 카탈로그에서 NEW 배지도 표시됩니다.",
+          recentWeek1: "최근 7일", recentWeek2: "8–14일 전",
+          recentWeek3: "15–21일 전", recentWeek4: "22–30일 전",
+          additionsTpl: "{n}개 추가", recentEmpty: "최근 30일 동안 추가된 항목이 없습니다.",
           searchLabel: "게임, 제작자 또는 원래 시스템으로 검색",
           searchPlaceholder: "게임 검색…",
           catGroup: "카테고리로 검색 및 필터",
@@ -9220,7 +9252,7 @@
           expandAll: "모두 펼치기", collapseAll: "모두 접기",
           showMore: "더 보기", showLess: "접기",
           noResults: "해당 검색과 일치하는 포트가 없습니다. 더 짧은 이름으로 시도하거나 취소됨 / 없음을 확인하세요.",
-          fabFilters: "필터", fabAria: "검색 및 필터로 돌아가기",
+          fabFilters: "필터", filtersBtn: "필터", clearFilters: "모든 필터 지우기", fabAria: "검색 및 필터로 돌아가기",
           countTpl: "카탈로그 {t}개 중 {v}개 표시", countFilter: " (이 필터 기준)",
           foundTpl: "{n}개 찾음",
           sec01h: "Rockstar & 오픈 월드 — 출시됨",
@@ -9306,9 +9338,10 @@
           keyCancelled: "已取消，或不存在移植。",
           keyNote: "一个移植只有在它的首个正式版发布时才算可玩。早期版本列在表里方便你跟进，正式版一出，它们的标签会自动升级。",
           recentHeading: "最近添加",
-          recentNote: "最近两次每日检查（2026 年 12 月 8 日和 12 月 7 日）新增的移植。选择标题可直接跳到对应条目。最近 7 天内添加的条目在下方目录中还带有 NEW 徽章。",
-          recentDate1: "2026 年 12 月 8 日", recentAdd1: "— 新增 14 个",
-          recentDate2: "2026 年 12 月 7 日", recentAdd2: "— 新增 12 个",
+          recentNote: "最近 30 天内添加到目录的移植，按周再按天分组，最新在前。选择标题可直接跳到对应条目。最近 7 天内添加的条目在目录中还带有 NEW 徽章。",
+          recentWeek1: "最近 7 天", recentWeek2: "8–14 天前",
+          recentWeek3: "15–21 天前", recentWeek4: "22–30 天前",
+          additionsTpl: "新增 {n} 个", recentEmpty: "最近 30 天内没有新增内容。",
           searchLabel: "按游戏、作者或原始系统搜索",
           searchPlaceholder: "搜索游戏…",
           catGroup: "按类别搜索和筛选",
@@ -9322,7 +9355,7 @@
           expandAll: "全部展开", collapseAll: "全部折叠",
           showMore: "显示更多", showLess: "显示更少",
           noResults: "没有移植与该搜索匹配。试试更短的名称 — 或查看已取消 / 无。",
-          fabFilters: "筛选", fabAria: "返回搜索和筛选",
+          fabFilters: "筛选", filtersBtn: "筛选", clearFilters: "清除所有筛选", fabAria: "返回搜索和筛选",
           countTpl: "显示 {t} 条目录中的 {v} 条", countFilter: "（当前筛选）",
           foundTpl: "找到 {n} 条",
           sec01h: "Rockstar 与开放世界 — 已发布",
@@ -9408,9 +9441,10 @@
           keyCancelled: "أُلغي، أو لا يوجد منفذ.",
           keyNote: "لا يُحتسب المنفذ قابلًا للعب إلا عندما يصدر أول إصدار كامل له. تُدرج الإصدارات المبكرة لتتمكن من متابعتها، ويرتفع تصنيفها تلقائيًا عندما يصدر إصدار كامل.",
           recentHeading: "أُضيف مؤخرًا",
-          recentNote: "منافذ أُضيفت في آخر فحصين يوميين — 8 ديسمبر و7 ديسمبر 2026. اختر عنوانًا للانتقال مباشرة إلى إدخاله. الإدخالات المضافة في آخر 7 أيام تحمل أيضًا شارة NEW في الكتالوج أدناه.",
-          recentDate1: "8 ديسمبر 2026", recentAdd1: "— 14 إضافة",
-          recentDate2: "7 ديسمبر 2026", recentAdd2: "— 12 إضافة",
+          recentNote: "المنافذ المضافة إلى الكتالوج في آخر 30 يومًا، مجمعة حسب الأسبوع ثم حسب اليوم، الأحدث أولاً. اختر عنوانًا للانتقال مباشرة إلى إدخاله. الإدخالات المضافة في آخر 7 أيام تحمل أيضًا شارة NEW في الكتالوج.",
+          recentWeek1: "آخر 7 أيام", recentWeek2: "قبل 8–14 يومًا",
+          recentWeek3: "قبل 15–21 يومًا", recentWeek4: "قبل 22–30 يومًا",
+          additionsTpl: "{n} إضافة", recentEmpty: "لم تتم إضافة أي شيء في آخر 30 يومًا.",
           searchLabel: "ابحث حسب اللعبة أو المؤلف أو النظام الأصلي",
           searchPlaceholder: "ابحث عن لعبة…",
           catGroup: "البحث والتصفية حسب الفئة",
@@ -9424,7 +9458,7 @@
           expandAll: "توسيع الكل", collapseAll: "طيّ الكل",
           showMore: "عرض المزيد", showLess: "عرض أقل",
           noResults: "لا منفذ يطابق هذا البحث. جرّب اسمًا أقصر — أو تحقق من أُلغي / لا شيء.",
-          fabFilters: "عوامل التصفية", fabAria: "العودة إلى البحث وعوامل التصفية",
+          fabFilters: "عوامل التصفية", filtersBtn: "عوامل التصفية", clearFilters: "مسح كل عوامل التصفية", fabAria: "العودة إلى البحث وعوامل التصفية",
           countTpl: "عرض {v} من {t} إدخالًا في الكتالوج", countFilter: " لهذا المرشح",
           foundTpl: "تم العثور على {n}",
           sec01h: "Rockstar والعالم المفتوح — صدر",
@@ -9483,6 +9517,10 @@
         var filterbar = document.getElementById('filters');
         var fab = document.getElementById('filtersFab');
         var fabBadge = document.getElementById('fabBadge');
+        var filtersToggle = document.getElementById('filtersToggle');
+        var filtersPanel = document.getElementById('filtersPanel');
+        var filtersActiveCount = document.getElementById('filtersActiveCount');
+        var clearFiltersBtn = document.getElementById('clearFiltersBtn');
         var mergedChips = Array.prototype.slice.call(document.querySelectorAll('#mergedChips .chip'));
         var consoleChips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-console-filter]'));
         var statusChips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-status-filter]'));
@@ -9637,14 +9675,34 @@
           });
         }
 
-        function clearFilters() {
+        function resetChips() {
           activeFilter = 'all'; activeConsole = 'all'; activeStatus = 'all'; activeGroup = 'all';
           mergedChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
           consoleChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-console-filter') === 'all' ? 'true' : 'false'); });
           statusChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-status-filter') === 'all' ? 'true' : 'false'); });
+        }
+
+        function clearFilters() {
+          resetChips();
           q.value = '';
           if (stickyQ) stickyQ.value = '';
           apply();
+        }
+
+        // Collapsible filter panel: collapsed by default; the toggle shows
+        // how many filter groups are active while the panel is closed.
+        if (filtersToggle && filtersPanel) {
+          filtersToggle.addEventListener('click', function () {
+            var open = filtersPanel.hidden;
+            filtersPanel.hidden = !open;
+            filtersToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        }
+        if (clearFiltersBtn) {
+          clearFiltersBtn.addEventListener('click', function () {
+            resetChips();
+            apply();
+          });
         }
 
         function apply() {
@@ -9698,6 +9756,12 @@
               fabBadge.textContent = '';
               fabBadge.hidden = true;
             }
+          }
+          if (filtersActiveCount) {
+            var activeCount = ((activeFilter !== 'all' || activeGroup !== 'all') ? 1 : 0) +
+              (activeConsole !== 'all' ? 1 : 0) + (activeStatus !== 'all' ? 1 : 0);
+            filtersActiveCount.textContent = activeCount ? '(' + activeCount + ')' : '';
+            filtersActiveCount.hidden = !activeCount;
           }
         }
 
@@ -10704,9 +10768,85 @@
           });
         }
 
+        /* ---------- Recently added: rolling weeks from data-added ----------
+           Four week buckets counted back from today (the viewer's clock):
+           the last 7 days, then 8–14, 15–21 and 22–30 days ago. Anything
+           older than 30 days stays in the Cards view only. Inside each
+           week, entries keep their per-day separation, newest day first. */
+        function renderRecent() {
+          var host = document.getElementById('recentGroups');
+          var countEl3 = document.getElementById('recentCount');
+          if (!host) return;
+          host.textContent = '';
+          var nowD = new Date();
+          var today = new Date(nowD.getFullYear(), nowD.getMonth(), nowD.getDate());
+          function ageOf(iso) {
+            if (!iso) return null;
+            var p = iso.split('-');
+            if (p.length !== 3) return null;
+            return Math.round((today - new Date(+p[0], +p[1] - 1, +p[2])) / 86400000);
+          }
+          var buckets = [
+            { key: 'recentWeek1', items: [] },
+            { key: 'recentWeek2', items: [] },
+            { key: 'recentWeek3', items: [] },
+            { key: 'recentWeek4', items: [] }
+          ];
+          var total = 0;
+          records.forEach(function (r) {
+            var age = ageOf(r.added);
+            if (age == null || age < 0 || age > 30) return;
+            var idx = age <= 7 ? 0 : (age <= 14 ? 1 : (age <= 21 ? 2 : 3));
+            buckets[idx].items.push(r);
+            total++;
+          });
+          if (countEl3) countEl3.textContent = portsText(total);
+          if (!total) {
+            host.appendChild(el('p', 'recent-empty', tr('recentEmpty')));
+            return;
+          }
+          buckets.forEach(function (bucket) {
+            if (!bucket.items.length) return;
+            var byDay = {};
+            bucket.items.forEach(function (r) { (byDay[r.added] = byDay[r.added] || []).push(r); });
+            var days = Object.keys(byDay).sort().reverse();
+            var week = el('div', 'recent-week');
+            var wh = el('h3', null, tr(bucket.key));
+            wh.appendChild(document.createTextNode(' '));
+            wh.appendChild(el('span', 'recent-week-count', '— ' + tr('additionsTpl').replace('{n}', bucket.items.length)));
+            week.appendChild(wh);
+            days.forEach(function (day) {
+              var group = el('div', 'recent-group');
+              var dh = el('h4', null, dayLabel(day));
+              dh.appendChild(document.createTextNode(' '));
+              dh.appendChild(el('span', 'recent-date-note', '— ' + tr('additionsTpl').replace('{n}', byDay[day].length)));
+              group.appendChild(dh);
+              var ul = el('ul', 'recent-list');
+              byDay[day].forEach(function (r) {
+                var li = el('li');
+                var a = el('a', 'recent-chip');
+                a.href = '#' + r.id;
+                a.appendChild(document.createTextNode(r.title));
+                var age = ageOf(r.added);
+                if (age != null && age <= 7) {
+                  a.appendChild(document.createTextNode(' '));
+                  a.appendChild(el('span', 'recent-new', 'NEW'));
+                }
+                a.addEventListener('click', function (ev) { ev.preventDefault(); jumpToCard(r.id); });
+                li.appendChild(a);
+                ul.appendChild(li);
+              });
+              group.appendChild(ul);
+              week.appendChild(group);
+            });
+            host.appendChild(week);
+          });
+        }
+
         /* ---------- render + language tracking ---------- */
         function renderAll() {
           if (viewBar) viewBar.setAttribute('aria-label', tr('viewsLabel'));
+          renderRecent();
           renderTop100();
           renderTable();
           renderAuthors();
