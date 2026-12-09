@@ -15,7 +15,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-09** — 41 new ports, catalogue now 659 games ([full day](findings/2026-12-09.md))
+**2026-12-09** — 49 new ports, catalogue now 667 games ([full day](findings/2026-12-09.md))
 
 - **Magic: The Gathering — Duels of the Planeswalkers** (Xbox 360) — v1.0.0, released
 - **Magic: The Gathering — Duels of the Planeswalkers 2012** (Xbox 360) — v1.1.1, released
@@ -60,6 +60,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Tom Clancy's H.A.W.X HD** (Android) — v0.1.0, released (early)
 - **Vector** (Android) — v0.7.0, released (early)
 - **Dungeon Defenders** (Xbox 360) — v0.1.0, released (early)
+- **ZeroRanger** (PC) — FIX-9, released
+- **CrossCraft** (PC) — classic-client v1.1, released
+- **ClanBomber 2** (PC) — v1.1, released
+- **Sonic Triple Trouble 16-bit** (Android) — 1.0.0, released
+- **Metroid Prime Origins** (Android) — v1.1.2c, released
+- **Pekka Kana 2** (PC) — v1.0, released
+- **Destinia** (Android) — v1.0.0, released
+- **Class of '09** (PC) — v1.0.0, released
 - Updates: Splinter Cell: Chaos Theory v0.4.0, Resident Evil Outbreak v1.0.1, Beat Banger v7.7.0, NieR Gestalt v1.0.3, Mario Strikers Charged v1.2.7 and 6 more
 
 **2026-12-08** — 38 new ports, catalogue now 618 games ([full day](findings/2026-12-08.md))
