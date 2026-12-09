@@ -331,6 +331,11 @@
       }
       .recent-group h4 .recent-date-note { font-weight: 500; color: var(--ink-3); }
       .recent-empty { color: var(--ink-2); font-size: 15px; margin: 0; }
+      .today-recent-link {
+        background: none; border: none; padding: 0; cursor: pointer;
+        font: inherit; font-weight: 600; color: var(--accent);
+        text-decoration: underline; text-underline-offset: 2px;
+      }
 
       /* Collapsible filters: search stays visible; sort and the Filters
          toggle sit on their own row; the chip rows live in the panel */
@@ -1242,6 +1247,7 @@
 
       <div class="viewbar" id="viewBar" role="group" aria-label="Catalogue views">
         <button type="button" class="view-btn" data-view="cards" aria-pressed="true" data-i18n="viewCards">Cards</button>
+        <button type="button" class="view-btn" data-view="today" aria-pressed="false" data-i18n="viewToday">Today</button>
         <button type="button" class="view-btn" data-view="recent" aria-pressed="false" data-i18n="recentHeading">Recently added</button>
         <button type="button" class="view-btn" data-view="updates" aria-pressed="false" data-i18n="viewUpdates">Updates</button>
         <button type="button" class="view-btn" data-view="top100" aria-pressed="false" data-i18n="viewTop100">Top 100</button>
@@ -1410,6 +1416,12 @@
       <div class="no-results" id="noResults" data-i18n="noResults">No port matches that search. Try a shorter name — or check Cancelled / none.</div>
 
       <div id="altViews" hidden>
+        <div class="alt-view" id="view-today" hidden>
+        <div class="recent-panel">
+        <h2 id="todayHeading"></h2>
+        <div class="recent-groups" id="todayGroups"></div>
+        </div>
+      </div>
         <div class="alt-view" id="view-recent" hidden>
         <div class="recent-panel">
         <h2 id="recentHeading" data-i18n="recentHeading">Recently added</h2>
@@ -8870,6 +8882,8 @@
           viewAuthors: "Authors",
           viewStats: "Stats",
           viewUpdates: "Updates",
+          viewToday: "Today",
+          todayEmpty: "Nothing added today yet.",
           sortLabel: "Sort",
           sortDefault: "Default",
           sortAdded: "Newest added",
@@ -8980,6 +8994,8 @@
           viewAuthors: "Auteurs",
           viewStats: "Statistiques",
           viewUpdates: "Mises à jour",
+          viewToday: "Aujourd'hui",
+          todayEmpty: "Rien n'a encore été ajouté aujourd'hui.",
           sortLabel: "Trier",
           sortDefault: "Par défaut",
           sortAdded: "Ajouts les plus récents",
@@ -9090,6 +9106,8 @@
           viewAuthors: "Autores",
           viewStats: "Estadísticas",
           viewUpdates: "Actualizaciones",
+          viewToday: "Hoy",
+          todayEmpty: "Aún no se ha añadido nada hoy.",
           sortLabel: "Ordenar",
           sortDefault: "Predeterminado",
           sortAdded: "Añadidos más recientes",
@@ -9200,6 +9218,8 @@
           viewAuthors: "Autoren",
           viewStats: "Statistiken",
           viewUpdates: "Aktualisierungen",
+          viewToday: "Heute",
+          todayEmpty: "Heute wurde noch nichts hinzugefügt.",
           sortLabel: "Sortieren",
           sortDefault: "Standard",
           sortAdded: "Neueste Ergänzungen",
@@ -9310,6 +9330,8 @@
           viewAuthors: "Autori",
           viewStats: "Statistiche",
           viewUpdates: "Aggiornamenti",
+          viewToday: "Oggi",
+          todayEmpty: "Oggi non è stato ancora aggiunto niente.",
           sortLabel: "Ordina",
           sortDefault: "Predefinito",
           sortAdded: "Aggiunti di recente",
@@ -9420,6 +9442,8 @@
           viewAuthors: "Autores",
           viewStats: "Estatísticas",
           viewUpdates: "Atualizações",
+          viewToday: "Hoje",
+          todayEmpty: "Ainda nada foi adicionado hoje.",
           sortLabel: "Ordenar",
           sortDefault: "Padrão",
           sortAdded: "Adicionados mais recentes",
@@ -9530,6 +9554,8 @@
           viewAuthors: "作者",
           viewStats: "統計",
           viewUpdates: "更新",
+          viewToday: "今日",
+          todayEmpty: "今日はまだ何も追加されていません。",
           sortLabel: "並び替え",
           sortDefault: "デフォルト",
           sortAdded: "追加が新しい順",
@@ -9640,6 +9666,8 @@
           viewAuthors: "Авторы",
           viewStats: "Статистика",
           viewUpdates: "Обновления",
+          viewToday: "Сегодня",
+          todayEmpty: "Сегодня пока ничего не добавлено.",
           sortLabel: "Сортировка",
           sortDefault: "По умолчанию",
           sortAdded: "Сначала новые добавления",
@@ -9750,6 +9778,8 @@
           viewAuthors: "Автори",
           viewStats: "Статистика",
           viewUpdates: "Оновлення",
+          viewToday: "Сьогодні",
+          todayEmpty: "Сьогодні ще нічого не додано.",
           sortLabel: "Сортування",
           sortDefault: "За замовчуванням",
           sortAdded: "Спочатку нові додавання",
@@ -9860,6 +9890,8 @@
           viewAuthors: "Autorzy",
           viewStats: "Statystyki",
           viewUpdates: "Aktualizacje",
+          viewToday: "Dzisiaj",
+          todayEmpty: "Dziś nic jeszcze nie dodano.",
           sortLabel: "Sortuj",
           sortDefault: "Domyślnie",
           sortAdded: "Najnowsze dodane",
@@ -9970,6 +10002,8 @@
           viewAuthors: "Auteurs",
           viewStats: "Statistieken",
           viewUpdates: "Updates",
+          viewToday: "Vandaag",
+          todayEmpty: "Er is vandaag nog niets toegevoegd.",
           sortLabel: "Sorteren",
           sortDefault: "Standaard",
           sortAdded: "Nieuwste toevoegingen",
@@ -10080,6 +10114,8 @@
           viewAuthors: "Yazarlar",
           viewStats: "İstatistikler",
           viewUpdates: "Güncellemeler",
+          viewToday: "Bugün",
+          todayEmpty: "Bugün henüz hiçbir şey eklenmedi.",
           sortLabel: "Sırala",
           sortDefault: "Varsayılan",
           sortAdded: "En yeni eklenenler",
@@ -10190,6 +10226,8 @@
           viewAuthors: "제작자",
           viewStats: "통계",
           viewUpdates: "업데이트",
+          viewToday: "오늘",
+          todayEmpty: "오늘은 아직 추가된 것이 없습니다.",
           sortLabel: "정렬",
           sortDefault: "기본값",
           sortAdded: "최근 추가순",
@@ -10300,6 +10338,8 @@
           viewAuthors: "作者",
           viewStats: "统计",
           viewUpdates: "更新",
+          viewToday: "今天",
+          todayEmpty: "今天还没有添加任何内容。",
           sortLabel: "排序",
           sortDefault: "默认",
           sortAdded: "最新添加",
@@ -10410,6 +10450,8 @@
           viewAuthors: "المؤلفون",
           viewStats: "الإحصائيات",
           viewUpdates: "التحديثات",
+          viewToday: "اليوم",
+          todayEmpty: "لم تتم إضافة أي شيء اليوم بعد.",
           sortLabel: "فرز",
           sortDefault: "الافتراضي",
           sortAdded: "الأحدث إضافة",
@@ -11711,7 +11753,7 @@
             if (stickyQ) stickyQ.tabIndex = -1;
           }
           altViews.hidden = name === 'cards';
-          ['recent', 'updates', 'top100', 'table', 'authors', 'stats'].forEach(function (v) {
+          ['today', 'recent', 'updates', 'top100', 'table', 'authors', 'stats'].forEach(function (v) {
             document.getElementById('view-' + v).hidden = v !== name;
           });
           if (name === 'cards' && q) q.dispatchEvent(new Event('input', { bubbles: true }));
@@ -12117,6 +12159,71 @@
           });
         }
 
+        /* ---------- Today: ports added on the viewer's local today ----------
+           Same local-date parsing as the header stats: data-added split
+           into a local Date, whole days counted from the viewer's today.
+           Additions only (age 0). When nothing was added today, an honest
+           empty state links over to Recently added — an older day is
+           never shown under the Today label. */
+        function renderToday() {
+          var host = document.getElementById('todayGroups');
+          var head = document.getElementById('todayHeading');
+          if (!host || !head) return;
+          host.textContent = '';
+          var nowD = new Date();
+          var today = new Date(nowD.getFullYear(), nowD.getMonth(), nowD.getDate());
+          function pad2(n) { return (n < 10 ? '0' : '') + n; }
+          var todayIso = today.getFullYear() + '-' + pad2(today.getMonth() + 1) + '-' + pad2(today.getDate());
+          var items = records.filter(function (r) {
+            if (!r.added) return false;
+            var p = r.added.split('-');
+            if (p.length !== 3) return false;
+            var age = Math.round((today - new Date(+p[0], +p[1] - 1, +p[2])) / 86400000);
+            return age === 0;
+          }).sort(function (a, b) { return a.title.localeCompare(b.title); });
+          head.textContent = dayLabel(todayIso) + ' — ' + portsText(items.length);
+          if (!items.length) {
+            var empty = el('p', 'recent-empty');
+            empty.appendChild(document.createTextNode(tr('todayEmpty') + ' '));
+            var link = el('button', 'today-recent-link', tr('recentHeading'));
+            link.type = 'button';
+            link.addEventListener('click', function () { setView('recent'); });
+            empty.appendChild(link);
+            host.appendChild(empty);
+            return;
+          }
+          var ul = el('ul', 'recent-list');
+          items.forEach(function (r) {
+            var li = el('li');
+            var b = el('button', 'tl-row upd-row recent-row'); b.type = 'button';
+            if (r.cover) {
+              var im = document.createElement('img');
+              im.className = 'tl-cover'; im.src = r.cover; im.alt = '';
+              im.width = 30; im.height = 40; im.loading = 'lazy'; im.decoding = 'async';
+              b.appendChild(im);
+            } else {
+              var ph = el('span', 'tl-cover-none'); ph.setAttribute('aria-hidden', 'true');
+              b.appendChild(ph);
+            }
+            var line1 = el('span', 'upd-line1');
+            line1.appendChild(el('span', 'tl-title upd-title', r.title));
+            line1.appendChild(el('span', 'recent-new', 'NEW'));
+            b.appendChild(line1);
+            var line2 = el('span', 'upd-line2');
+            var pill = pillInfo(r.el);
+            line2.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
+            var sysText = r.consoles.map(consoleLabel).join(' / ');
+            var metaText = sysText;
+            if (r.version) metaText = metaText ? metaText + ' · ' + r.version : r.version;
+            if (metaText) line2.appendChild(el('span', 'recent-meta', metaText));
+            b.appendChild(line2);
+            b.addEventListener('click', function () { jumpToCard(r.id); });
+            li.appendChild(b);
+            ul.appendChild(li);
+          });
+          host.appendChild(ul);
+        }
+
         /* ---------- Recently added: rolling weeks from data-added ----------
            Four week buckets counted back from today (the viewer's clock):
            the last 7 days, then 8–14, 15–21 and 22–30 days ago. Anything
@@ -12212,6 +12319,7 @@
         /* ---------- render + language tracking ---------- */
         function renderAll() {
           if (viewBar) viewBar.setAttribute('aria-label', tr('viewsLabel'));
+          renderToday();
           renderRecent();
           renderTop100();
           renderTable();
