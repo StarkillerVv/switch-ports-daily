@@ -230,7 +230,13 @@
         .filters-fab { transition: none; }
       }
       .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-      .filter-row.console-row, .filter-row.status-row { margin-top: 10px; }
+      /* Hairline divider between each filter category: the line sits above
+         Original system, Status and Genre, so Category (first) gets none
+         above it and Genre (last) gets none below it. */
+      .filter-row.console-row, .filter-row.status-row, .filter-row.genre-row {
+        margin-top: 14px; padding-top: 14px;
+        border-top: 1px solid var(--line);
+      }
 
       /* Accessibility helpers */
       .visually-hidden {
