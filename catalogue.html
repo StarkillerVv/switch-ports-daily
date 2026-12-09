@@ -26,6 +26,7 @@
         --ink-3: #68727d;
         --line: #ccd1d7;
         --accent: #d64e06;
+        --title-orange: #d64e06;
         --accent-ink: #b23f04;
         --ok: #1c7a3d;
         --ok-bg: #e2f2e6;
@@ -52,6 +53,7 @@
           --ink-3: #8d97a1;
           --line: #2b323a;
           --accent: #ff7d2e;
+          --title-orange: #ff7d2e;
           --accent-ink: #ffa25e;
           --ok: #5fce85;
           --ok-bg: #17301f;
@@ -137,7 +139,7 @@
         letter-spacing: .01em;
         margin: 8px 0 10px;
       }
-      h1 .nx { color: var(--accent); }
+      h1 .nx { color: var(--title-orange); }
       .lede { max-width: 74ch; color: var(--ink-2); font-size: 17px; margin: 0 0 6px; }
       .lede strong { color: var(--ink); }
       .meta-line { font-size: 13.5px; color: var(--ink-3); margin: 4px 0 0; max-width: 84ch; }
@@ -872,45 +874,55 @@
         .missing-grid { grid-template-columns: 1fr; }
         .missing { font-size: 15px; padding: 13px 14px; }
         /* Header stats as one quiet plain-text line: no box, no bar, no
-           dividers, no segments — the four stats read as running text,
-           separated by " · ". The line never wraps: its size is fluid
-           (a share of the viewport width, capped) so all four stats
-           hold on the single line at phone widths even in the longest
-           translations. The number takes the theme's bright ink —
-           white on the dark theme — in the same bold condensed style
-           the stat boxes use; its short label takes the accent orange.
-           The full labels stay in the markup (clipped, screen-reader
-           only) and the short labels are translated in every language.
-           Margins above and below are kept small so the line hugs the
-           header (the language button's bottom margin and the view
-           bar's top margin shrink to match, phones only). */
+           segments — the four stats spread across the full width of the
+           header as a flex row (first stat at the left edge, last at
+           the right edge, the middle two evenly between). The line
+           never wraps: its size is fluid (a share of the viewport
+           width, capped) so all four stats hold on the single line at
+           phone widths even in the longest translations. Number and
+           label share the exact same text size; the number takes the
+           theme's bright ink — white on the dark theme — in bold, and
+           its short label takes the title's exact orange: the same
+           --title-orange the "SWITCH" word in the h1 is painted with,
+           not the generic accent. The full labels stay in the markup
+           (clipped, screen-reader only) and the short labels are
+           translated in every language. Margins above and below are
+           kept small so the line hugs the header (the language button's
+           bottom margin and the view bar's top margin shrink to match,
+           phones only). */
         .lang-menu-wrap { margin-bottom: 8px; }
         header.top + .viewbar { margin-top: 10px; }
         .stats {
-          display: block;
+          display: flex;
+          justify-content: space-between;
+          align-items: baseline;
+          gap: 8px;
           margin: 4px 0 0; padding: 0;
           background: none; border: 0; border-radius: 0; box-shadow: none;
           font-size: clamp(10px, 3.2vw, 13.5px); line-height: 1.3; color: var(--ink-2);
           white-space: nowrap;
         }
         .stat {
-          display: inline;
+          display: flex;
+          align-items: baseline;
+          gap: .25em;
+          flex: 0 1 auto;
+          min-width: 0;
           padding: 0;
           background: none; border: 0; border-radius: 0; box-shadow: none;
           text-align: left;
         }
         .stat + .stat { border-left: 0; }
-        .stat + .stat::before { content: "·"; margin: 0 .3em; color: var(--ink-3); }
-        .stat b { display: inline; font-size: 1.12em; line-height: inherit; color: var(--ink); }
+        .stat b { display: inline; font-size: 1em; line-height: inherit; color: var(--ink); }
         .stat .stat-full {
           position: absolute !important; width: 1px; height: 1px;
           padding: 0; margin: -1px; overflow: hidden;
           clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
         }
         .stat .stat-short {
-          display: inline; margin-left: .25em;
-          font-size: inherit; line-height: inherit;
-          white-space: nowrap; color: var(--accent);
+          display: inline; margin-left: 0;
+          font-size: 1em; line-height: inherit;
+          white-space: nowrap; color: var(--title-orange);
         }
         footer { font-size: 14px; }
         footer a { overflow-wrap: anywhere; }
