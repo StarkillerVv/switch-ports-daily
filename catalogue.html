@@ -596,6 +596,20 @@
          only shown while the Grid layout is active. */
       .grid-size-switch[hidden] { display: none; }
       body:not(.layout-grid) .grid-size-switch { display: none; }
+      /* Desktop only: the Cards control row — Sort label, sort select,
+         Filters toggle, layout switcher and grid tile-size switcher —
+         scales up so it reads comfortably on wide screens. Layout,
+         order and behaviour are unchanged, and phone widths keep the
+         sizes set above (the max-width: 760px block is untouched). */
+      @media (min-width: 761px) {
+        .sort-row { gap: 10px; }
+        .sort-row .filter-label { font-size: 19px; }
+        .sort-select { font-size: 19px; padding: 10px 14px; min-height: 2.9rem; }
+        .filters-toggle { font-size: 17.5px; padding: 10px 16px; min-height: 2.9rem; }
+        .filters-toggle .filters-chevron { font-size: 13px; }
+        .filters-count { font-size: 14.5px; }
+        .layout-btn { font-size: 16px; padding: 11px 18px; min-height: 2.9rem; }
+      }
       .compact-meta { display: none; }
       .compact-meta .cm-ver {
         color: var(--ink-3); white-space: nowrap; overflow: hidden;
