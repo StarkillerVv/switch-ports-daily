@@ -285,21 +285,27 @@
       .recent-group h3 .recent-date-note { font-weight: 500; color: var(--ink-3); }
       .recent-list {
         list-style: none; margin: 0; padding: 0;
-        display: flex; flex-wrap: wrap; gap: 8px;
+        display: flex; flex-direction: column; flex-wrap: nowrap; gap: 6px;
       }
-      .recent-chip {
-        display: inline-flex; align-items: center; gap: 7px;
-        font-size: 14px; font-weight: 600; line-height: 1.25;
-        color: var(--ink); background: var(--bg-raised);
-        border: 1px solid var(--line); border-radius: 999px;
-        padding: 8px 13px; min-height: 2.25rem; text-decoration: none;
-        box-shadow: var(--shadow);
-      }
-      .recent-chip:hover { border-color: var(--ink-3); text-decoration: underline; }
-      .recent-chip .recent-new {
+      .recent-list > li { display: block; width: 100%; min-width: 0; }
+      /* Recently added rows: the SAME fixed structure as the Updates
+         rows (.tl-row.upd-row) — full-width rows, a fixed 30px cover
+         column on the left, line 1 the title (single line, ellipsised)
+         with the NEW badge pinned at the right end when present, and
+         line 2 the status badge in its fixed spot followed by the
+         original system and version. Grid placement pins every
+         element, so nothing shifts with title length. */
+      .recent-row .recent-new {
+        flex: none; margin-left: auto;
         font-family: "IBM Plex Mono", monospace; font-size: 10.5px; font-weight: 700;
         letter-spacing: .06em; padding: 2px 6px; border-radius: 4px;
         background: var(--new-bg); color: var(--new-ink);
+        white-space: nowrap;
+      }
+      .recent-meta {
+        font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3);
+        flex: 1 1 auto; min-width: 0;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
       }
       /* Recently added — rolling week groups generated from data-added:
          a week heading, then one day group per day inside it */
@@ -11621,16 +11627,33 @@
               var ul = el('ul', 'recent-list');
               byDay[day].forEach(function (r) {
                 var li = el('li');
-                var a = el('a', 'recent-chip');
-                a.href = '#' + r.id;
-                a.appendChild(document.createTextNode(r.title));
+                var b = el('button', 'tl-row upd-row recent-row'); b.type = 'button';
+                if (r.cover) {
+                  var im = document.createElement('img');
+                  im.className = 'tl-cover'; im.src = r.cover; im.alt = '';
+                  im.width = 30; im.height = 40; im.loading = 'lazy'; im.decoding = 'async';
+                  b.appendChild(im);
+                } else {
+                  var ph = el('span', 'tl-cover-none'); ph.setAttribute('aria-hidden', 'true');
+                  b.appendChild(ph);
+                }
+                var line1 = el('span', 'upd-line1');
+                line1.appendChild(el('span', 'tl-title upd-title', r.title));
                 var age = ageOf(r.added);
                 if (age != null && age <= 7) {
-                  a.appendChild(document.createTextNode(' '));
-                  a.appendChild(el('span', 'recent-new', 'NEW'));
+                  line1.appendChild(el('span', 'recent-new', 'NEW'));
                 }
-                a.addEventListener('click', function (ev) { ev.preventDefault(); jumpToCard(r.id); });
-                li.appendChild(a);
+                b.appendChild(line1);
+                var line2 = el('span', 'upd-line2');
+                var pill = pillInfo(r.el);
+                line2.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
+                var sysText = r.consoles.map(consoleLabel).join(' / ');
+                var metaText = sysText;
+                if (r.version) metaText = metaText ? metaText + ' · ' + r.version : r.version;
+                if (metaText) line2.appendChild(el('span', 'recent-meta', metaText));
+                b.appendChild(line2);
+                b.addEventListener('click', function () { jumpToCard(r.id); });
+                li.appendChild(b);
                 ul.appendChild(li);
               });
               group.appendChild(ul);
