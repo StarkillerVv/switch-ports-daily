@@ -818,38 +818,39 @@
         .port-row .pauthor a { display: inline-flex; align-items: center; min-height: 44px; }
         .missing-grid { grid-template-columns: 1fr; }
         .missing { font-size: 15px; padding: 13px 14px; }
-        /* Slim stat strip: the four boxes collapse into one bar of four
-           segments in a single row, divided by hairlines, never wrapping
-           and never scrolling sideways. Inside each segment the number
-           sits on top with its short label stacked underneath it, large
-           enough to read. The full labels stay in the markup (clipped,
-           screen-reader only) and the short labels are translated in
-           every language. */
+        /* Header stats as one quiet plain-text line: no box, no bar, no
+           dividers, no segments — the four stats read as running text in
+           the header's own palette, the number in the same bright bold
+           style the stat boxes use, followed by its short label in the
+           header's muted tone, separated by " · ". The line takes one
+           line when it fits and wraps naturally as text when a
+           translation runs long. The full labels stay in the markup
+           (clipped, screen-reader only) and the short labels are
+           translated in every language. */
         .stats {
-          display: flex; flex-wrap: nowrap; align-items: stretch;
-          gap: 0; margin-top: 16px; overflow: hidden;
-          background: var(--bg-raised); border: 1px solid var(--line);
-          border-radius: 6px; box-shadow: var(--shadow);
-          padding: 8px 2px;
+          display: block;
+          margin: 14px 0 2px; padding: 0;
+          background: none; border: 0; border-radius: 0; box-shadow: none;
+          font-size: 15.5px; line-height: 1.55; color: var(--ink-2);
         }
         .stat {
-          position: relative;
-          flex: 1 1 0; min-width: 0;
-          display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
-          gap: 1px; padding: 0 6px;
-          background: transparent; border: 0; border-radius: 0; box-shadow: none;
-          overflow: hidden; text-align: center;
+          display: inline;
+          padding: 0;
+          background: none; border: 0; border-radius: 0; box-shadow: none;
+          text-align: left;
         }
-        .stat + .stat { border-left: 1px solid var(--line); }
-        .stat b { display: block; font-size: 19px; line-height: 1.1; flex: none; }
+        .stat + .stat { border-left: 0; }
+        .stat + .stat::before { content: "·"; margin: 0 .42em; color: var(--ink-3); }
+        .stat b { display: inline; font-size: 1.12em; line-height: inherit; color: var(--ink); }
         .stat .stat-full {
           position: absolute !important; width: 1px; height: 1px;
           padding: 0; margin: -1px; overflow: hidden;
           clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
         }
         .stat .stat-short {
-          display: block; font-size: 12px; line-height: 1.25;
-          white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; min-width: 0;
+          display: inline; margin-left: .3em;
+          font-size: inherit; line-height: inherit;
+          white-space: normal; color: inherit;
         }
         footer { font-size: 14px; }
         footer a { overflow-wrap: anywhere; }
@@ -864,10 +865,6 @@
         }
       }
       @media (max-width: 400px) {
-        .stats { padding: 7px 1px; }
-        .stat { padding: 0 4px; gap: 1px; }
-        .stat b { font-size: 17px; }
-        .stat .stat-short { font-size: 11px; }
         .facts { grid-template-columns: 1fr; gap: 0; }
         .facts dt { margin-top: 5px; white-space: normal; }
         .facts dt:first-child { margin-top: 0; }
