@@ -818,36 +818,38 @@
         .port-row .pauthor a { display: inline-flex; align-items: center; min-height: 44px; }
         .missing-grid { grid-template-columns: 1fr; }
         .missing { font-size: 15px; padding: 13px 14px; }
-        /* Slim stat strip: the four boxes collapse into one single-line
-           bar — number + short label side by side per stat, divided by
-           hairlines, never wrapping and never scrolling sideways. The
-           full labels stay in the markup (clipped, screen-reader only)
-           and the short labels are translated in every language. */
+        /* Slim stat strip: the four boxes collapse into one bar of four
+           segments in a single row, divided by hairlines, never wrapping
+           and never scrolling sideways. Inside each segment the number
+           sits on top with its short label stacked underneath it, large
+           enough to read. The full labels stay in the markup (clipped,
+           screen-reader only) and the short labels are translated in
+           every language. */
         .stats {
-          display: flex; flex-wrap: nowrap; align-items: center;
+          display: flex; flex-wrap: nowrap; align-items: stretch;
           gap: 0; margin-top: 16px; overflow: hidden;
           background: var(--bg-raised); border: 1px solid var(--line);
           border-radius: 6px; box-shadow: var(--shadow);
-          padding: 7px 2px;
+          padding: 8px 2px;
         }
         .stat {
           position: relative;
           flex: 1 1 0; min-width: 0;
-          display: flex; align-items: baseline; justify-content: center;
-          gap: 4px; padding: 0 6px;
+          display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+          gap: 1px; padding: 0 6px;
           background: transparent; border: 0; border-radius: 0; box-shadow: none;
-          white-space: nowrap; overflow: hidden;
+          overflow: hidden; text-align: center;
         }
         .stat + .stat { border-left: 1px solid var(--line); }
-        .stat b { display: inline; font-size: 17px; line-height: 1.15; flex: none; }
+        .stat b { display: block; font-size: 19px; line-height: 1.1; flex: none; }
         .stat .stat-full {
           position: absolute !important; width: 1px; height: 1px;
           padding: 0; margin: -1px; overflow: hidden;
           clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
         }
         .stat .stat-short {
-          display: inline; font-size: 10.5px; line-height: 1.15;
-          white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
+          display: block; font-size: 12px; line-height: 1.25;
+          white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; min-width: 0;
         }
         footer { font-size: 14px; }
         footer a { overflow-wrap: anywhere; }
@@ -862,10 +864,10 @@
         }
       }
       @media (max-width: 400px) {
-        .stats { padding: 6px 1px; }
-        .stat { padding: 0 4px; gap: 3px; }
-        .stat b { font-size: 15px; }
-        .stat .stat-short { font-size: 9.5px; }
+        .stats { padding: 7px 1px; }
+        .stat { padding: 0 4px; gap: 1px; }
+        .stat b { font-size: 17px; }
+        .stat .stat-short { font-size: 11px; }
         .facts { grid-template-columns: 1fr; gap: 0; }
         .facts dt { margin-top: 5px; white-space: normal; }
         .facts dt:first-child { margin-top: 0; }
@@ -1429,7 +1431,6 @@
             <div class="src"><span>Sources</span><a href="https://github.com/baezahuertaelias/manhunt1_nx">github.com/baezahuertaelias/manhunt1_nx</a><a href="https://github.com/marmota94/manhunt1_nx">github.com/marmota94/manhunt1_nx</a></div>
           </article>
         </div>
-        <div class="callout" data-i18n-html="callout01"><strong>No released port found for:</strong> GTA V (cancelled; §13), Red Dead Redemption (official only; §13).</div>
       </section>
 
       <!-- ============ 2. NINTENDO ============ -->
@@ -8276,7 +8277,6 @@
           foundTpl: "{n} found",
           sec01h: "Rockstar & open-world",
           sec01n: "Rockstar ports — from the GTA III decomp to the 2026 loaders and recomps.",
-          callout01: "<strong>No released port found for:</strong> GTA V (cancelled; §13), Red Dead Redemption (official only; §13).",
           secNinH: "Nintendo — first-party ports",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong and more — Nintendo's own franchises, gathered from across the catalogue.",
           secSegaH: "Sega — Sonic & arcade classics",
@@ -8381,7 +8381,6 @@
           foundTpl: "{n} trouvés",
           sec01h: "Rockstar & monde ouvert",
           sec01n: "Portages Rockstar — de la décompilation de GTA III aux chargeurs et recomps de 2026.",
-          callout01: "<strong>Aucun portage sorti trouvé pour :</strong> GTA V (annulé ; §13), Red Dead Redemption (officiel uniquement ; §13).",
           secNinH: "Nintendo — portages first-party",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong et plus — les franchises de Nintendo, réunies depuis tout le catalogue.",
           secSegaH: "Sega — Sonic & classiques arcade",
@@ -8486,7 +8485,6 @@
           foundTpl: "{n} encontrados",
           sec01h: "Rockstar y mundo abierto",
           sec01n: "Ports de Rockstar — de la decompilación de GTA III a los cargadores y recomps de 2026.",
-          callout01: "<strong>Sin port publicado para:</strong> GTA V (cancelado; §13), Red Dead Redemption (solo oficial; §13).",
           secNinH: "Nintendo — ports first-party",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong y más — las franquicias de Nintendo, reunidas de todo el catálogo.",
           secSegaH: "Sega — Sonic y clásicos arcade",
@@ -8591,7 +8589,6 @@
           foundTpl: "{n} gefunden",
           sec01h: "Rockstar & Open World",
           sec01n: "Rockstar-Ports — von der GTA-III-Dekompilierung bis zu den Loadern und Recomps von 2026.",
-          callout01: "<strong>Kein veröffentlichter Port gefunden für:</strong> GTA V (abgebrochen; §13), Red Dead Redemption (nur offiziell; §13).",
           secNinH: "Nintendo — First-Party-Ports",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong und mehr — Nintendos eigene Franchises, aus dem gesamten Katalog versammelt.",
           secSegaH: "Sega — Sonic & Arcade-Klassiker",
@@ -8696,7 +8693,6 @@
           foundTpl: "{n} trovati",
           sec01h: "Rockstar e open-world",
           sec01n: "Port Rockstar — dalla decompilazione di GTA III ai loader e recomp del 2026.",
-          callout01: "<strong>Nessun port pubblicato trovato per:</strong> GTA V (annullato; §13), Red Dead Redemption (solo ufficiale; §13).",
           secNinH: "Nintendo — port first-party",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong e altri — le serie di Nintendo, raccolte da tutto il catalogo.",
           secSegaH: "Sega — Sonic e classici arcade",
@@ -8801,7 +8797,6 @@
           foundTpl: "{n} encontrados",
           sec01h: "Rockstar e mundo aberto",
           sec01n: "Ports da Rockstar — da descompilação de GTA III aos carregadores e recomps de 2026.",
-          callout01: "<strong>Nenhum port lançado encontrado para:</strong> GTA V (cancelado; §13), Red Dead Redemption (apenas oficial; §13).",
           secNinH: "Nintendo — ports first-party",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong e mais — as franquias da Nintendo, reunidas de todo o catálogo.",
           secSegaH: "Sega — Sonic e clássicos arcade",
@@ -8906,7 +8901,6 @@
           foundTpl: "{n} 件",
           sec01h: "Rockstar＆オープンワールド",
           sec01n: "Rockstar のポート — GTA III の逆コンパイルから 2026 年のローダーやリコンパイルまで。",
-          callout01: "<strong>公開済みポートが見つからないもの：</strong>GTA V（中止；§13）、Red Dead Redemption（公式のみ；§13）。",
           secNinH: "Nintendo — ファーストパーティ移植",
           secNinN: "マリオ、ゼルダ、メトロイド、ドンキーコングなど — カタログ全体から集めた任天堂の自社シリーズ。",
           secSegaH: "Sega — ソニック＆アーケード名作",
@@ -9011,7 +9005,6 @@
           foundTpl: "Найдено: {n}",
           sec01h: "Rockstar и открытый мир",
           sec01n: "Порты Rockstar — от декомпиляции GTA III до загрузчиков и рекомпов 2026 года.",
-          callout01: "<strong>Выпущенного порта не найдено для:</strong> GTA V (отменён; §13), Red Dead Redemption (только официальный; §13).",
           secNinH: "Nintendo — порты first-party",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong и другие — собственные франшизы Nintendo, собранные со всего каталога.",
           secSegaH: "Sega — Sonic и аркадная классика",
@@ -9116,7 +9109,6 @@
           foundTpl: "Знайдено: {n}",
           sec01h: "Rockstar і відкритий світ",
           sec01n: "Порти Rockstar — від декомпіляції GTA III до завантажувачів і рекомпів 2026 року.",
-          callout01: "<strong>Випущеного порту не знайдено для:</strong> GTA V (скасовано; §13), Red Dead Redemption (лише офіційний; §13).",
           secNinH: "Nintendo — порти first-party",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong та інші — власні франшизи Nintendo, зібрані з усього каталогу.",
           secSegaH: "Sega — Sonic та аркадна класика",
@@ -9221,7 +9213,6 @@
           foundTpl: "Znaleziono: {n}",
           sec01h: "Rockstar i otwarty świat",
           sec01n: "Porty Rockstar — od dekompilacji GTA III po loadery i rekompy z 2026 roku.",
-          callout01: "<strong>Nie znaleziono wydanego portu dla:</strong> GTA V (anulowany; §13), Red Dead Redemption (tylko oficjalny; §13).",
           secNinH: "Nintendo — porty first-party",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong i inne — własne serie Nintendo, zebrane z całego katalogu.",
           secSegaH: "Sega — Sonic i klasyki arcade",
@@ -9326,7 +9317,6 @@
           foundTpl: "{n} gevonden",
           sec01h: "Rockstar & open wereld",
           sec01n: "Rockstar-ports — van de GTA III-decompilatie tot de loaders en recomps van 2026.",
-          callout01: "<strong>Geen uitgebrachte port gevonden voor:</strong> GTA V (geannuleerd; §13), Red Dead Redemption (alleen officieel; §13).",
           secNinH: "Nintendo — first-party ports",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong en meer — Nintendo's eigen franchises, verzameld uit de hele catalogus.",
           secSegaH: "Sega — Sonic & arcade-klassiekers",
@@ -9431,7 +9421,6 @@
           foundTpl: "{n} bulundu",
           sec01h: "Rockstar ve açık dünya",
           sec01n: "Rockstar portları — GTA III dekompilasyonundan 2026 yükleyicilerine ve rekomplarına.",
-          callout01: "<strong>Yayımlanmış port bulunamadı:</strong> GTA V (iptal; §13), Red Dead Redemption (yalnızca resmi; §13).",
           secNinH: "Nintendo — first-party portlar",
           secNinN: "Mario, Zelda, Metroid, Donkey Kong ve daha fazlası — Nintendo'nun kendi serileri, tüm katalogdan toplandı.",
           secSegaH: "Sega — Sonic ve arcade klasikleri",
@@ -9536,7 +9525,6 @@
           foundTpl: "{n}개 찾음",
           sec01h: "Rockstar & 오픈 월드",
           sec01n: "Rockstar 포트 — GTA III 디컴파일부터 2026년 로더와 리컴파일까지.",
-          callout01: "<strong>출시된 포트를 찾을 수 없음:</strong> GTA V(취소됨; §13), Red Dead Redemption(공식만; §13).",
           secNinH: "Nintendo — 퍼스트파티 포팅",
           secNinN: "마리오, 젤다, 메트로이드, 동키콩 등 — 카탈로그 전체에서 모은 닌텐도의 자체 프랜차이즈.",
           secSegaH: "Sega — 소닉 & 아케이드 클래식",
@@ -9641,7 +9629,6 @@
           foundTpl: "找到 {n} 条",
           sec01h: "Rockstar 与开放世界",
           sec01n: "Rockstar 移植 — 从 GTA III 反编译到 2026 年的加载器与重编译。",
-          callout01: "<strong>未找到已发布的移植：</strong>GTA V（已取消；§13）、Red Dead Redemption（仅官方；§13）。",
           secNinH: "Nintendo — 第一方移植",
           secNinN: "马力欧、塞尔达、银河战士、大金刚等 — 汇集自整个目录的任天堂自家系列。",
           secSegaH: "Sega — 索尼克与街机经典",
@@ -9746,7 +9733,6 @@
           foundTpl: "تم العثور على {n}",
           sec01h: "Rockstar والعالم المفتوح",
           sec01n: "منافذ Rockstar — من تفكيك GTA III إلى محمّلات وإعادة تجميع 2026.",
-          callout01: "<strong>لم يُعثر على منفذ صادر لـ:</strong> GTA V (أُلغي؛ §13)، Red Dead Redemption (رسمي فقط؛ §13).",
           secNinH: "Nintendo — منافذ الطرف الأول",
           secNinN: "Mario وZelda وMetroid وDonkey Kong والمزيد — سلاسل Nintendo الخاصة، جُمعت من الكتالوج بأكمله.",
           secSegaH: "Sega — Sonic وكلاسيكيات الأركيد",
