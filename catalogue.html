@@ -647,6 +647,61 @@
          break the rhythm; Compact tightens them to match. */
       body.layout-compact .section-note { font-size: 13.5px; line-height: 1.45; margin-bottom: 10px; }
 
+      /* In-flow prose in Compact: the loose source lines (.flow-note),
+         the section caveat blocks (.callout inside a catalogue section)
+         and the §14 caveats prose card (the one .card without
+         [data-cat]) all sit inside the card flow, so at full height
+         they break the dense rhythm. In Compact each collapses to the
+         same dense two-line truncated row as the .missing notes above:
+         small muted text cut after two lines. Tapping one toggles the
+         .compact-open class (layout script below), which restores the
+         full text in place so it can be read in full; links inside
+         stay links. Every rule is scoped to body.layout-compact, so
+         List and Grid render these elements exactly as before. The
+         status key is a .callout too, but it lives in the Stats view,
+         outside the card flow, and is excluded. */
+      body.layout-compact .flow-note,
+      body.layout-compact section .callout:not(.status-key),
+      body.layout-compact section .card:not([data-cat]) { cursor: pointer; }
+      body.layout-compact .flow-note {
+        display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+        overflow: hidden; max-height: 48px;
+        background: var(--bg-sunken); border: 1px solid var(--line); border-radius: 8px;
+        padding: 6px 10px; margin: 4px 0 0 !important;
+        font-size: 12.5px; line-height: 1.35; color: var(--ink-2);
+        max-width: none;
+      }
+      body.layout-compact section .callout:not(.status-key) {
+        display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+        overflow: hidden; max-height: 48px;
+        padding: 6px 10px; margin-top: 4px;
+        font-size: 12.5px; line-height: 1.35;
+      }
+      body.layout-compact section .card:not([data-cat]) {
+        padding: 6px 10px; gap: 0;
+        max-height: 48px; overflow: hidden;
+      }
+      body.layout-compact section .card:not([data-cat]) ul {
+        font-size: 12.5px; line-height: 1.35; margin: 0; padding-left: 16px;
+      }
+      body.layout-compact section .card:not([data-cat]) li { margin: 0; }
+      /* Expanded in Compact: full text, read in place. */
+      body.layout-compact .flow-note.compact-open {
+        display: block; -webkit-line-clamp: none; overflow: visible; max-height: none;
+        font-size: 13.5px; line-height: 1.45; padding: 10px 12px;
+      }
+      body.layout-compact section .callout:not(.status-key).compact-open {
+        display: block; -webkit-line-clamp: none; overflow: visible; max-height: none;
+        font-size: 14px; line-height: 1.5; padding: 12px 14px;
+      }
+      body.layout-compact section .card:not([data-cat]).compact-open {
+        max-height: none; overflow: visible; padding: 12px 14px;
+      }
+      body.layout-compact section .card:not([data-cat]).compact-open ul {
+        font-size: 14.5px; line-height: 1.5; padding-left: 18px;
+      }
+      body.layout-compact section .card:not([data-cat]).compact-open li { margin: 2px 0; }
+
       .count-row { display: flex; align-items: center; gap: 2px 16px; flex-wrap: wrap; }
       .expand-all {
         font: inherit; font-size: 13.5px; font-weight: 700;
@@ -2890,7 +2945,7 @@
             <div class="src"><span>Source</span><a href="https://github.com/simplePsyduck/BustersHiddenTreasure-NX">github.com/simplePsyduck/BustersHiddenTreasure-NX</a></div>
           </article>
         </div>
-        <p class="section-note" style="margin-top:12px;">Oracles NX: <a href="https://github.com/toniisound/oracles-nx">github.com/toniisound/oracles-nx</a> · Sonic Mania decomp: GitHub repo.</p>
+        <p class="section-note flow-note" style="margin-top:12px;">Oracles NX: <a href="https://github.com/toniisound/oracles-nx">github.com/toniisound/oracles-nx</a> · Sonic Mania decomp: GitHub repo.</p>
       </section>
 
       <!-- ============ 8. PC SOURCE PORTS ============ -->
@@ -3717,7 +3772,7 @@
             <p><strong>Additional port — DamnationX NX (dxmxlxtxxn):</strong> v0.1.0, 8 Dec 2026, released — the DevilutionX fork with hireable companions and a Survivors Mode; its native Switch build (release ships damnationx-nx-0.1.0.nro) also covers Hellfire, with your own Hellfire MPQs alongside DIABDAT.MPQ. See the Diablo card. <a href="https://github.com/dxmxlxtxxn/damnationx-nx">github.com/dxmxlxtxxn/damnationx-nx</a></p>
           </article>
         </div>
-        <p class="section-note" style="margin-top:12px;">Also released, classic era (all [GB], author/date in the GameBrew list):</p>
+        <p class="section-note flow-note" style="margin-top:12px;">Also released, classic era (all [GB], author/date in the GameBrew list):</p>
         <div class="grid">
           <article class="card" data-cat="pc" data-console="pc" data-search="doki doki literature club ddlc-love lukezgd" id="port-doki-doki-literature-club" data-status="released">
             <div class="card-head"><img class="card-cover" src="data:image/webp;base64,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" alt="Doki Doki Literature Club — original box art" width="60" height="80" loading="lazy" decoding="async"><div class="card-head-text"><h3>Doki Doki Literature Club</h3>
@@ -11401,6 +11456,42 @@
           if (!card) return;
           var btn = card.querySelector('.show-more');
           if (btn && btn.getAttribute('aria-expanded') !== 'true') btn.click();
+        });
+
+        /* In Compact, the prose blocks inside the card flow — the loose
+           source lines (.flow-note), the section caveats (.callout in a
+           catalogue section) and the §14 caveats card (the one .card
+           without [data-cat]) — collapse to dense two-line rows (CSS
+           above). Tapping one toggles it open so the full text reads in
+           place; tapping again folds it back. Taps on links inside
+           never toggle. Outside Compact nothing changes: the toggle
+           only acts while the Compact layout is active. */
+        var flowBlocks = Array.prototype.slice.call(document.querySelectorAll('.flow-note, section .callout:not(.status-key), section .card:not([data-cat])'));
+        flowBlocks.forEach(function (el) {
+          el.classList.add('compact-collapsible');
+          el.setAttribute('role', 'button');
+          el.setAttribute('tabindex', '0');
+          el.setAttribute('aria-expanded', 'false');
+        });
+        function toggleFlowBlock(el) {
+          var open = el.classList.toggle('compact-open');
+          el.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        document.addEventListener('click', function (e) {
+          if (!document.body.classList.contains('layout-compact')) return;
+          if (!e.target.closest) return;
+          if (e.target.closest('a')) return;
+          var el = e.target.closest('.compact-collapsible');
+          if (el) toggleFlowBlock(el);
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key !== 'Enter' && e.key !== ' ') return;
+          if (!document.body.classList.contains('layout-compact')) return;
+          if (!e.target.closest || e.target.closest('a')) return;
+          var el = e.target.closest('.compact-collapsible');
+          if (!el) return;
+          e.preventDefault();
+          toggleFlowBlock(el);
         });
       })();
     </script>
