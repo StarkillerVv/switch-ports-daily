@@ -4,7 +4,7 @@
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <description>Every unofficial Switch game port, verified and updated twice a day. New ports and site updates.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 17:12:16 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:12:38 +0000</lastBuildDate>
 <item>
 <title>Dec 9, 2026 — 9 new ports, 21 updates (627 games)</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
@@ -50,7 +50,7 @@
 <item>
 <title>Site update — genre tags, Open World, multi-select filters and more</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-81644</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-49520</guid>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p><strong>Smart search</strong> — type gta 5 and you get GTA V, type oot and you get Ocarina of Time. Aliases, abbreviations and even a typo still find the right game.</p>
 <p><strong>Two new tabs</strong> — Recently added and Updates, so you can see what just landed and what got a new version.</p>
@@ -107,20 +107,20 @@
 <p><strong>World of Warcraft: Wrath of the Lich King</strong><br/>PC, 3.3.5a client — WIP</p>
 <p><strong>Sleeping Dogs</strong><br/>Another port: SDNX by YottaImoto — v0.1.0 — WIP</p>
 <p><strong>Diablo / Diablo: Hellfire</strong><br/>Another port by dxmxlxtxxn — v0.1.0 — Released</p>
-<p><strong>Need for Speed: Pro Street</strong><br/>Another port — WIP</p>
-<p><strong>The Legend of Zelda: Phantom Hourglass</strong><br/>Another port — v0.2.0 — Released</p>
-<p><strong>Castlevania: Symphony of the Night</strong><br/>Another port — v0.8.200</p>
-<p><strong>Liero</strong><br/>Another port — v0.9 — Released</p>
-<p><strong>Legend of Sword and Fairy</strong><br/>Another port — source-build only</p>
-<p><strong>Super Mario War</strong><br/>Another port by additional — v2.0.0-nx2 — Released</p>
-<p><strong>Tyrian</strong><br/>Another port by additional — v1.0.0 — Released</p>
-<p><strong>Beat Banger</strong><br/>Another port — v1.0 — Released</p>
-<p><strong>Dark Souls II</strong><br/>Another port — WIP</p>
-<p><strong>Eldritch</strong><br/>Another port — v0.0.1 — Released</p>
-<p><strong>God of War</strong><br/>Another port — v1.2 — Released</p>
-<p><strong>Jak and Daxter: The Precursor Legacy</strong><br/>Another port — v1.0.0 — Released</p>
-<p><strong>Halo: Combat Evolved</strong><br/>Another port — v0.2.9.9-switch-unified37-deko-preview</p>
-<p><strong>Quake</strong><br/>Another port — source-build only</p>
+<p><strong>Need for Speed: Pro Street</strong><br/>Another port by Wivi2013 — WIP</p>
+<p><strong>The Legend of Zelda: Phantom Hourglass</strong><br/>Another port by Eladerino — v0.2.0 — Released</p>
+<p><strong>Castlevania: Symphony of the Night</strong><br/>Another port by rashevskyv — v0.8.200</p>
+<p><strong>Liero</strong><br/>Another port by keeganatorr — v0.9 — Released</p>
+<p><strong>Legend of Sword and Fairy</strong><br/>Another port by SeekingFunChild — source-build only</p>
+<p><strong>Super Mario War</strong><br/>Another port by p-sam — v2.0.0-nx2 — Released</p>
+<p><strong>Tyrian</strong><br/>Another port by theflippedbit — v1.0.0 — Released</p>
+<p><strong>Beat Banger</strong><br/>Another port by Emil283498 — v1.0 — Released</p>
+<p><strong>Dark Souls II</strong><br/>Another port by hazevauks — WIP</p>
+<p><strong>Eldritch</strong><br/>Another port by rohit-n — v0.0.1 — Released</p>
+<p><strong>God of War</strong><br/>Another port by zqzhuhai-commits — v1.2 — Released</p>
+<p><strong>Jak and Daxter: The Precursor Legacy</strong><br/>Another port by Ahmadsouri — v1.0.0 — Released</p>
+<p><strong>Halo: Combat Evolved</strong><br/>Another port by Jmesmykil — v0.2.9.9-switch-unified37-deko-preview</p>
+<p><strong>Quake</strong><br/>Another port by Rinnegatamante — source-build only</p>
 <p><strong>Half-Life</strong><br/>Another port</p>
 <p><strong>Sonic Heroes</strong><br/>Another port by teclilla18 — v0.1.0-alpha.1 — Released</p>
 <p><strong>Quake II</strong><br/>Another port by Thorhax — v8.21-nx — Released</p>
@@ -135,7 +135,7 @@
 <p><strong>Wolfenstein 3D</strong><br/>Another port by Thorhax — v2.2-nx — Released</p>
 <p><strong>Grand Theft Auto: San Andreas</strong><br/>Another port by Holymagi — WIP</p>
 <p><strong>Demon's Souls</strong><br/>Another port — v0.0.1</p>
-<p><strong>GoldenEye 007</strong><br/>Another port — source-build only</p>
+<p><strong>GoldenEye 007</strong><br/>Another port by jshsakura — source-build only</p>
 <h3>Updates</h3>
 <p>Demon's Souls — v0.2</p>
 <p>Beat Banger — v4.7 → v5.8</p>
