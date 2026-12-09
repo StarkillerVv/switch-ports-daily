@@ -143,7 +143,7 @@
       .meta-line { font-size: 13.5px; color: var(--ink-3); margin: 4px 0 0; max-width: 84ch; }
       .stats {
         display: grid;
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 10px;
         margin: 22px 0 6px;
       }
@@ -153,6 +153,7 @@
         border-radius: 6px;
         padding: 12px 14px 10px;
         box-shadow: var(--shadow);
+        min-width: 0;
       }
       .stat b {
         display: block;
@@ -161,8 +162,8 @@
         font-weight: 700;
         line-height: 1;
       }
-      .stat span { font-size: 13px; color: var(--ink-2); }
-      @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+      .stat span { display: block; font-size: 13px; line-height: 1.3; color: var(--ink-2); }
+      .stat .stat-short { display: none; }
 
       .filterbar {
         background: var(--bg);
@@ -817,10 +818,37 @@
         .port-row .pauthor a { display: inline-flex; align-items: center; min-height: 44px; }
         .missing-grid { grid-template-columns: 1fr; }
         .missing { font-size: 15px; padding: 13px 14px; }
-        .stats { gap: 8px; margin-top: 16px; }
-        .stat { padding: 11px 12px 9px; min-width: 0; }
-        .stat b { font-size: 30px; }
-        .stat span { font-size: 13.5px; overflow-wrap: anywhere; }
+        /* Slim stat strip: the four boxes collapse into one single-line
+           bar — number + short label side by side per stat, divided by
+           hairlines, never wrapping and never scrolling sideways. The
+           full labels stay in the markup (clipped, screen-reader only)
+           and the short labels are translated in every language. */
+        .stats {
+          display: flex; flex-wrap: nowrap; align-items: center;
+          gap: 0; margin-top: 16px; overflow: hidden;
+          background: var(--bg-raised); border: 1px solid var(--line);
+          border-radius: 6px; box-shadow: var(--shadow);
+          padding: 7px 2px;
+        }
+        .stat {
+          position: relative;
+          flex: 1 1 0; min-width: 0;
+          display: flex; align-items: baseline; justify-content: center;
+          gap: 4px; padding: 0 6px;
+          background: transparent; border: 0; border-radius: 0; box-shadow: none;
+          white-space: nowrap; overflow: hidden;
+        }
+        .stat + .stat { border-left: 1px solid var(--line); }
+        .stat b { display: inline; font-size: 17px; line-height: 1.15; flex: none; }
+        .stat .stat-full {
+          position: absolute !important; width: 1px; height: 1px;
+          padding: 0; margin: -1px; overflow: hidden;
+          clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+        }
+        .stat .stat-short {
+          display: inline; font-size: 10.5px; line-height: 1.15;
+          white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
+        }
         footer { font-size: 14px; }
         footer a { overflow-wrap: anywhere; }
 
@@ -834,7 +862,10 @@
         }
       }
       @media (max-width: 400px) {
-        .stats { grid-template-columns: 1fr 1fr; }
+        .stats { padding: 6px 1px; }
+        .stat { padding: 0 4px; gap: 3px; }
+        .stat b { font-size: 15px; }
+        .stat .stat-short { font-size: 9.5px; }
         .facts { grid-template-columns: 1fr; gap: 0; }
         .facts dt { margin-top: 5px; white-space: normal; }
         .facts dt:first-child { margin-top: 0; }
@@ -1047,10 +1078,10 @@
           </div>
         </div>
         <div class="stats">
-          <div class="stat"><b id="statTotal">618</b><span data-i18n="statGames">games in this catalogue</span></div>
-          <div class="stat"><b id="statPlayable">417</b><span data-i18n="statPlayableGames">playable games</span></div>
-          <div class="stat"><b id="statWip">201</b><span data-i18n="statInDev">in development</span></div>
-          <div class="stat"><b id="statRecent">71</b><span data-i18n="statRecent">added in the last 7 days</span></div>
+          <div class="stat"><b id="statTotal">618</b><span class="stat-full" data-i18n="statGames">games in this catalogue</span><span class="stat-short" data-i18n="statGamesShort" aria-hidden="true">games</span></div>
+          <div class="stat"><b id="statPlayable">417</b><span class="stat-full" data-i18n="statPlayableGames">playable games</span><span class="stat-short" data-i18n="statPlayableShort" aria-hidden="true">playable</span></div>
+          <div class="stat"><b id="statWip">201</b><span class="stat-full" data-i18n="statInDev">in development</span><span class="stat-short" data-i18n="statInDevShort" aria-hidden="true">in dev</span></div>
+          <div class="stat"><b id="statRecent">71</b><span class="stat-full" data-i18n="statRecent">added in the last 7 days</span><span class="stat-short" data-i18n="statRecentShort" aria-hidden="true">last 7 days</span></div>
         </div>
       </header>
 
@@ -8214,6 +8245,8 @@
           docTitle: "All Games Ported to Switch — the complete catalogue of unofficial ports",
           statGames: "games in this catalogue", statPlayableGames: "playable games",
           statInDev: "in development", statRecent: "added in the last 7 days",
+          statGamesShort: "games", statPlayableShort: "playable",
+          statInDevShort: "in dev", statRecentShort: "last 7 days",
           keyHeading: "How to read the statuses.",
           keyPlayable: "Full release (v1.0 or higher, not a pre-release), played by people. Only full releases count as playable.",
           keyEarly: "Public build, unfinished (0.x or pre-release), playable in part, rarely completable. Does not count as playable.",
@@ -8317,6 +8350,8 @@
           docTitle: "Tous les jeux portés sur Switch — le catalogue complet des portages non officiels",
           statGames: "jeux dans ce catalogue", statPlayableGames: "jeux jouables",
           statInDev: "en développement", statRecent: "ajoutés ces 7 derniers jours",
+          statGamesShort: "jeux", statPlayableShort: "jouables",
+          statInDevShort: "en dév.", statRecentShort: "7 derniers j.",
           keyHeading: "Comment lire les statuts.",
           keyPlayable: "Version finale (v1.0 ou supérieure, pas une préversion), testée par des joueurs. Seules les versions finales comptent comme jouables.",
           keyEarly: "Version publique, inachevée (0.x ou préversion), jouable en partie, rarement terminable. Ne compte pas comme jouable.",
@@ -8420,6 +8455,8 @@
           docTitle: "Todos los juegos portados a Switch — el catálogo completo de ports no oficiales",
           statGames: "juegos en este catálogo", statPlayableGames: "juegos jugables",
           statInDev: "en desarrollo", statRecent: "añadidos en los últimos 7 días",
+          statGamesShort: "juegos", statPlayableShort: "jugables",
+          statInDevShort: "en desarr.", statRecentShort: "últ. 7 días",
           keyHeading: "Cómo leer los estados.",
           keyPlayable: "Versión final (v1.0 o superior, no una versión preliminar), jugada por la gente. Solo las versiones finales cuentan como jugables.",
           keyEarly: "Versión pública, sin terminar (0.x o preliminar), jugable en parte, rara vez completable. No cuenta como jugable.",
@@ -8523,6 +8560,8 @@
           docTitle: "Alle auf die Switch portierten Spiele — der komplette Katalog inoffizieller Ports",
           statGames: "Spiele in diesem Katalog", statPlayableGames: "spielbare Spiele",
           statInDev: "in Entwicklung", statRecent: "in den letzten 7 Tagen hinzugefügt",
+          statGamesShort: "Spiele", statPlayableShort: "spielbar",
+          statInDevShort: "in Entw.", statRecentShort: "letzte 7 T.",
           keyHeading: "So liest man die Statusangaben.",
           keyPlayable: "Vollversion (v1.0 oder höher, kein Pre-Release), von Leuten gespielt. Nur Vollversionen zählen als spielbar.",
           keyEarly: "Öffentlicher Build, unfertig (0.x oder Pre-Release), teilweise spielbar, selten abschließbar. Zählt nicht als spielbar.",
@@ -8626,6 +8665,8 @@
           docTitle: "Tutti i giochi portati su Switch — il catalogo completo dei port non ufficiali",
           statGames: "giochi in questo catalogo", statPlayableGames: "giochi giocabili",
           statInDev: "in sviluppo", statRecent: "aggiunti negli ultimi 7 giorni",
+          statGamesShort: "giochi", statPlayableShort: "giocabili",
+          statInDevShort: "in svil.", statRecentShort: "ultimi 7 g.",
           keyHeading: "Come leggere gli stati.",
           keyPlayable: "Versione completa (v1.0 o superiore, non una pre-release), giocata dalle persone. Solo le versioni complete contano come giocabili.",
           keyEarly: "Build pubblica, incompleta (0.x o pre-release), giocabile in parte, raramente completabile. Non conta come giocabile.",
@@ -8729,6 +8770,8 @@
           docTitle: "Todos os jogos portados para a Switch — o catálogo completo de ports não oficiais",
           statGames: "jogos neste catálogo", statPlayableGames: "jogos jogáveis",
           statInDev: "em desenvolvimento", statRecent: "adicionados nos últimos 7 dias",
+          statGamesShort: "jogos", statPlayableShort: "jogáveis",
+          statInDevShort: "em des.", statRecentShort: "últ. 7 dias",
           keyHeading: "Como ler os estados.",
           keyPlayable: "Versão final (v1.0 ou superior, não um pré-lançamento), jogada por pessoas. Só as versões finais contam como jogáveis.",
           keyEarly: "Build pública, inacabada (0.x ou pré-lançamento), jogável em parte, raramente completável. Não conta como jogável.",
@@ -8832,6 +8875,8 @@
           docTitle: "Switch に移植されたすべてのゲーム — 非公式ポートの完全カタログ",
           statGames: "本カタログのゲーム数", statPlayableGames: "プレイ可能なゲーム",
           statInDev: "開発中", statRecent: "過去 7 日間に追加",
+          statGamesShort: "ゲーム", statPlayableShort: "プレイ可",
+          statInDevShort: "開発中", statRecentShort: "過去7日",
           keyHeading: "ステータスの読み方。",
           keyPlayable: "正式リリース（v1.0以上、プレリリースではない）で、実際に遊ばれている。プレイ可能として数えられるのは正式リリースのみ。",
           keyEarly: "公開ビルドあり、未完成（0.x またはプレリリース）、一部プレイ可能だがクリアできることはまれ。プレイ可能としては数えられない。",
@@ -8935,6 +8980,8 @@
           docTitle: "Все игры, портированные на Switch — полный каталог неофициальных портов",
           statGames: "игр в этом каталоге", statPlayableGames: "играбельных игр",
           statInDev: "в разработке", statRecent: "добавлено за последние 7 дней",
+          statGamesShort: "игр", statPlayableShort: "играбельных",
+          statInDevShort: "в разраб.", statRecentShort: "за 7 дней",
           keyHeading: "Как читать статусы.",
           keyPlayable: "Полный релиз (v1.0 или выше, не пререлиз), в него играют. Играбельными считаются только полные релизы.",
           keyEarly: "Публичная сборка, незаконченная (0.x или пререлиз), играбельна частично, редко проходима. Не считается играбельной.",
@@ -9038,6 +9085,8 @@
           docTitle: "Усі ігри, портовані на Switch — повний каталог неофіційних портів",
           statGames: "ігор у цьому каталозі", statPlayableGames: "грабельних ігор",
           statInDev: "у розробці", statRecent: "додано за останні 7 днів",
+          statGamesShort: "ігор", statPlayableShort: "грабельних",
+          statInDevShort: "у розробці", statRecentShort: "за 7 днів",
           keyHeading: "Як читати статуси.",
           keyPlayable: "Повний реліз (v1.0 або вище, не пререліз), у нього грають. Грабельними вважаються лише повні релізи.",
           keyEarly: "Публічна збірка, незавершена (0.x або пререліз), грабельна частково, рідко прохідна. Не вважається грабельною.",
@@ -9141,6 +9190,8 @@
           docTitle: "Wszystkie gry przeniesione na Switch — pełny katalog nieoficjalnych portów",
           statGames: "gier w tym katalogu", statPlayableGames: "grywalnych gier",
           statInDev: "w produkcji", statRecent: "dodanych w ciągu ostatnich 7 dni",
+          statGamesShort: "gier", statPlayableShort: "grywalnych",
+          statInDevShort: "w prod.", statRecentShort: "ostat. 7 dni",
           keyHeading: "Jak czytać statusy.",
           keyPlayable: "Pełne wydanie (v1.0 lub wyższe, nie pre-release), grane przez ludzi. Jako grywalne liczą się tylko pełne wydania.",
           keyEarly: "Publiczna kompilacja, niedokończona (0.x lub pre-release), grywalna częściowo, rzadko do ukończenia. Nie liczy się jako grywalna.",
@@ -9244,6 +9295,8 @@
           docTitle: "Alle games die naar de Switch zijn geport — de complete catalogus van onofficiële ports",
           statGames: "games in deze catalogus", statPlayableGames: "speelbare games",
           statInDev: "in ontwikkeling", statRecent: "toegevoegd in de afgelopen 7 dagen",
+          statGamesShort: "games", statPlayableShort: "speelbaar",
+          statInDevShort: "in ontw.", statRecentShort: "laatste 7 d.",
           keyHeading: "Zo lees je de statussen.",
           keyPlayable: "Volledige release (v1.0 of hoger, geen pre-release), door mensen gespeeld. Alleen volledige releases tellen als speelbaar.",
           keyEarly: "Openbare build, onvoltooid (0.x of pre-release), deels speelbaar, zelden uit te spelen. Telt niet als speelbaar.",
@@ -9347,6 +9400,8 @@
           docTitle: "Switch'e port edilen tüm oyunlar — resmi olmayan portların eksiksiz kataloğu",
           statGames: "bu katalogdaki oyun", statPlayableGames: "oynanabilir oyun",
           statInDev: "geliştirme aşamasında", statRecent: "son 7 günde eklenen",
+          statGamesShort: "oyun", statPlayableShort: "oynanır",
+          statInDevShort: "yapımda", statRecentShort: "son 7 gün",
           keyHeading: "Durumlar nasıl okunur.",
           keyPlayable: "Tam sürüm (v1.0 veya üzeri, ön sürüm değil), insanlarca oynanmış. Yalnızca tam sürümler oynanabilir sayılır.",
           keyEarly: "Herkese açık sürüm, bitmemiş (0.x veya ön sürüm), kısmen oynanabilir, nadiren bitirilebilir. Oynanabilir sayılmaz.",
@@ -9450,6 +9505,8 @@
           docTitle: "Switch로 이식된 모든 게임 — 비공식 포트의 전체 카탈로그",
           statGames: "이 카탈로그의 게임 수", statPlayableGames: "플레이 가능한 게임",
           statInDev: "개발 중", statRecent: "최근 7일 내 추가",
+          statGamesShort: "게임", statPlayableShort: "플레이",
+          statInDevShort: "개발중", statRecentShort: "최근 7일",
           keyHeading: "상태 읽는 법.",
           keyPlayable: "정식 출시(v1.0 이상, 프리릴리스 아님), 사람들이 플레이함. 정식 출시만 플레이 가능으로 셈.",
           keyEarly: "공개 빌드, 미완성(0.x 또는 프리릴리스), 부분적으로 플레이 가능, 클리어 가능한 경우는 드묾. 플레이 가능으로 치지 않음.",
@@ -9553,6 +9610,8 @@
           docTitle: "所有移植到 Switch 的游戏 — 非官方移植的完整目录",
           statGames: "本目录中的游戏", statPlayableGames: "可游玩的游戏",
           statInDev: "开发中", statRecent: "过去 7 天内新增",
+          statGamesShort: "游戏", statPlayableShort: "可玩",
+          statInDevShort: "开发中", statRecentShort: "近7天",
           keyHeading: "如何看状态。",
           keyPlayable: "正式版（v1.0 或更高，非预发布版），已有人玩过。只有正式版才算可玩。",
           keyEarly: "有公开版本，未完成（0.x 或预发布），只能部分游玩，很少能通关。不算可玩。",
@@ -9656,6 +9715,8 @@
           docTitle: "كل الألعاب المنقولة إلى Switch — الكتالوج الكامل للمنافذ غير الرسمية",
           statGames: "لعبة في هذا الكتالوج", statPlayableGames: "لعبة قابلة للعب",
           statInDev: "قيد التطوير", statRecent: "أُضيفت في آخر 7 أيام",
+          statGamesShort: "لعبة", statPlayableShort: "قابلة للعب",
+          statInDevShort: "قيد التطوير", statRecentShort: "آخر 7 أيام",
           keyHeading: "كيف تقرأ الحالات.",
           keyPlayable: "إصدار كامل (v1.0 أو أحدث، وليس إصدارًا تجريبيًا)، لعبه الناس. لا تُحتسب إلا الإصدارات الكاملة قابلة للعب.",
           keyEarly: "إصدار عام، غير مكتمل (0.x أو إصدار تجريبي)، قابل للعب جزئيًا، ونادرًا ما يمكن إنهاؤه. لا يُحتسب قابلًا للعب.",
