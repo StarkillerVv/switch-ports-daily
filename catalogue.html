@@ -505,6 +505,48 @@
       }
       .layout-btn + .layout-btn { border-left: 1px solid var(--line); }
       .layout-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+      /* Mobile layout menu: on phone widths the segmented switcher
+         above gives way to a single icon button at the end of the
+         Sort/Filters row (shown in the max-width: 760px block below;
+         desktop never displays it). The button shows the icon of the
+         active layout and opens a small dropdown listing the three
+         layouts, icon plus label — the language menu's pattern. The
+         icons follow the page's stroke-icon style (the search icon):
+         currentColor strokes with rounded caps. */
+      .layout-menu-wrap { display: none; position: relative; }
+      .layout-icon-btn {
+        display: inline-flex; align-items: center; gap: 5px;
+        font: inherit; color: var(--ink);
+        background: var(--chip-bg);
+        border: 1px solid var(--line); border-radius: 6px;
+        padding: 6px 9px; min-height: 2.75rem; cursor: pointer;
+      }
+      .layout-icon-btn:hover { border-color: var(--ink-3); }
+      .layout-icon-btn .layout-ico { flex: none; display: block; }
+      .layout-icon-btn .layout-ico[hidden] { display: none; }
+      .layout-menu-chevron { font-size: 10px; color: var(--ink-3); transition: transform .15s ease; }
+      .layout-icon-btn[aria-expanded="true"] .layout-menu-chevron { transform: rotate(180deg); }
+      @media (prefers-reduced-motion: reduce) { .layout-menu-chevron { transition: none; } }
+      .layout-menu {
+        position: absolute; top: calc(100% + 6px); inset-inline-end: 0; z-index: 60;
+        min-width: 196px; max-width: calc(100vw - 28px);
+        background: var(--bg-raised); border: 1px solid var(--line); border-radius: 10px;
+        box-shadow: 0 10px 32px rgba(0,0,0,.22), 0 2px 8px rgba(0,0,0,.14);
+        padding: 6px; margin: 0;
+      }
+      .layout-menu[hidden] { display: none; }
+      .layout-menu-item {
+        display: flex; align-items: center; gap: 10px; width: 100%;
+        font: inherit; font-size: 15px; font-weight: 500; line-height: 1.25; text-align: start;
+        background: transparent; color: var(--ink);
+        border: 0; border-radius: 6px;
+        padding: 10px 12px; min-height: 2.75rem; cursor: pointer;
+      }
+      .layout-menu-item:hover, .layout-menu-item:focus-visible { background: var(--bg-sunken); }
+      .layout-menu-item svg { flex: none; color: var(--ink-2); }
+      .layout-menu-item[aria-checked="true"] { font-weight: 700; }
+      .layout-menu-item .layout-check { flex: none; margin-inline-start: auto; color: var(--accent-ink); font-weight: 700; visibility: hidden; }
+      .layout-menu-item[aria-checked="true"] .layout-check { visibility: visible; }
       /* Grid tile-size switcher: sits beside the layout switcher and is
          only shown while the Grid layout is active. */
       .grid-size-switch[hidden] { display: none; }
@@ -801,6 +843,17 @@
         .recent-list { gap: 8px; }
         .result-count { font-size: 14px; line-height: 1.55; margin-top: 4px; }
 
+        /* Layout switcher on phones: the segmented List / Grid /
+           Compact control leaves the row entirely and the icon button
+           takes its place at the end of this same Sort/Filters row.
+           The sort select gives up width (flexible, min-width 0) so
+           Sort, the select, Filters and the icon button share one
+           row. The Grid tile-size switcher is untouched: it still
+           appears while Grid is active, wrapping under the row. */
+        .sort-select { flex: 1 1 104px; min-width: 0; }
+        #layoutSwitch { display: none; }
+        .layout-menu-wrap { display: inline-block; margin-inline-start: auto; }
+
         /* Cards / lists: one column, full width */
         .grid { grid-template-columns: 1fr; gap: 10px; }
         .card { width: 100%; padding: 15px 14px 13px; }
@@ -819,19 +872,26 @@
         .missing-grid { grid-template-columns: 1fr; }
         .missing { font-size: 15px; padding: 13px 14px; }
         /* Header stats as one quiet plain-text line: no box, no bar, no
-           dividers, no segments — the four stats read as running text in
-           the header's own palette, the number in the same bright bold
-           style the stat boxes use, followed by its short label in the
-           header's muted tone, separated by " · ". The line takes one
-           line when it fits and wraps naturally as text when a
-           translation runs long. The full labels stay in the markup
-           (clipped, screen-reader only) and the short labels are
-           translated in every language. */
+           dividers, no segments — the four stats read as running text,
+           separated by " · ". The line never wraps: its size is fluid
+           (a share of the viewport width, capped) so all four stats
+           hold on the single line at phone widths even in the longest
+           translations. The number takes the theme's bright ink —
+           white on the dark theme — in the same bold condensed style
+           the stat boxes use; its short label takes the accent orange.
+           The full labels stay in the markup (clipped, screen-reader
+           only) and the short labels are translated in every language.
+           Margins above and below are kept small so the line hugs the
+           header (the language button's bottom margin and the view
+           bar's top margin shrink to match, phones only). */
+        .lang-menu-wrap { margin-bottom: 8px; }
+        header.top + .viewbar { margin-top: 10px; }
         .stats {
           display: block;
-          margin: 14px 0 2px; padding: 0;
+          margin: 4px 0 0; padding: 0;
           background: none; border: 0; border-radius: 0; box-shadow: none;
-          font-size: 15.5px; line-height: 1.55; color: var(--ink-2);
+          font-size: clamp(10px, 3.2vw, 13.5px); line-height: 1.3; color: var(--ink-2);
+          white-space: nowrap;
         }
         .stat {
           display: inline;
@@ -840,7 +900,7 @@
           text-align: left;
         }
         .stat + .stat { border-left: 0; }
-        .stat + .stat::before { content: "·"; margin: 0 .42em; color: var(--ink-3); }
+        .stat + .stat::before { content: "·"; margin: 0 .3em; color: var(--ink-3); }
         .stat b { display: inline; font-size: 1.12em; line-height: inherit; color: var(--ink); }
         .stat .stat-full {
           position: absolute !important; width: 1px; height: 1px;
@@ -848,9 +908,9 @@
           clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
         }
         .stat .stat-short {
-          display: inline; margin-left: .3em;
+          display: inline; margin-left: .25em;
           font-size: inherit; line-height: inherit;
-          white-space: normal; color: inherit;
+          white-space: nowrap; color: var(--accent);
         }
         footer { font-size: 14px; }
         footer a { overflow-wrap: anywhere; }
@@ -1121,6 +1181,31 @@
             <button type="button" class="layout-btn" data-layout="list" aria-pressed="true" data-i18n="layoutList">List</button>
             <button type="button" class="layout-btn" data-layout="grid" aria-pressed="false" data-i18n="layoutGrid">Grid</button>
             <button type="button" class="layout-btn" data-layout="compact" aria-pressed="false" data-i18n="layoutCompact">Compact</button>
+          </div>
+          <div class="layout-menu-wrap" id="layoutMenuWrap">
+            <button type="button" class="layout-icon-btn" id="layoutMenuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="layoutMenu" aria-label="Card layout">
+              <svg class="layout-ico" data-layout-icon="list" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9.5 6h10.5M9.5 12h10.5M9.5 18h10.5"/><circle cx="4.6" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.6" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.6" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg>
+              <svg class="layout-ico" data-layout-icon="grid" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg>
+              <svg class="layout-ico" data-layout-icon="compact" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><path d="M8.5 5h11.5M8.5 9.7h11.5M8.5 14.3h11.5M8.5 19h11.5"/><rect x="3.8" y="3.7" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/><rect x="3.8" y="8.4" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/><rect x="3.8" y="13" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/><rect x="3.8" y="17.7" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/></svg>
+              <span class="layout-menu-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="layout-menu" id="layoutMenu" role="menu" aria-label="Card layout" hidden>
+              <button type="button" class="layout-menu-item" role="menuitemradio" aria-checked="true" data-layout-choice="list">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9.5 6h10.5M9.5 12h10.5M9.5 18h10.5"/><circle cx="4.6" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.6" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.6" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg>
+                <span data-i18n="layoutList">List</span>
+                <span class="layout-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="layout-menu-item" role="menuitemradio" aria-checked="false" data-layout-choice="grid">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg>
+                <span data-i18n="layoutGrid">Grid</span>
+                <span class="layout-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="layout-menu-item" role="menuitemradio" aria-checked="false" data-layout-choice="compact">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8.5 5h11.5M8.5 9.7h11.5M8.5 14.3h11.5M8.5 19h11.5"/><rect x="3.8" y="3.7" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/><rect x="3.8" y="8.4" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/><rect x="3.8" y="13" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/><rect x="3.8" y="17.7" width="2.8" height="2.6" rx="0.7" fill="currentColor" stroke="none"/></svg>
+                <span data-i18n="layoutCompact">Compact</span>
+                <span class="layout-check" aria-hidden="true">✓</span>
+              </button>
+            </div>
           </div>
           <div class="layout-switch grid-size-switch" id="gridSizeSwitch" role="group" aria-label="Tile size" hidden>
             <button type="button" class="layout-btn" data-grid-size="large" aria-pressed="true" data-i18n="sizeLarge">Large</button>
@@ -11392,6 +11477,11 @@
         var btns = Array.prototype.slice.call(document.querySelectorAll('#layoutSwitch .layout-btn'));
         var sizeGroup = document.getElementById('gridSizeSwitch');
         var sizeBtns = Array.prototype.slice.call(document.querySelectorAll('[data-grid-size]'));
+        var menuWrap = document.getElementById('layoutMenuWrap');
+        var menuBtn = document.getElementById('layoutMenuBtn');
+        var menu = document.getElementById('layoutMenu');
+        var menuItems = Array.prototype.slice.call(document.querySelectorAll('#layoutMenu [data-layout-choice]'));
+        var menuIcons = Array.prototype.slice.call(document.querySelectorAll('#layoutMenuBtn [data-layout-icon]'));
         if (!group || !btns.length) return;
         function tr(k) { return window.__tr ? window.__tr(k) : k; }
 
@@ -11468,6 +11558,12 @@
           btns.forEach(function (b) {
             b.setAttribute('aria-pressed', b.getAttribute('data-layout') === name ? 'true' : 'false');
           });
+          menuItems.forEach(function (b) {
+            b.setAttribute('aria-checked', b.getAttribute('data-layout-choice') === name ? 'true' : 'false');
+          });
+          menuIcons.forEach(function (ic) {
+            ic.hidden = ic.getAttribute('data-layout-icon') !== name;
+          });
           if (sizeGroup) sizeGroup.hidden = name !== 'grid';
           if (save) persist();
         }
@@ -11476,6 +11572,38 @@
         btns.forEach(function (b) {
           b.addEventListener('click', function () { applyLayout(b.getAttribute('data-layout'), true); });
         });
+
+        /* Mobile icon button + dropdown: the same three layouts through
+           the same applyLayout, so the stored choice, the button icon
+           and the tile-size switcher all stay in step. Choosing an item
+           applies it and closes the menu; a tap anywhere outside the
+           menu, or Escape, closes it without changing anything. */
+        function closeLayoutMenu() {
+          if (!menu || menu.hidden) return;
+          menu.hidden = true;
+          if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        if (menuBtn && menu) {
+          menuBtn.addEventListener('click', function () {
+            var open = menu.hidden;
+            menu.hidden = !open;
+            menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+          menuItems.forEach(function (b) {
+            b.addEventListener('click', function () {
+              applyLayout(b.getAttribute('data-layout-choice'), true);
+              closeLayoutMenu();
+            });
+          });
+          document.addEventListener('click', function (e) {
+            if (menu.hidden) return;
+            if (menuWrap && e.target && menuWrap.contains(e.target)) return;
+            closeLayoutMenu();
+          });
+          document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeLayoutMenu();
+          });
+        }
         sizeBtns.forEach(function (b) {
           b.addEventListener('click', function () { applyGridSize(b.getAttribute('data-grid-size'), true); });
         });
@@ -11483,6 +11611,8 @@
         function setGroupLabel() {
           group.setAttribute('aria-label', tr('layoutLabel'));
           if (sizeGroup) sizeGroup.setAttribute('aria-label', tr('gridSizeLabel'));
+          if (menuBtn) menuBtn.setAttribute('aria-label', tr('layoutLabel'));
+          if (menu) menu.setAttribute('aria-label', tr('layoutLabel'));
         }
         setGroupLabel();
         document.addEventListener('click', function (e) {
