@@ -146,15 +146,20 @@
       .stats {
         display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 10px;
+        gap: 12px;
         margin: 22px 0 6px;
       }
+      /* Desktop stat boxes: slim and quiet, in the mobile line's theme —
+         no shadow, a plain hairline border and flat background, more
+         breathing room inside; the number in the theme's bright ink
+         (white on the dark theme), bold, and the label in the title's
+         exact orange (--title-orange, the "SWITCH" word's colour). */
       .stat {
         background: var(--bg-raised);
         border: 1px solid var(--line);
-        border-radius: 6px;
-        padding: 12px 14px 10px;
-        box-shadow: var(--shadow);
+        border-radius: 8px;
+        padding: 16px 18px 14px;
+        box-shadow: none;
         min-width: 0;
       }
       .stat b {
@@ -163,9 +168,14 @@
         font-size: 34px;
         font-weight: 700;
         line-height: 1;
+        color: var(--ink);
       }
-      .stat span { display: block; font-size: 13px; line-height: 1.3; color: var(--ink-2); }
+      .stat span { display: block; font-size: 13px; line-height: 1.3; color: var(--title-orange); }
       .stat .stat-short { display: none; }
+      /* Separator dots between the header stats: only the mobile line
+         shows them (see the max-width: 760px block); on desktop the
+         grid above must see exactly the four .stat boxes. */
+      .stat-dot { display: none; }
 
       .filterbar {
         background: var(--bg);
@@ -889,28 +899,46 @@
            translated in every language. Margins above and below are
            kept small so the line hugs the header (the language button's
            bottom margin and the view bar's top margin shrink to match,
-           phones only). */
+           phones only). A small white dot sits between each pair of
+           stats: it is a flex item like the stats, so the space-between
+           slack splits equally on both sides of it and the dot stays
+           centred in its gap, vertically centred on the text. The size
+           was re-measured with real font metrics (Barlow / Barlow
+           Condensed for the numbers and Latin labels, Roboto for the
+           Cyrillic fallback Android uses) for all 15 languages WITH
+           the dots and their minimum gaps included: Russian is the
+           longest line, and clamp(10px, 3.92vw, 17px) with a 2px flex
+           gap is the largest size that still holds it on one line at
+           every phone width from 320px up — a bigger bump would push
+           the longest translations past the edge. */
         .lang-menu-wrap { margin-bottom: 8px; }
         header.top + .viewbar { margin-top: 10px; }
         .stats {
           display: flex;
           justify-content: space-between;
-          align-items: baseline;
-          gap: 8px;
+          align-items: center;
+          gap: 2px;
           margin: 4px 0 0; padding: 0;
           background: none; border: 0; border-radius: 0; box-shadow: none;
-          font-size: clamp(10px, 3.84vw, 16.2px); line-height: 1.3; color: var(--ink-2);
+          font-size: clamp(10px, 3.92vw, 17px); line-height: 1.3; color: var(--ink-2);
           white-space: nowrap;
         }
         .stat {
           display: flex;
-          align-items: baseline;
+          align-items: center;
           gap: .25em;
           flex: 0 1 auto;
           min-width: 0;
           padding: 0;
           background: none; border: 0; border-radius: 0; box-shadow: none;
           text-align: left;
+        }
+        .stat-dot {
+          display: block;
+          flex: none;
+          width: .24em; height: .24em;
+          border-radius: 50%;
+          background: var(--ink);
         }
         .stat + .stat { border-left: 0; }
         .stat b { display: inline; font-size: 1em; line-height: inherit; color: var(--ink); }
@@ -1150,8 +1178,11 @@
         </div>
         <div class="stats">
           <div class="stat"><b id="statTotal">618</b><span class="stat-full" data-i18n="statGames">games in this catalogue</span><span class="stat-short" data-i18n="statGamesShort" aria-hidden="true">games</span></div>
+          <span class="stat-dot" aria-hidden="true"></span>
           <div class="stat"><b id="statPlayable">417</b><span class="stat-full" data-i18n="statPlayableGames">playable games</span><span class="stat-short" data-i18n="statPlayableShort" aria-hidden="true">playable</span></div>
+          <span class="stat-dot" aria-hidden="true"></span>
           <div class="stat"><b id="statWip">201</b><span class="stat-full" data-i18n="statInDev">in development</span><span class="stat-short" data-i18n="statInDevShort" aria-hidden="true">in dev</span></div>
+          <span class="stat-dot" aria-hidden="true"></span>
           <div class="stat"><b id="statRecent">71</b><span class="stat-full" data-i18n="statRecent">added in the last 7 days</span><span class="stat-short" data-i18n="statRecentShort" aria-hidden="true">last 7 days</span></div>
         </div>
       </header>
