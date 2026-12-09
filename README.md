@@ -9,6 +9,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 **Browse the catalogue:** 
 [CATALOGUE.md](CATALOGUE.md)
 
+**RSS feed:** [feed.xml](https://starkillervv.github.io/switch-ports-daily/feed.xml) — new ports and site updates, one clean item per day.
+
 
 
 ## What's new
