@@ -13,6 +13,19 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-09** — 9 new ports, catalogue now 627 games ([full day](findings/2026-12-09.md))
+
+- **Magic: The Gathering — Duels of the Planeswalkers** (Xbox 360) — v1.0.0, released
+- **Magic: The Gathering — Duels of the Planeswalkers 2012** (Xbox 360) — v1.1.1, released
+- **Magic: The Gathering — Duels of the Planeswalkers 2013** (Xbox 360) — v1.1.1, released
+- **Magic: The Gathering — Duels of the Planeswalkers 2014** (Xbox 360) — v1.0.1, released
+- **Magic: The Gathering — Duels of the Planeswalkers 2015** (Xbox 360) — v1.1.1, released
+- **Tetris DX** (Game Boy Color) — v0.1.0, released (early)
+- **Soda Dungeon 2** (Android) — v0.1.0-test, released (early)
+- **PES 2021 (eFootball PES 2021 Mobile)** (Android) — v0.1.98, released (early)
+- **Open Syobon Action** (PC) — v1.0.2, released
+- Updates: Import Tuner Challenge → v1.0.0 (Early → Playable) · Lost Planet 3 → v0.3 (WIP → Early) · Jet Force Gemini → v1.0.0-alpha.1 (WIP → Early) · Guardian Heroes pre-release → Early · Need for Speed: Pro Street additional port → Early · 9Dragons → v1.0.3 · Prince of Persia: The Sands of Time → v1.1 · NieR Gestalt → v1.0.2 · Far Cry 3 → v1.5 · Fallout 3 → v1.0.3 · Oblivion (NoXblivion) → v1.0.3 · OutRunners → v1.4.4 · Ship of Harkinian → 9.3.2-nx1 · The SpongeBob SquarePants Movie and Skate 3 gained additional ports · LEGO Ninjago: Shadow of Ronin, Castlevania: Harmony of Despair, Project Zomboid, Mega Man 64 and Helltaker linked to their own repos
+
 **2026-12-08** — 38 new ports, catalogue now 618 games ([full day](findings/2026-12-08.md))
 
 - **Castlevania: The Adventure ReBirth** (WiiWare) — v0.2.0, released
@@ -71,14 +84,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Friday Night Funkin' — Switch Funkin'** (PC) — v1.0.4, released
 - Updates: Illusion of Gaia attributed (mrOt4, babel-recomp v1.0.1, hardware-tested start to finish) · Gears of War 2 own-repo link (VasilkovND) · Granny author/repo filled (xflipperkast) · Halo: Combat Evolved port renamed SlipstreamCE
 
-**2026-12-06** — 5 new ports, catalogue now 569 games ([full day](findings/2026-12-06.md))
-
-- **Monster Hunter 4 Ultimate** (Nintendo 3DS) — source-build, WIP
-- **Tekken: Dark Resurrection** (PSP) — v1.0.0, source-build
-- **Brothers in Arms 2: Global Front HD** (Android) — v1.0.0, released
-- **TimeSplitters: Future Perfect** (Xbox) — source-build, WIP
-- **Brütal Legend** (PC) — source-build, WIP
-- Updates: Super Mario 64 (Ghostship) gained an additional port (Parm-1, ghostship-deko3d switch-deko3d-3.0.0-r1) · Spider-Man 2 → v0.5.1 · Kid Icarus: Uprising → v0.3.8 · Final Fantasy XIII-2 (additional port) → v1.0.1 · Scooby-Doo! Night of 100 Frights (additional port) → v0.1.2 · Mystical Ninja Starring Goemon → v1.3.1-alpha.1 · SSX 3 → v1.2.2 · New Super Mario Bros. Wii (fourth port) → v1.4.0 · UFC Undisputed 3 → v0.141.0 · Medabots: Rokusho / Metabee Version → v0.3.0 · Psychonauts → v0.5.6 · Splinter Cell: Pandora Tomorrow → v0.4.0
+- [2026-12-06](findings/2026-12-06.md) — 5 new ports; catalogue 569 games
 
 - [2026-12-05](findings/2026-12-05.md) — 5 new ports; catalogue 564 games
 
