@@ -367,10 +367,10 @@
         .skip-link { transition: none; }
         *, *::before, *::after { scroll-behavior: auto !important; }
       }
-      .filter-label { font-size: 13.5px; font-weight: 600; color: var(--ink-3); flex: none; }
+      .filter-label { font-size: 16px; font-weight: 700; line-height: 1.3; color: var(--ink-3); flex: none; }
       .sort-row { margin-top: 10px; }
       .sort-select {
-        font: inherit; font-size: 14.5px; font-weight: 600;
+        font: inherit; font-size: 16px; font-weight: 600;
         background: var(--chip-bg); color: var(--ink);
         border: 1px solid var(--line); border-radius: 6px;
         padding: 6px 10px; cursor: pointer; max-width: 100%;
@@ -1291,7 +1291,8 @@
           </div>
         </div>
         <div class="filters-panel" id="filtersPanel" hidden>
-        <div class="filter-row cat-row" role="group" aria-label="Search and filter by category">
+        <div class="filter-row cat-row" role="group" aria-labelledby="catFilterLabel">
+          <span class="filter-label" id="catFilterLabel" data-i18n="categoryLabel">Category</span>
           <div class="chips" id="mergedChips">
           <button class="chip" data-filter="all" aria-pressed="true">All</button>
           <button class="chip chip-group" data-group-filter="rockstar" aria-pressed="false">Rockstar</button>
@@ -8567,7 +8568,7 @@
           chipAll: "All", chipDecomp: "Decomp & classics", chipPc: "PC source ports",
           chipAndroid: "Android loaders ’26", chipRecomp: "Recomps ’26",
           chipWip: "In development", chipCancelled: "Cancelled / none",
-          consoleLabel: "Original system", chipAllConsoles: "All consoles",
+          categoryLabel: "Category", consoleLabel: "Original system", chipAllConsoles: "All consoles",
           statusLabel: "Status", chipAllStatuses: "All statuses",
           genreLabel: "Genre", genreAllGenres: "All genres",
           genreAction: "Action", genreAdventure: "Adventure", genreRPG: "RPG", genreShooter: "Shooter", genreRacing: "Racing", genrePlatformer: "Platformer", genreFighting: "Fighting", genrePuzzle: "Puzzle", genreStrategy: "Strategy", genreSports: "Sports", genreHorror: "Horror", genreSimulation: "Simulation", genreRhythm: "Rhythm", genreVisualNovel: "Visual Novel", genreOpenWorld: "Open World",
@@ -8674,7 +8675,7 @@
           chipAll: "Tous", chipDecomp: "Décomp. & classiques", chipPc: "Portages source PC",
           chipAndroid: "Chargeurs Android ’26", chipRecomp: "Recomps ’26",
           chipWip: "En développement", chipCancelled: "Annulé / aucun",
-          consoleLabel: "Système d'origine", chipAllConsoles: "Toutes les consoles",
+          categoryLabel: "Catégorie", consoleLabel: "Système d'origine", chipAllConsoles: "Toutes les consoles",
           statusLabel: "Statut", chipAllStatuses: "Tous les statuts",
           genreLabel: "Genre", genreAllGenres: "Tous les genres",
           genreAction: "Action", genreAdventure: "Aventure", genreRPG: "RPG", genreShooter: "Tir", genreRacing: "Course", genrePlatformer: "Plateforme", genreFighting: "Combat", genrePuzzle: "Réflexion", genreStrategy: "Stratégie", genreSports: "Sport", genreHorror: "Horreur", genreSimulation: "Simulation", genreRhythm: "Rythme", genreVisualNovel: "Roman visuel", genreOpenWorld: "Monde ouvert",
@@ -8781,7 +8782,7 @@
           chipAll: "Todos", chipDecomp: "Decomp. y clásicos", chipPc: "Ports de código PC",
           chipAndroid: "Cargadores Android ’26", chipRecomp: "Recomps ’26",
           chipWip: "En desarrollo", chipCancelled: "Cancelado / ninguno",
-          consoleLabel: "Sistema original", chipAllConsoles: "Todas las consolas",
+          categoryLabel: "Categoría", consoleLabel: "Sistema original", chipAllConsoles: "Todas las consolas",
           statusLabel: "Estado", chipAllStatuses: "Todos los estados",
           genreLabel: "Género", genreAllGenres: "Todos los géneros",
           genreAction: "Acción", genreAdventure: "Aventura", genreRPG: "RPG", genreShooter: "Disparos", genreRacing: "Carreras", genrePlatformer: "Plataformas", genreFighting: "Lucha", genrePuzzle: "Puzles", genreStrategy: "Estrategia", genreSports: "Deportes", genreHorror: "Terror", genreSimulation: "Simulación", genreRhythm: "Ritmo", genreVisualNovel: "Novela visual", genreOpenWorld: "Mundo abierto",
@@ -8888,7 +8889,7 @@
           chipAll: "Alle", chipDecomp: "Decomp. & Klassiker", chipPc: "PC-Quellports",
           chipAndroid: "Android-Loader ’26", chipRecomp: "Recomps ’26",
           chipWip: "In Entwicklung", chipCancelled: "Abgebrochen / keine",
-          consoleLabel: "Originalsystem", chipAllConsoles: "Alle Konsolen",
+          categoryLabel: "Kategorie", consoleLabel: "Originalsystem", chipAllConsoles: "Alle Konsolen",
           statusLabel: "Status", chipAllStatuses: "Alle Status",
           genreLabel: "Genre", genreAllGenres: "Alle Genres",
           genreAction: "Action", genreAdventure: "Abenteuer", genreRPG: "RPG", genreShooter: "Shooter", genreRacing: "Rennspiel", genrePlatformer: "Plattformer", genreFighting: "Kampf", genrePuzzle: "Puzzle", genreStrategy: "Strategie", genreSports: "Sport", genreHorror: "Horror", genreSimulation: "Simulation", genreRhythm: "Rhythmus", genreVisualNovel: "Visual Novel", genreOpenWorld: "Open World",
@@ -8995,7 +8996,7 @@
           chipAll: "Tutti", chipDecomp: "Decomp. e classici", chipPc: "Port sorgente PC",
           chipAndroid: "Loader Android ’26", chipRecomp: "Recomp ’26",
           chipWip: "In sviluppo", chipCancelled: "Annullato / nessuno",
-          consoleLabel: "Sistema originale", chipAllConsoles: "Tutte le console",
+          categoryLabel: "Categoria", consoleLabel: "Sistema originale", chipAllConsoles: "Tutte le console",
           statusLabel: "Stato", chipAllStatuses: "Tutti gli stati",
           genreLabel: "Genere", genreAllGenres: "Tutti i generi",
           genreAction: "Azione", genreAdventure: "Avventura", genreRPG: "RPG", genreShooter: "Sparatutto", genreRacing: "Corse", genrePlatformer: "Platform", genreFighting: "Picchiaduro", genrePuzzle: "Puzzle", genreStrategy: "Strategia", genreSports: "Sport", genreHorror: "Horror", genreSimulation: "Simulazione", genreRhythm: "Ritmo", genreVisualNovel: "Visual novel", genreOpenWorld: "Mondo aperto",
@@ -9102,7 +9103,7 @@
           chipAll: "Todos", chipDecomp: "Decomp. e clássicos", chipPc: "Ports de código PC",
           chipAndroid: "Carregadores Android ’26", chipRecomp: "Recomps ’26",
           chipWip: "Em desenvolvimento", chipCancelled: "Cancelado / nenhum",
-          consoleLabel: "Sistema de origem", chipAllConsoles: "Todas as consolas",
+          categoryLabel: "Categoria", consoleLabel: "Sistema de origem", chipAllConsoles: "Todas as consolas",
           statusLabel: "Estado", chipAllStatuses: "Todos os estados",
           genreLabel: "Género", genreAllGenres: "Todos os géneros",
           genreAction: "Ação", genreAdventure: "Aventura", genreRPG: "RPG", genreShooter: "Tiro", genreRacing: "Corrida", genrePlatformer: "Plataforma", genreFighting: "Luta", genrePuzzle: "Quebra-cabeça", genreStrategy: "Estratégia", genreSports: "Desporto", genreHorror: "Terror", genreSimulation: "Simulação", genreRhythm: "Ritmo", genreVisualNovel: "Novel visual", genreOpenWorld: "Mundo aberto",
@@ -9209,7 +9210,7 @@
           chipAll: "すべて", chipDecomp: "逆コンパイル＆古典", chipPc: "PC ソースポート",
           chipAndroid: "Android ローダー ’26", chipRecomp: "リコンパイル ’26",
           chipWip: "開発中", chipCancelled: "中止 / なし",
-          consoleLabel: "元のシステム", chipAllConsoles: "すべての機種",
+          categoryLabel: "カテゴリー", consoleLabel: "元のシステム", chipAllConsoles: "すべての機種",
           statusLabel: "ステータス", chipAllStatuses: "すべてのステータス",
           genreLabel: "ジャンル", genreAllGenres: "すべてのジャンル",
           genreAction: "アクション", genreAdventure: "アドベンチャー", genreRPG: "RPG", genreShooter: "シューター", genreRacing: "レース", genrePlatformer: "プラットフォーム", genreFighting: "格闘", genrePuzzle: "パズル", genreStrategy: "ストラテジー", genreSports: "スポーツ", genreHorror: "ホラー", genreSimulation: "シミュレーション", genreRhythm: "リズム", genreVisualNovel: "ビジュアルノベル", genreOpenWorld: "オープンワールド",
@@ -9316,7 +9317,7 @@
           chipAll: "Все", chipDecomp: "Декомпиляции и классика", chipPc: "Порты с исходников PC",
           chipAndroid: "Загрузчики Android ’26", chipRecomp: "Рекомпы ’26",
           chipWip: "В разработке", chipCancelled: "Отменено / нет",
-          consoleLabel: "Исходная система", chipAllConsoles: "Все консоли",
+          categoryLabel: "Категория", consoleLabel: "Исходная система", chipAllConsoles: "Все консоли",
           statusLabel: "Статус", chipAllStatuses: "Все статусы",
           genreLabel: "Жанр", genreAllGenres: "Все жанры",
           genreAction: "Экшен", genreAdventure: "Приключения", genreRPG: "RPG", genreShooter: "Шутер", genreRacing: "Гонки", genrePlatformer: "Платформер", genreFighting: "Файтинг", genrePuzzle: "Головоломка", genreStrategy: "Стратегия", genreSports: "Спорт", genreHorror: "Хоррор", genreSimulation: "Симулятор", genreRhythm: "Ритм", genreVisualNovel: "Визуальная новелла", genreOpenWorld: "Открытый мир",
@@ -9423,7 +9424,7 @@
           chipAll: "Усі", chipDecomp: "Декомпіляції та класика", chipPc: "Порти з вихідників PC",
           chipAndroid: "Завантажувачі Android ’26", chipRecomp: "Рекомпи ’26",
           chipWip: "У розробці", chipCancelled: "Скасовано / немає",
-          consoleLabel: "Вихідна система", chipAllConsoles: "Усі консолі",
+          categoryLabel: "Категорія", consoleLabel: "Вихідна система", chipAllConsoles: "Усі консолі",
           statusLabel: "Статус", chipAllStatuses: "Усі статуси",
           genreLabel: "Жанр", genreAllGenres: "Усі жанри",
           genreAction: "Екшен", genreAdventure: "Пригоди", genreRPG: "RPG", genreShooter: "Шутер", genreRacing: "Перегони", genrePlatformer: "Платформер", genreFighting: "Файтинг", genrePuzzle: "Головоломка", genreStrategy: "Стратегія", genreSports: "Спорт", genreHorror: "Жахи", genreSimulation: "Симулятор", genreRhythm: "Ритм", genreVisualNovel: "Візуальна новела", genreOpenWorld: "Відкритий світ",
@@ -9530,7 +9531,7 @@
           chipAll: "Wszystkie", chipDecomp: "Dekompilacje i klasyki", chipPc: "Porty źródłowe PC",
           chipAndroid: "Loadery Android ’26", chipRecomp: "Rekompy ’26",
           chipWip: "W produkcji", chipCancelled: "Anulowane / brak",
-          consoleLabel: "System oryginalny", chipAllConsoles: "Wszystkie konsole",
+          categoryLabel: "Kategoria", consoleLabel: "System oryginalny", chipAllConsoles: "Wszystkie konsole",
           statusLabel: "Status", chipAllStatuses: "Wszystkie statusy",
           genreLabel: "Gatunek", genreAllGenres: "Wszystkie gatunki",
           genreAction: "Akcja", genreAdventure: "Przygodowa", genreRPG: "RPG", genreShooter: "Strzelanka", genreRacing: "Wyścigi", genrePlatformer: "Platformowa", genreFighting: "Bijatyka", genrePuzzle: "Logiczna", genreStrategy: "Strategia", genreSports: "Sportowa", genreHorror: "Horror", genreSimulation: "Symulacja", genreRhythm: "Rytmiczna", genreVisualNovel: "Powieść wizualna", genreOpenWorld: "Otwarty świat",
@@ -9637,7 +9638,7 @@
           chipAll: "Alle", chipDecomp: "Decomp. & klassiekers", chipPc: "PC-bronports",
           chipAndroid: "Android-loaders ’26", chipRecomp: "Recomps ’26",
           chipWip: "In ontwikkeling", chipCancelled: "Geannuleerd / geen",
-          consoleLabel: "Origineel systeem", chipAllConsoles: "Alle consoles",
+          categoryLabel: "Categorie", consoleLabel: "Origineel systeem", chipAllConsoles: "Alle consoles",
           statusLabel: "Status", chipAllStatuses: "Alle statussen",
           genreLabel: "Genre", genreAllGenres: "Alle genres",
           genreAction: "Actie", genreAdventure: "Avontuur", genreRPG: "RPG", genreShooter: "Shooter", genreRacing: "Race", genrePlatformer: "Platformer", genreFighting: "Vechten", genrePuzzle: "Puzzel", genreStrategy: "Strategie", genreSports: "Sport", genreHorror: "Horror", genreSimulation: "Simulatie", genreRhythm: "Ritme", genreVisualNovel: "Visuele roman", genreOpenWorld: "Open wereld",
@@ -9744,7 +9745,7 @@
           chipAll: "Tümü", chipDecomp: "Dekomp. ve klasikler", chipPc: "PC kaynak portları",
           chipAndroid: "Android yükleyicileri ’26", chipRecomp: "Rekomplar ’26",
           chipWip: "Geliştirme aşamasında", chipCancelled: "İptal / yok",
-          consoleLabel: "Özgün sistem", chipAllConsoles: "Tüm konsollar",
+          categoryLabel: "Kategori", consoleLabel: "Özgün sistem", chipAllConsoles: "Tüm konsollar",
           statusLabel: "Durum", chipAllStatuses: "Tüm durumlar",
           genreLabel: "Tür", genreAllGenres: "Tüm türler",
           genreAction: "Aksiyon", genreAdventure: "Macera", genreRPG: "RPG", genreShooter: "Nişancı", genreRacing: "Yarış", genrePlatformer: "Platform", genreFighting: "Dövüş", genrePuzzle: "Bulmaca", genreStrategy: "Strateji", genreSports: "Spor", genreHorror: "Korku", genreSimulation: "Simülasyon", genreRhythm: "Ritim", genreVisualNovel: "Görsel roman", genreOpenWorld: "Açık dünya",
@@ -9851,7 +9852,7 @@
           chipAll: "전체", chipDecomp: "디컴파일 & 클래식", chipPc: "PC 소스 포트",
           chipAndroid: "Android 로더 ’26", chipRecomp: "리컴파일 ’26",
           chipWip: "개발 중", chipCancelled: "취소됨 / 없음",
-          consoleLabel: "원래 시스템", chipAllConsoles: "모든 콘솔",
+          categoryLabel: "카테고리", consoleLabel: "원래 시스템", chipAllConsoles: "모든 콘솔",
           statusLabel: "상태", chipAllStatuses: "모든 상태",
           genreLabel: "장르", genreAllGenres: "모든 장르",
           genreAction: "액션", genreAdventure: "어드벤처", genreRPG: "RPG", genreShooter: "슈터", genreRacing: "레이싱", genrePlatformer: "플랫포머", genreFighting: "격투", genrePuzzle: "퍼즐", genreStrategy: "전략", genreSports: "스포츠", genreHorror: "호러", genreSimulation: "시뮬레이션", genreRhythm: "리듬", genreVisualNovel: "비주얼 노벨", genreOpenWorld: "오픈 월드",
@@ -9958,7 +9959,7 @@
           chipAll: "全部", chipDecomp: "反编译与经典", chipPc: "PC 源码移植",
           chipAndroid: "Android 加载器 ’26", chipRecomp: "重编译 ’26",
           chipWip: "开发中", chipCancelled: "已取消 / 无",
-          consoleLabel: "原始系统", chipAllConsoles: "所有主机",
+          categoryLabel: "分类", consoleLabel: "原始系统", chipAllConsoles: "所有主机",
           statusLabel: "状态", chipAllStatuses: "所有状态",
           genreLabel: "类型", genreAllGenres: "所有类型",
           genreAction: "动作", genreAdventure: "冒险", genreRPG: "角色扮演", genreShooter: "射击", genreRacing: "竞速", genrePlatformer: "平台跳跃", genreFighting: "格斗", genrePuzzle: "益智", genreStrategy: "策略", genreSports: "体育", genreHorror: "恐怖", genreSimulation: "模拟", genreRhythm: "音乐节奏", genreVisualNovel: "视觉小说", genreOpenWorld: "开放世界",
@@ -10065,7 +10066,7 @@
           chipAll: "الكل", chipDecomp: "التفكيك والكلاسيكيات", chipPc: "منافذ مصدر PC",
           chipAndroid: "محمّلات Android ’26", chipRecomp: "إعادة تجميع ’26",
           chipWip: "قيد التطوير", chipCancelled: "أُلغي / لا شيء",
-          consoleLabel: "النظام الأصلي", chipAllConsoles: "كل الأجهزة",
+          categoryLabel: "الفئة", consoleLabel: "النظام الأصلي", chipAllConsoles: "كل الأجهزة",
           statusLabel: "الحالة", chipAllStatuses: "كل الحالات",
           genreLabel: "النوع", genreAllGenres: "كل الأنواع",
           genreAction: "أكشن", genreAdventure: "مغامرات", genreRPG: "تقمّص أدوار", genreShooter: "تصويب", genreRacing: "سباقات", genrePlatformer: "منصات", genreFighting: "قتال", genrePuzzle: "ألغاز", genreStrategy: "إستراتيجية", genreSports: "رياضة", genreHorror: "رعب", genreSimulation: "محاكاة", genreRhythm: "إيقاع", genreVisualNovel: "رواية مرئية", genreOpenWorld: "عالم مفتوح",
@@ -10180,11 +10181,13 @@
         var sections = Array.prototype.slice.call(document.querySelectorAll('section'));
         var countEl = document.getElementById('resultCount');
         var noResults = document.getElementById('noResults');
-        var activeFilter = 'all';
-        var activeConsole = 'all';
-        var activeStatus = 'all';
-        var activeGroup = 'all';
-        var activeGenre = 'all';
+        var activeFilters = new Set();
+        var activeConsoles = new Set();
+        var activeStatuses = new Set();
+        var activeGroups = new Set();
+        var activeGenres = new Set();
+        function hasMergedSelection() { return activeFilters.size > 0 || activeGroups.size > 0; }
+        function hasAnySelection() { return hasMergedSelection() || activeConsoles.size > 0 || activeStatuses.size > 0 || activeGenres.size > 0; }
         var sortSelect = document.getElementById('sortSelect');
         var activeSort = 'default';
         var sortApplied = 'default';
@@ -10313,7 +10316,7 @@
         }
 
         function resetChips() {
-          activeFilter = 'all'; activeConsole = 'all'; activeStatus = 'all'; activeGroup = 'all'; activeGenre = 'all';
+          activeFilters.clear(); activeConsoles.clear(); activeStatuses.clear(); activeGroups.clear(); activeGenres.clear();
           mergedChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
           consoleChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-console-filter') === 'all' ? 'true' : 'false'); });
           statusChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-status-filter') === 'all' ? 'true' : 'false'); });
@@ -10584,11 +10587,13 @@
             var consoles = (el.getAttribute('data-console') || '').split(' ');
             var status = el.getAttribute('data-status');
             var group = el.getAttribute('data-group');
-            var filtersOk = (activeFilter === 'all' || cat === activeFilter) &&
-              (activeGroup === 'all' || group === activeGroup) &&
-              (activeConsole === 'all' || consoles.indexOf(activeConsole) !== -1) &&
-              (activeStatus === 'all' || status === activeStatus || (activeStatus === 'early' && el.hasAttribute('data-early'))) &&
-              (activeGenre === 'all' || el.getAttribute('data-genre') === activeGenre || el.getAttribute('data-genre2') === activeGenre);
+            var genre1 = el.getAttribute('data-genre');
+            var genre2 = el.getAttribute('data-genre2');
+            var mergedOk = !hasMergedSelection() || activeFilters.has(cat) || !!(group && activeGroups.has(group));
+            var consoleOk = activeConsoles.size === 0 || consoles.some(function (cs) { return activeConsoles.has(cs); });
+            var statusOk = activeStatuses.size === 0 || Array.from(activeStatuses).some(function (s) { return status === s || (s === 'early' && el.hasAttribute('data-early')); });
+            var genreOk = activeGenres.size === 0 || activeGenres.has(genre1) || !!(genre2 && activeGenres.has(genre2));
+            var filtersOk = mergedOk && consoleOk && statusOk && genreOk;
             var score = searching ? (filtersOk ? scoreCard(searchIndex[idx], queryTokens) : -1) : 0;
             var ok = filtersOk && (!searching || score >= 0);
             el.classList.toggle('hidden-card', !ok);
@@ -10610,28 +10615,20 @@
             var any = s.querySelector('.card[data-cat]:not(.hidden-card)');
             // Sections without filterable items (caveats) stay visible only on "all" with no term.
             if (!s.hasAttribute('data-section')) {
-              var showStatic = activeFilter === 'all' && activeGroup === 'all' && activeConsole === 'all' && activeStatus === 'all' && activeGenre === 'all' && !term && activeSort === 'default';
+              var showStatic = !hasAnySelection() && !term && activeSort === 'default';
               s.style.display = (any || showStatic) ? '' : 'none';
               return;
             }
             s.classList.toggle('all-hidden', !any);
           });
-          countEl.innerHTML = window.__countText ? window.__countText(visible, items.length, (activeFilter !== 'all' || activeGroup !== 'all' || activeConsole !== 'all' || activeStatus !== 'all' || activeGenre !== 'all' || !!term)) : ('Showing <b>' + visible + '</b> of ' + items.length + ' catalogue entries' + (activeFilter !== 'all' || activeGroup !== 'all' || activeConsole !== 'all' || activeStatus !== 'all' || activeGenre !== 'all' || term ? ' for this filter' : ''));
+          countEl.innerHTML = window.__countText ? window.__countText(visible, items.length, (hasAnySelection() || !!term)) : ('Showing <b>' + visible + '</b> of ' + items.length + ' catalogue entries' + (hasAnySelection() || term ? ' for this filter' : ''));
           noResults.classList.toggle('show', visible === 0);
           if (fabBadge) {
-            var activeMergedChip = null;
-            mergedChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true') activeMergedChip = c; });
-            var activeConsoleChip = null;
-            consoleChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true') activeConsoleChip = c; });
-            var activeStatusChip = null;
-            statusChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true') activeStatusChip = c; });
-            var activeGenreChip = null;
-            genreChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true') activeGenreChip = c; });
             var badgeParts = [];
-            if ((activeFilter !== 'all' || activeGroup !== 'all') && activeMergedChip) badgeParts.push(activeMergedChip.textContent.trim());
-            if (activeConsole !== 'all' && activeConsoleChip) badgeParts.push(activeConsoleChip.textContent.trim());
-            if (activeStatus !== 'all' && activeStatusChip) badgeParts.push(activeStatusChip.textContent.trim());
-            if (activeGenre !== 'all' && activeGenreChip) badgeParts.push(activeGenreChip.textContent.trim());
+            mergedChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true' && c.getAttribute('data-filter') !== 'all') badgeParts.push(c.textContent.trim()); });
+            consoleChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true' && c.getAttribute('data-console-filter') !== 'all') badgeParts.push(c.textContent.trim()); });
+            statusChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true' && c.getAttribute('data-status-filter') !== 'all') badgeParts.push(c.textContent.trim()); });
+            genreChips.forEach(function (c) { if (c.getAttribute('aria-pressed') === 'true' && c.getAttribute('data-genre-filter') !== 'all') badgeParts.push(c.textContent.trim()); });
             if (badgeParts.length) {
               fabBadge.textContent = badgeParts.join(' · ');
               fabBadge.hidden = false;
@@ -10644,8 +10641,7 @@
             }
           }
           if (filtersActiveCount) {
-            var activeCount = ((activeFilter !== 'all' || activeGroup !== 'all') ? 1 : 0) +
-              (activeConsole !== 'all' ? 1 : 0) + (activeStatus !== 'all' ? 1 : 0) + (activeGenre !== 'all' ? 1 : 0);
+            var activeCount = activeFilters.size + activeGroups.size + activeConsoles.size + activeStatuses.size + activeGenres.size;
             filtersActiveCount.textContent = activeCount ? '(' + activeCount + ')' : '';
             filtersActiveCount.hidden = !activeCount;
           }
@@ -10676,41 +10672,69 @@
           }
         }
 
+        function syncAllChip(chips, attr, hasSelection) {
+          chips.forEach(function (c) {
+            if (c.getAttribute(attr) === 'all') c.setAttribute('aria-pressed', hasSelection ? 'false' : 'true');
+          });
+        }
         mergedChips.forEach(function (chip) {
           chip.addEventListener('click', function () {
-            mergedChips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
-            chip.setAttribute('aria-pressed', 'true');
-            if (chip.hasAttribute('data-group-filter')) {
-              activeGroup = chip.getAttribute('data-group-filter');
-              activeFilter = 'all';
+            if (chip.getAttribute('data-filter') === 'all') {
+              activeFilters.clear(); activeGroups.clear();
+              mergedChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+            } else if (chip.hasAttribute('data-group-filter')) {
+              var gv = chip.getAttribute('data-group-filter');
+              if (activeGroups.has(gv)) { activeGroups.delete(gv); chip.setAttribute('aria-pressed', 'false'); }
+              else { activeGroups.add(gv); chip.setAttribute('aria-pressed', 'true'); }
+              syncAllChip(mergedChips, 'data-filter', hasMergedSelection());
             } else {
-              activeFilter = chip.getAttribute('data-filter');
-              activeGroup = 'all';
+              var fv = chip.getAttribute('data-filter');
+              if (activeFilters.has(fv)) { activeFilters.delete(fv); chip.setAttribute('aria-pressed', 'false'); }
+              else { activeFilters.add(fv); chip.setAttribute('aria-pressed', 'true'); }
+              syncAllChip(mergedChips, 'data-filter', hasMergedSelection());
             }
             apply();
           });
         });
         consoleChips.forEach(function (chip) {
           chip.addEventListener('click', function () {
-            consoleChips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
-            chip.setAttribute('aria-pressed', 'true');
-            activeConsole = chip.getAttribute('data-console-filter');
+            var v = chip.getAttribute('data-console-filter');
+            if (v === 'all') {
+              activeConsoles.clear();
+              consoleChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-console-filter') === 'all' ? 'true' : 'false'); });
+            } else {
+              if (activeConsoles.has(v)) { activeConsoles.delete(v); chip.setAttribute('aria-pressed', 'false'); }
+              else { activeConsoles.add(v); chip.setAttribute('aria-pressed', 'true'); }
+              syncAllChip(consoleChips, 'data-console-filter', activeConsoles.size > 0);
+            }
             apply();
           });
         });
         statusChips.forEach(function (chip) {
           chip.addEventListener('click', function () {
-            statusChips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
-            chip.setAttribute('aria-pressed', 'true');
-            activeStatus = chip.getAttribute('data-status-filter');
+            var v = chip.getAttribute('data-status-filter');
+            if (v === 'all') {
+              activeStatuses.clear();
+              statusChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-status-filter') === 'all' ? 'true' : 'false'); });
+            } else {
+              if (activeStatuses.has(v)) { activeStatuses.delete(v); chip.setAttribute('aria-pressed', 'false'); }
+              else { activeStatuses.add(v); chip.setAttribute('aria-pressed', 'true'); }
+              syncAllChip(statusChips, 'data-status-filter', activeStatuses.size > 0);
+            }
             apply();
           });
         });
         genreChips.forEach(function (chip) {
           chip.addEventListener('click', function () {
-            genreChips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
-            chip.setAttribute('aria-pressed', 'true');
-            activeGenre = chip.getAttribute('data-genre-filter');
+            var v = chip.getAttribute('data-genre-filter');
+            if (v === 'all') {
+              activeGenres.clear();
+              genreChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-genre-filter') === 'all' ? 'true' : 'false'); });
+            } else {
+              if (activeGenres.has(v)) { activeGenres.delete(v); chip.setAttribute('aria-pressed', 'false'); }
+              else { activeGenres.add(v); chip.setAttribute('aria-pressed', 'true'); }
+              syncAllChip(genreChips, 'data-genre-filter', activeGenres.size > 0);
+            }
             apply();
           });
         });
@@ -11296,6 +11320,7 @@
           var a = document.querySelector('#mergedChips .chip[data-filter="all"]'); if (a) a.click();
           var c = document.querySelector('.chip[data-console-filter="all"]'); if (c) c.click();
           var s = document.querySelector('.chip[data-status-filter="all"]'); if (s) s.click();
+          var g = document.querySelector('.chip[data-genre-filter="all"]'); if (g) g.click();
           if (q) { q.value = ''; q.dispatchEvent(new Event('input', { bubbles: true })); }
         }
         function jumpToCard(id) {
