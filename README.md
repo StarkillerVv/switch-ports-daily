@@ -170,7 +170,8 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 - Wololo.net — homebrew news
 - SwitchBrew wiki — homebrew release log
 - HB App Store (SwitchBru)
-- GBAtemp / GitHub — plus a direct GitHub scrub for ports listed in none of the above, each verified against its own repo
+- [Ultimate Switch Port Thread](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/) on GBAtemp, by ChanseyIsTheBest, the discussion home of the SwitchPorts list
+- GBAtemp forum and GitHub, checked directly, plus a direct GitHub scrub for ports listed in none of the above, each verified against its own repo
 
 ## Stats
 
