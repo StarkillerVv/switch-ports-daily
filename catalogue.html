@@ -553,42 +553,67 @@
       body.layout-grid .card:has(.show-more[aria-expanded="false"]) .show-more { align-self: stretch; text-align: center; }
       body.layout-grid .card:has(.show-more[aria-expanded="true"]) { grid-column: 1 / -1; }
 
-      /* COMPACT: one game per dense single-line row — 24px thumbnail,
-         title (truncated with an ellipsis when it does not fit), status
-         badge, original system and version; nothing wraps to a second
-         line. Tapping the row opens the full card, so a collapsed row
-         carries no button of its own. */
+      /* COMPACT: one game per dense two-line row — 24px thumbnail on the
+         left, spanning both lines. Line 1 is the game title (truncated
+         with an ellipsis when it does not fit), with the release status
+         shown as a colour mark only: the status badge collapses to a
+         small dot in the same colour the badge uses in the other
+         layouts, and its text is never painted. Line 2 is the rest —
+         original system and version. Tapping the row opens the full
+         card, so a collapsed row carries no button of its own. */
       body.layout-compact .grid { grid-template-columns: minmax(0, 1fr); gap: 4px; }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) {
-        flex-direction: row; flex-wrap: nowrap; align-items: center;
-        padding: 3px 10px; gap: 8px; min-width: 0;
+        display: grid;
+        grid-template-columns: 24px minmax(0, 1fr);
+        column-gap: 10px; row-gap: 1px;
+        align-items: center;
+        padding: 6px 10px; min-width: 0;
       }
-      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .card-head {
-        align-items: center; gap: 8px; flex: 1 1 auto; min-width: 0;
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .card-head { display: contents; }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .card-cover {
+        grid-column: 1; grid-row: 1 / span 2; align-self: center;
+        width: 24px; height: 32px;
       }
-      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .card-cover { width: 24px; height: 32px; }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) .card-head-text {
+        grid-column: 2; grid-row: 1;
         flex-direction: row; align-items: center; gap: 8px; flex-wrap: nowrap;
-        flex: 1 1 auto; min-width: 0;
+        min-width: 0;
       }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) h3 {
-        font-size: 14px; line-height: 1.2; white-space: nowrap;
+        font-size: 14px; line-height: 1.25; white-space: nowrap;
         overflow: hidden; text-overflow: ellipsis; min-width: 0;
       }
-      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges { flex-wrap: nowrap; flex: 0 1 auto; min-width: 0; gap: 4px; }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges { flex-wrap: nowrap; flex: none; align-items: center; gap: 6px; }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge {
-        padding: 2px 6px; white-space: nowrap; min-width: 0;
-        overflow: hidden; text-overflow: ellipsis;
+        padding: 2px 6px; white-space: nowrap;
       }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge:not(.status-released):not(.status-testing):not(.status-planned):not(.status-cancelled):not(.badge-new) { display: none; }
+      /* Status as a colour mark only: the badge becomes a 10px dot in
+         its status colour (the colour its badge text uses elsewhere on
+         the page). The text stays in the markup for screen readers but
+         is never painted. */
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-released,
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-testing,
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-planned,
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-cancelled {
+        width: 10px; height: 10px; min-width: 10px;
+        padding: 0; border-radius: 50%;
+        font-size: 0; line-height: 0; letter-spacing: 0;
+        color: transparent; overflow: hidden; flex: none;
+      }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-released { background: var(--ok); }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-testing { background: var(--warn); }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-planned { background: var(--info); }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .badges .badge.status-cancelled { background: var(--bad); }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) .facts,
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) .src { display: none; }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) .compact-meta {
-        display: flex; gap: 10px; flex-wrap: nowrap; align-items: center;
-        font-size: 12.5px; color: var(--ink-2); flex: none;
+        grid-column: 2; grid-row: 2;
+        display: flex; gap: 8px; flex-wrap: nowrap; align-items: center;
+        font-size: 12.5px; line-height: 1.3; color: var(--ink-2); min-width: 0;
       }
-      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .compact-meta .cm-sys { white-space: nowrap; }
-      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .compact-meta .cm-ver { max-width: 20vw; }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .compact-meta .cm-sys { white-space: nowrap; flex: none; }
+      body.layout-compact .card:has(.show-more[aria-expanded="false"]) .compact-meta .cm-ver { max-width: none; flex: 1 1 auto; min-width: 0; }
       body.layout-compact .card:has(.show-more[aria-expanded="false"]) .show-more { display: none; }
 
       .count-row { display: flex; align-items: center; gap: 2px 16px; flex-wrap: wrap; }
