@@ -15,7 +15,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-09** — 9 new ports, catalogue now 627 games ([full day](findings/2026-12-09.md))
+**2026-12-09** — 35 new ports, catalogue now 653 games ([full day](findings/2026-12-09.md))
 
 - **Magic: The Gathering — Duels of the Planeswalkers** (Xbox 360) — v1.0.0, released
 - **Magic: The Gathering — Duels of the Planeswalkers 2012** (Xbox 360) — v1.1.1, released
@@ -26,6 +26,32 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Soda Dungeon 2** (Android) — v0.1.0-test, released (early)
 - **PES 2021 (eFootball PES 2021 Mobile)** (Android) — v0.1.98, released (early)
 - **Open Syobon Action** (PC) — v1.0.2, released
+- **Bad Piggies** (Android) — v1.0.5, released
+- **Baldi's Basics Classic** (Android) — v1.0.0, released
+- **Banana Kong** (Android) — v1.0.0, released
+- **Bloons Adventure Time TD** (Android) — v1.0.3, released
+- **Bloons Pop!** (Android) — v1.0.0, released
+- **Bloons Supermonkey 2** (Android) — v1.0.0, released
+- **Bloons TD 5** (Android) — v1.0.2, released
+- **Bouncemasters** (Android) — v1.0.0, released
+- **Burger Shop** (Android) — v1.0.1, released
+- **Burger Shop 2** (Android) — v1.0.1, released
+- **Color Sheep** (Android) — v1.0.1, released
+- **Duke Dashington Remastered** (Android) — v1.0.0, released
+- **The Executive** (Android) — v1.0.0, released
+- **Happy Wheels** (Android) — v1.0.0, released
+- **Osmos** (Android) — v1.0.0, released
+- **Pizza vs. Skeletons** (Android) — v1.0.0, released
+- **Phigros** (Android) — v1.0.3, released
+- **Pocket Crystal League** (Android) — v1.0.0, released
+- **POINPY** (Android) — v1.0.1, released
+- **Poor Bunny!** (Android) — v1.0.0, released
+- **ZOOKEEPER DX** (Android) — v1.0.2, released
+- **Insaniquarium** (Android) — v1.0.1, released
+- **Marble Blast Collection** (PC) — v1.7.3s, released
+- **Bangai-O HD: Missile Fury** (Xbox 360) — v1.0.1, released
+- **A Kingdom for Keflings** (Xbox 360) — v1.0.1, released
+- **Mushihimesama Futari** (Xbox 360) — v1.0.4, released
 - Updates: Import Tuner Challenge → v1.0.0 (Early → Playable) · Lost Planet 3 → v0.3 (WIP → Early) · Jet Force Gemini → v1.0.0-alpha.1 (WIP → Early) · Guardian Heroes pre-release → Early · Need for Speed: Pro Street additional port → Early · 9Dragons → v1.0.3 · Prince of Persia: The Sands of Time → v1.1 · NieR Gestalt → v1.0.2 · Far Cry 3 → v1.5 · Fallout 3 → v1.0.3 · Oblivion (NoXblivion) → v1.0.3 · OutRunners → v1.4.4 · Ship of Harkinian → 9.3.2-nx1 · The SpongeBob SquarePants Movie and Skate 3 gained additional ports · LEGO Ninjago: Shadow of Ronin, Castlevania: Harmony of Despair, Project Zomboid, Mega Man 64 and Helltaker linked to their own repos
 
 **2026-12-08** — 38 new ports, catalogue now 618 games ([full day](findings/2026-12-08.md))
