@@ -1070,12 +1070,14 @@
          three ragged rows and left Stats alone on the third). All
          eight tabs share one size, labels centred. The label size is
          fluid — a share of the viewport width, floored and capped —
-         measured with real Barlow SemiBold metrics so the longest
-         label, "Recently added" (102px at the desktop 15px), holds
-         on one line inside its cell down to a 320px phone: at 320px
-         the cell leaves ~67px usable inside 1px side padding and
-         the label renders ~63px at the fluid 9.28px size; at 360px
-         the cell is 79px and the label renders ~71px at 10.44px.
+         but sized for readability rather than one-line fitting:
+         instead of shrinking the font so the longest label,
+         "Recently added", fits on a single line, the labels may wrap
+         inside their own cell (white-space: normal), so "Recently
+         added" runs on two short lines and every other label stays
+         on one line. Grid rows size to the tallest button, so both
+         rows stay even. At 360px the fluid size is the 14px cap; at
+         320px it is the 12.5px floor.
          This block sits after the base .viewbar / .view-btn rules
          above so it wins the cascade at phone widths (equal
          specificity, later source order). */
@@ -1086,7 +1088,9 @@
         }
         .view-btn {
           padding: 10px 1px;
-          font-size: clamp(9px, 2.9vw, 12.5px);
+          font-size: clamp(12.5px, 3.9vw, 14px);
+          white-space: normal;
+          line-height: 1.15;
           text-align: center;
         }
       }
