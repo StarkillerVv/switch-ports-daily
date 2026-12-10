@@ -170,10 +170,10 @@ Missing a port, or an entry is wrong? [Open an issue](https://github.com/Starkil
 
 Your port is listed here? Add this badge to your repo's README:
 
-[![Listed in All Games Ported to Switch](https://img.shields.io/badge/Listed%20in-All%20Games%20Ported%20to%20Switch-blue)](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
+[![Listed in switch-ports-daily](https://img.shields.io/badge/Listed%20in-switch--ports--daily-blue)](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
 
 ```markdown
-[![Listed in All Games Ported to Switch](https://img.shields.io/badge/Listed%20in-All%20Games%20Ported%20to%20Switch-blue)](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
+[![Listed in switch-ports-daily](https://img.shields.io/badge/Listed%20in-switch--ports--daily-blue)](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
 ```
 
 Missing a port — yours or someone else's? Open an [add-a-port request](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose). Submissions are checked twice a day.
