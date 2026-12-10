@@ -15,9 +15,10 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-10** — 1 new port, catalogue now 668 games ([full day](findings/2026-12-10.md))
+**2026-12-10** — 2 new ports, catalogue now 669 games ([full day](findings/2026-12-10.md))
 
 - **Kung Fu Chaos** (Xbox) — v0.6.3, released (early)
+- **Brother Hai's Pho Restaurant** (PC) — source-build only, WIP (added from a catalogue submission)
 - Updates: Mario Strikers Charged → v1.2.8 · Call of Duty: Advanced Warfare → v0.3.2 · Jet Force Gemini → v1.1.0-alpha.1 · Super Paper Mario → v0.5.4 · Torchlight gained the Rekindled additional port (v1.2.1) · F-Zero GX description updated (runs on a retail Switch at 60 FPS, still WIP)
 
 **2026-12-09** — 49 new ports, catalogue now 667 games ([full day](findings/2026-12-09.md))

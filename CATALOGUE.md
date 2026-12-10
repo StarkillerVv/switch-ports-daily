@@ -2,7 +2,7 @@
 
 Every unofficial game port for Nintendo Switch we have verified so far. Plain-language version of the full catalogue — the same list that lives on the [All Games Ported to Switch](https://github.com/StarkillerVv/switch-ports-daily) page.
 
-**Last updated:** 2026-12-10 — morning run (05:00 EST): 1 new game (Kung Fu Chaos), 1 additional-port note (Torchlight Rekindled) and 5 updates (Mario Strikers Charged v1.2.8, Call of Duty: Advanced Warfare v0.3.2, Jet Force Gemini v1.1.0-alpha.1, Super Paper Mario v0.5.4, F-Zero GX description — now runs on a retail Switch at 60 FPS, still WIP). Catalogue total: **668 games** (per-game counting, one card per game). (Switch 1 only).
+**Last updated:** 2026-12-10 — morning run (05:00 EST): 1 new game (Kung Fu Chaos), 1 additional-port note (Torchlight Rekindled) and 5 updates (Mario Strikers Charged v1.2.8, Call of Duty: Advanced Warfare v0.3.2, Jet Force Gemini v1.1.0-alpha.1, Super Paper Mario v0.5.4, F-Zero GX description — now runs on a retail Switch at 60 FPS, still WIP); plus 1 new game added from a catalogue submission (issue #2): Brother Hai's Pho Restaurant (WIP, source-build only). Catalogue total: **669 games** (per-game counting, one card per game). (Switch 1 only).
 
 ## How to read this list
 
@@ -42,6 +42,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Bloons Supermonkey 2 | Android, 2016 | Android loader | ChanseyIsTheBest (smk2_nx) | v1.0.0, 10 Sep 2026 — own Android game files required | [source](https://github.com/ChanseyIsTheBest/smk2_nx) |
 | Bloons TD 5 | Android, 2011 | Android loader | ChanseyIsTheBest (btd5_nx) | v1.0.2, 24 Sep 2026 — the Mobile edition; own Android game files required | [source](https://github.com/ChanseyIsTheBest/btd5_nx) |
 | Bouncemasters | Android, 2018 | Android loader | ChanseyIsTheBest (bouncemasters_nx) | v1.0.0, 3 Sep 2026 — own Android game files required | [source](https://github.com/ChanseyIsTheBest/bouncemasters_nx) |
+| Brother Hai's Pho Restaurant | PC | Native port (Godot) | brendongl (pho-anh-hai-switch) | Source-build only, no release yet (repo last pushed 22 Oct 2026) — WIP; own Steam copy required | [source](https://github.com/brendongl/pho-anh-hai-switch) |
 | Buckshot Roulette | PC | Native port (Godot, deko3d) | HolyJoey (buckshot-roulette-nx) | v1.0.0, 4 Dec 2026 — full release; own Steam copy required | [source](https://github.com/HolyJoey/buckshot-roulette-nx) |
 | Burger Shop | Android | Android loader | ChanseyIsTheBest (burgershop_nx) | v1.0.1, 15 Jul 2026 — own Android game files required | [source](https://github.com/ChanseyIsTheBest/burgershop_nx) |
 | Burger Shop 2 | Android | Android loader | ChanseyIsTheBest (burgershop2_nx) | v1.0.1, 15 Jul 2026 — own Android game files required | [source](https://github.com/ChanseyIsTheBest/burgershop2_nx) |
