@@ -15,11 +15,20 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-10** — 2 new ports, catalogue now 669 games ([full day](findings/2026-12-10.md))
+**2026-12-10** — 11 new ports, catalogue now 678 games ([full day](findings/2026-12-10.md))
 
 - **Kung Fu Chaos** (Xbox) — v0.6.3, released (early)
 - **Brother Hai's Pho Restaurant** (PC) — source-build only, WIP (added from a catalogue submission)
-- Updates: Mario Strikers Charged → v1.2.8 · Call of Duty: Advanced Warfare → v0.3.2 · Jet Force Gemini → v1.1.0-alpha.1 · Super Paper Mario → v0.5.4 · Torchlight gained the Rekindled additional port (v1.2.1) · F-Zero GX description updated (runs on a retail Switch at 60 FPS, still WIP)
+- **NFL Street 2** (Xbox) — v0.9.0, released (early)
+- **Sunset Riders** (Arcade) — v1.0.1, released
+- **Fuzion Frenzy** (Xbox) — v0.1.0, source-only release, WIP (added from a catalogue submission)
+- **Virtua Fighter 4: Final Tuned** (Arcade) — source-build only, WIP
+- **Space Station Silicon Valley** (Nintendo 64) — in development, WIP
+- **Castlevania ReVamped** (PC fan game) — v1.1.3, released (added from a catalogue submission)
+- **Crash Team Racing** (PlayStation) — CTR-NX 1.0, released
+- **American McGee's Alice** (PC) — v0.33.0-preview.4-switch, released (early)
+- **LEGO Pirates of the Caribbean** (Xbox 360) — "installer" release, released (early)
+- Updates: Mario Strikers Charged → v1.2.8 · Call of Duty: Advanced Warfare → v0.3.2 · Jet Force Gemini → v1.1.0-alpha.1 · Super Paper Mario → v0.5.4 · Torchlight gained the Rekindled additional port (v1.2.1) · F-Zero GX description updated (runs on a retail Switch at 60 FPS, still WIP) · Need for Speed: Carbon (Kaays) → v1.1.0 · Prototype → 1.2.0 · Kid Icarus: Uprising → v0.4.0 · Mass Effect → v0.3.0 · Sonic Riders → v0.13.7 · Crash Tag Team Racing → v0.1.2 (prerelease) · Oblivion (NoXblivion) → v1.0.8 · Watch Dogs gained the Blume additional port
 
 **2026-12-09** — 49 new ports, catalogue now 667 games ([full day](findings/2026-12-09.md))
 
@@ -187,6 +196,6 @@ Missing a port — yours or someone else's? Open an [add-a-port request](https:/
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-604-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-678-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
