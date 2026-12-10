@@ -479,7 +479,7 @@
       }
 
       section { margin-top: 34px; scroll-margin-top: 76px; }
-      section > h2 {
+      section > h2, #view-updates > h2 {
         font-family: "Barlow Condensed", sans-serif;
         font-size: 27px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em;
         margin: 0 0 4px;
@@ -897,7 +897,7 @@
         .meta-line { font-size: 14px; overflow-wrap: anywhere; }
         .meta-line a, footer a, .card a { overflow-wrap: anywhere; }
         section { margin-top: 28px; }
-        section > h2 { font-size: 24px; line-height: 1.15; }
+        section > h2, #view-updates > h2 { font-size: 24px; line-height: 1.15; }
         .section-note { font-size: 15.5px; }
         .callout { padding: 14px 14px; font-size: 15.5px; }
 
@@ -1462,6 +1462,7 @@
         </div>
       </div>
         <div class="alt-view" id="view-updates" hidden>
+          <h2 data-i18n="updatesTitle">Latest updates</h2>
           <p class="section-note" data-i18n="updatesNote">Every port with a recorded update date, most recently updated first. Select a game to jump to its catalogue entry.</p>
           <p class="view-count" id="updatesCount"></p>
           <div class="tl-list" id="updatesList"></div>
@@ -9084,6 +9085,7 @@
           sortStars: "Most stars",
           sortName: "Name A-Z",
           sortGenre: "Genre",
+          updatesTitle: "Latest updates",
           updatesNote: "Every port with a recorded update date, most recently updated first. Select a game to jump to its catalogue entry.",
           top100Note: "The 100 most-starred games on GitHub. Stars are counted per game: when a game has more than one port repository, the stars of all its repositories are added together — each row shows the combined total, with every repository's own count listed below it. Star counts checked 6 December 2026 — games without a GitHub repository are not ranked, and ties are ordered by title.",
           authorsTotalTpl: "{n} distinct authors",
@@ -9197,6 +9199,7 @@
           sortStars: "Plus d'étoiles",
           sortName: "Nom A–Z",
           sortGenre: "Genre",
+          updatesTitle: "Dernières mises à jour",
           updatesNote: "Tous les portages avec une date de mise à jour enregistrée, du plus récemment mis à jour au plus ancien. Sélectionnez un jeu pour aller à sa fiche du catalogue.",
           top100Note: "Les 100 jeux les plus étoilés sur GitHub. Les étoiles sont comptées par jeu : quand un jeu a plusieurs dépôts de port, les étoiles de tous ses dépôts sont additionnées — chaque ligne affiche le total combiné, avec le nombre de chaque dépôt indiqué en dessous. Nombre d'étoiles vérifié le 6 décembre 2026 — les jeux sans dépôt GitHub ne sont pas classés, et les égalités sont départagées par titre.",
           authorsTotalTpl: "{n} auteurs distincts",
@@ -9310,6 +9313,7 @@
           sortStars: "Más estrellas",
           sortName: "Nombre A–Z",
           sortGenre: "Género",
+          updatesTitle: "Últimas actualizaciones",
           updatesNote: "Todos los ports con una fecha de actualización registrada, del actualizado más recientemente al más antiguo. Seleccione un juego para ir a su ficha del catálogo.",
           top100Note: "Los 100 juegos con más estrellas en GitHub. Las estrellas se cuentan por juego: cuando un juego tiene más de un repositorio de port, las estrellas de todos sus repositorios se suman — cada fila muestra el total combinado, con el recuento de cada repositorio debajo. Recuento verificado el 6 de diciembre de 2026 — los juegos sin repositorio en GitHub no se clasifican y los empates se ordenan por título.",
           authorsTotalTpl: "{n} autores distintos",
@@ -9423,6 +9427,7 @@
           sortStars: "Meiste Sterne",
           sortName: "Name A–Z",
           sortGenre: "Genre",
+          updatesTitle: "Neueste Updates",
           updatesNote: "Jeder Port mit einem erfassten Aktualisierungsdatum, zuletzt aktualisierte zuerst. Wählen Sie ein Spiel, um zu seinem Katalogeintrag zu springen.",
           top100Note: "Die 100 Spiele mit den meisten GitHub-Sternen. Sterne werden pro Spiel gezählt: Hat ein Spiel mehr als ein Port-Repository, werden die Sterne aller seiner Repositorys addiert — jede Zeile zeigt die Gesamtsumme, darunter die Sternzahl jedes einzelnen Repositorys. Sternzahlen geprüft am 6. Dezember 2026 — Spiele ohne GitHub-Repository werden nicht gewertet, Gleichstände werden nach Titel sortiert.",
           authorsTotalTpl: "{n} verschiedene Autoren",
@@ -9536,6 +9541,7 @@
           sortStars: "Più stelle",
           sortName: "Nome A–Z",
           sortGenre: "Genere",
+          updatesTitle: "Ultimi aggiornamenti",
           updatesNote: "Ogni port con una data di aggiornamento registrata, dal più recentemente aggiornato al meno recente. Seleziona un gioco per andare alla sua scheda nel catalogo.",
           top100Note: "I 100 giochi con più stelle su GitHub. Le stelle sono contate per gioco: quando un gioco ha più di un repository di port, le stelle di tutti i suoi repository vengono sommate — ogni riga mostra il totale combinato, con il conteggio di ciascun repository indicato sotto. Conteggio verificato il 6 dicembre 2026 — i giochi senza repository GitHub non sono classificati e i pari merito sono ordinati per titolo.",
           authorsTotalTpl: "{n} autori distinti",
@@ -9649,6 +9655,7 @@
           sortStars: "Mais estrelas",
           sortName: "Nome A–Z",
           sortGenre: "Género",
+          updatesTitle: "Últimas atualizações",
           updatesNote: "Todos os ports com uma data de atualização registada, do atualizado mais recentemente para o mais antigo. Selecione um jogo para ir para a sua entrada no catálogo.",
           top100Note: "Os 100 jogos com mais estrelas no GitHub. As estrelas são contadas por jogo: quando um jogo tem mais de um repositório de port, as estrelas de todos os seus repositórios são somadas — cada linha mostra o total combinado, com a contagem de cada repositório indicada abaixo. Contagem verificada a 6 de dezembro de 2026 — jogos sem repositório no GitHub não são classificados e os empates são ordenados por título.",
           authorsTotalTpl: "{n} autores distintos",
@@ -9762,6 +9769,7 @@
           sortStars: "スターが多い順",
           sortName: "名前 A–Z",
           sortGenre: "ジャンル",
+          updatesTitle: "最新のアップデート",
           updatesNote: "更新日が記録されているすべての移植作品を、最近更新された順に表示します。ゲームを選択するとカタログの項目に移動します。",
           top100Note: "GitHubで最もスターの多いゲーム100作品。スターはゲーム単位で集計します：1つのゲームに複数の移植リポジトリがある場合、それらすべてのスター数を合計します — 各行には合計が表示され、その下に各リポジトリ個別のスター数が並びます。スター数は2026年12月6日に確認 — GitHubリポジトリのないゲームは対象外で、同数の場合はタイトル順です。",
           authorsTotalTpl: "{n} 人の作者",
@@ -9875,6 +9883,7 @@
           sortStars: "Больше всего звёзд",
           sortName: "Название A–Z",
           sortGenre: "Жанр",
+          updatesTitle: "Последние обновления",
           updatesNote: "Все порты с записанной датой обновления, сначала недавно обновлённые. Выберите игру, чтобы перейти к её записи в каталоге.",
           top100Note: "100 игр с наибольшим числом звёзд на GitHub. Звёзды считаются по играм: если у игры несколько репозиториев портов, звёзды всех её репозиториев суммируются — в каждой строке показан общий итог, а под ним — число звёзд каждого репозитория. Количество звёзд проверено 6 декабря 2026 года — игры без репозитория на GitHub не учитываются, при равенстве порядок определяется по названию.",
           authorsTotalTpl: "Всего авторов: {n}",
@@ -9988,6 +9997,7 @@
           sortStars: "Найбільше зірок",
           sortName: "Назва A–Z",
           sortGenre: "Жанр",
+          updatesTitle: "Останні оновлення",
           updatesNote: "Усі порти із записаною датою оновлення, спочатку нещодавно оновлені. Виберіть гру, щоб перейти до її запису в каталозі.",
           top100Note: "100 ігор із найбільшою кількістю зірок на GitHub. Зірки рахуються за іграми: якщо гра має кілька репозиторіїв портів, зірки всіх її репозиторіїв додаються — у кожному рядку показано загальний підсумок, а під ним — кількість зірок кожного репозиторію. Кількість зірок перевірено 6 грудня 2026 року — ігри без репозиторію на GitHub не враховуються, за рівності порядок визначається за назвою.",
           authorsTotalTpl: "Усього авторів: {n}",
@@ -10101,6 +10111,7 @@
           sortStars: "Najwięcej gwiazdek",
           sortName: "Nazwa A–Z",
           sortGenre: "Gatunek",
+          updatesTitle: "Najnowsze aktualizacje",
           updatesNote: "Wszystkie porty z zapisaną datą aktualizacji, od ostatnio aktualizowanych. Wybierz grę, aby przejść do jej wpisu w katalogu.",
           top100Note: "100 gier z największą liczbą gwiazdek na GitHubie. Gwiazdki liczone są na grę: gdy gra ma więcej niż jedno repozytorium portu, gwiazdki wszystkich jej repozytoriów są sumowane — każdy wiersz pokazuje łączną sumę, a pod nią liczbę gwiazdek każdego repozytorium. Liczbę gwiazdek sprawdzono 6 grudnia 2026 r. — gry bez repozytorium na GitHubie nie są uwzględniane, a remisy rozstrzyga kolejność alfabetyczna tytułów.",
           authorsTotalTpl: "{n} różnych autorów",
@@ -10214,6 +10225,7 @@
           sortStars: "Meeste sterren",
           sortName: "Naam A–Z",
           sortGenre: "Genre",
+          updatesTitle: "Laatste updates",
           updatesNote: "Elke port met een geregistreerde updatedatum, meest recent bijgewerkt eerst. Selecteer een game om naar het catalogusitem te gaan.",
           top100Note: "De 100 games met de meeste GitHub-sterren. Sterren worden per game geteld: heeft een game meer dan één port-repository, dan worden de sterren van al zijn repositories bij elkaar opgeteld — elke rij toont het gecombineerde totaal, met daaronder het aantal sterren van elke repository afzonderlijk. Aantal sterren gecontroleerd op 6 december 2026 — games zonder GitHub-repository worden niet gerangschikt en bij gelijke stand telt de titelvolgorde.",
           authorsTotalTpl: "{n} verschillende auteurs",
@@ -10327,6 +10339,7 @@
           sortStars: "En çok yıldız",
           sortName: "Ad A–Z",
           sortGenre: "Tür",
+          updatesTitle: "Son güncellemeler",
           updatesNote: "Kaydedilmiş bir güncelleme tarihi olan tüm portlar, en son güncellenen önce. Katalog kaydına gitmek için bir oyun seçin.",
           top100Note: "GitHub'da en çok yıldız alan 100 oyun. Yıldızlar oyun başına sayılır: bir oyunun birden fazla port deposu varsa, tüm depolarının yıldızları toplanır — her satırda birleşik toplam, altında ise her deponun kendi yıldız sayısı gösterilir. Yıldız sayıları 6 Aralık 2026'da kontrol edildi — GitHub deposu olmayan oyunlar sıralanmaz, eşitlikte başlık sırası geçerlidir.",
           authorsTotalTpl: "{n} farklı yazar",
@@ -10440,6 +10453,7 @@
           sortStars: "별 많은 순",
           sortName: "이름 A–Z",
           sortGenre: "장르",
+          updatesTitle: "최신 업데이트",
           updatesNote: "기록된 업데이트 날짜가 있는 모든 포트를 최근 업데이트순으로 표시합니다. 게임을 선택하면 카탈로그 항목으로 이동합니다.",
           top100Note: "GitHub에서 스타가 가장 많은 게임 100개. 스타는 게임 단위로 합산합니다: 한 게임에 포트 저장소가 여러 개 있으면 모든 저장소의 스타를 더합니다 — 각 행에는 합산된 총합이, 그 아래에는 각 저장소의 스타 수가 표시됩니다. 스타 수는 2026년 12월 6일에 확인했으며, GitHub 저장소가 없는 게임은 제외되고 동점인 경우 제목순으로 정렬합니다.",
           authorsTotalTpl: "총 {n}명의 제작자",
@@ -10553,6 +10567,7 @@
           sortStars: "星标最多",
           sortName: "名称 A–Z",
           sortGenre: "类型",
+          updatesTitle: "最新更新",
           updatesNote: "所有有记录更新日期的移植作品，按最近更新排序。选择一款游戏即可跳转到其目录条目。",
           top100Note: "GitHub 上星标最多的 100 款游戏。星标按游戏计算：当一款游戏有多个移植仓库时，其所有仓库的星标数相加 — 每行显示合并后的总数，下方列出每个仓库各自的星标数。星标数于 2026 年 12 月 6 日核查 — 没有 GitHub 仓库的游戏不参与排名，同分时按标题排序。",
           authorsTotalTpl: "共 {n} 位作者",
@@ -10666,6 +10681,7 @@
           sortStars: "الأكثر نجومًا",
           sortName: "الاسم A–Z",
           sortGenre: "النوع",
+          updatesTitle: "أحدث التحديثات",
           updatesNote: "كل منفذ له تاريخ تحديث مسجل، مرتب من الأحدث تحديثًا. اختر لعبة للانتقال إلى إدخالها في الكتالوج.",
           top100Note: "أكثر 100 لعبة نجومًا على GitHub. تُحسب النجوم لكل لعبة: عندما يكون للعبة أكثر من مستودع منفذ واحد، تُجمع نجوم جميع مستودعاتها معًا — يعرض كل صف المجموع الكلي، وتحته عدد نجوم كل مستودع على حدة. تم التحقق من أعداد النجوم في 6 ديسمبر 2026 — الألعاب التي ليس لها مستودع على GitHub غير مصنفة، وعند التعادل يكون الترتيب حسب العنوان.",
           authorsTotalTpl: "{n} مؤلفًا مختلفًا",
