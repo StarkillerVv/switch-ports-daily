@@ -15,6 +15,11 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-10** — 1 new port, catalogue now 668 games ([full day](findings/2026-12-10.md))
+
+- **Kung Fu Chaos** (Xbox) — v0.6.3, released (early)
+- Updates: Mario Strikers Charged → v1.2.8 · Call of Duty: Advanced Warfare → v0.3.2 · Jet Force Gemini → v1.1.0-alpha.1 · Super Paper Mario → v0.5.4 · Torchlight gained the Rekindled additional port (v1.2.1) · F-Zero GX description updated (runs on a retail Switch at 60 FPS, still WIP)
+
 **2026-12-09** — 49 new ports, catalogue now 667 games ([full day](findings/2026-12-09.md))
 
 - **Magic: The Gathering — Duels of the Planeswalkers** (Xbox 360) — v1.0.0, released
@@ -112,21 +117,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Pokémon Black and White** (Nintendo DS) — v0.2.9, WIP (unverified)
 - Updates: NieR Gestalt → v1.0.1 released · GTA IV (GTA4NX) → v158 build · Super Paper Mario → v0.5.3 · Phantasy Star Online Episode I & II Plus → v1.2.0 · Jak additional port → v1.1.0 · GoldenEye 007 gained an additional port · Alien vs Predator Gold and Unreal linked to their own repos · Kid Icarus: Uprising → v0.3.9 (repo renamed UprisingRecompiled) · Mass Effect 2, The Amazing Spider-Man 2 and Ultimate Spider-Man: Total Mayhem identified (VibePorter / boraeskicioglu) · 13 additional ports noted (Sonic Heroes, Quake II, SegaSonic, Sleeping Dogs, Sonic & SEGA All-Stars Racing, Sonic 3 A.I.R., Sonic 4 Episode II, Sonic CD, Super Mario 64 Co-op, Super Mario War, Wolfenstein 3D, GTA: San Andreas, Demon's Souls unverified) · Demon's Souls → v0.2 · Beat Banger → v5.8 · Fallout 3 → v1.0.2 · Rainbow Six: Shadow Vanguard → v1.0.1 · Knuckles' Chaotix → v1.0.4 · Splinter Cell: Pandora Tomorrow → v0.4.1 · TimeShift first GitHub release · Mario Kart: Double Dash!! → v2.0.8 · Minecraft: Java Edition (Horizon NX) → v2.2.2 · Dragon Ball Z: Budokai Tenkaichi 3 → v2.2.2 · Sonic Riders → v0.13.5 · The Wind Waker HD → v1.3.0 · 16 additional ports noted (Diablo, NFS: Pro Street, Phantom Hourglass, Symphony of the Night, Liero, Legend of Sword and Fairy, Super Mario War, Tyrian, Beat Banger, Dark Souls II, Eldritch, God of War, Jak and Daxter, Halo: CE, Quake, Half-Life unverified) · Sleeping Dogs gained the SDNX additional port · Sonic the Hedgehog 4: Episode II's two cards merged into one
 
-**2026-12-07** — 12 new ports, catalogue now 581 games ([full day](findings/2026-12-07.md))
-
-- **Rainbow Six: Shadow Vanguard** (Android) — v1.0.0, released
-- **Harry Potter and the Prisoner of Azkaban** (PC) — v0.1.0, source-build
-- **Splinter Cell: Conviction** (Android) — v0.0.1, WIP
-- **Iron Man 2** (iOS) — WIP
-- **Fallout 3** (Xbox 360) — v1.0.1, released
-- **Need for Speed: Pro Street** (Xbox 360) — v0.5.0, released
-- **Beat Banger** (PC) — v4.7, released (pre-alpha)
-- **Angry Birds Seasons** (Android) — v1.0.0, released
-- **Angry Birds Rio** (Android) — v1.0.0, released
-- **Angry Birds Star Wars** (Android) — v1.0.0, released
-- **To Heart** (PC) — v0.2 nightly, WIP
-- **Friday Night Funkin' — Switch Funkin'** (PC) — v1.0.4, released
-- Updates: Illusion of Gaia attributed (mrOt4, babel-recomp v1.0.1, hardware-tested start to finish) · Gears of War 2 own-repo link (VasilkovND) · Granny author/repo filled (xflipperkast) · Halo: Combat Evolved port renamed SlipstreamCE
+- [2026-12-07](findings/2026-12-07.md) — 12 new ports; catalogue 581 games
 
 - [2026-12-06](findings/2026-12-06.md) — 5 new ports; catalogue 569 games
 
