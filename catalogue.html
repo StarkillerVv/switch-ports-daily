@@ -336,6 +336,16 @@
         font: inherit; font-weight: 600; color: var(--accent);
         text-decoration: underline; text-underline-offset: 2px;
       }
+      /* Today view — the "Updated today" and "New features" sections
+         that follow the day's additions */
+      .today-section { margin-top: 28px; }
+      .today-section > h3 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 24px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em;
+        margin: 0 0 10px;
+      }
+      .feature-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+      .feature-list li { font-size: 15px; line-height: 1.45; color: var(--ink-2); }
 
       /* Collapsible filters: search stays visible; sort and the Filters
          toggle sit on their own row; the chip rows live in the panel */
@@ -9044,6 +9054,7 @@
           viewUpdates: "Updates",
           viewToday: "Today",
           todayEmpty: "Nothing added today yet.",
+          updatedToday: "Updated today", newFeatures: "New features",
           sortLabel: "Sort",
           sortDefault: "Default",
           sortAdded: "Newest added",
@@ -9156,6 +9167,7 @@
           viewUpdates: "Mises à jour",
           viewToday: "Aujourd'hui",
           todayEmpty: "Rien n'a encore été ajouté aujourd'hui.",
+          updatedToday: "Mis à jour aujourd'hui", newFeatures: "Nouveautés",
           sortLabel: "Trier",
           sortDefault: "Par défaut",
           sortAdded: "Ajouts les plus récents",
@@ -9268,6 +9280,7 @@
           viewUpdates: "Actualizaciones",
           viewToday: "Hoy",
           todayEmpty: "Aún no se ha añadido nada hoy.",
+          updatedToday: "Actualizados hoy", newFeatures: "Novedades",
           sortLabel: "Ordenar",
           sortDefault: "Predeterminado",
           sortAdded: "Añadidos más recientes",
@@ -9380,6 +9393,7 @@
           viewUpdates: "Aktualisierungen",
           viewToday: "Heute",
           todayEmpty: "Heute wurde noch nichts hinzugefügt.",
+          updatedToday: "Heute aktualisiert", newFeatures: "Neue Funktionen",
           sortLabel: "Sortieren",
           sortDefault: "Standard",
           sortAdded: "Neueste Ergänzungen",
@@ -9492,6 +9506,7 @@
           viewUpdates: "Aggiornamenti",
           viewToday: "Oggi",
           todayEmpty: "Oggi non è stato ancora aggiunto niente.",
+          updatedToday: "Aggiornati oggi", newFeatures: "Novità",
           sortLabel: "Ordina",
           sortDefault: "Predefinito",
           sortAdded: "Aggiunti di recente",
@@ -9604,6 +9619,7 @@
           viewUpdates: "Atualizações",
           viewToday: "Hoje",
           todayEmpty: "Ainda nada foi adicionado hoje.",
+          updatedToday: "Atualizados hoje", newFeatures: "Novidades",
           sortLabel: "Ordenar",
           sortDefault: "Padrão",
           sortAdded: "Adicionados mais recentes",
@@ -9716,6 +9732,7 @@
           viewUpdates: "更新",
           viewToday: "今日",
           todayEmpty: "今日はまだ何も追加されていません。",
+          updatedToday: "今日の更新", newFeatures: "新機能",
           sortLabel: "並び替え",
           sortDefault: "デフォルト",
           sortAdded: "追加が新しい順",
@@ -9828,6 +9845,7 @@
           viewUpdates: "Обновления",
           viewToday: "Сегодня",
           todayEmpty: "Сегодня пока ничего не добавлено.",
+          updatedToday: "Обновлено сегодня", newFeatures: "Новые функции",
           sortLabel: "Сортировка",
           sortDefault: "По умолчанию",
           sortAdded: "Сначала новые добавления",
@@ -9940,6 +9958,7 @@
           viewUpdates: "Оновлення",
           viewToday: "Сьогодні",
           todayEmpty: "Сьогодні ще нічого не додано.",
+          updatedToday: "Оновлено сьогодні", newFeatures: "Нові функції",
           sortLabel: "Сортування",
           sortDefault: "За замовчуванням",
           sortAdded: "Спочатку нові додавання",
@@ -10052,6 +10071,7 @@
           viewUpdates: "Aktualizacje",
           viewToday: "Dzisiaj",
           todayEmpty: "Dziś nic jeszcze nie dodano.",
+          updatedToday: "Zaktualizowano dziś", newFeatures: "Nowe funkcje",
           sortLabel: "Sortuj",
           sortDefault: "Domyślnie",
           sortAdded: "Najnowsze dodane",
@@ -10164,6 +10184,7 @@
           viewUpdates: "Updates",
           viewToday: "Vandaag",
           todayEmpty: "Er is vandaag nog niets toegevoegd.",
+          updatedToday: "Vandaag bijgewerkt", newFeatures: "Nieuwe functies",
           sortLabel: "Sorteren",
           sortDefault: "Standaard",
           sortAdded: "Nieuwste toevoegingen",
@@ -10276,6 +10297,7 @@
           viewUpdates: "Güncellemeler",
           viewToday: "Bugün",
           todayEmpty: "Bugün henüz hiçbir şey eklenmedi.",
+          updatedToday: "Bugün güncellenenler", newFeatures: "Yeni özellikler",
           sortLabel: "Sırala",
           sortDefault: "Varsayılan",
           sortAdded: "En yeni eklenenler",
@@ -10388,6 +10410,7 @@
           viewUpdates: "업데이트",
           viewToday: "오늘",
           todayEmpty: "오늘은 아직 추가된 것이 없습니다.",
+          updatedToday: "오늘 업데이트", newFeatures: "새 기능",
           sortLabel: "정렬",
           sortDefault: "기본값",
           sortAdded: "최근 추가순",
@@ -10500,6 +10523,7 @@
           viewUpdates: "更新",
           viewToday: "今天",
           todayEmpty: "今天还没有添加任何内容。",
+          updatedToday: "今日更新", newFeatures: "新功能",
           sortLabel: "排序",
           sortDefault: "默认",
           sortAdded: "最新添加",
@@ -10612,6 +10636,7 @@
           viewUpdates: "التحديثات",
           viewToday: "اليوم",
           todayEmpty: "لم تتم إضافة أي شيء اليوم بعد.",
+          updatedToday: "تم التحديث اليوم", newFeatures: "ميزات جديدة",
           sortLabel: "فرز",
           sortDefault: "الافتراضي",
           sortAdded: "الأحدث إضافة",
@@ -12319,12 +12344,27 @@
           });
         }
 
+        /* ---------- Site features by date (baked into the page) ----------
+           Shown in the Today view under "New features" on their date.
+           The texts are content, so they stay in English in every
+           language, like the catalogue prose. */
+        var SITE_FEATURES = [
+          { date: "2026-12-09", text: "Genre tags on every game, with a genre filter and sort by genre" },
+          { date: "2026-12-09", text: "Filters are now multi-select: pick several systems, statuses or genres at once" },
+          { date: "2026-12-09", text: "New publisher categories: Konami, Ubisoft and Square Enix" },
+          { date: "2026-12-09", text: "New Today view, showing only what is new that day" },
+          { date: "2026-12-09", text: "New RSS feed for the catalogue, one item per day" }
+        ];
+
         /* ---------- Today: ports added on the viewer's local today ----------
            Same local-date parsing as the header stats: data-added split
            into a local Date, whole days counted from the viewer's today.
-           Additions only (age 0). When nothing was added today, an honest
-           empty state links over to Recently added — an older day is
-           never shown under the Today label. */
+           Additions first (age 0), then an "Updated today" section for
+           ports whose data-released is today but that were added earlier
+           (so a game never appears twice), then any site features dated
+           today. The honest empty state — linking over to Recently
+           added — shows only when all three sections are empty; an
+           older day is never shown under the Today label. */
         function renderToday() {
           var host = document.getElementById('todayGroups');
           var head = document.getElementById('todayHeading');
@@ -12342,7 +12382,11 @@
             return age === 0;
           }).sort(function (a, b) { return a.title.localeCompare(b.title); });
           head.textContent = dayLabel(todayIso) + ' — ' + portsText(items.length);
-          if (!items.length) {
+          var updItems = records.filter(function (r) {
+            return r.released === todayIso && r.added !== todayIso;
+          }).sort(function (a, b) { return a.title.localeCompare(b.title); });
+          var feats = SITE_FEATURES.filter(function (f) { return f.date === todayIso; });
+          if (!items.length && !updItems.length && !feats.length) {
             var empty = el('p', 'recent-empty');
             empty.appendChild(document.createTextNode(tr('todayEmpty') + ' '));
             var link = el('button', 'today-recent-link', tr('recentHeading'));
@@ -12352,6 +12396,7 @@
             host.appendChild(empty);
             return;
           }
+          if (items.length) {
           var ul = el('ul', 'recent-list');
           items.forEach(function (r) {
             var li = el('li');
@@ -12382,6 +12427,47 @@
             ul.appendChild(li);
           });
           host.appendChild(ul);
+          }
+          if (updItems.length) {
+            var updSection = el('div', 'today-section');
+            updSection.appendChild(el('h3', null, tr('updatedToday')));
+            var updList = el('div', 'tl-list');
+            updItems.forEach(function (r) {
+              var b = el('button', 'tl-row upd-row'); b.type = 'button';
+              if (r.cover) {
+                var im = document.createElement('img');
+                im.className = 'tl-cover'; im.src = r.cover; im.alt = '';
+                im.width = 30; im.height = 40; im.loading = 'lazy'; im.decoding = 'async';
+                b.appendChild(im);
+              } else {
+                var ph = el('span', 'tl-cover-none'); ph.setAttribute('aria-hidden', 'true');
+                b.appendChild(ph);
+              }
+              var line1 = el('span', 'upd-line1');
+              line1.appendChild(el('span', 'tl-title upd-title', r.title));
+              line1.appendChild(el('span', 'upd-info', r.version || ''));
+              b.appendChild(line1);
+              var line2 = el('span', 'upd-line2');
+              var pill = pillInfo(r.el);
+              line2.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
+              line2.appendChild(el('span', 'upd-date', dayLabel(r.released)));
+              b.appendChild(line2);
+              b.addEventListener('click', function () { jumpToCard(r.id); });
+              updList.appendChild(b);
+            });
+            updSection.appendChild(updList);
+            host.appendChild(updSection);
+          }
+          if (feats.length) {
+            var featSection = el('div', 'today-section');
+            featSection.appendChild(el('h3', null, tr('newFeatures')));
+            var featList = el('ul', 'feature-list');
+            feats.forEach(function (f) {
+              featList.appendChild(el('li', null, f.text));
+            });
+            featSection.appendChild(featList);
+            host.appendChild(featSection);
+          }
         }
 
         /* ---------- Recently added: rolling weeks from data-added ----------
