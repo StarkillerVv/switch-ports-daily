@@ -278,8 +278,9 @@
       }
       .port-row .badge-new { margin-left: 8px; vertical-align: 1px; }
 
-      /* Recently added */
-      .recent-panel > h2 {
+      /* Recently added — and every other alt view's title (.view-title),
+         so all view headings share exactly this one style and size */
+      .recent-panel > h2, .view-title {
         font-family: "Barlow Condensed", sans-serif;
         font-size: 27px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em;
         margin: 0 0 4px;
@@ -479,7 +480,7 @@
       }
 
       section { margin-top: 34px; scroll-margin-top: 76px; }
-      section > h2, #view-updates > h2 {
+      section > h2 {
         font-family: "Barlow Condensed", sans-serif;
         font-size: 27px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em;
         margin: 0 0 4px;
@@ -897,7 +898,7 @@
         .meta-line { font-size: 14px; overflow-wrap: anywhere; }
         .meta-line a, footer a, .card a { overflow-wrap: anywhere; }
         section { margin-top: 28px; }
-        section > h2, #view-updates > h2 { font-size: 24px; line-height: 1.15; }
+        section > h2 { font-size: 24px; line-height: 1.15; }
         .section-note { font-size: 15.5px; }
         .callout { padding: 14px 14px; font-size: 15.5px; }
 
@@ -922,27 +923,6 @@
         .recent-chip { min-height: 44px; padding: 10px 14px; font-size: 14.5px; }
         .recent-list { gap: 8px; }
         .result-count { font-size: 14px; line-height: 1.55; margin-top: 4px; }
-
-        /* Views tab bar on phones: an even 4 x 2 grid inside the same
-           pill, instead of the desktop free wrap (which folded into
-           three ragged rows and left Stats alone on the third). All
-           eight tabs share one size, labels centred. The label size is
-           fluid — a share of the viewport width, floored and capped —
-           measured with real Barlow SemiBold metrics so the longest
-           label, "Recently added" (102px at the desktop 15px), holds
-           on one line inside its cell down to a 320px phone: at 320px
-           the cell leaves ~67px usable inside 1px side padding and
-           the label renders ~63px at the fluid 9.28px size; at 360px
-           the cell is 79px and the label renders ~71px at 10.44px. */
-        .viewbar {
-          display: grid;
-          grid-template-columns: repeat(4, minmax(0, 1fr));
-        }
-        .view-btn {
-          padding: 10px 1px;
-          font-size: clamp(9px, 2.9vw, 12.5px);
-          text-align: center;
-        }
 
         /* Layout switcher on phones: the segmented List / Grid /
            Compact control leaves the row entirely and the icon button
@@ -1084,6 +1064,31 @@
       .view-btn[aria-pressed="true"]:hover { background: var(--accent); color: #fff; }
       @media (prefers-color-scheme: dark) {
         .view-btn[aria-pressed="true"], .view-btn[aria-pressed="true"]:hover { color: #241100; }
+      }
+      /* Views tab bar on phones: an even 4 x 2 grid inside the same
+         pill, instead of the desktop free wrap (which folded into
+         three ragged rows and left Stats alone on the third). All
+         eight tabs share one size, labels centred. The label size is
+         fluid — a share of the viewport width, floored and capped —
+         measured with real Barlow SemiBold metrics so the longest
+         label, "Recently added" (102px at the desktop 15px), holds
+         on one line inside its cell down to a 320px phone: at 320px
+         the cell leaves ~67px usable inside 1px side padding and
+         the label renders ~63px at the fluid 9.28px size; at 360px
+         the cell is 79px and the label renders ~71px at 10.44px.
+         This block sits after the base .viewbar / .view-btn rules
+         above so it wins the cascade at phone widths (equal
+         specificity, later source order). */
+      @media (max-width: 760px) {
+        .viewbar {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+        .view-btn {
+          padding: 10px 1px;
+          font-size: clamp(9px, 2.9vw, 12.5px);
+          text-align: center;
+        }
       }
       body.alt-view-on .cat-section { display: none !important; }
       body.alt-view-on #noResults { display: none !important; }
@@ -1462,12 +1467,13 @@
         </div>
       </div>
         <div class="alt-view" id="view-updates" hidden>
-          <h2 data-i18n="updatesTitle">Latest updates</h2>
+          <h2 class="view-title" data-i18n="updatesTitle">Latest updates</h2>
           <p class="section-note" data-i18n="updatesNote">Every port with a recorded update date, most recently updated first. Select a game to jump to its catalogue entry.</p>
           <p class="view-count" id="updatesCount"></p>
           <div class="tl-list" id="updatesList"></div>
         </div>
         <div class="alt-view" id="view-top100" hidden>
+          <h2 class="view-title" data-i18n="viewTop100">Top 100</h2>
           <p class="section-note" data-i18n="top100Note">The 100 most-starred games on GitHub. Stars are counted per game: when a game has more than one port repository, the stars of all its repositories are added together — each row shows the combined total, with every repository's own count listed below it. Star counts checked 6 December 2026 — games without a GitHub repository are not ranked, and ties are ordered by title.</p>
           <p class="view-count" id="top100Count"></p>
           <div class="tl-list" id="top100List"></div>
@@ -12107,6 +12113,7 @@
         function renderTable() {
           var host = document.getElementById('view-table');
           host.textContent = '';
+          host.appendChild(el('h2', 'view-title', tr('viewTable')));
           host.appendChild(el('p', 'sort-hint', tr('sortHint')));
           var cols = [
             { key: 'title', label: tr('colGame') },
@@ -12184,6 +12191,7 @@
         function renderAuthors() {
           var host = document.getElementById('view-authors');
           host.textContent = '';
+          host.appendChild(el('h2', 'view-title', tr('viewAuthors')));
           host.appendChild(el('p', 'author-total', tr('authorsTotalTpl').replace('{n}', authorList.length)));
           var list = el('div', 'author-list');
           authorList.forEach(function (a, i) {
@@ -12249,6 +12257,7 @@
           var host = document.getElementById('view-stats');
           var keyEl = host.querySelector('.status-key');
           host.textContent = '';
+          host.appendChild(el('h2', 'view-title', tr('viewStats')));
           var total = el('div', 'stats-block');
           var big = el('div', 'stats-total', String(records.length));
           big.appendChild(el('span', null, tr('statsTotal')));
