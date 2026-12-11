@@ -17,11 +17,11 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-11**, 2 new ports, catalogue now 711 games ([full day](findings/2026-12-11.md))
+**2026-12-11**, 3 new ports, catalogue now 712 games ([full day](findings/2026-12-11.md))
 
 - Updates: Fuzion Frenzy -> v0.1.4 - Sunset Riders -> v1.0.3 - Sonic Riders -> v0.14.1 - gtav-nx activity noted (v0.1.0 source-only tag, no prebuilt release)
-- New ports: Final Fantasy XI (WIP, online) - MiiBumms Mega Item Mod (Playable, online and local)
-- New feature: Multiplayer filter (Online, LAN, Local), 57 games tagged so far
+- New ports: Final Fantasy XI (WIP, online) - MiiBumms Mega Item Mod (Playable, online and local) - Super Mario Bros. 35 (fan server revival, online)
+- New feature: Multiplayer filter (Online, LAN, Local), 58 games tagged so far
 
 **2026-12-10**, 11 new ports, catalogue now 678 games ([full day](findings/2026-12-10.md))
 
