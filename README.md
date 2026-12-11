@@ -19,7 +19,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 **2026-12-11**, 3 new ports, catalogue now 712 games ([full day](findings/2026-12-11.md))
 
-- Updates: Fuzion Frenzy -> v0.1.4 - Sunset Riders -> v1.0.3 - Sonic Riders -> v0.14.1 - gtav-nx activity noted (v0.1.0 source-only tag, no prebuilt release)
+- Updates: Fuzion Frenzy -> v0.1.4 - Sunset Riders -> v1.0.3 - Sonic Riders -> v0.14.1 - Need for Speed: Pro Street -> 0.11.1 Beta4 - Need for Speed: Most Wanted (2012) gained the mw12-nx additional port (v0.1.0) - gtav-nx activity noted (v0.1.0 source-only tag, no prebuilt release)
 - New ports: Final Fantasy XI (WIP, online) - MiiBumms Mega Item Mod (Playable, online and local) - Super Mario Bros. 35 (fan server revival, online)
 - New feature: Multiplayer filter (Online, LAN, Local), 58 games tagged so far
 
