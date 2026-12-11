@@ -130,6 +130,30 @@
       .lang-item .lang-check { flex: none; width: 1em; color: var(--accent-ink); font-weight: 700; visibility: hidden; }
       .lang-item[aria-checked="true"] .lang-check { visibility: visible; }
       @media (prefers-reduced-motion: reduce) { .lang-btn .lang-chevron { transition: none; } }
+      /* Icon link buttons on the same header row as the language
+         selector: same pill family as the language button (raised
+         background, hairline border, shadow), icon only, no labels.
+         The row never wraps — the language wrap may shrink (its name
+         ellipsises) and the buttons step down a size on phones so all
+         five hold the line beside it. */
+      .header-row { display: flex; align-items: flex-start; gap: 8px; flex-wrap: nowrap; }
+      .header-row .lang-menu-wrap { min-width: 0; }
+      .site-links { display: inline-flex; align-items: center; gap: 6px; flex: none; margin-top: 4px; }
+      .site-link {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 2.75rem; height: 2.75rem; flex: none;
+        background: var(--bg-raised); color: var(--ink);
+        border: 1px solid var(--line); border-radius: 999px;
+        box-shadow: var(--shadow); text-decoration: none;
+      }
+      .site-link svg { width: 19px; height: 19px; display: block; }
+      .site-link:hover { background: var(--bg-sunken); }
+      .site-link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+      @media (max-width: 640px) {
+        .site-links { gap: 4px; }
+        .site-link { width: 2.25rem; height: 2.25rem; }
+        .site-link svg { width: 16px; height: 16px; }
+      }
       h1 {
         font-family: "Barlow Condensed", sans-serif;
         font-weight: 700;
@@ -1250,6 +1274,7 @@
       <header class="top">
         <div class="tid" data-i18n="tid">UNOFFICIAL / HOMEBREW PORTS ONLY · MODDED SWITCH (ATMOSPHÈRE) REQUIRED · BRING YOUR OWN GAME FILES · EVERY LEGITIMATE PORT IS FREE</div>
         <h1 data-i18n-html="title">All games ported to <span class="nx">Switch</span></h1>
+        <div class="header-row">
         <div class="lang-menu-wrap">
           <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
             <span class="lang-globe" aria-hidden="true">🌐</span>
@@ -1273,6 +1298,14 @@
             <button type="button" class="lang-item" role="menuitemradio" aria-checked="false" data-lang="zh" tabindex="-1"><span class="lang-check" aria-hidden="true">✓</span>中文（简体）</button>
             <button type="button" class="lang-item" role="menuitemradio" aria-checked="false" data-lang="ar" tabindex="-1"><span class="lang-check" aria-hidden="true">✓</span>العربية</button>
           </div>
+        </div>
+        <nav class="site-links" aria-label="Site links">
+          <a class="site-link" href="https://starkillervv.github.io/switch-ports-daily/feed.xml" target="_blank" rel="noopener" aria-label="RSS feed" title="RSS feed"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9zM6.18 15.64a2.18 2.18 0 1 0 0 4.36 2.18 2.18 0 0 0 0-4.36z"/></svg></a>
+          <a class="site-link" href="https://github.com/StarkillerVv/switch-ports-daily" target="_blank" rel="noopener" aria-label="GitHub repo" title="GitHub repo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+          <a class="site-link" href="https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/" target="_blank" rel="noopener" aria-label="GBAtemp thread" title="GBAtemp thread"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.48 2 2 5.64 2 10.13c0 2.88 1.84 5.4 4.55 6.84-.16 1.03-.68 2.6-1.7 3.7 0 0 2.97-.18 5.1-1.5.54.1 1.09.16 1.65.16 5.52 0 10-3.64 10-8.13S17.52 2 12 2zM7 8.9a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3zm5 0a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3zm5 0a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3z"/></svg></a>
+          <a class="site-link" href="https://www.reddit.com/user/switch-ports-daily/" target="_blank" rel="noopener" aria-label="Reddit" title="Reddit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><defs><mask id="redditCut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><g fill="#fff"><ellipse cx="12" cy="14.8" rx="7.2" ry="5.2"/><circle cx="4.8" cy="12.4" r="1.8"/><circle cx="19.2" cy="12.4" r="1.8"/><circle cx="18.9" cy="4.9" r="1.25"/></g><g fill="#000"><circle cx="9.1" cy="13.9" r="1.05"/><circle cx="14.9" cy="13.9" r="1.05"/></g><path d="M9.2 16.7c.85.68 1.78 1 2.8 1s1.95-.32 2.8-1" fill="none" stroke="#000" stroke-width="1.05" stroke-linecap="round"/></mask></defs><path d="M13.1 10 17 5.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect width="24" height="24" mask="url(#redditCut)"/></svg></a>
+          <a class="site-link" href="https://x.com/SwitchPortDaily" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+        </nav>
         </div>
         <div class="stats">
           <div class="stat"><b id="statTotal">678</b><span class="stat-full" data-i18n="statGames">games in this catalogue</span><span class="stat-short" data-i18n="statGamesShort" aria-hidden="true">games</span></div>
@@ -12579,7 +12612,8 @@
           { date: "2026-12-09", text: "Filters are now multi-select: pick several systems, statuses or genres at once" },
           { date: "2026-12-09", text: "New publisher categories: Konami, Ubisoft and Square Enix" },
           { date: "2026-12-09", text: "New Today view, showing only what is new that day" },
-          { date: "2026-12-09", text: "New RSS feed for the catalogue, one item per day" }
+          { date: "2026-12-09", text: "New RSS feed for the catalogue, one item per day" },
+          { date: "2026-12-10", text: "Link buttons next to the language selector: RSS feed, GitHub repo, GBAtemp thread, Reddit and X" }
         ];
 
         /* ---------- Today: ports added on the viewer's local today ----------
