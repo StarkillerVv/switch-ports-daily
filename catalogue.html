@@ -12031,11 +12031,12 @@
           var m = /^([a-z]+)(\d+)$/.exec(qt);
           if (m && partMatches(m[1], card) && partMatches(m[2], card)) return 1;
           var i, t;
-          if (qt.length >= 4) {
-            for (i = 0; i < card.fuzzyList.length; i++) {
-              t = card.fuzzyList[i];
-              if (t.length > qt.length && t.indexOf(qt) === 0) return 3;
-            }
+          // Any query word may be unfinished: it also matches as a
+          // prefix of an indexed word at any length (1+ letters),
+          // scored at the prefix tier.
+          for (i = 0; i < card.fuzzyList.length; i++) {
+            t = card.fuzzyList[i];
+            if (t.length > qt.length && t.indexOf(qt) === 0) return 3;
           }
           if (qt.length >= 4 && !/\d/.test(qt)) {
             for (i = 0; i < card.fuzzyList.length; i++) {
