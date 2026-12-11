@@ -1320,8 +1320,10 @@
         text-decoration: underline; text-underline-offset: 3px;
       }
       /* Top 100 by GitHub stars: ONE fixed structure for every row, at
-         every width. Rank number, cover thumbnail, then a fixed text
-         column of three lines: line 1 is the title (single line,
+         every width. A narrow left column sits flush against the row's
+         left edge: the rank number at the top left corner, with the
+         cover thumbnail directly under it. Beside that column, a fixed
+         text column of three lines: line 1 is the title (single line,
          ellipsised) with the combined star count pinned at the right
          end of that same line; line 2 is the status badge; line 3 is
          the repo line in smaller muted mono, always exactly one line
@@ -1331,8 +1333,18 @@
         font-family: "Barlow Condensed", sans-serif; font-size: 21px; font-weight: 700;
         color: var(--accent-ink); flex: none; min-width: 2.1ch; text-align: right; line-height: 1;
       }
-      .tl-row.top-row { flex-wrap: nowrap; }
-      .tl-row.top-row .rank-num { min-width: 3ch; }
+      .tl-row.top-row {
+        flex-wrap: nowrap; align-items: flex-start;
+        padding-left: 5px; gap: 8px;
+      }
+      .top-left {
+        flex: none; width: 32px; min-width: 32px;
+        display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+      }
+      .tl-row.top-row .rank-num {
+        min-width: 0; text-align: left; line-height: 1;
+      }
+      .top-left .tl-cover, .top-left .tl-cover-none { flex: none; }
       .top-text {
         flex: 1 1 auto; min-width: 0;
         display: flex; flex-direction: column; justify-content: center; gap: 4px;
@@ -13488,16 +13500,18 @@
           host.textContent = '';
           ranked.forEach(function (r, i) {
             var b = el('button', 'tl-row top-row'); b.type = 'button';
-            b.appendChild(el('span', 'rank-num', String(i + 1)));
+            var left = el('span', 'top-left');
+            left.appendChild(el('span', 'rank-num', String(i + 1)));
             if (r.cover) {
               var tim = document.createElement('img');
               tim.className = 'tl-cover'; tim.src = r.cover; tim.alt = '';
               tim.width = 30; tim.height = 40; tim.loading = 'lazy'; tim.decoding = 'async';
-              b.appendChild(tim);
+              left.appendChild(tim);
             } else {
               var tph = el('span', 'tl-cover-none'); tph.setAttribute('aria-hidden', 'true');
-              b.appendChild(tph);
+              left.appendChild(tph);
             }
+            b.appendChild(left);
             var text = el('span', 'top-text');
             var line1 = el('span', 'top-line1');
             line1.appendChild(el('span', 'tl-title top-title', r.title));
