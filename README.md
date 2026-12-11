@@ -17,11 +17,12 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-11**, 3 new ports, catalogue now 712 games ([full day](findings/2026-12-11.md))
+**2026-12-11**, 86 new ports, catalogue now 794 games ([full day](findings/2026-12-11.md))
 
 - Updates: Fuzion Frenzy -> v0.1.4 - Sunset Riders -> v1.0.3 - Sonic Riders -> v0.14.1 - Need for Speed: Pro Street -> 0.11.1 Beta4 - Need for Speed: Most Wanted (2012) gained the mw12-nx additional port (v0.1.0) - gtav-nx activity noted (v0.1.0 source-only tag, no prebuilt release)
 - New ports: Final Fantasy XI (WIP, online) - MiiBumms Mega Item Mod (Playable, online and local) - Super Mario Bros. 35 (fan server revival, online)
-- New feature: Multiplayer filter (Online, LAN, Local), 58 games tagged so far
+- New feature: Multiplayer filter (Online, LAN, Local), 80 games tagged
+- Big catch-up run: a full deep sweep of every catalogue title, every porter and every master list folded in 82 more games (Call of Duty (2003), Castlevania: Rondo of Blood, OutRun 2006: Coast 2 Coast, PokeMMO, Starbound, Gravity Rush and many more), 42 additional ports on existing cards, sources found for 5 linkless cards (Castlevania: Curse of Darkness, Minecraft: Java 1.12.2, 0 A.D., Cataclysm: Dark Days Ahead, Geometry Wars 3), Sonic 1 and 2 (2013) linked to their source (repo deleted), Crazy Taxi 2 has a real port now (CT2-nx, Early), Modern Combat 3's main port is now Kaays/mc3_nx, and 12 cards took release bumps (Fallout: New Vegas v1.1, Mario Kart: Double Dash!! v2.1.0, Return to Castle Wolfenstein v1.2.0 among them)
 
 **2026-12-10**, 11 new ports, catalogue now 678 games ([full day](findings/2026-12-10.md))
 
