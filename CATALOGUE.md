@@ -540,7 +540,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 - **Open Syobon Action** (PC freeware, 2007), native port, doggywatty (OpenSyobonNX), **v1.0.2, 7 Dec 2026**, release ships OpenSyobonNX-1.0.2.zip, [source](https://github.com/doggywatty/OpenSyobonNX)
 
 - **Psi-Ops: The Mindgate Conspiracy** (Xbox, 2004), static recompilation, ModSeS (Psi-Ops-Switch), **v0.1.0, 8 Dec 2026**, release ships PsiOps-Switch-v0.1.0.nro; own Xbox disc image required, [source](https://github.com/ModSeS/Psi-Ops-Switch)
-- **9Dragons** (PC/Android MMO), offline single-player port, BanhMi93P (9dragons-nx), **v1.0.3, 9 Dec 2026**, Android-ARM64 runtime layer with a local fake server; own game files required, [source](https://github.com/BanhMi93P/9dragons-nx)
+- **9Dragons** (PC/Android MMO), offline single-player port, BanhMi93P (9dragons-nx), **v1.0.4, 11 Dec 2026**, Android-ARM64 runtime layer with a local fake server; own game files required, [source](https://github.com/BanhMi93P/9dragons-nx)
 - **Gangstar: West Coast Hustle** (Android), iqbalriz (gangstarwch_nx), **v0.1.0, 8 Dec 2026**, release ships gangstarwch_nx.nro, [source](https://github.com/iqbalriz/gangstarwch_nx)
 - **Super Mario Kart** (SNES, 1992), native port, Niecks90 (supermk-nx), **v0.2.0, 8 Dec 2026**, release ships smk-nx.nro; 16:9, locked 60 FPS, 2-player split-screen; own ROM required, [source](https://github.com/Niecks90/supermk-nx)
 - **Super Mario 3D Land** (Nintendo 3DS, 2011), static recompilation, Thorhax (sm3dl-nx), **v1.0.1, 8 Dec 2026**, Worlds 1-1/1-2 at full speed on hardware; own cartridge dump required, [source](https://github.com/Thorhax/sm3dl-nx)
