@@ -15,6 +15,10 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-11**, no new ports, catalogue now 709 games ([full day](findings/2026-12-11.md))
+
+- Updates: Fuzion Frenzy -> v0.1.4 - Sunset Riders -> v1.0.3 - gtav-nx activity noted (v0.1.0 source-only tag, no prebuilt release)
+
 **2026-12-10**, 11 new ports, catalogue now 678 games ([full day](findings/2026-12-10.md))
 
 - **Kung Fu Chaos** (Xbox), v0.6.3, released (early)
