@@ -1319,28 +1319,39 @@
         color: var(--accent-ink); cursor: pointer;
         text-decoration: underline; text-underline-offset: 3px;
       }
-      /* Top 100 by GitHub stars: ranked rows reusing the shared row shell */
+      /* Top 100 by GitHub stars: ONE fixed structure for every row, at
+         every width. Rank number, cover thumbnail, then a fixed text
+         column of three lines: line 1 is the title (single line,
+         ellipsised) with the combined star count pinned at the right
+         end of that same line; line 2 is the status badge; line 3 is
+         the repo line in smaller muted mono, always exactly one line
+         (ellipsised when long) so no row ever grows taller than
+         another. */
       .rank-num {
         font-family: "Barlow Condensed", sans-serif; font-size: 21px; font-weight: 700;
         color: var(--accent-ink); flex: none; min-width: 2.1ch; text-align: right; line-height: 1;
       }
-      .top-repo {
-        font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3);
-        flex: none; max-width: 38%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+      .tl-row.top-row { flex-wrap: nowrap; }
+      .tl-row.top-row .rank-num { min-width: 3ch; }
+      .top-text {
+        flex: 1 1 auto; min-width: 0;
+        display: flex; flex-direction: column; justify-content: center; gap: 4px;
       }
+      .top-line1 { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+      .top-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .star-count {
         font-family: "IBM Plex Mono", monospace; font-size: 13.5px; font-weight: 600;
-        color: var(--ink); flex: none; white-space: nowrap;
+        color: var(--ink); flex: none; white-space: nowrap; margin-left: auto;
       }
-      .star-count .star-glyph, .top-breakdown .star-glyph { color: var(--accent); }
+      .star-count .star-glyph, .top-line3 .star-glyph { color: var(--accent); }
+      .top-line2 { display: flex; align-items: center; gap: 8px; min-width: 0; }
       /* Stars are per game: a game with several port repos gets one row
-         whose star total is the sum of all its repos; the breakdown line
-         under the row lists each repo with its own count. */
-      .tl-row.top-row { flex-wrap: wrap; }
-      .top-breakdown {
-        flex: 0 0 100%; order: 6;
+         whose star total is the sum of all its repos; line 3 then lists
+         each repo with its own count, otherwise it shows the repo name. */
+      .top-line3 {
         font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3);
-        text-align: left; overflow-wrap: anywhere; line-height: 1.45;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        line-height: 1.45; min-height: 1.45em;
       }
       .tl-cover {
         flex: none; width: 30px; height: 40px; object-fit: contain;
@@ -1358,9 +1369,6 @@
       .tl-cover-none {
         flex: none; width: 30px; height: 40px;
         border: 1px dashed var(--line); border-radius: 3px;
-      }
-      @media (max-width: 640px) {
-        .top-repo { max-width: 100%; order: 4; flex-basis: 100%; white-space: normal; overflow-wrap: anywhere; }
       }
       @media (max-width: 640px) {
         .bar-label { flex-basis: 42%; }
@@ -13490,24 +13498,33 @@
               var tph = el('span', 'tl-cover-none'); tph.setAttribute('aria-hidden', 'true');
               b.appendChild(tph);
             }
-            b.appendChild(el('span', 'tl-title', r.title));
-            b.appendChild(el('span', 'top-repo', r.repo));
+            var text = el('span', 'top-text');
+            var line1 = el('span', 'top-line1');
+            line1.appendChild(el('span', 'tl-title top-title', r.title));
             var sc = el('span', 'star-count');
             sc.appendChild(el('span', 'star-glyph', '\u2605'));
             sc.appendChild(document.createTextNode(' ' + r.stars));
-            b.appendChild(sc);
+            line1.appendChild(sc);
+            text.appendChild(line1);
+            var line2 = el('span', 'top-line2');
             var pill = pillInfo(r.el);
-            b.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
+            line2.appendChild(el('span', 'tl-pill ' + pill.cls, pill.text));
+            text.appendChild(line2);
+            var line3 = el('span', 'top-line3');
             if (r.repoStars && r.repoStars.length > 1) {
-              var bd = el('span', 'top-breakdown');
               r.repoStars.forEach(function (rs, j) {
-                if (j) bd.appendChild(document.createTextNode(' + '));
-                bd.appendChild(document.createTextNode(rs.repo + ' '));
-                bd.appendChild(el('span', 'star-glyph', '\u2605'));
-                bd.appendChild(document.createTextNode(String(rs.stars)));
+                if (j) line3.appendChild(document.createTextNode(' + '));
+                line3.appendChild(document.createTextNode(rs.repo + ' '));
+                line3.appendChild(el('span', 'star-glyph', '\u2605'));
+                line3.appendChild(document.createTextNode(String(rs.stars)));
               });
-              b.appendChild(bd);
+            } else if (r.repo) {
+              line3.textContent = r.repo;
+            } else if (r.repoStars && r.repoStars.length) {
+              line3.textContent = r.repoStars[0].repo;
             }
+            text.appendChild(line3);
+            b.appendChild(text);
             b.addEventListener('click', function () { jumpToCard(r.id); });
             host.appendChild(b);
           });
