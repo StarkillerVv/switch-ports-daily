@@ -1230,6 +1230,40 @@
       .tl-pill.st-testing { background: var(--warn-bg); color: var(--warn); }
       .tl-pill.st-planned { background: var(--info-bg); color: var(--info); }
       .tl-pill.st-cancelled { background: var(--bad-bg); color: var(--bad); }
+      /* ===== Mods view =====
+         One card per mod, grouped under the game it mods. Deliberately
+         separate classes from the catalogue cards: no data-cat, so the
+         card counts, filters, layouts and i18n fact-label pass never
+         touch these entries, and the entry text stays in English like
+         the port cards' own text. */
+      .mod-group { margin-bottom: 26px; }
+      .mod-group > h3 {
+        font-family: "Barlow Condensed", sans-serif; font-size: 24px; font-weight: 600;
+        margin: 0 0 10px;
+      }
+      .mod-group > h3 .mod-count { color: var(--ink-3); font-size: 17px; font-weight: 500; }
+      .mod-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      @media (max-width: 760px) { .mod-grid { grid-template-columns: 1fr; } }
+      .mod-card {
+        background: var(--bg-raised);
+        border: 1px solid var(--line); border-radius: 8px;
+        padding: 16px 18px 14px;
+        box-shadow: var(--shadow);
+        display: flex; flex-direction: column; gap: 8px;
+      }
+      .mod-card h4 { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.25; }
+      .mod-facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; font-size: 14px; margin: 0; }
+      .mod-facts dt { color: var(--ink-3); font-weight: 600; white-space: nowrap; }
+      .mod-facts dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; min-width: 0; }
+      .mod-card p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+      .mod-src { margin-top: auto; padding-top: 6px; border-top: 1px dashed var(--line); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+      .mod-src span { color: var(--ink-3); font-family: "IBM Plex Mono", monospace; font-size: 11.5px; text-transform: uppercase; letter-spacing: .03em; padding-top: 2px; }
+      .mod-src a { word-break: break-all; }
+      @media (max-width: 400px) {
+        .mod-facts { grid-template-columns: 1fr; gap: 0; }
+        .mod-facts dt { margin-top: 5px; white-space: normal; }
+        .mod-facts dt:first-child { margin-top: 0; }
+      }
       .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-raised); box-shadow: var(--shadow); }
       table.tbl { border-collapse: collapse; width: 100%; min-width: 1060px; font-size: 14.5px; }
       .tbl th, .tbl td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -1596,7 +1630,224 @@
         <div class="alt-view" id="view-table" hidden></div>
         <div class="alt-view" id="view-mods" hidden>
           <h2 class="view-title" data-i18n="viewMods">Mods</h2>
-          <p class="section-note" data-i18n="modsSoon">The mods list is coming soon.</p>
+          <p class="section-note">Mods, mod loaders and tools for games on the Switch, grouped by the game they mod. Each entry lists its latest version and what it needs to run.</p>
+          <p class="view-count">16 mods and tools</p>
+          <div class="mod-group">
+            <h3>Grand Theft Auto V (Switch port) <span class="mod-count">(9)</span></h3>
+            <div class="mod-grid">
+              <article class="mod-card">
+                <h4>LSPDNX</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>StarkillerVv</dd>
+                  <dt>Version</dt><dd>v0.9.6, 3 Dec 2026</dd>
+                  <dt>Needs</dt><dd>The GTA V Switch port with ScriptHookV-NX installed.</dd>
+                </dl>
+                <p>Police roleplay mod for GTA V on Switch, with duty, traffic stops, custody, callouts, backup and pursuit systems.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/StarkillerVv/LSPDNX-on-SHVNX/releases">github.com/StarkillerVv/LSPDNX-on-SHVNX/releases</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>ScriptHookV-NX</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>Geekmaxxer</dd>
+                  <dt>Version</dt><dd>v1.4.1 Preview, 25 Oct 2026</dd>
+                  <dt>Needs</dt><dd>The GTA V Switch port, title 0100b00b51230000.</dd>
+                </dl>
+                <p>Mod framework and runtime that lets native NRO plugin mods run in GTA V on Switch.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/Geekmaxxer/ScriptHookV-NX/releases">github.com/Geekmaxxer/ScriptHookV-NX/releases</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>MEGATARD Menu</h4>
+                <div class="badges"><span class="badge status-released">Released</span></div>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>Geekmaxxer</dd>
+                  <dt>Version</dt><dd>v1.0.8, 23 Oct 2026</dd>
+                  <dt>Needs</dt><dd>The GTA5NX Switch port. The bundle installs its scripts into script_rel.rpf.</dd>
+                </dl>
+                <p>SanScript single-player mod menu for the GTA V Switch port: player, weapon, vehicle, world and teleport options, Object Spooner and a custom .nsc loader, in eight languages. The same repo is the MG-Menu SDK other SanScript mods build on. The newer v1.1 source is build-it-yourself.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">github.com/Geekmaxxer/GTA5NX-MG-Menu</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>HotCoffee-NX</h4>
+                <div class="badges"><span class="badge status-released">Released</span></div>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>Je11yb0ne</dd>
+                  <dt>Version</dt><dd>v1.0, 27 Sep 2026</dd>
+                  <dt>Needs</dt><dd>The GTA V Switch port. Its two .nsc scripts install into script_rel.rpf inside update2.rpf with an RPF editor.</dd>
+                </dl>
+                <p>SanScript port of the Hot Coffee mod for the GTA V Switch port, with its own in-game menu.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/Je11yb0ne/HotCoffee-NX">github.com/Je11yb0ne/HotCoffee-NX</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>Simple-Zombie-NX</h4>
+                <div class="badges"><span class="badge status-testing">Early</span></div>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>Je11yb0ne</dd>
+                  <dt>Version</dt><dd>v0.45-preview, 24 Sep 2026</dd>
+                  <dt>Needs</dt><dd>The GTA V Switch port. Its two .nsc files are added into script_rel.rpf with an RPF editor.</dd>
+                </dl>
+                <p>Zombie apocalypse survival mod for the GTA V Switch port in SanScript: infection system, zombie variants, camps, recruitable survivors, looting and vehicle repair.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/Je11yb0ne/Simple-Zombie-NX">github.com/Je11yb0ne/Simple-Zombie-NX</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>GTA5-Switch-Toolbox</h4>
+                <div class="badges"><span class="badge status-released">Released</span></div>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>niceboat0</dd>
+                  <dt>Version</dt><dd>v7.2.4, 15 Oct 2026</dd>
+                  <dt>Needs</dt><dd>A hacked Switch with the GTA V Switch port installed.</dd>
+                </dl>
+                <p>Toolbox NRO for the GTA V Switch port: DLC manager, .nsc script mod installer, graphics presets, and one-click install of its builtin mods (MEGATARD, classic ragemenu, HotCoffee with or without the zombie mod).</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/niceboat0/GTA5-Switch-Toolbox">github.com/niceboat0/GTA5-Switch-Toolbox</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>Classic ragemenu</h4>
+                <div class="badges"><span class="badge status-testing">Early</span></div>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>maritoguionyo</dd>
+                  <dt>Version</dt><dd>Unversioned, copy bundled in GTA5-Switch-Toolbox v7.2.4 dated 15 Oct 2026</dd>
+                  <dt>Needs</dt><dd>The GTA V Switch port. Installed into the ragemenu script slot, easiest through the Toolbox.</dd>
+                </dl>
+                <p>The classic ragemenu mod menu (.nsc) for the GTA V Switch port, opened with L + D-pad Down. Distributed bundled inside the Toolbox releases, with no standalone repo.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/niceboat0/GTA5-Switch-Toolbox">github.com/niceboat0/GTA5-Switch-Toolbox</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>SwitchMenu</h4>
+                <div class="badges"><span class="badge status-planned">WIP</span></div>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>Unknown</dd>
+                  <dt>Version</dt><dd>Unversioned</dd>
+                  <dt>Needs</dt><dd>The GTA V Switch port.</dd>
+                </dl>
+                <p>A mod menu for the GTA V Switch port, seen in community gameplay videos and builds. Seen in community builds of the port. No standalone release found yet, link to come.</p>
+              </article>
+              <article class="mod-card">
+                <h4>Simple Trainer</h4>
+                <div class="badges"><span class="badge status-planned">WIP</span></div>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Grand Theft Auto V (Switch port)</dd>
+                  <dt>Author</dt><dd>Unknown</dd>
+                  <dt>Version</dt><dd>Unversioned</dd>
+                  <dt>Needs</dt><dd>The GTA V Switch port.</dd>
+                </dl>
+                <p>A trainer menu for the GTA V Switch port, seen in community gameplay videos and builds. Seen in community builds of the port. No standalone release found yet, link to come.</p>
+              </article>
+            </div>
+          </div>
+          <div class="mod-group">
+            <h3>Super Smash Bros. Ultimate <span class="mod-count">(2)</span></h3>
+            <div class="mod-grid">
+              <article class="mod-card">
+                <h4>HewDraw Remix (HDR)</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Super Smash Bros. Ultimate</dd>
+                  <dt>Author</dt><dd>HDR-Development</dd>
+                  <dt>Version</dt><dd>v0.50.12-beta, 3 Dec 2026</dd>
+                  <dt>Needs</dt><dd>Modded Switch with Atmosphere and Super Smash Bros. Ultimate.</dd>
+                </dl>
+                <p>Full gameplay overhaul with new mechanics, balance changes and custom content.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/HDR-Development/HDR-Releases/releases">github.com/HDR-Development/HDR-Releases/releases</a></div>
+              </article>
+              <article class="mod-card">
+                <h4>ARCropolis</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Super Smash Bros. Ultimate</dd>
+                  <dt>Author</dt><dd>Raytwo</dd>
+                  <dt>Version</dt><dd>v4.1.4, 8 Dec 2026</dd>
+                  <dt>Needs</dt><dd>Modded Switch, Super Smash Bros. Ultimate 13.0.5, ozone plugin loader.</dd>
+                </dl>
+                <p>Mod loader and in-game mod manager that loads and manages Smash Ultimate mods.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/Raytwo/ARCropolis/releases">github.com/Raytwo/ARCropolis/releases</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="mod-group">
+            <h3>Mario Kart 8 Deluxe <span class="mod-count">(1)</span></h3>
+            <div class="mod-grid">
+              <article class="mod-card">
+                <h4>CTGP Deluxe</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Mario Kart 8 Deluxe</dd>
+                  <dt>Author</dt><dd>CTGP Deluxe Team</dd>
+                  <dt>Version</dt><dd>1.1.1, 23 Mar 2025</dd>
+                  <dt>Needs</dt><dd>Modded Switch, Mario Kart 8 Deluxe updated to 3.0.3, no other MK8D mods installed.</dd>
+                </dl>
+                <p>Custom track pack adding 14 new cups and 56 custom tracks plus a remix soundtrack.</p>
+                <div class="mod-src"><span>Source</span><a href="https://www.ctgpdx.com/download">www.ctgpdx.com/download</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="mod-group">
+            <h3>Pokemon Brilliant Diamond and Shining Pearl <span class="mod-count">(1)</span></h3>
+            <div class="mod-grid">
+              <article class="mod-card">
+                <h4>Luminescent Platinum</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Pokemon Brilliant Diamond and Shining Pearl</dd>
+                  <dt>Author</dt><dd>Team Luminescent</dd>
+                  <dt>Version</dt><dd>2.2F, 10 Jun 2025</dd>
+                  <dt>Needs</dt><dd>Game version 1.3.0 only, modded Switch with Atmosphere.</dd>
+                </dl>
+                <p>ROM hack with an expanded storyline, rebalanced Pokemon, trainers and items, and over 500 Pokemon to catch.</p>
+                <div class="mod-src"><span>Source</span><a href="https://www.nexusmods.com/pokemonbdsp/mods/1/">www.nexusmods.com/pokemonbdsp/mods/1/</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="mod-group">
+            <h3>Super Mario Odyssey <span class="mod-count">(1)</span></h3>
+            <div class="mod-grid">
+              <article class="mod-card">
+                <h4>Super Mario Odyssey Online</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Super Mario Odyssey</dd>
+                  <dt>Author</dt><dd>CraftyBoss</dd>
+                  <dt>Version</dt><dd>v1.4.0, 27 Sep 2023</dd>
+                  <dt>Needs</dt><dd>Modded Switch, Super Mario Odyssey version 1.0.0.</dd>
+                </dl>
+                <p>Online multiplayer mod for up to 10 players, with a Hide and Seek mode and shared Moon collection.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/CraftyBoss/SuperMarioOdysseyOnline/releases">github.com/CraftyBoss/SuperMarioOdysseyOnline/releases</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="mod-group">
+            <h3>The Legend of Zelda: Breath of the Wild <span class="mod-count">(1)</span></h3>
+            <div class="mod-grid">
+              <article class="mod-card">
+                <h4>RUNE</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>The Legend of Zelda: Breath of the Wild</dd>
+                  <dt>Author</dt><dd>tderop</dd>
+                  <dt>Version</dt><dd>0.1.0, 30 Nov 2026</dd>
+                  <dt>Needs</dt><dd>Modded Switch with Atmosphere.</dd>
+                </dl>
+                <p>Native save editor for Breath of the Wild on Switch, editing rupees, hearts, stamina, inventory and equipment.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/tderop/RUNE/releases">github.com/tderop/RUNE/releases</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="mod-group">
+            <h3>Pokemon series (Switch) <span class="mod-count">(1)</span></h3>
+            <div class="mod-grid">
+              <article class="mod-card">
+                <h4>Pokeswitch</h4>
+                <dl class="mod-facts">
+                  <dt>Game</dt><dd>Pokemon Sword and Shield, Brilliant Diamond and Shining Pearl, Legends: Arceus, Scarlet and Violet, Legends: Z-A</dd>
+                  <dt>Author</dt><dd>absrdm</dd>
+                  <dt>Version</dt><dd>7.1.0, 10 Dec 2026</dd>
+                  <dt>Needs</dt><dd>Modded Switch, launched through the Homebrew Launcher with title override.</dd>
+                </dl>
+                <p>Native Pokemon save editor on Switch, with editing, cloning, hyperboxes and PK file import and export.</p>
+                <div class="mod-src"><span>Source</span><a href="https://github.com/absrdm/Pokeswitch/releases">github.com/absrdm/Pokeswitch/releases</a></div>
+              </article>
+            </div>
+          </div>
         </div>
         <div class="alt-view" id="view-stats" hidden>
       <div class="callout status-key"><strong data-i18n="keyHeading">How to read the statuses.</strong>
