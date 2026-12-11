@@ -12083,7 +12083,7 @@
             var genreOk = activeGenres.size === 0 || activeGenres.has(genre1) || !!(genre2 && activeGenres.has(genre2));
             var filtersOk = mergedOk && consoleOk && statusOk && genreOk;
             var score = searching ? (filtersOk ? scoreCard(searchIndex[idx], queryTokens) : -1) : 0;
-            var ok = filtersOk && (!searching || score >= 0);
+            var ok = filtersOk && (!searching || score !== -1);
             el.classList.toggle('hidden-card', !ok);
             if (ok) { visible++; if (searching) ranked.push({ el: el, i: idx, score: score }); }
           });
