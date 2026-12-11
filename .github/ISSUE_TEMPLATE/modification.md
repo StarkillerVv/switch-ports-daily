@@ -1,11 +1,11 @@
 ---
 name: Modification / correction
-about: Fix or update an entry already in the catalogue (version, status, link, wrong info)
+about: Fix or update an entry already in the catalogue or the Mods list (version, status, link, wrong info)
 title: "[Fix] "
 labels: modification
 ---
 
-**Game / entry concerned:**
+**Game / mod / entry concerned:**
 
 **What should change:**
 

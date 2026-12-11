@@ -165,7 +165,9 @@ Two to know: **GTA IV is WIP** (conflicting reports, not finished), and **GTA V 
 
 ## Requests
 
-Missing a port, or an entry is wrong? [Open an issue](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose), one form to **add a port**, one for a **modification / correction**. Include a link to the port itself so it can be verified.
+Missing a port, or an entry is wrong? [Open an issue](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose), one form to **add a port**, one to **add a mod**, one for a **modification / correction**. Include a link to the port or mod itself so it can be verified.
+
+A **Mods list** is starting on the site (the Mods tab in the catalogue). Mod submissions and mod updates go through the same issue forms, the add-a-mod form for new ones and the modification form for updates to a listed mod.
 
 ## For port authors
 
