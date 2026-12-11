@@ -1137,7 +1137,7 @@
         .facts dt:first-child { margin-top: 0; }
       }
 
-      /* ===== Catalogue views (Top 100 / Recently added / Table / Authors / Stats / Updates) =====
+      /* ===== Catalogue views (Top 100 / Recently added / Table / Mods / Stats / Updates) =====
          The page's main navigation: one segmented control, a single
          pill-shaped bar under the header. It stays in place at the top of
          the page and scrolls away with the header; it never sticks. */
@@ -1248,34 +1248,6 @@
       }
       .tbl-game:hover { text-decoration: underline; }
       .sort-hint { font-size: 13.5px; color: var(--ink-3); margin: 0 0 10px; }
-      .author-total { font-size: 15px; font-weight: 600; color: var(--ink-2); margin: 0 0 12px; }
-      .author-list { display: flex; flex-direction: column; gap: 6px; }
-      .author-row {
-        display: flex; align-items: center; gap: 10px; width: 100%;
-        font: inherit; font-size: 15px; text-align: left;
-        background: var(--bg-raised); color: var(--ink);
-        border: 1px solid var(--line); border-radius: 8px;
-        padding: 9px 13px; min-height: 44px; cursor: pointer; box-shadow: var(--shadow);
-      }
-      .author-row:hover { border-color: var(--ink-3); }
-      .author-name { font-weight: 600; flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
-      .author-count { font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3); flex: none; }
-      /* Authors podium: ranks 1–3 get a medal circle and a larger row */
-      .author-row.top-author { padding: 13px 15px; }
-      .author-row.top-author .author-name { font-size: 17.5px; font-weight: 700; }
-      .author-row.top-author .author-count { font-size: 14px; }
-      .medal {
-        flex: none; width: 30px; height: 30px; border-radius: 50%;
-        display: inline-flex; align-items: center; justify-content: center;
-        font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 700;
-        border: 2px solid;
-      }
-      .medal.m1 { background: #f7d774; border-color: #a97e06; color: #4d3800; }
-      .medal.m2 { background: #e8ebee; border-color: #8d97a1; color: #33393f; }
-      .medal.m3 { background: #eda26f; border-color: #9a5a1e; color: #4d2700; }
-      :root[data-theme="dark"] .medal.m1 { background: #8a6a10; border-color: #f7d774; color: #ffeeb0; }
-      :root[data-theme="dark"] .medal.m2 { background: #3a424b; border-color: #c3cad1; color: #eceff2; }
-      :root[data-theme="dark"] .medal.m3 { background: #7c4215; border-color: #eda26f; color: #ffd9b0; }
       .stats-block { margin-bottom: 26px; }
       .stats-block h3 {
         font-family: "Barlow Condensed", sans-serif; font-size: 22px; font-weight: 600; margin: 0 0 10px;
@@ -1289,6 +1261,15 @@
       .bar-track { flex: 1 1 auto; height: 14px; background: var(--bg-sunken); border-radius: 4px; overflow: hidden; }
       .bar-fill { height: 100%; background: var(--accent); border-radius: 4px; min-width: 2px; }
       .bar-num { font-family: "IBM Plex Mono", monospace; font-size: 13px; font-weight: 600; flex: none; min-width: 3ch; text-align: right; }
+      /* Top authors in Stats: the name is a link-styled button that runs
+         the author search in the Cards view; the bar and the count keep
+         the plain bar-row layout. */
+      .bar-label-link {
+        font-family: inherit; line-height: inherit; text-align: left;
+        background: none; border: 0; padding: 0;
+        color: var(--accent-ink); cursor: pointer;
+        text-decoration: underline; text-underline-offset: 3px;
+      }
       /* Top 100 by GitHub stars: ranked rows reusing the shared row shell */
       .rank-num {
         font-family: "Barlow Condensed", sans-serif; font-size: 21px; font-weight: 700;
@@ -1395,7 +1376,7 @@
         <button type="button" class="view-btn" data-view="today" aria-pressed="false" data-i18n="viewToday">Today</button>
         <button type="button" class="view-btn" data-view="top100" aria-pressed="false" data-i18n="viewTop100">Top 100</button>
         <button type="button" class="view-btn" data-view="table" aria-pressed="false" data-i18n="viewTable">Table</button>
-        <button type="button" class="view-btn" data-view="authors" aria-pressed="false" data-i18n="viewAuthors">Authors</button>
+        <button type="button" class="view-btn" data-view="mods" aria-pressed="false" data-i18n="viewMods">Mods</button>
         <button type="button" class="view-btn" data-view="stats" aria-pressed="false" data-i18n="viewStats">Stats</button>
       </div>
 
@@ -1613,7 +1594,10 @@
           <div class="tl-list" id="top100List"></div>
         </div>
         <div class="alt-view" id="view-table" hidden></div>
-        <div class="alt-view" id="view-authors" hidden></div>
+        <div class="alt-view" id="view-mods" hidden>
+          <h2 class="view-title" data-i18n="viewMods">Mods</h2>
+          <p class="section-note" data-i18n="modsSoon">The mods list is coming soon.</p>
+        </div>
         <div class="alt-view" id="view-stats" hidden>
       <div class="callout status-key"><strong data-i18n="keyHeading">How to read the statuses.</strong>
           <ul class="key-list">
@@ -9817,7 +9801,8 @@
           viewCards: "Cards", layoutList: "List", layoutGrid: "Grid", layoutCompact: "Compact", layoutLabel: "Card layout", gridSizeLabel: "Tile size", sizeLarge: "Large", sizeMedium: "Medium", sizeSmall: "Small",
           viewTop100: "Top 100",
           viewTable: "Table",
-          viewAuthors: "Authors",
+          viewMods: "Mods",
+          modsSoon: "The mods list is coming soon.",
           viewStats: "Stats",
           viewUpdates: "Updates",
           viewToday: "Today",
@@ -9834,7 +9819,6 @@
           updatesTitle: "Latest updates",
           updatesNote: "Every port with a recorded update date, most recently updated first. Select a game to jump to its catalogue entry.",
           top100Note: "The 100 most-starred games on GitHub. Stars are counted per game: when a game has more than one port repository, the stars of all its repositories are added together, each row shows the combined total, with every repository's own count listed below it. Star counts checked 6 December 2026, games without recorded GitHub stars are not ranked, and ties are ordered by title.",
-          authorsTotalTpl: "{n} distinct authors",
           colGame: "Game",
           colSystem: "Original system",
           colGroupCat: "Group / Category",
@@ -9848,7 +9832,7 @@
           statsByGroup: "By publisher group",
           statsByCat: "By type",
           statsByMonth: "Additions by month",
-          statsTopAuthors: "Top 10 authors",
+          statsTopAuthors: "Top 20 authors",
           statsStarsH: "GitHub stars", statsTotalStars: "combined stars across all games", statsMostStarred: "Most-starred game", statsShareH: "Share by status", statsMoreH: "More numbers", statsAuthors: "Distinct authors",
           statsSystems: "Distinct original systems", statsMultiPort: "Games with more than one port", statsCover: "Games with cover art", statsLast30: "Added in the last 30 days", statsBusiestMonth: "Busiest month", statsRecentAdd: "Most recent addition",
           portsTpl: "{n} ports",
@@ -9932,7 +9916,8 @@
           viewCards: "Cartes", layoutList: "Liste", layoutGrid: "Grille", layoutCompact: "Compact", layoutLabel: "Affichage des cartes", gridSizeLabel: "Taille des tuiles", sizeLarge: "Grande", sizeMedium: "Moyenne", sizeSmall: "Petite",
           viewTop100: "Top 100",
           viewTable: "Tableau",
-          viewAuthors: "Auteurs",
+          viewMods: "Mods",
+          modsSoon: "La liste des mods arrive bientôt.",
           viewStats: "Statistiques",
           viewUpdates: "Mises à jour",
           viewToday: "Aujourd'hui",
@@ -9949,7 +9934,6 @@
           updatesTitle: "Dernières mises à jour",
           updatesNote: "Tous les portages avec une date de mise à jour enregistrée, du plus récemment mis à jour au plus ancien. Sélectionnez un jeu pour aller à sa fiche du catalogue.",
           top100Note: "Les 100 jeux les plus étoilés sur GitHub. Les étoiles sont comptées par jeu : quand un jeu a plusieurs dépôts de port, les étoiles de tous ses dépôts sont additionnées, chaque ligne affiche le total combiné, avec le nombre de chaque dépôt indiqué en dessous. Nombre d'étoiles vérifié le 6 décembre 2026, les jeux sans étoiles GitHub enregistrées ne sont pas classés, et les égalités sont départagées par titre.",
-          authorsTotalTpl: "{n} auteurs distincts",
           colGame: "Jeu",
           colSystem: "Système d'origine",
           colGroupCat: "Groupe / Catégorie",
@@ -9963,7 +9947,7 @@
           statsByGroup: "Par groupe d'éditeurs",
           statsByCat: "Par type",
           statsByMonth: "Ajouts par mois",
-          statsTopAuthors: "Top 10 des auteurs",
+          statsTopAuthors: "Top 20 des auteurs",
           statsStarsH: "Étoiles GitHub", statsTotalStars: "étoiles combinées sur tous les jeux", statsMostStarred: "Jeu le plus étoilé", statsShareH: "Répartition par statut", statsMoreH: "Plus de chiffres", statsAuthors: "Auteurs distincts",
           statsSystems: "Systèmes d'origine distincts", statsMultiPort: "Jeux avec plus d'un port", statsCover: "Jeux avec jaquette", statsLast30: "Ajoutés dans les 30 derniers jours", statsBusiestMonth: "Mois le plus chargé", statsRecentAdd: "Ajout le plus récent",
           portsTpl: "{n} ports",
@@ -10047,7 +10031,8 @@
           viewCards: "Tarjetas", layoutList: "Lista", layoutGrid: "Cuadrícula", layoutCompact: "Compacto", layoutLabel: "Diseño de tarjetas", gridSizeLabel: "Tamaño de las fichas", sizeLarge: "Grande", sizeMedium: "Mediano", sizeSmall: "Pequeño",
           viewTop100: "Top 100",
           viewTable: "Tabla",
-          viewAuthors: "Autores",
+          viewMods: "Mods",
+          modsSoon: "La lista de mods llegará pronto.",
           viewStats: "Estadísticas",
           viewUpdates: "Actualizaciones",
           viewToday: "Hoy",
@@ -10064,7 +10049,6 @@
           updatesTitle: "Últimas actualizaciones",
           updatesNote: "Todos los ports con una fecha de actualización registrada, del actualizado más recientemente al más antiguo. Seleccione un juego para ir a su ficha del catálogo.",
           top100Note: "Los 100 juegos con más estrellas en GitHub. Las estrellas se cuentan por juego: cuando un juego tiene más de un repositorio de port, las estrellas de todos sus repositorios se suman, cada fila muestra el total combinado, con el recuento de cada repositorio debajo. Recuento verificado el 6 de diciembre de 2026, los juegos sin estrellas de GitHub registradas no se clasifican y los empates se ordenan por título.",
-          authorsTotalTpl: "{n} autores distintos",
           colGame: "Juego",
           colSystem: "Sistema original",
           colGroupCat: "Grupo / Categoría",
@@ -10078,7 +10062,7 @@
           statsByGroup: "Por grupo editorial",
           statsByCat: "Por tipo",
           statsByMonth: "Añadidos por mes",
-          statsTopAuthors: "Top 10 de autores",
+          statsTopAuthors: "Top 20 de autores",
           statsStarsH: "Estrellas de GitHub", statsTotalStars: "estrellas combinadas entre todos los juegos", statsMostStarred: "Juego con más estrellas", statsShareH: "Reparto por estado", statsMoreH: "Más cifras", statsAuthors: "Autores distintos",
           statsSystems: "Sistemas originales distintos", statsMultiPort: "Juegos con más de un port", statsCover: "Juegos con carátula", statsLast30: "Añadidos en los últimos 30 días", statsBusiestMonth: "Mes con más añadidos", statsRecentAdd: "Añadido más reciente",
           portsTpl: "{n} ports",
@@ -10162,7 +10146,8 @@
           viewCards: "Karten", layoutList: "Liste", layoutGrid: "Raster", layoutCompact: "Kompakt", layoutLabel: "Kartenlayout", gridSizeLabel: "Kachelgröße", sizeLarge: "Groß", sizeMedium: "Mittel", sizeSmall: "Klein",
           viewTop100: "Top 100",
           viewTable: "Tabelle",
-          viewAuthors: "Autoren",
+          viewMods: "Mods",
+          modsSoon: "Die Mod-Liste folgt in Kürze.",
           viewStats: "Statistiken",
           viewUpdates: "Aktualisierungen",
           viewToday: "Heute",
@@ -10179,7 +10164,6 @@
           updatesTitle: "Neueste Updates",
           updatesNote: "Jeder Port mit einem erfassten Aktualisierungsdatum, zuletzt aktualisierte zuerst. Wählen Sie ein Spiel, um zu seinem Katalogeintrag zu springen.",
           top100Note: "Die 100 Spiele mit den meisten GitHub-Sternen. Sterne werden pro Spiel gezählt: Hat ein Spiel mehr als ein Port-Repository, werden die Sterne aller seiner Repositorys addiert, jede Zeile zeigt die Gesamtsumme, darunter die Sternzahl jedes einzelnen Repositorys. Sternzahlen geprüft am 6. Dezember 2026, Spiele ohne erfasste GitHub-Sterne werden nicht gewertet, Gleichstände werden nach Titel sortiert.",
-          authorsTotalTpl: "{n} verschiedene Autoren",
           colGame: "Spiel",
           colSystem: "Originalsystem",
           colGroupCat: "Gruppe / Kategorie",
@@ -10193,7 +10177,7 @@
           statsByGroup: "Nach Publisher-Gruppe",
           statsByCat: "Nach Typ",
           statsByMonth: "Ergänzungen pro Monat",
-          statsTopAuthors: "Top 10 Autoren",
+          statsTopAuthors: "Top 20 Autoren",
           statsStarsH: "GitHub-Sterne", statsTotalStars: "kombinierte Sterne über alle Spiele", statsMostStarred: "Spiel mit den meisten Sternen", statsShareH: "Anteil nach Status", statsMoreH: "Weitere Zahlen", statsAuthors: "Unterschiedliche Autoren",
           statsSystems: "Unterschiedliche Originalsysteme", statsMultiPort: "Spiele mit mehr als einem Port", statsCover: "Spiele mit Cover", statsLast30: "In den letzten 30 Tagen hinzugefügt", statsBusiestMonth: "Stärkster Monat", statsRecentAdd: "Neueste Ergänzung",
           portsTpl: "{n} Ports",
@@ -10277,7 +10261,8 @@
           viewCards: "Schede", layoutList: "Elenco", layoutGrid: "Griglia", layoutCompact: "Compatto", layoutLabel: "Layout delle schede", gridSizeLabel: "Dimensione dei riquadri", sizeLarge: "Grande", sizeMedium: "Media", sizeSmall: "Piccola",
           viewTop100: "Top 100",
           viewTable: "Tabella",
-          viewAuthors: "Autori",
+          viewMods: "Mod",
+          modsSoon: "L'elenco delle mod arriverà presto.",
           viewStats: "Statistiche",
           viewUpdates: "Aggiornamenti",
           viewToday: "Oggi",
@@ -10294,7 +10279,6 @@
           updatesTitle: "Ultimi aggiornamenti",
           updatesNote: "Ogni port con una data di aggiornamento registrata, dal più recentemente aggiornato al meno recente. Seleziona un gioco per andare alla sua scheda nel catalogo.",
           top100Note: "I 100 giochi con più stelle su GitHub. Le stelle sono contate per gioco: quando un gioco ha più di un repository di port, le stelle di tutti i suoi repository vengono sommate, ogni riga mostra il totale combinato, con il conteggio di ciascun repository indicato sotto. Conteggio verificato il 6 dicembre 2026, i giochi senza stelle GitHub registrate non sono classificati e i pari merito sono ordinati per titolo.",
-          authorsTotalTpl: "{n} autori distinti",
           colGame: "Gioco",
           colSystem: "Sistema originale",
           colGroupCat: "Gruppo / Categoria",
@@ -10308,7 +10292,7 @@
           statsByGroup: "Per gruppo editoriale",
           statsByCat: "Per tipo",
           statsByMonth: "Aggiunte per mese",
-          statsTopAuthors: "Top 10 autori",
+          statsTopAuthors: "Top 20 autori",
           statsStarsH: "Stelle GitHub", statsTotalStars: "stelle combinate su tutti i giochi", statsMostStarred: "Gioco con più stelle", statsShareH: "Quota per stato", statsMoreH: "Altri numeri", statsAuthors: "Autori distinti",
           statsSystems: "Sistemi originali distinti", statsMultiPort: "Giochi con più di un port", statsCover: "Giochi con copertina", statsLast30: "Aggiunti negli ultimi 30 giorni", statsBusiestMonth: "Mese più intenso", statsRecentAdd: "Aggiunta più recente",
           portsTpl: "{n} port",
@@ -10392,7 +10376,8 @@
           viewCards: "Cartões", layoutList: "Lista", layoutGrid: "Grade", layoutCompact: "Compacto", layoutLabel: "Layout dos cartões", gridSizeLabel: "Tamanho dos blocos", sizeLarge: "Grande", sizeMedium: "Médio", sizeSmall: "Pequeno",
           viewTop100: "Top 100",
           viewTable: "Tabela",
-          viewAuthors: "Autores",
+          viewMods: "Mods",
+          modsSoon: "A lista de mods chega em breve.",
           viewStats: "Estatísticas",
           viewUpdates: "Atualizações",
           viewToday: "Hoje",
@@ -10409,7 +10394,6 @@
           updatesTitle: "Últimas atualizações",
           updatesNote: "Todos os ports com uma data de atualização registada, do atualizado mais recentemente para o mais antigo. Selecione um jogo para ir para a sua entrada no catálogo.",
           top100Note: "Os 100 jogos com mais estrelas no GitHub. As estrelas são contadas por jogo: quando um jogo tem mais de um repositório de port, as estrelas de todos os seus repositórios são somadas, cada linha mostra o total combinado, com a contagem de cada repositório indicada abaixo. Contagem verificada a 6 de dezembro de 2026, jogos sem estrelas do GitHub registradas não são classificados e os empates são ordenados por título.",
-          authorsTotalTpl: "{n} autores distintos",
           colGame: "Jogo",
           colSystem: "Sistema original",
           colGroupCat: "Grupo / Categoria",
@@ -10423,7 +10407,7 @@
           statsByGroup: "Por grupo de editoras",
           statsByCat: "Por tipo",
           statsByMonth: "Adições por mês",
-          statsTopAuthors: "Top 10 autores",
+          statsTopAuthors: "Top 20 autores",
           statsStarsH: "Estrelas do GitHub", statsTotalStars: "estrelas combinadas em todos os jogos", statsMostStarred: "Jogo com mais estrelas", statsShareH: "Percentagem por estado", statsMoreH: "Mais números", statsAuthors: "Autores distintos",
           statsSystems: "Sistemas originais distintos", statsMultiPort: "Jogos com mais de um port", statsCover: "Jogos com capa", statsLast30: "Adicionados nos últimos 30 dias", statsBusiestMonth: "Mês mais movimentado", statsRecentAdd: "Adição mais recente",
           portsTpl: "{n} ports",
@@ -10507,7 +10491,8 @@
           viewCards: "カード", layoutList: "リスト", layoutGrid: "グリッド", layoutCompact: "コンパクト", layoutLabel: "カード表示", gridSizeLabel: "タイルの大きさ", sizeLarge: "大", sizeMedium: "中", sizeSmall: "小",
           viewTop100: "トップ100",
           viewTable: "テーブル",
-          viewAuthors: "作者",
+          viewMods: "MOD",
+          modsSoon: "MODリストは近日公開予定です。",
           viewStats: "統計",
           viewUpdates: "更新",
           viewToday: "今日",
@@ -10524,7 +10509,6 @@
           updatesTitle: "最新のアップデート",
           updatesNote: "更新日が記録されているすべての移植作品を、最近更新された順に表示します。ゲームを選択するとカタログの項目に移動します。",
           top100Note: "GitHubで最もスターの多いゲーム100作品。スターはゲーム単位で集計します：1つのゲームに複数の移植リポジトリがある場合、それらすべてのスター数を合計します, 各行には合計が表示され、その下に各リポジトリ個別のスター数が並びます。スター数は2026年12月6日に確認, GitHubスターの記録のないゲームは対象外で、同数の場合はタイトル順です。",
-          authorsTotalTpl: "{n} 人の作者",
           colGame: "ゲーム",
           colSystem: "元のシステム",
           colGroupCat: "グループ / カテゴリ",
@@ -10538,7 +10522,7 @@
           statsByGroup: "パブリッシャーグループ別",
           statsByCat: "タイプ別",
           statsByMonth: "月別追加数",
-          statsTopAuthors: "作者トップ10",
+          statsTopAuthors: "作者トップ20",
           statsStarsH: "GitHubスター", statsTotalStars: "全ゲームの合計スター", statsMostStarred: "最もスターの多いゲーム", statsShareH: "ステータス別の割合", statsMoreH: "その他の数字", statsAuthors: "作者の総数",
           statsSystems: "オリジナル機種の総数", statsMultiPort: "複数の移植があるゲーム", statsCover: "カバーアートのあるゲーム", statsLast30: "過去30日に追加", statsBusiestMonth: "追加が最も多い月", statsRecentAdd: "最新の追加",
           portsTpl: "{n} 件の移植",
@@ -10622,7 +10606,8 @@
           viewCards: "Карточки", layoutList: "Список", layoutGrid: "Сетка", layoutCompact: "Компактно", layoutLabel: "Вид карточек", gridSizeLabel: "Размер плиток", sizeLarge: "Крупные", sizeMedium: "Средние", sizeSmall: "Мелкие",
           viewTop100: "Топ-100",
           viewTable: "Таблица",
-          viewAuthors: "Авторы",
+          viewMods: "Моды",
+          modsSoon: "Список модов скоро появится.",
           viewStats: "Статистика",
           viewUpdates: "Обновления",
           viewToday: "Сегодня",
@@ -10639,7 +10624,6 @@
           updatesTitle: "Последние обновления",
           updatesNote: "Все порты с записанной датой обновления, сначала недавно обновлённые. Выберите игру, чтобы перейти к её записи в каталоге.",
           top100Note: "100 игр с наибольшим числом звёзд на GitHub. Звёзды считаются по играм: если у игры несколько репозиториев портов, звёзды всех её репозиториев суммируются, в каждой строке показан общий итог, а под ним, число звёзд каждого репозитория. Количество звёзд проверено 6 декабря 2026 года, игры без записанных звёзд на GitHub не учитываются, при равенстве порядок определяется по названию.",
-          authorsTotalTpl: "Всего авторов: {n}",
           colGame: "Игра",
           colSystem: "Исходная система",
           colGroupCat: "Группа / Категория",
@@ -10653,7 +10637,7 @@
           statsByGroup: "По группе издателей",
           statsByCat: "По типу",
           statsByMonth: "Добавления по месяцам",
-          statsTopAuthors: "Топ 10 авторов",
+          statsTopAuthors: "Топ 20 авторов",
           statsStarsH: "Звёзды GitHub", statsTotalStars: "суммарно звёзд по всем играм", statsMostStarred: "Игра с наибольшим числом звёзд", statsShareH: "Доли по статусам", statsMoreH: "Ещё цифры", statsAuthors: "Всего авторов",
           statsSystems: "Всего оригинальных систем", statsMultiPort: "Игры с несколькими портами", statsCover: "Игры с обложкой", statsLast30: "Добавлено за последние 30 дней", statsBusiestMonth: "Самый насыщенный месяц", statsRecentAdd: "Самое недавнее добавление",
           portsTpl: "Портов: {n}",
@@ -10737,7 +10721,8 @@
           viewCards: "Картки", layoutList: "Список", layoutGrid: "Сітка", layoutCompact: "Компактно", layoutLabel: "Вигляд карток", gridSizeLabel: "Розмір плиток", sizeLarge: "Великі", sizeMedium: "Середні", sizeSmall: "Малі",
           viewTop100: "Топ-100",
           viewTable: "Таблиця",
-          viewAuthors: "Автори",
+          viewMods: "Моди",
+          modsSoon: "Список модів скоро з’явиться.",
           viewStats: "Статистика",
           viewUpdates: "Оновлення",
           viewToday: "Сьогодні",
@@ -10754,7 +10739,6 @@
           updatesTitle: "Останні оновлення",
           updatesNote: "Усі порти із записаною датою оновлення, спочатку нещодавно оновлені. Виберіть гру, щоб перейти до її запису в каталозі.",
           top100Note: "100 ігор із найбільшою кількістю зірок на GitHub. Зірки рахуються за іграми: якщо гра має кілька репозиторіїв портів, зірки всіх її репозиторіїв додаються, у кожному рядку показано загальний підсумок, а під ним, кількість зірок кожного репозиторію. Кількість зірок перевірено 6 грудня 2026 року, ігри без записаних зірок на GitHub не враховуються, за рівності порядок визначається за назвою.",
-          authorsTotalTpl: "Усього авторів: {n}",
           colGame: "Гра",
           colSystem: "Початкова система",
           colGroupCat: "Група / Категорія",
@@ -10768,7 +10752,7 @@
           statsByGroup: "За групою видавців",
           statsByCat: "За типом",
           statsByMonth: "Додавання за місяцями",
-          statsTopAuthors: "Топ 10 авторів",
+          statsTopAuthors: "Топ 20 авторів",
           statsStarsH: "Зірки GitHub", statsTotalStars: "сумарно зірок за всіма іграми", statsMostStarred: "Гра з найбільшою кількістю зірок", statsShareH: "Частки за статусами", statsMoreH: "Ще цифри", statsAuthors: "Усього авторів",
           statsSystems: "Усього оригінальних систем", statsMultiPort: "Ігри з кількома портами", statsCover: "Ігри з обкладинкою", statsLast30: "Додано за останні 30 днів", statsBusiestMonth: "Найнасиченіший місяць", statsRecentAdd: "Найновіше додавання",
           portsTpl: "Портів: {n}",
@@ -10852,7 +10836,8 @@
           viewCards: "Karty", layoutList: "Lista", layoutGrid: "Siatka", layoutCompact: "Kompaktowy", layoutLabel: "Układ kart", gridSizeLabel: "Rozmiar kafelków", sizeLarge: "Duże", sizeMedium: "Średnie", sizeSmall: "Małe",
           viewTop100: "Top 100",
           viewTable: "Tabela",
-          viewAuthors: "Autorzy",
+          viewMods: "Mody",
+          modsSoon: "Lista modów pojawi się wkrótce.",
           viewStats: "Statystyki",
           viewUpdates: "Aktualizacje",
           viewToday: "Dzisiaj",
@@ -10869,7 +10854,6 @@
           updatesTitle: "Najnowsze aktualizacje",
           updatesNote: "Wszystkie porty z zapisaną datą aktualizacji, od ostatnio aktualizowanych. Wybierz grę, aby przejść do jej wpisu w katalogu.",
           top100Note: "100 gier z największą liczbą gwiazdek na GitHubie. Gwiazdki liczone są na grę: gdy gra ma więcej niż jedno repozytorium portu, gwiazdki wszystkich jej repozytoriów są sumowane, każdy wiersz pokazuje łączną sumę, a pod nią liczbę gwiazdek każdego repozytorium. Liczbę gwiazdek sprawdzono 6 grudnia 2026 r., gry bez zapisanych gwiazdek na GitHubie nie są uwzględniane, a remisy rozstrzyga kolejność alfabetyczna tytułów.",
-          authorsTotalTpl: "{n} różnych autorów",
           colGame: "Gra",
           colSystem: "System oryginalny",
           colGroupCat: "Grupa / Kategoria",
@@ -10883,7 +10867,7 @@
           statsByGroup: "Według grupy wydawców",
           statsByCat: "Według typu",
           statsByMonth: "Dodatki według miesięcy",
-          statsTopAuthors: "Top 10 autorów",
+          statsTopAuthors: "Top 20 autorów",
           statsStarsH: "Gwiazdki GitHub", statsTotalStars: "łącznie gwiazdek we wszystkich grach", statsMostStarred: "Gra z największą liczbą gwiazdek", statsShareH: "Udział według statusu", statsMoreH: "Więcej liczb", statsAuthors: "Łącznie autorów",
           statsSystems: "Łącznie systemów oryginalnych", statsMultiPort: "Gry z więcej niż jednym portem", statsCover: "Gry z okładką", statsLast30: "Dodano w ciągu ostatnich 30 dni", statsBusiestMonth: "Najbardziej pracowity miesiąc", statsRecentAdd: "Najnowszy dodatek",
           portsTpl: "{n} portów",
@@ -10967,7 +10951,8 @@
           viewCards: "Kaarten", layoutList: "Lijst", layoutGrid: "Raster", layoutCompact: "Compact", layoutLabel: "Kaartindeling", gridSizeLabel: "Tegelgrootte", sizeLarge: "Groot", sizeMedium: "Gemiddeld", sizeSmall: "Klein",
           viewTop100: "Top 100",
           viewTable: "Tabel",
-          viewAuthors: "Auteurs",
+          viewMods: "Mods",
+          modsSoon: "De lijst met mods verschijnt binnenkort.",
           viewStats: "Statistieken",
           viewUpdates: "Updates",
           viewToday: "Vandaag",
@@ -10984,7 +10969,6 @@
           updatesTitle: "Laatste updates",
           updatesNote: "Elke port met een geregistreerde updatedatum, meest recent bijgewerkt eerst. Selecteer een game om naar het catalogusitem te gaan.",
           top100Note: "De 100 games met de meeste GitHub-sterren. Sterren worden per game geteld: heeft een game meer dan één port-repository, dan worden de sterren van al zijn repositories bij elkaar opgeteld, elke rij toont het gecombineerde totaal, met daaronder het aantal sterren van elke repository afzonderlijk. Aantal sterren gecontroleerd op 6 december 2026, games zonder geregistreerde GitHub-sterren worden niet gerangschikt en bij gelijke stand telt de titelvolgorde.",
-          authorsTotalTpl: "{n} verschillende auteurs",
           colGame: "Spel",
           colSystem: "Oorspronkelijk systeem",
           colGroupCat: "Groep / Categorie",
@@ -10998,7 +10982,7 @@
           statsByGroup: "Per uitgeversgroep",
           statsByCat: "Per type",
           statsByMonth: "Toevoegingen per maand",
-          statsTopAuthors: "Top 10 auteurs",
+          statsTopAuthors: "Top 20 auteurs",
           statsStarsH: "GitHub-sterren", statsTotalStars: "gecombineerde sterren over alle games", statsMostStarred: "Game met de meeste sterren", statsShareH: "Aandeel per status", statsMoreH: "Meer cijfers", statsAuthors: "Aantal auteurs",
           statsSystems: "Aantal originele systemen", statsMultiPort: "Games met meer dan één port", statsCover: "Games met cover-art", statsLast30: "Toegevoegd in de laatste 30 dagen", statsBusiestMonth: "Drukste maand", statsRecentAdd: "Meest recente toevoeging",
           portsTpl: "{n} ports",
@@ -11082,7 +11066,8 @@
           viewCards: "Kartlar", layoutList: "Liste", layoutGrid: "Izgara", layoutCompact: "Kompakt", layoutLabel: "Kart düzeni", gridSizeLabel: "Karo boyutu", sizeLarge: "Büyük", sizeMedium: "Orta", sizeSmall: "Küçük",
           viewTop100: "Top 100",
           viewTable: "Tablo",
-          viewAuthors: "Yazarlar",
+          viewMods: "Modlar",
+          modsSoon: "Mod listesi yakında geliyor.",
           viewStats: "İstatistikler",
           viewUpdates: "Güncellemeler",
           viewToday: "Bugün",
@@ -11099,7 +11084,6 @@
           updatesTitle: "Son güncellemeler",
           updatesNote: "Kaydedilmiş bir güncelleme tarihi olan tüm portlar, en son güncellenen önce. Katalog kaydına gitmek için bir oyun seçin.",
           top100Note: "GitHub'da en çok yıldız alan 100 oyun. Yıldızlar oyun başına sayılır: bir oyunun birden fazla port deposu varsa, tüm depolarının yıldızları toplanır, her satırda birleşik toplam, altında ise her deponun kendi yıldız sayısı gösterilir. Yıldız sayıları 6 Aralık 2026'da kontrol edildi, kayıtlı GitHub yıldızı olmayan oyunlar sıralanmaz, eşitlikte başlık sırası geçerlidir.",
-          authorsTotalTpl: "{n} farklı yazar",
           colGame: "Oyun",
           colSystem: "Özgün sistem",
           colGroupCat: "Grup / Kategori",
@@ -11113,7 +11097,7 @@
           statsByGroup: "Yayıncı grubuna göre",
           statsByCat: "Türe göre",
           statsByMonth: "Aylara göre eklemeler",
-          statsTopAuthors: "İlk 10 yazar",
+          statsTopAuthors: "İlk 20 yazar",
           statsStarsH: "GitHub yıldızları", statsTotalStars: "tüm oyunlarda toplam yıldız", statsMostStarred: "En çok yıldız alan oyun", statsShareH: "Duruma göre oran", statsMoreH: "Diğer sayılar", statsAuthors: "Toplam yazar sayısı",
           statsSystems: "Toplam orijinal sistem sayısı", statsMultiPort: "Birden fazla portu olan oyunlar", statsCover: "Kapak resmi olan oyunlar", statsLast30: "Son 30 günde eklenenler", statsBusiestMonth: "En yoğun ay", statsRecentAdd: "En son ekleme",
           portsTpl: "{n} port",
@@ -11197,7 +11181,8 @@
           viewCards: "카드", layoutList: "목록", layoutGrid: "그리드", layoutCompact: "간략히", layoutLabel: "카드 레이아웃", gridSizeLabel: "타일 크기", sizeLarge: "크게", sizeMedium: "보통", sizeSmall: "작게",
           viewTop100: "톱 100",
           viewTable: "표",
-          viewAuthors: "제작자",
+          viewMods: "모드",
+          modsSoon: "모드 목록이 곧 공개됩니다.",
           viewStats: "통계",
           viewUpdates: "업데이트",
           viewToday: "오늘",
@@ -11214,7 +11199,6 @@
           updatesTitle: "최신 업데이트",
           updatesNote: "기록된 업데이트 날짜가 있는 모든 포트를 최근 업데이트순으로 표시합니다. 게임을 선택하면 카탈로그 항목으로 이동합니다.",
           top100Note: "GitHub에서 스타가 가장 많은 게임 100개. 스타는 게임 단위로 합산합니다: 한 게임에 포트 저장소가 여러 개 있으면 모든 저장소의 스타를 더합니다, 각 행에는 합산된 총합이, 그 아래에는 각 저장소의 스타 수가 표시됩니다. 스타 수는 2026년 12월 6일에 확인했으며, 기록된 GitHub 스타가 없는 게임은 제외되고 동점인 경우 제목순으로 정렬합니다.",
-          authorsTotalTpl: "총 {n}명의 제작자",
           colGame: "게임",
           colSystem: "원본 시스템",
           colGroupCat: "그룹 / 카테고리",
@@ -11228,7 +11212,7 @@
           statsByGroup: "퍼블리셔 그룹별",
           statsByCat: "유형별",
           statsByMonth: "월별 추가",
-          statsTopAuthors: "제작자 상위 10",
+          statsTopAuthors: "제작자 상위 20",
           statsStarsH: "GitHub 스타", statsTotalStars: "전체 게임 합산 스타", statsMostStarred: "스타가 가장 많은 게임", statsShareH: "상태별 비율", statsMoreH: "추가 수치", statsAuthors: "전체 작가 수",
           statsSystems: "전체 오리지널 기종 수", statsMultiPort: "포트가 두 개 이상인 게임", statsCover: "커버 아트가 있는 게임", statsLast30: "최근 30일 동안 추가", statsBusiestMonth: "추가가 가장 많은 달", statsRecentAdd: "가장 최근 추가",
           portsTpl: "{n}개 이식작",
@@ -11312,7 +11296,8 @@
           viewCards: "卡片", layoutList: "列表", layoutGrid: "网格", layoutCompact: "紧凑", layoutLabel: "卡片布局", gridSizeLabel: "图块大小", sizeLarge: "大", sizeMedium: "中", sizeSmall: "小",
           viewTop100: "前 100 名",
           viewTable: "表格",
-          viewAuthors: "作者",
+          viewMods: "模组",
+          modsSoon: "模组列表即将推出。",
           viewStats: "统计",
           viewUpdates: "更新",
           viewToday: "今天",
@@ -11329,7 +11314,6 @@
           updatesTitle: "最新更新",
           updatesNote: "所有有记录更新日期的移植作品，按最近更新排序。选择一款游戏即可跳转到其目录条目。",
           top100Note: "GitHub 上星标最多的 100 款游戏。星标按游戏计算：当一款游戏有多个移植仓库时，其所有仓库的星标数相加, 每行显示合并后的总数，下方列出每个仓库各自的星标数。星标数于 2026 年 12 月 6 日核查, 没有记录 GitHub 星标的游戏不参与排名，同分时按标题排序。",
-          authorsTotalTpl: "共 {n} 位作者",
           colGame: "游戏",
           colSystem: "原系统",
           colGroupCat: "分组 / 类别",
@@ -11343,7 +11327,7 @@
           statsByGroup: "按发行商分组",
           statsByCat: "按类型",
           statsByMonth: "按月添加",
-          statsTopAuthors: "作者前 10",
+          statsTopAuthors: "作者前 20",
           statsStarsH: "GitHub 星标", statsTotalStars: "所有游戏的星标总和", statsMostStarred: "星标最多的游戏", statsShareH: "按状态占比", statsMoreH: "更多数据", statsAuthors: "作者总数",
           statsSystems: "原始机种总数", statsMultiPort: "拥有多个移植的游戏", statsCover: "有封面图的游戏", statsLast30: "最近 30 天内添加", statsBusiestMonth: "添加最多的月份", statsRecentAdd: "最近一次添加",
           portsTpl: "{n} 个移植",
@@ -11427,7 +11411,8 @@
           viewCards: "البطاقات", layoutList: "قائمة", layoutGrid: "شبكة", layoutCompact: "مدمج", layoutLabel: "تخطيط البطاقات", gridSizeLabel: "حجم البلاط", sizeLarge: "كبير", sizeMedium: "متوسط", sizeSmall: "صغير",
           viewTop100: "أفضل 100",
           viewTable: "جدول",
-          viewAuthors: "المؤلفون",
+          viewMods: "التعديلات",
+          modsSoon: "قائمة التعديلات قادمة قريبًا.",
           viewStats: "الإحصائيات",
           viewUpdates: "التحديثات",
           viewToday: "اليوم",
@@ -11444,7 +11429,6 @@
           updatesTitle: "أحدث التحديثات",
           updatesNote: "كل منفذ له تاريخ تحديث مسجل، مرتب من الأحدث تحديثًا. اختر لعبة للانتقال إلى إدخالها في الكتالوج.",
           top100Note: "أكثر 100 لعبة نجومًا على GitHub. تُحسب النجوم لكل لعبة: عندما يكون للعبة أكثر من مستودع منفذ واحد، تُجمع نجوم جميع مستودعاتها معًا, يعرض كل صف المجموع الكلي، وتحته عدد نجوم كل مستودع على حدة. تم التحقق من أعداد النجوم في 6 ديسمبر 2026, الألعاب التي ليس لها نجوم مسجلة على GitHub غير مصنفة، وعند التعادل يكون الترتيب حسب العنوان.",
-          authorsTotalTpl: "{n} مؤلفًا مختلفًا",
           colGame: "اللعبة",
           colSystem: "النظام الأصلي",
           colGroupCat: "المجموعة / الفئة",
@@ -11458,7 +11442,7 @@
           statsByGroup: "حسب مجموعة الناشرين",
           statsByCat: "حسب النوع",
           statsByMonth: "الإضافات حسب الشهر",
-          statsTopAuthors: "أفضل 10 مؤلفين",
+          statsTopAuthors: "أفضل 20 مؤلفًا",
           statsStarsH: "نجوم GitHub", statsTotalStars: "مجموع النجوم عبر كل الألعاب", statsMostStarred: "اللعبة الأكثر نجومًا", statsShareH: "النسب حسب الحالة", statsMoreH: "أرقام أخرى", statsAuthors: "إجمالي المؤلفين",
           statsSystems: "إجمالي الأنظمة الأصلية", statsMultiPort: "ألعاب لها أكثر من منفذ", statsCover: "ألعاب لها غلاف", statsLast30: "أُضيفت في آخر 30 يومًا", statsBusiestMonth: "الشهر الأكثر ازدحامًا", statsRecentAdd: "أحدث إضافة",
           portsTpl: "{n} منفذًا",
@@ -11848,7 +11832,13 @@
            Results show best score first while a search is active; with an
            empty search box the normal sort/filter order applies. Aliases
            are generated by rule from each card's own title and keywords,
-           nothing is stored per card. */
+           nothing is stored per card.
+           One exception to the word matching: a query that is exactly an
+           author name (from the cards' Author facts, split the same way
+           the Stats view counts authors) matches only that author's own
+           cards. An author search therefore returns precisely the games
+           Stats credits to that author, not every card whose notes
+           happen to mention the name. */
         var FRANCHISES = [
           { abbr: 'gta', phrases: [['grand', 'theft', 'auto']] },
           { abbr: 'cod', phrases: [['call', 'of', 'duty']] },
@@ -11906,7 +11896,32 @@
           return false;
         }
         var searchIndex = null;
+        var authorByQuery = {};
         var rankedActive = false;
+        /* The card's Author fact line and its split into individual
+           author names: the same extraction the views script uses for
+           the Stats author counts, so a search by an exact author name
+           can be held to exactly the cards counted there. */
+        function authorLineOf(cardEl) {
+          var dts = cardEl.querySelectorAll('dt');
+          for (var i = 0; i < dts.length; i++) {
+            var lab = (dts[i].getAttribute('data-en-text') || dts[i].textContent || '').trim();
+            if (lab === 'Author' || lab === 'Authors') {
+              var dd = dts[i].nextElementSibling;
+              if (dd && dd.tagName === 'DD') return dd.textContent.replace(/\s+/g, ' ').trim();
+            }
+          }
+          return '';
+        }
+        function splitAuthors(line) {
+          if (!line) return [];
+          var seen = {}, out = [];
+          line.split(/\s*,\s*|\s+&\s+|\s+and\s+/).forEach(function (p) {
+            p = p.trim();
+            if (p && !seen[p]) { seen[p] = 1; out.push(p); }
+          });
+          return out;
+        }
         function buildSearchIndex() {
           searchIndex = items.map(function (el) {
             var titleEl = el.querySelector('h3');
@@ -11989,8 +12004,21 @@
             return {
               el: el, titleJoin: titleArr.join(' '), titleSet: titleSet, searchSet: searchSet,
               bodySet: bodySet, alias: alias, titleAlias: titleAlias,
-              titleCanon: titleCanon, searchCanon: searchCanon, fuzzyList: fuzzyList
+              titleCanon: titleCanon, searchCanon: searchCanon, fuzzyList: fuzzyList,
+              authors: splitAuthors(authorLineOf(el))
             };
+          });
+          // Exact-author lookup: normalised author name (the query
+          // tokens joined with single spaces) to the set of card
+          // indices that author is credited on.
+          authorByQuery = {};
+          searchIndex.forEach(function (card, idx) {
+            card.authors.forEach(function (name) {
+              var key = smartTokens(name).join(' ');
+              if (!key) return;
+              if (!authorByQuery[key]) authorByQuery[key] = new Set();
+              authorByQuery[key].add(idx);
+            });
           });
         }
         // True when a and b differ by one letter: one substitution, one
@@ -12065,6 +12093,7 @@
           if (!searching && rankedActive) { rankedActive = false; sortApplied = '__restore__'; }
           reorderCards();
           if (searching && !searchIndex) buildSearchIndex();
+          var authorSet = searching ? (authorByQuery[queryTokens.join(' ')] || null) : null;
           var visible = 0;
           var ranked = [];
           items.forEach(function (el, idx) {
@@ -12084,7 +12113,7 @@
             var genreOk = activeGenres.size === 0 || activeGenres.has(genre1) || !!(genre2 && activeGenres.has(genre2));
             var filtersOk = mergedOk && consoleOk && statusOk && genreOk;
             var score = searching ? (filtersOk ? scoreCard(searchIndex[idx], queryTokens) : -1) : 0;
-            var ok = filtersOk && (!searching || score !== -1);
+            var ok = filtersOk && (!searching || (authorSet ? authorSet.has(idx) : score !== -1));
             el.classList.toggle('hidden-card', !ok);
             if (ok) { visible++; if (searching) ranked.push({ el: el, i: idx, score: score }); }
           });
@@ -12672,7 +12701,7 @@
     </script>
 
     <script>
-      /* Catalogue views, Top 100, Recently added, Table, Authors, Stats, Updates.
+      /* Catalogue views, Top 100, Recently added, Table, Mods, Stats, Updates.
          Every view is generated from the live card DOM at load, so daily
          content edits flow into all of them automatically. The Cards view
          is the original page, untouched. */
@@ -12831,7 +12860,7 @@
             if (stickyQ) stickyQ.tabIndex = -1;
           }
           altViews.hidden = name === 'cards';
-          ['today', 'recent', 'updates', 'top100', 'table', 'authors', 'stats'].forEach(function (v) {
+          ['today', 'recent', 'updates', 'top100', 'table', 'mods', 'stats'].forEach(function (v) {
             document.getElementById('view-' + v).hidden = v !== name;
           });
           if (name === 'cards' && q) q.dispatchEvent(new Event('input', { bubbles: true }));
@@ -13037,31 +13066,6 @@
           host.appendChild(wrap);
         }
 
-        /* ---------- Authors ---------- */
-        function renderAuthors() {
-          var host = document.getElementById('view-authors');
-          host.textContent = '';
-          host.appendChild(el('h2', 'view-title', tr('viewAuthors')));
-          host.appendChild(el('p', 'author-total', tr('authorsTotalTpl').replace('{n}', authorList.length)));
-          var list = el('div', 'author-list');
-          authorList.forEach(function (a, i) {
-            var b = el('button', 'author-row'); b.type = 'button';
-            if (i < 3) {
-              b.classList.add('top-author');
-              var medal = el('span', 'medal m' + (i + 1), String(i + 1));
-              medal.setAttribute('aria-hidden', 'true');
-              b.appendChild(medal);
-              var sr = el('span', 'visually-hidden', '#' + (i + 1));
-              b.appendChild(sr);
-            }
-            b.appendChild(el('span', 'author-name', a.name));
-            b.appendChild(el('span', 'author-count', portsText(a.count)));
-            b.addEventListener('click', function () { showAuthor(a.name); });
-            list.appendChild(b);
-          });
-          host.appendChild(list);
-        }
-
         /* ---------- Stats ---------- */
         function barRow(label, count, max, color) {
           var row = el('div', 'bar-row');
@@ -13070,6 +13074,22 @@
           var fill = el('div', 'bar-fill');
           fill.style.width = (max > 0 ? Math.max(2, Math.round(count / max * 100)) : 0) + '%';
           if (color) fill.style.background = color;
+          track.appendChild(fill);
+          row.appendChild(track);
+          row.appendChild(el('span', 'bar-num', String(count)));
+          return row;
+        }
+        /* Bar row whose label is a link-styled button: the Top authors
+           block in Stats, where the name runs that author's search in
+           the Cards view. Bar and count match the plain bar rows. */
+        function barLinkRow(label, count, max, onClick) {
+          var row = el('div', 'bar-row');
+          var b = el('button', 'bar-label bar-label-link', label); b.type = 'button';
+          b.addEventListener('click', onClick);
+          row.appendChild(b);
+          var track = el('div', 'bar-track');
+          var fill = el('div', 'bar-fill');
+          fill.style.width = (max > 0 ? Math.max(2, Math.round(count / max * 100)) : 0) + '%';
           track.appendChild(fill);
           row.appendChild(track);
           row.appendChild(el('span', 'bar-num', String(count)));
@@ -13202,7 +13222,15 @@
           }
           host.appendChild(more);
 
-          barBlock(host, tr('statsTopAuthors'), authorList.slice(0, 10).map(function (a) { return [a.name, a.count]; }));
+          var topAuthBlock = el('div', 'stats-block');
+          topAuthBlock.appendChild(el('h3', null, tr('statsTopAuthors')));
+          var topAuth = authorList.slice(0, 20);
+          var topAuthMax = 0;
+          topAuth.forEach(function (a) { if (a.count > topAuthMax) topAuthMax = a.count; });
+          topAuth.forEach(function (a) {
+            topAuthBlock.appendChild(barLinkRow(a.name, a.count, topAuthMax, function () { showAuthor(a.name); }));
+          });
+          host.appendChild(topAuthBlock);
           if (keyEl) host.appendChild(keyEl);
         }
 
@@ -13470,7 +13498,6 @@
           renderRecent();
           renderTop100();
           renderTable();
-          renderAuthors();
           renderStats();
           renderUpdates();
         }
