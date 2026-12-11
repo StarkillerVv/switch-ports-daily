@@ -3,7 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <!-- Single value, matching the default theme: this meta must never
+         list both schemes. With "light dark" the browser picks by the
+         SYSTEM scheme, and webviews that report a light system scheme
+         (Messenger's in-app browser) then paint native popups — the
+         sort menu — white while the site theme is dark. The head script
+         below and the footer theme switcher rewrite this to the site's
+         active theme, so native UI always follows the site. -->
+    <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
     <title>All Games Ported to Switch</title>
     <meta name="description" content="Every game unofficially ported to the Nintendo Switch — fan ports, decompilations, Android loaders and static recompilations, each one verified against its own project. Updated twice a day." />
@@ -24,7 +31,10 @@
       (function () {
         var saved = null;
         try { saved = localStorage.getItem("sp-theme"); } catch (e) { saved = null; }
-        document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+        var theme = saved === "light" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        var cs = document.querySelector('meta[name="color-scheme"]');
+        if (cs) cs.setAttribute("content", theme);
       })();
     </script>
     <style>
@@ -82,6 +92,16 @@
           --shadow: 0 1px 2px rgba(0,0,0,.35), 0 4px 14px rgba(0,0,0,.3);
           color-scheme: dark;
       }
+      /* Native UI follows the site theme, never the system scheme.
+         color-scheme is not inherited, so hand the root's single-value
+         scheme down explicitly: without this, a webview reporting a
+         light system scheme (Messenger's) paints the sort <select>
+         popup, scrollbars and other native chrome light while the
+         site theme is dark. The sort options also take the theme
+         variables directly, for engines that style <option> in-page. */
+      body, button, input, select, textarea { color-scheme: inherit; }
+      .sort-select option { background: var(--bg-raised); color: var(--ink); }
+      html { scrollbar-color: var(--ink-3) var(--bg-sunken); }
       * { box-sizing: border-box; }
       html, body { overflow-x: clip; }
       html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -12090,6 +12110,8 @@
         }
         function sync() {
           var t = current();
+          var cs = document.querySelector('meta[name="color-scheme"]');
+          if (cs) cs.setAttribute("content", t);
           if (name) name.textContent = window.__tr ? window.__tr(t === "dark" ? "themeDark" : "themeLight") : (t === "dark" ? "Dark" : "Light");
           if (btn) btn.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
         }
