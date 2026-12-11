@@ -1,4 +1,4 @@
-# Switch ports — every unofficial game port for Nintendo Switch
+# Switch ports, every unofficial game port for Nintendo Switch
 
 Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
@@ -9,163 +9,163 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 **Browse the catalogue:** 
 [CATALOGUE.md](CATALOGUE.md)
 
-**RSS feed:** [feed.xml](https://starkillervv.github.io/switch-ports-daily/feed.xml) — new ports and site updates, one clean item per day.
+**RSS feed:** [feed.xml](https://starkillervv.github.io/switch-ports-daily/feed.xml), new ports and site updates, one clean item per day.
 
 
 
 ## What's new
 
-**2026-12-10** — 11 new ports, catalogue now 678 games ([full day](findings/2026-12-10.md))
+**2026-12-10**, 11 new ports, catalogue now 678 games ([full day](findings/2026-12-10.md))
 
-- **Kung Fu Chaos** (Xbox) — v0.6.3, released (early)
-- **Brother Hai's Pho Restaurant** (PC) — source-build only, WIP (added from a catalogue submission)
-- **NFL Street 2** (Xbox) — v0.9.0, released (early)
-- **Sunset Riders** (Arcade) — v1.0.1, released
-- **Fuzion Frenzy** (Xbox) — v0.1.0, source-only release, WIP (added from a catalogue submission)
-- **Virtua Fighter 4: Final Tuned** (Arcade) — source-build only, WIP
-- **Space Station Silicon Valley** (Nintendo 64) — in development, WIP
-- **Castlevania ReVamped** (PC fan game) — v1.1.3, released (added from a catalogue submission)
-- **Crash Team Racing** (PlayStation) — CTR-NX 1.0, released
-- **American McGee's Alice** (PC) — v0.33.0-preview.4-switch, released (early)
-- **LEGO Pirates of the Caribbean** (Xbox 360) — "installer" release, released (early)
+- **Kung Fu Chaos** (Xbox), v0.6.3, released (early)
+- **Brother Hai's Pho Restaurant** (PC), source-build only, WIP (added from a catalogue submission)
+- **NFL Street 2** (Xbox), v0.9.0, released (early)
+- **Sunset Riders** (Arcade), v1.0.1, released
+- **Fuzion Frenzy** (Xbox), v0.1.0, source-only release, WIP (added from a catalogue submission)
+- **Virtua Fighter 4: Final Tuned** (Arcade), source-build only, WIP
+- **Space Station Silicon Valley** (Nintendo 64), in development, WIP
+- **Castlevania ReVamped** (PC fan game), v1.1.3, released (added from a catalogue submission)
+- **Crash Team Racing** (PlayStation), CTR-NX 1.0, released
+- **American McGee's Alice** (PC), v0.33.0-preview.4-switch, released (early)
+- **LEGO Pirates of the Caribbean** (Xbox 360), "installer" release, released (early)
 - Updates: Mario Strikers Charged → v1.2.8 · Call of Duty: Advanced Warfare → v0.3.2 · Jet Force Gemini → v1.1.0-alpha.1 · Super Paper Mario → v0.5.4 · Torchlight gained the Rekindled additional port (v1.2.1) · F-Zero GX description updated (runs on a retail Switch at 60 FPS, still WIP) · Need for Speed: Carbon (Kaays) → v1.1.0 · Prototype → 1.2.0 · Kid Icarus: Uprising → v0.4.0 · Mass Effect → v0.3.0 · Sonic Riders → v0.13.7 · Crash Tag Team Racing → v0.1.2 (prerelease) · Oblivion (NoXblivion) → v1.0.8 · Watch Dogs gained the Blume additional port
 
-**2026-12-09** — 49 new ports, catalogue now 667 games ([full day](findings/2026-12-09.md))
+**2026-12-09**, 49 new ports, catalogue now 667 games ([full day](findings/2026-12-09.md))
 
-- **Magic: The Gathering — Duels of the Planeswalkers** (Xbox 360) — v1.0.0, released
-- **Magic: The Gathering — Duels of the Planeswalkers 2012** (Xbox 360) — v1.1.1, released
-- **Magic: The Gathering — Duels of the Planeswalkers 2013** (Xbox 360) — v1.1.1, released
-- **Magic: The Gathering — Duels of the Planeswalkers 2014** (Xbox 360) — v1.0.1, released
-- **Magic: The Gathering — Duels of the Planeswalkers 2015** (Xbox 360) — v1.1.1, released
-- **Tetris DX** (Game Boy Color) — v0.1.0, released (early)
-- **Soda Dungeon 2** (Android) — v0.1.0-test, released (early)
-- **PES 2021 (eFootball PES 2021 Mobile)** (Android) — v0.1.98, released (early)
-- **Open Syobon Action** (PC) — v1.0.2, released
-- **Bad Piggies** (Android) — v1.0.5, released
-- **Baldi's Basics Classic** (Android) — v1.0.0, released
-- **Banana Kong** (Android) — v1.0.0, released
-- **Bloons Adventure Time TD** (Android) — v1.0.3, released
-- **Bloons Pop!** (Android) — v1.0.0, released
-- **Bloons Supermonkey 2** (Android) — v1.0.0, released
-- **Bloons TD 5** (Android) — v1.0.2, released
-- **Bouncemasters** (Android) — v1.0.0, released
-- **Burger Shop** (Android) — v1.0.1, released
-- **Burger Shop 2** (Android) — v1.0.1, released
-- **Color Sheep** (Android) — v1.0.1, released
-- **Duke Dashington Remastered** (Android) — v1.0.0, released
-- **The Executive** (Android) — v1.0.0, released
-- **Happy Wheels** (Android) — v1.0.0, released
-- **Osmos** (Android) — v1.0.0, released
-- **Pizza vs. Skeletons** (Android) — v1.0.0, released
-- **Phigros** (Android) — v1.0.3, released
-- **Pocket Crystal League** (Android) — v1.0.0, released
-- **POINPY** (Android) — v1.0.1, released
-- **Poor Bunny!** (Android) — v1.0.0, released
-- **ZOOKEEPER DX** (Android) — v1.0.2, released
-- **Insaniquarium** (Android) — v1.0.1, released
-- **Marble Blast Collection** (PC) — v1.7.3s, released
-- **Bangai-O HD: Missile Fury** (Xbox 360) — v1.0.1, released
-- **A Kingdom for Keflings** (Xbox 360) — v1.0.1, released
-- **Mushihimesama Futari** (Xbox 360) — v1.0.4, released
+- **Magic: The Gathering, Duels of the Planeswalkers** (Xbox 360), v1.0.0, released
+- **Magic: The Gathering, Duels of the Planeswalkers 2012** (Xbox 360), v1.1.1, released
+- **Magic: The Gathering, Duels of the Planeswalkers 2013** (Xbox 360), v1.1.1, released
+- **Magic: The Gathering, Duels of the Planeswalkers 2014** (Xbox 360), v1.0.1, released
+- **Magic: The Gathering, Duels of the Planeswalkers 2015** (Xbox 360), v1.1.1, released
+- **Tetris DX** (Game Boy Color), v0.1.0, released (early)
+- **Soda Dungeon 2** (Android), v0.1.0-test, released (early)
+- **PES 2021 (eFootball PES 2021 Mobile)** (Android), v0.1.98, released (early)
+- **Open Syobon Action** (PC), v1.0.2, released
+- **Bad Piggies** (Android), v1.0.5, released
+- **Baldi's Basics Classic** (Android), v1.0.0, released
+- **Banana Kong** (Android), v1.0.0, released
+- **Bloons Adventure Time TD** (Android), v1.0.3, released
+- **Bloons Pop!** (Android), v1.0.0, released
+- **Bloons Supermonkey 2** (Android), v1.0.0, released
+- **Bloons TD 5** (Android), v1.0.2, released
+- **Bouncemasters** (Android), v1.0.0, released
+- **Burger Shop** (Android), v1.0.1, released
+- **Burger Shop 2** (Android), v1.0.1, released
+- **Color Sheep** (Android), v1.0.1, released
+- **Duke Dashington Remastered** (Android), v1.0.0, released
+- **The Executive** (Android), v1.0.0, released
+- **Happy Wheels** (Android), v1.0.0, released
+- **Osmos** (Android), v1.0.0, released
+- **Pizza vs. Skeletons** (Android), v1.0.0, released
+- **Phigros** (Android), v1.0.3, released
+- **Pocket Crystal League** (Android), v1.0.0, released
+- **POINPY** (Android), v1.0.1, released
+- **Poor Bunny!** (Android), v1.0.0, released
+- **ZOOKEEPER DX** (Android), v1.0.2, released
+- **Insaniquarium** (Android), v1.0.1, released
+- **Marble Blast Collection** (PC), v1.7.3s, released
+- **Bangai-O HD: Missile Fury** (Xbox 360), v1.0.1, released
+- **A Kingdom for Keflings** (Xbox 360), v1.0.1, released
+- **Mushihimesama Futari** (Xbox 360), v1.0.4, released
 - Updates: Import Tuner Challenge → v1.0.0 (Early → Playable) · Lost Planet 3 → v0.3 (WIP → Early) · Jet Force Gemini → v1.0.0-alpha.1 (WIP → Early) · Guardian Heroes pre-release → Early · Need for Speed: Pro Street additional port → Early · 9Dragons → v1.0.3 · Prince of Persia: The Sands of Time → v1.1 · NieR Gestalt → v1.0.2 · Far Cry 3 → v1.5 · Fallout 3 → v1.0.3 · Oblivion (NoXblivion) → v1.0.3 · OutRunners → v1.4.4 · Ship of Harkinian → 9.3.2-nx1 · The SpongeBob SquarePants Movie and Skate 3 gained additional ports · LEGO Ninjago: Shadow of Ronin, Castlevania: Harmony of Despair, Project Zomboid, Mega Man 64 and Helltaker linked to their own repos
 
-- **Mario Kart DS** (Nintendo DS) — v1.0.0, released
-- **Buckshot Roulette** (PC) — v1.0.0, released
-- **Prototype** (Xbox 360) — v1.0.0, released
-- **Tom Clancy's H.A.W.X HD** (Android) — v0.1.0, released (early)
-- **Vector** (Android) — v0.7.0, released (early)
-- **Dungeon Defenders** (Xbox 360) — v0.1.0, released (early)
-- **ZeroRanger** (PC) — FIX-9, released
-- **CrossCraft** (PC) — classic-client v1.1, released
-- **ClanBomber 2** (PC) — v1.1, released
-- **Sonic Triple Trouble 16-bit** (Android) — 1.0.0, released
-- **Metroid Prime Origins** (Android) — v1.1.2c, released
-- **Pekka Kana 2** (PC) — v1.0, released
-- **Destinia** (Android) — v1.0.0, released
-- **Class of '09** (PC) — v1.0.0, released
+- **Mario Kart DS** (Nintendo DS), v1.0.0, released
+- **Buckshot Roulette** (PC), v1.0.0, released
+- **Prototype** (Xbox 360), v1.0.0, released
+- **Tom Clancy's H.A.W.X HD** (Android), v0.1.0, released (early)
+- **Vector** (Android), v0.7.0, released (early)
+- **Dungeon Defenders** (Xbox 360), v0.1.0, released (early)
+- **ZeroRanger** (PC), FIX-9, released
+- **CrossCraft** (PC), classic-client v1.1, released
+- **ClanBomber 2** (PC), v1.1, released
+- **Sonic Triple Trouble 16-bit** (Android), 1.0.0, released
+- **Metroid Prime Origins** (Android), v1.1.2c, released
+- **Pekka Kana 2** (PC), v1.0, released
+- **Destinia** (Android), v1.0.0, released
+- **Class of '09** (PC), v1.0.0, released
 - Updates: Splinter Cell: Chaos Theory v0.4.0, Resident Evil Outbreak v1.0.1, Beat Banger v7.7.0, NieR Gestalt v1.0.3, Mario Strikers Charged v1.2.7 and 6 more
 
-**2026-12-08** — 38 new ports, catalogue now 618 games ([full day](findings/2026-12-08.md))
+**2026-12-08**, 38 new ports, catalogue now 618 games ([full day](findings/2026-12-08.md))
 
-- **Castlevania: The Adventure ReBirth** (WiiWare) — v0.2.0, released
-- **Contra ReBirth** (WiiWare) — v0.2.0, released
-- **Gradius ReBirth** (WiiWare) — v0.6.1, released
-- **Summer Carnival '92: Recca** (NES) — WIP, source-build
-- **Prince of Persia: The Sands of Time** (Xbox) — v1.0, released
-- **Prince of Persia 2: The Shadow and the Flame** (DOS) — v1.0.0, released
-- **Barnyard** (PC) — v0.90.0, released
-- **FIFA Street (2012)** (Xbox 360) — v0.91.0, released
-- **Secret of Evermore** (SNES) — v1.1.0, released
-- **Kingdom Hearts 358/2 Days** (Nintendo DS) — v0.1.0-beta, WIP
-- **Star Wars Rogue Squadron II: Rogue Leader** (GameCube) — v0.2.0, released
-- **TimeSplitters 2** (Xbox) — build-08, WIP
-- **Forsaken** (PC) — source-build, WIP
-- **Hydra Castle Labyrinth** (PC) — source-build, WIP
-- **Pro Evolution Soccer 6** (PSP) — v1.0, released
-- **Kane & Lynch: Dead Men** (Xbox 360) — v1.0.0, released
-- **Sonic R** (PC) — v1.0.1, released
-- **Gran Turismo 4** (PS2) — v0.4.2, released (early)
-- **Mirror's Edge** (Xbox 360) — v1.4.0, released (early)
-- **Street Fighter IV** (Xbox 360) — v0.1.0, released (early)
-- **World of Warcraft: Wrath of the Lich King (WoWee client)** (PC) — WIP, source-build
-- **Backstab HD** (Android) — WIP, source-build
-- **The Powder Toy** (PC) — v1.0, released
-- **Plumber's Don't Wear Ties** (PC) — v0.2, released
-- **Psi-Ops: The Mindgate Conspiracy** (Xbox) — v0.1.0, released
-- **9Dragons** (PC) — v1.0.0, released
-- **Gangstar: West Coast Hustle** (Android) — v0.1.0, released
-- **Super Mario Kart** (SNES) — v0.2.0, released
-- **Super Mario 3D Land** (Nintendo 3DS) — v1.0.1, released
-- **Jet Force Gemini** (N64) — WIP, source-build
-- **Majin and the Forsaken Kingdom** (Xbox 360) — WIP
-- **Mario Strikers Charged** (Wii) — v1.2.6, released
-- **Euphoria HD** (PC) — WIP, source-build
-- **SuperTux** (PC) — v0.1.1b, released
-- **Sonic the Hedgehog SMS Remake** (PC fangame) — v1.9.2, released
-- **Sonic the Hedgehog 2 SMS Remake** (PC fangame) — v2.9.2, released
-- **Sonic Time Twisted** (PC fangame) — v1.1.2.1, released
-- **Pokémon Black and White** (Nintendo DS) — v0.2.9, WIP (unverified)
+- **Castlevania: The Adventure ReBirth** (WiiWare), v0.2.0, released
+- **Contra ReBirth** (WiiWare), v0.2.0, released
+- **Gradius ReBirth** (WiiWare), v0.6.1, released
+- **Summer Carnival '92: Recca** (NES), WIP, source-build
+- **Prince of Persia: The Sands of Time** (Xbox), v1.0, released
+- **Prince of Persia 2: The Shadow and the Flame** (DOS), v1.0.0, released
+- **Barnyard** (PC), v0.90.0, released
+- **FIFA Street (2012)** (Xbox 360), v0.91.0, released
+- **Secret of Evermore** (SNES), v1.1.0, released
+- **Kingdom Hearts 358/2 Days** (Nintendo DS), v0.1.0-beta, WIP
+- **Star Wars Rogue Squadron II: Rogue Leader** (GameCube), v0.2.0, released
+- **TimeSplitters 2** (Xbox), build-08, WIP
+- **Forsaken** (PC), source-build, WIP
+- **Hydra Castle Labyrinth** (PC), source-build, WIP
+- **Pro Evolution Soccer 6** (PSP), v1.0, released
+- **Kane & Lynch: Dead Men** (Xbox 360), v1.0.0, released
+- **Sonic R** (PC), v1.0.1, released
+- **Gran Turismo 4** (PS2), v0.4.2, released (early)
+- **Mirror's Edge** (Xbox 360), v1.4.0, released (early)
+- **Street Fighter IV** (Xbox 360), v0.1.0, released (early)
+- **World of Warcraft: Wrath of the Lich King (WoWee client)** (PC), WIP, source-build
+- **Backstab HD** (Android), WIP, source-build
+- **The Powder Toy** (PC), v1.0, released
+- **Plumber's Don't Wear Ties** (PC), v0.2, released
+- **Psi-Ops: The Mindgate Conspiracy** (Xbox), v0.1.0, released
+- **9Dragons** (PC), v1.0.0, released
+- **Gangstar: West Coast Hustle** (Android), v0.1.0, released
+- **Super Mario Kart** (SNES), v0.2.0, released
+- **Super Mario 3D Land** (Nintendo 3DS), v1.0.1, released
+- **Jet Force Gemini** (N64), WIP, source-build
+- **Majin and the Forsaken Kingdom** (Xbox 360), WIP
+- **Mario Strikers Charged** (Wii), v1.2.6, released
+- **Euphoria HD** (PC), WIP, source-build
+- **SuperTux** (PC), v0.1.1b, released
+- **Sonic the Hedgehog SMS Remake** (PC fangame), v1.9.2, released
+- **Sonic the Hedgehog 2 SMS Remake** (PC fangame), v2.9.2, released
+- **Sonic Time Twisted** (PC fangame), v1.1.2.1, released
+- **Pokémon Black and White** (Nintendo DS), v0.2.9, WIP (unverified)
 - Updates: NieR Gestalt → v1.0.1 released · GTA IV (GTA4NX) → v158 build · Super Paper Mario → v0.5.3 · Phantasy Star Online Episode I & II Plus → v1.2.0 · Jak additional port → v1.1.0 · GoldenEye 007 gained an additional port · Alien vs Predator Gold and Unreal linked to their own repos · Kid Icarus: Uprising → v0.3.9 (repo renamed UprisingRecompiled) · Mass Effect 2, The Amazing Spider-Man 2 and Ultimate Spider-Man: Total Mayhem identified (VibePorter / boraeskicioglu) · 13 additional ports noted (Sonic Heroes, Quake II, SegaSonic, Sleeping Dogs, Sonic & SEGA All-Stars Racing, Sonic 3 A.I.R., Sonic 4 Episode II, Sonic CD, Super Mario 64 Co-op, Super Mario War, Wolfenstein 3D, GTA: San Andreas, Demon's Souls unverified) · Demon's Souls → v0.2 · Beat Banger → v5.8 · Fallout 3 → v1.0.2 · Rainbow Six: Shadow Vanguard → v1.0.1 · Knuckles' Chaotix → v1.0.4 · Splinter Cell: Pandora Tomorrow → v0.4.1 · TimeShift first GitHub release · Mario Kart: Double Dash!! → v2.0.8 · Minecraft: Java Edition (Horizon NX) → v2.2.2 · Dragon Ball Z: Budokai Tenkaichi 3 → v2.2.2 · Sonic Riders → v0.13.5 · The Wind Waker HD → v1.3.0 · 16 additional ports noted (Diablo, NFS: Pro Street, Phantom Hourglass, Symphony of the Night, Liero, Legend of Sword and Fairy, Super Mario War, Tyrian, Beat Banger, Dark Souls II, Eldritch, God of War, Jak and Daxter, Halo: CE, Quake, Half-Life unverified) · Sleeping Dogs gained the SDNX additional port · Sonic the Hedgehog 4: Episode II's two cards merged into one
 
-- [2026-12-07](findings/2026-12-07.md) — 12 new ports; catalogue 581 games
+- [2026-12-07](findings/2026-12-07.md), 12 new ports; catalogue 581 games
 
-- [2026-12-06](findings/2026-12-06.md) — 5 new ports; catalogue 569 games
+- [2026-12-06](findings/2026-12-06.md), 5 new ports; catalogue 569 games
 
-- [2026-12-05](findings/2026-12-05.md) — 5 new ports; catalogue 564 games
+- [2026-12-05](findings/2026-12-05.md), 5 new ports; catalogue 564 games
 
-- [2026-12-04](findings/2026-12-04.md) — 5 new ports; catalogue 559 games
+- [2026-12-04](findings/2026-12-04.md), 5 new ports; catalogue 559 games
 
-- [2026-12-03](findings/2026-12-03.md) — 3 new ports; catalogue 554 games
+- [2026-12-03](findings/2026-12-03.md), 3 new ports; catalogue 554 games
 
-- [2026-12-02](findings/2026-12-02.md) — 3 new ports; catalogue 551 games
+- [2026-12-02](findings/2026-12-02.md), 3 new ports; catalogue 551 games
 
-- [2026-12-01](findings/2026-12-01.md) — 2 new ports; catalogue 548 games
+- [2026-12-01](findings/2026-12-01.md), 2 new ports; catalogue 548 games
 
 
-- Week 49 (Mon Nov 30 – Sun Dec 6) — 45 new ports; catalogue 569 games (Nov 30 folded into this line; Dec 1–6 are still listed day by day above)
-- Week 48 (Mon Nov 23 – Sun Nov 29) — 47 new ports; catalogue 524 games
-- Week 47 (Mon Nov 16 – Sun Nov 22) — 32 new ports; catalogue 477 games
-- Week 46 (Mon Nov 09 – Sun Nov 15) — 1 new port; catalogue 115 games
+- Week 49 (Mon Nov 30 – Sun Dec 6), 45 new ports; catalogue 569 games (Nov 30 folded into this line; Dec 1–6 are still listed day by day above)
+- Week 48 (Mon Nov 23 – Sun Nov 29), 47 new ports; catalogue 524 games
+- Week 47 (Mon Nov 16 – Sun Nov 22), 32 new ports; catalogue 477 games
+- Week 46 (Mon Nov 09 – Sun Nov 15), 1 new port; catalogue 115 games
 
 ## Before you install anything
 
 - **Modded Switch required** (Atmosphère). These are homebrew, not eShop games.
-- **Bring your own game files.** No port includes the game — you supply the original game / ROM / APK and follow the port's own instructions.
+- **Bring your own game files.** No port includes the game, you supply the original game / ROM / APK and follow the port's own instructions.
 - **Every legitimate port is free.** If someone charges you, it's a scam.
 - **Most 2026 builds are early** (v0.1–0.5): they boot and partly play, few are proven completable. Older ports are usually finished.
 
 ## Status, in plain words
 
-- **Playable** — public build, played by people.
-- **Early** — public build, unfinished (v0.1–0.5): playable in part, rarely completable.
-- **WIP** — in development, no playable public build yet.
-- **Cancelled / none** — cancelled, or no port exists. Never trust download links for these.
+- **Playable**, public build, played by people.
+- **Early**, public build, unfinished (v0.1–0.5): playable in part, rarely completable.
+- **WIP**, in development, no playable public build yet.
+- **Cancelled / none**, cancelled, or no port exists. Never trust download links for these.
 
-Two to know: **GTA IV is WIP** (conflicting reports — not finished), and **GTA V (GTA5NX) is cancelled** (shut down Oct 2026, never released — any "GTA5NX download" is fake).
+Two to know: **GTA IV is WIP** (conflicting reports, not finished), and **GTA V (GTA5NX) is cancelled** (shut down Oct 2026, never released, any "GTA5NX download" is fake).
 
 ## Requests
 
-Missing a port, or an entry is wrong? [Open an issue](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose) — one form to **add a port**, one for a **modification / correction**. Include a link to the port itself so it can be verified.
+Missing a port, or an entry is wrong? [Open an issue](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose), one form to **add a port**, one for a **modification / correction**. Include a link to the port itself so it can be verified.
 
 ## For port authors
 
@@ -177,15 +177,15 @@ Your port is listed here? Add this badge to your repo's README:
 [![Listed in switch-ports-daily](https://img.shields.io/badge/Listed%20in-switch--ports--daily-blue)](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
 ```
 
-Missing a port — yours or someone else's? Open an [add-a-port request](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose). Submissions are checked twice a day.
+Missing a port, yours or someone else's? Open an [add-a-port request](https://github.com/StarkillerVv/switch-ports-daily/issues/new/choose). Submissions are checked twice a day.
 
 ## Sources checked twice a day (5am & 5pm ET)
 
 - [SwitchPorts](https://github.com/robzilla10001/switchports)
-- GameBrew — List of Switch homebrew games
+- GameBrew, List of Switch homebrew games
 - [AllRecomps](https://allrecomps.com/switch-ports/)
-- Wololo.net — homebrew news
-- SwitchBrew wiki — homebrew release log
+- Wololo.net, homebrew news
+- SwitchBrew wiki, homebrew release log
 - HB App Store (SwitchBru)
 - [Ultimate Switch Port Thread](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/) on GBAtemp, by ChanseyIsTheBest, the discussion home of the SwitchPorts list
 - GBAtemp forum and GitHub, checked directly, plus a direct GitHub scrub for ports listed in none of the above, each verified against its own repo
