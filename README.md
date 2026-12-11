@@ -11,6 +11,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 **RSS feed:** [feed.xml](https://starkillervv.github.io/switch-ports-daily/feed.xml), new ports and site updates, one clean item per day.
 
+**On your Switch:** [RecompNX](https://github.com/CodyG0228/RecompNX) by CodyG0228 is a homebrew launcher that runs on the console itself. It browses Switch recompilations, decompilations and native ports, installs the latest release of each from GitHub in one click, and launches them. Handy way to grab a lot of the ports listed here.
+
 
 
 ## What's new
