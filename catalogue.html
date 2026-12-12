@@ -1445,7 +1445,7 @@
         <button type="button" class="view-btn" data-view="today" aria-pressed="false" data-i18n="viewToday">Today</button>
         <button type="button" class="view-btn" data-view="top100" aria-pressed="false" data-i18n="viewTop100">Top 100</button>
         <button type="button" class="view-btn" data-view="table" aria-pressed="false" data-i18n="viewTable">Table</button>
-        <button type="button" class="view-btn" data-view="mods" aria-pressed="false" data-i18n="viewMods">Mods</button>
+        <button type="button" class="view-btn" data-view="mods" aria-pressed="false" data-i18n="viewMods">Mods &amp; Tools</button>
         <button type="button" class="view-btn" data-view="stats" aria-pressed="false" data-i18n="viewStats">Stats</button>
       </div>
 
@@ -1673,31 +1673,9 @@
         </div>
         <div class="alt-view" id="view-table" hidden></div>
         <div class="alt-view" id="view-mods" hidden>
-          <h2 class="view-title" data-i18n="viewMods">Mods</h2>
+          <h2 class="view-title" data-i18n="viewMods">Mods &amp; Tools</h2>
           <p class="section-note">Mods, mod loaders and tools for games on the Switch, grouped by the game they mod. Each entry lists its latest version and what it needs to run.</p>
           <p class="view-count">45 mods and tools</p>
-          <div class="mod-group is-collapsed">
-            <h3><button type="button" class="mod-toggle" aria-expanded="false"><span class="mod-toggle-icon" aria-hidden="true">+</span><span class="mod-toggle-label">Call of Duty: Black Ops (OpenBLOPS-NX) <span class="mod-count">(1)</span></span></button></h3>
-            <div class="mod-grid" hidden>
-              <article class="mod-card">
-                <h4>T5-NX-Mods</h4>
-                <div class="badges"><span class="badge status-released">Released</span></div>
-                <dl class="mod-facts">
-                  <dt>Version</dt><dd>zms-v1.0, 9 Dec 2026</dd>
-                </dl>
-                <div class="card-details mod-details" id="mod-details-t5-nx-mods" hidden>
-                  <dl class="mod-facts">
-                    <dt>Game</dt><dd>Call of Duty: Black Ops (OpenBLOPS-NX)</dd>
-                    <dt>Author</dt><dd>Geekmaxxer</dd>
-                    <dt>Needs</dt><dd>The OpenBLOPS-NX Switch port of Call of Duty: Black Ops.</dd>
-                  </dl>
-                  <p>QoL engine mods and animated textures for Black Ops on Switch, plus a Solo Zombies match save and load system (ZMS) shipped as an NRO.</p>
-                  <div class="mod-src"><span>Source</span><a href="https://github.com/Geekmaxxer/T5-NX-Mods">github.com/Geekmaxxer/T5-NX-Mods</a></div>
-                </div>
-                <button type="button" class="show-more" aria-expanded="false" aria-controls="mod-details-t5-nx-mods">Show more</button>
-              </article>
-            </div>
-          </div>
           <div class="mod-group is-collapsed">
             <h3><button type="button" class="mod-toggle" aria-expanded="false"><span class="mod-toggle-icon" aria-hidden="true">+</span><span class="mod-toggle-label">Multi-game tools <span class="mod-count">(1)</span></span></button></h3>
             <div class="mod-grid" hidden>
@@ -1717,6 +1695,28 @@
                   <div class="mod-src"><span>Source</span><a href="https://github.com/CodyG0228/RecompNX">github.com/CodyG0228/RecompNX</a></div>
                 </div>
                 <button type="button" class="show-more" aria-expanded="false" aria-controls="mod-details-recompnx">Show more</button>
+              </article>
+            </div>
+          </div>
+          <div class="mod-group is-collapsed">
+            <h3><button type="button" class="mod-toggle" aria-expanded="false"><span class="mod-toggle-icon" aria-hidden="true">+</span><span class="mod-toggle-label">Call of Duty: Black Ops (OpenBLOPS-NX) <span class="mod-count">(1)</span></span></button></h3>
+            <div class="mod-grid" hidden>
+              <article class="mod-card">
+                <h4>T5-NX-Mods</h4>
+                <div class="badges"><span class="badge status-released">Released</span></div>
+                <dl class="mod-facts">
+                  <dt>Version</dt><dd>zms-v1.0, 9 Dec 2026</dd>
+                </dl>
+                <div class="card-details mod-details" id="mod-details-t5-nx-mods" hidden>
+                  <dl class="mod-facts">
+                    <dt>Game</dt><dd>Call of Duty: Black Ops (OpenBLOPS-NX)</dd>
+                    <dt>Author</dt><dd>Geekmaxxer</dd>
+                    <dt>Needs</dt><dd>The OpenBLOPS-NX Switch port of Call of Duty: Black Ops.</dd>
+                  </dl>
+                  <p>QoL engine mods and animated textures for Black Ops on Switch, plus a Solo Zombies match save and load system (ZMS) shipped as an NRO.</p>
+                  <div class="mod-src"><span>Source</span><a href="https://github.com/Geekmaxxer/T5-NX-Mods">github.com/Geekmaxxer/T5-NX-Mods</a></div>
+                </div>
+                <button type="button" class="show-more" aria-expanded="false" aria-controls="mod-details-t5-nx-mods">Show more</button>
               </article>
             </div>
           </div>
@@ -12018,7 +12018,7 @@
           viewCards: "Cards", layoutList: "List", layoutGrid: "Grid", layoutCompact: "Compact", layoutLabel: "Card layout", gridSizeLabel: "Tile size", sizeLarge: "Large", sizeMedium: "Medium", sizeSmall: "Small",
           viewTop100: "Top 100",
           viewTable: "Table",
-          viewMods: "Mods",
+          viewMods: "Mods & Tools",
           modsSoon: "The mods list is coming soon.",
           viewStats: "Stats",
           viewUpdates: "Updates",
@@ -12134,7 +12134,7 @@
           viewCards: "Cartes", layoutList: "Liste", layoutGrid: "Grille", layoutCompact: "Compact", layoutLabel: "Affichage des cartes", gridSizeLabel: "Taille des tuiles", sizeLarge: "Grande", sizeMedium: "Moyenne", sizeSmall: "Petite",
           viewTop100: "Top 100",
           viewTable: "Tableau",
-          viewMods: "Mods",
+          viewMods: "Mods et outils",
           modsSoon: "La liste des mods arrive bientôt.",
           viewStats: "Statistiques",
           viewUpdates: "Mises à jour",
@@ -12250,7 +12250,7 @@
           viewCards: "Tarjetas", layoutList: "Lista", layoutGrid: "Cuadrícula", layoutCompact: "Compacto", layoutLabel: "Diseño de tarjetas", gridSizeLabel: "Tamaño de las fichas", sizeLarge: "Grande", sizeMedium: "Mediano", sizeSmall: "Pequeño",
           viewTop100: "Top 100",
           viewTable: "Tabla",
-          viewMods: "Mods",
+          viewMods: "Mods y herramientas",
           modsSoon: "La lista de mods llegará pronto.",
           viewStats: "Estadísticas",
           viewUpdates: "Actualizaciones",
@@ -12366,7 +12366,7 @@
           viewCards: "Karten", layoutList: "Liste", layoutGrid: "Raster", layoutCompact: "Kompakt", layoutLabel: "Kartenlayout", gridSizeLabel: "Kachelgröße", sizeLarge: "Groß", sizeMedium: "Mittel", sizeSmall: "Klein",
           viewTop100: "Top 100",
           viewTable: "Tabelle",
-          viewMods: "Mods",
+          viewMods: "Mods & Tools",
           modsSoon: "Die Mod-Liste folgt in Kürze.",
           viewStats: "Statistiken",
           viewUpdates: "Aktualisierungen",
@@ -12482,7 +12482,7 @@
           viewCards: "Schede", layoutList: "Elenco", layoutGrid: "Griglia", layoutCompact: "Compatto", layoutLabel: "Layout delle schede", gridSizeLabel: "Dimensione dei riquadri", sizeLarge: "Grande", sizeMedium: "Media", sizeSmall: "Piccola",
           viewTop100: "Top 100",
           viewTable: "Tabella",
-          viewMods: "Mod",
+          viewMods: "Mod e strumenti",
           modsSoon: "L'elenco delle mod arriverà presto.",
           viewStats: "Statistiche",
           viewUpdates: "Aggiornamenti",
@@ -12598,7 +12598,7 @@
           viewCards: "Cartões", layoutList: "Lista", layoutGrid: "Grade", layoutCompact: "Compacto", layoutLabel: "Layout dos cartões", gridSizeLabel: "Tamanho dos blocos", sizeLarge: "Grande", sizeMedium: "Médio", sizeSmall: "Pequeno",
           viewTop100: "Top 100",
           viewTable: "Tabela",
-          viewMods: "Mods",
+          viewMods: "Mods e ferramentas",
           modsSoon: "A lista de mods chega em breve.",
           viewStats: "Estatísticas",
           viewUpdates: "Atualizações",
@@ -12714,7 +12714,7 @@
           viewCards: "カード", layoutList: "リスト", layoutGrid: "グリッド", layoutCompact: "コンパクト", layoutLabel: "カード表示", gridSizeLabel: "タイルの大きさ", sizeLarge: "大", sizeMedium: "中", sizeSmall: "小",
           viewTop100: "トップ100",
           viewTable: "テーブル",
-          viewMods: "MOD",
+          viewMods: "MODとツール",
           modsSoon: "MODリストは近日公開予定です。",
           viewStats: "統計",
           viewUpdates: "更新",
@@ -12830,7 +12830,7 @@
           viewCards: "Карточки", layoutList: "Список", layoutGrid: "Сетка", layoutCompact: "Компактно", layoutLabel: "Вид карточек", gridSizeLabel: "Размер плиток", sizeLarge: "Крупные", sizeMedium: "Средние", sizeSmall: "Мелкие",
           viewTop100: "Топ-100",
           viewTable: "Таблица",
-          viewMods: "Моды",
+          viewMods: "Моды и инструменты",
           modsSoon: "Список модов скоро появится.",
           viewStats: "Статистика",
           viewUpdates: "Обновления",
@@ -12946,7 +12946,7 @@
           viewCards: "Картки", layoutList: "Список", layoutGrid: "Сітка", layoutCompact: "Компактно", layoutLabel: "Вигляд карток", gridSizeLabel: "Розмір плиток", sizeLarge: "Великі", sizeMedium: "Середні", sizeSmall: "Малі",
           viewTop100: "Топ-100",
           viewTable: "Таблиця",
-          viewMods: "Моди",
+          viewMods: "Моди та інструменти",
           modsSoon: "Список модів скоро з’явиться.",
           viewStats: "Статистика",
           viewUpdates: "Оновлення",
@@ -13062,7 +13062,7 @@
           viewCards: "Karty", layoutList: "Lista", layoutGrid: "Siatka", layoutCompact: "Kompaktowy", layoutLabel: "Układ kart", gridSizeLabel: "Rozmiar kafelków", sizeLarge: "Duże", sizeMedium: "Średnie", sizeSmall: "Małe",
           viewTop100: "Top 100",
           viewTable: "Tabela",
-          viewMods: "Mody",
+          viewMods: "Mody i narzędzia",
           modsSoon: "Lista modów pojawi się wkrótce.",
           viewStats: "Statystyki",
           viewUpdates: "Aktualizacje",
@@ -13178,7 +13178,7 @@
           viewCards: "Kaarten", layoutList: "Lijst", layoutGrid: "Raster", layoutCompact: "Compact", layoutLabel: "Kaartindeling", gridSizeLabel: "Tegelgrootte", sizeLarge: "Groot", sizeMedium: "Gemiddeld", sizeSmall: "Klein",
           viewTop100: "Top 100",
           viewTable: "Tabel",
-          viewMods: "Mods",
+          viewMods: "Mods & Tools",
           modsSoon: "De lijst met mods verschijnt binnenkort.",
           viewStats: "Statistieken",
           viewUpdates: "Updates",
@@ -13294,7 +13294,7 @@
           viewCards: "Kartlar", layoutList: "Liste", layoutGrid: "Izgara", layoutCompact: "Kompakt", layoutLabel: "Kart düzeni", gridSizeLabel: "Karo boyutu", sizeLarge: "Büyük", sizeMedium: "Orta", sizeSmall: "Küçük",
           viewTop100: "Top 100",
           viewTable: "Tablo",
-          viewMods: "Modlar",
+          viewMods: "Modlar ve araçlar",
           modsSoon: "Mod listesi yakında geliyor.",
           viewStats: "İstatistikler",
           viewUpdates: "Güncellemeler",
@@ -13410,7 +13410,7 @@
           viewCards: "카드", layoutList: "목록", layoutGrid: "그리드", layoutCompact: "간략히", layoutLabel: "카드 레이아웃", gridSizeLabel: "타일 크기", sizeLarge: "크게", sizeMedium: "보통", sizeSmall: "작게",
           viewTop100: "톱 100",
           viewTable: "표",
-          viewMods: "모드",
+          viewMods: "모드 및 도구",
           modsSoon: "모드 목록이 곧 공개됩니다.",
           viewStats: "통계",
           viewUpdates: "업데이트",
@@ -13526,7 +13526,7 @@
           viewCards: "卡片", layoutList: "列表", layoutGrid: "网格", layoutCompact: "紧凑", layoutLabel: "卡片布局", gridSizeLabel: "图块大小", sizeLarge: "大", sizeMedium: "中", sizeSmall: "小",
           viewTop100: "前 100 名",
           viewTable: "表格",
-          viewMods: "模组",
+          viewMods: "模组与工具",
           modsSoon: "模组列表即将推出。",
           viewStats: "统计",
           viewUpdates: "更新",
@@ -13642,7 +13642,7 @@
           viewCards: "البطاقات", layoutList: "قائمة", layoutGrid: "شبكة", layoutCompact: "مدمج", layoutLabel: "تخطيط البطاقات", gridSizeLabel: "حجم البلاط", sizeLarge: "كبير", sizeMedium: "متوسط", sizeSmall: "صغير",
           viewTop100: "أفضل 100",
           viewTable: "جدول",
-          viewMods: "التعديلات",
+          viewMods: "التعديلات والأدوات",
           modsSoon: "قائمة التعديلات قادمة قريبًا.",
           viewStats: "الإحصائيات",
           viewUpdates: "التحديثات",
