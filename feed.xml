@@ -4,9 +4,76 @@
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <description>Every unofficial Switch game port, verified and updated twice a day. New ports and site updates.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:07:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:34:22 +0000</lastBuildDate>
 <item>
-<title>Dec 11, 2026 - 86 new ports, 5 updates (794 games)</title>
+<title>Dec 12, 2026 - 13 new ports, 12 updates (807 games)</title>
+<link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
+<guid isPermaLink="false">switch-ports-daily-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[<h3>New ports</h3>
+<p><strong>Asphalt 8: Airborne</strong><br/>Android - v1.1.0</p>
+<p><strong>Class of '09</strong><br/>PC, 2021 (SBN3) - v1 - Early</p>
+<p><strong>Five Nights in Anime v5</strong><br/>PC fan game - WIP</p>
+<p><strong>Grand Theft Auto: Episodes From Liberty City</strong><br/>Xbox 360 - WIP</p>
+<p><strong>Guitar Hero II</strong><br/>PlayStation 2 - WIP</p>
+<p><strong>Heroes Lore 2: The Knight of Frozen Sea</strong><br/>Mobile - v0.2.18 - Early</p>
+<p><strong>Heroes Lore 3: Stigmata of Gaia</strong><br/>Mobile - v1.0.9</p>
+<p><strong>Heroes Lore 5: Covenant of Darkness</strong><br/>Mobile - v1.1.6</p>
+<p><strong>Heroes Lore: Zero</strong><br/>Mobile - v1.0.18</p>
+<p><strong>LEGO The Hobbit</strong><br/>Xbox 360, 2014 - WIP</p>
+<p><strong>Metal Gear Solid V: The Phantom Pain</strong><br/>Xbox 360 - Early</p>
+<p><strong>Pokemon Battle Advanced</strong><br/>PC (fan game) - WIP</p>
+<p><strong>Tekken Tag Tournament 2</strong><br/>Wii U - v1.0.0 - WIP</p>
+<p><strong>Fallout 3</strong><br/>Another port by the - v0.7.0 - Early</p>
+<p><strong>Gran Turismo 4</strong><br/>Another port by the - v1.1</p>
+<p><strong>Silent Hill 4</strong><br/>Another port - v0.01 - Early</p>
+<p><strong>RVGL (Re-Volt)</strong><br/>Another port - 1.0.1</p>
+<p><strong>Amateur Surgeon 4</strong><br/>Another port - v1.0</p>
+<p><strong>Mortal Kombat: Shaolin Monks</strong><br/>Another port - v0.1.0-alpha.1 - Early</p>
+<p><strong>Dark Souls II</strong><br/>Another port - v1.10.0-access1 - Early</p>
+<p><strong>Diablo</strong><br/>Another port - 0.95 - Early</p>
+<p><strong>Heroes Lore</strong><br/>Another port - v1.2.8</p>
+<p><strong>Sly Cooper and the Thievius Raccoonus</strong><br/>Another port - v1.0.0 - WIP</p>
+<p><strong>Metal Gear Rising: Revengeance</strong><br/>Another port - WIP</p>
+<p><strong>Far Cry 3</strong><br/>Another port - WIP</p>
+<p><strong>Sonic Dream Team</strong><br/>Another port - WIP</p>
+<p><strong>Gizmoduck</strong><br/>Another port - WIP</p>
+<p><strong>Handkerchief 2000</strong><br/>Another port - WIP</p>
+<p><strong>The Binding of Isaac</strong><br/>Another port - v0.2.6 - WIP</p>
+<p><strong>Undertale Yellow</strong><br/>Another port - v1.0.0 - WIP</p>
+<p><strong>Sonic Time Twisted</strong><br/>Another port - v1.1.2.1-nsw.</p>
+<p><strong>Crash Twinsanity</strong><br/>Another port by the - WIP</p>
+<p><strong>American McGee's Alice</strong><br/>Another port - WIP</p>
+<h3>Updates</h3>
+<p>Sonic Riders - v0.14.1 → v0.14.4.zip.</p>
+<p>Prototype - 1.2.0 → 1.2.1</p>
+<p>The Legend of Zelda: Ocarina of Time 3D - v0.3.3 → 0.3.4-switch.zip</p>
+<p>The SpongeBob SquarePants Movie - v0.9.9 → v0.9.10</p>
+<p>Sunset Riders - v1.0.3 → v1.0.4</p>
+<p>The Simpsons - v1.0.5 → v1.0.6</p>
+<p>Kid Icarus: Uprising - v0.4.0 → v0.4.1-switch.zip</p>
+<p>9Dragons - v1.0.4 → v1.0.5_base.zip</p>
+<p>Ghostship (Super Mario 64) - 3.1.0 → 3.2.0.zip.</p>
+<p>Mario Kart DS - v1.0.1 → v1.0.2</p>
+<p>Call of Duty: Advanced Warfare - v0.3.3 → v0.3.4</p>
+<p>Gran Turismo 4 - v1.0 → v0.92.0</p>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+</item>
+<item>
+<title>Site update, Mods and Tools, smarter mod search and a multiplayer filter</title>
+<link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-12-51146</guid>
+<pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[<p>The Mods tab is now Mods & Tools: 45 mods and tools for Switch 1 games, grouped by game, with the Multi-game tools group at the top. Every entry shows its release status and version on one line, plus a Checked date from the daily scan.</p>
+<p>Site search now finds mods and tools too, by name, author or game, not just ports.</p>
+<p>The Today view now lists new mods alongside new ports.</p>
+<p>The Mods & Tools list is scanned every day, including mods for official Switch games that are not ports.</p>
+<p>Multiplayer filter (Online, LAN, Local), 82 games tagged so far. Added Dec 11, never announced in the feed yet.</p>
+<p>Five scene tools joined the Multi-game tools shelf in Mods & Tools: JKSV and Checkpoint (save managers), EdiZon-SE (save editor and memory trainer), DBI (title installer and manager) and the USB-Botbase + Switch Botbase MCP kit, which lets a PC or an AI drive a real Switch for testing ports and mods. Mods & Tools is now at 50 entries.</p>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+</item>
+<item>
+<title>Dec 11, 2026 - 86 new ports, 5 updates (807 games)</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <guid isPermaLink="false">switch-ports-daily-2026-12-11</guid>
 <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
@@ -103,30 +170,30 @@
 <p>Grand Theft Auto V, gtav-nx - v0.1.0</p>
 <p>Need for Speed: Pro Street - 0.11.1</p>
 <p>Euphoria HD - 1.0.0</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, authors move into Stats, Mods tab on the way</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-11-79762</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-11-89997</guid>
 <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>The Authors tab is replaced by a Mods tab, ready for a mods list coming later. The authors list now lives in the Stats tab as a Top 20, and every author name is clickable: it jumps to the Cards view with that author's games already searched.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, Mods tab live, search fix, best port first and 29 recovered ports</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-11-82764</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-11-99502</guid>
 <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Biggest one first, there is a Mods tab now. Game specific mods and tools only, grouped by the game they mod, with the same Released, Early and WIP tags as the ports. The groups open with the + next to the game name, and every mod card has a Show more like the game cards do. 25 mods listed so far, Grand Theft Auto V (gta5nx) alone has 9 of them, and the Call of Duty group sits at the top. There is an Add a mod form on the GitHub repo if you want one added.</p>
 <p>Search had a real bug, looking up a game by its exact full name returned nothing. Fixed, and half typed words work now too, type Road R and Road Rash comes up.</p>
 <p>Cards now lead with the best port of the game, the other ports sit under it on the same card.</p>
 <p>The sort menu was replaced, the old one showed up white on dark in some mobile browsers, and the header got more breathing room.</p>
 <p>And a bigger cleanup: the scan logs from the last weeks were rechecked one by one, and 29 ports the scans had spotted but never listed are in now, each verified against its own repo. The catalogue is at 709 games.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
-<title>Dec 10, 2026 - 42 new ports, 16 updates (794 games)</title>
+<title>Dec 10, 2026 - 42 new ports, 16 updates (807 games)</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <guid isPermaLink="false">switch-ports-daily-2026-12-10</guid>
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
@@ -163,7 +230,7 @@
 <p><strong>Rise of the Tomb Raider</strong><br/>Xbox 360, 2015 - WIP</p>
 <p><strong>Shrek 2</strong><br/>PC, 2004 - v0.4.0 - WIP</p>
 <p><strong>Space Station Silicon Valley</strong><br/>Nintendo 64, 1998 - WIP</p>
-<p><strong>Sunset Riders</strong><br/>Arcade, 1991 - v1.0.3 - Released</p>
+<p><strong>Sunset Riders</strong><br/>Arcade, 1991 - v1.0.4 - Released</p>
 <p><strong>The Legend of Zelda: A Link Between Worlds</strong><br/>Nintendo 3DS, 2013 - Early</p>
 <p><strong>Tom Clancy’s Rainbow Six: Vegas</strong><br/>Xbox 360, 2006 - Early</p>
 <p><strong>Tom Clancy’s Rainbow Six: Vegas 2</strong><br/>Xbox 360, 2008 - v0.1.16 - Early</p>
@@ -192,37 +259,37 @@
 <p>Mario Strikers Charged - v1.2.8</p>
 <p>TMNT (arcade) - v1.1.1</p>
 <p>Psychonauts v0.5.7 - v0.6.0</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, full catalogue audit: links and versions fixed</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-10-7628</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-10-81516</guid>
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Full audit, every one of the 669 games was checked against its own source, one by one.</p>
 <p>Source links, 164 cards now link straight to their port's own repo instead of only the master lists.</p>
 <p>Versions fixed, around 60 wrong or outdated versions corrected, and a few labels moved with them: Return to Castle Wolfenstein, X-Men Origins: Wolverine and Sonic 3D Blast are playable now, Pokémon Stadium went back to work in progress.</p>
 <p>Dead repos marked, 7 repos deleted by their authors are now marked on their cards, so nobody hunts for a download that is not there.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, link buttons in the header</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-10-14283</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-10-77188</guid>
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Link buttons next to the language selector, small icons linking to the RSS feed, the GitHub repo, the GBAtemp thread, the Reddit account and the X account.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, dark theme by default</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-10-15505</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-10-85717</guid>
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Dark theme by default, the catalogue now opens in dark for everyone, and a small Theme button at the bottom of the page switches to light.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
-<title>Dec 9, 2026 - 49 new ports, 32 updates (794 games)</title>
+<title>Dec 9, 2026 - 49 new ports, 32 updates (807 games)</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <guid isPermaLink="false">switch-ports-daily-2026-12-09</guid>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
@@ -255,7 +322,7 @@
 <p><strong>Magic: The Gathering, Duels of the Planeswalkers 2014</strong><br/>Xbox 360 (XBLA), 2013 - v1.0.1 - Released</p>
 <p><strong>Magic: The Gathering, Duels of the Planeswalkers 2015</strong><br/>Xbox 360 (XBLA), 2014 - v1.1.1 - Released</p>
 <p><strong>Marble Blast Collection</strong><br/>PC - v1.7.3s - Released</p>
-<p><strong>Mario Kart DS</strong><br/>Nintendo DS, 2005 - v1.0.1 - Released</p>
+<p><strong>Mario Kart DS</strong><br/>Nintendo DS, 2005 - v1.0.2 - Released</p>
 <p><strong>Metroid Prime Origins</strong><br/>Android (fan game) - v1.1.2c - Released</p>
 <p><strong>Mushihimesama Futari</strong><br/>Xbox 360 - v1.0.4 - Released</p>
 <p><strong>Open Syobon Action</strong><br/>PC (freeware), 2007 - v1.0.2 - Released</p>
@@ -313,12 +380,12 @@
 <p>Mega Man 64 - own repo identified</p>
 <p>Helltaker - own repo identified</p>
 <p>Alien vs Predator Gold / Unreal - own repo identified</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, genre tags, Open World, multi-select filters and more</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-12466</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-76345</guid>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Smart search, type gta 5 and you get GTA V, type oot and you get Ocarina of Time. Aliases, abbreviations and even a typo still find the right game.</p>
 <p>Two new tabs, Recently added and Updates, so you can see what just landed and what got a new version.</p>
@@ -327,48 +394,48 @@
 <p>Genre tags, every game has a genre now, some have two where a second one fits. Open World was added as a genre too. You can filter by genre, and filters are now multi-select: PC + PS2 + Xbox together works.</p>
 <p>Honest status labels, a full audit corrected 154 games to Early. Playable now only means a real full release.</p>
 <p>Recently added tab rebuilt, covers and status badges like the other tabs.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, three new categories: Konami, Ubisoft, Square Enix</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-37471</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-66793</guid>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Three new publisher sections, Konami (21 games), Ubisoft (22) and Square Enix (19) now have their own sections and filter chips, between Sega and id Software.</p>
 <p>WIP filter fixed, it no longer includes Early games, the two labels are separate filters now.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, new Today view</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-52127</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-28818</guid>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Today view, a new tab right after Cards shows only the ports added today, with the date and how many there are. On a quiet day it says nothing was added yet instead of showing an older day.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, Today view now lists updates and new features too</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-699</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-53910</guid>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Today view expanded, the Today tab no longer shows only the day's new ports. It now also lists the ports that got a new release that day, and the day's new site features, each under its own heading.</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
 <title>Site update, Stats audit fixes</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-32697</guid>
+<guid isPermaLink="false">switch-ports-daily-feature-2026-12-09-88822</guid>
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<p>Every number on the Stats page rechecked against the card data: Early ports now get their own row (161 games), the Recently Added buckets match the header's last-7-days count, Top 100 ranks every game with recorded stars, and two star totals that contradicted themselves were corrected</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
-<title>Dec 8, 2026 - 38 new ports, 23 updates (794 games)</title>
+<title>Dec 8, 2026 - 38 new ports, 23 updates (807 games)</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <guid isPermaLink="false">switch-ports-daily-2026-12-08</guid>
 <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
 <description><![CDATA[<h3>New ports</h3>
-<p><strong>9Dragons (Cuu Long Tranh Ba)</strong><br/>PC / Android MMO - v1.0.4 - Released</p>
+<p><strong>9Dragons (Cuu Long Tranh Ba)</strong><br/>PC / Android MMO - v1.0.5 - Released</p>
 <p><strong>Backstab HD</strong><br/>Android, 2011 - WIP</p>
 <p><strong>Barnyard</strong><br/>PC, 2006 - v0.90.0 - Early</p>
 <p><strong>Castlevania: The Adventure ReBirth</strong><br/>WiiWare (Wii), 2009 - v0.2.0 - Early</p>
@@ -459,10 +526,10 @@
 <p>Ultimate Spider-Man: Total Mayhem - own repo identified</p>
 <p>Alien vs Predator Gold - own repo identified</p>
 <p>Unreal / Unreal Gold - own repo identified</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
-<title>Dec 7, 2026 - 12 new ports, 4 updates (794 games)</title>
+<title>Dec 7, 2026 - 12 new ports, 4 updates (807 games)</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <guid isPermaLink="false">switch-ports-daily-2026-12-07</guid>
 <pubDate>Mon, 07 Dec 2026 17:00:00 +0000</pubDate>
@@ -484,10 +551,10 @@
 <p>Gears of War 2 - port identified - v1.1.0</p>
 <p>Granny - port identified - v1.0.0</p>
 <p>Halo: Combat Evolved - renamed SlipstreamCE</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 <item>
-<title>Dec 6, 2026 - 5 new ports, 12 updates (794 games)</title>
+<title>Dec 6, 2026 - 5 new ports, 12 updates (807 games)</title>
 <link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
 <guid isPermaLink="false">switch-ports-daily-2026-12-06</guid>
 <pubDate>Sun, 06 Dec 2026 17:00:00 +0000</pubDate>
@@ -510,26 +577,6 @@
 <p>Medabots: Rokusho / Metabee Version - v0.2.0 → v0.3.0</p>
 <p>Psychonauts - v0.5.2 → v0.5.6</p>
 <p>Splinter Cell: Pandora Tomorrow - v0.3.7 → v0.4.0</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
-</item>
-<item>
-<title>Dec 5, 2026 - 5 new ports, 6 updates (794 games)</title>
-<link>https://starkillervv.github.io/switch-ports-daily/catalogue.html</link>
-<guid isPermaLink="false">switch-ports-daily-2026-12-05</guid>
-<pubDate>Sat, 05 Dec 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[<h3>New ports</h3>
-<p><strong>Heroes of Might and Magic V</strong><br/>PC, 2005 - v1.0.0 - Released</p>
-<p><strong>NBA Street V3</strong><br/>Xbox, 2005 - v1.0.0 - Released</p>
-<p><strong>The Legend of Zelda: Phantom Hourglass</strong><br/>Nintendo DS, 2007 - v0.2.0 - Early</p>
-<p><strong>UFC Undisputed 3</strong><br/>Xbox 360, 2012 - v0.150.0 - Early</p>
-<p><strong>Zombie Infection</strong><br/>iOS/iPad (Gameloft), 2010 - WIP</p>
-<h3>Updates</h3>
-<p>The Legend of Zelda: Twilight Princess - v1.1.6 → v1.2.0-beta.1</p>
-<p>Scooby-Doo! Night of 100 Frights - v0.0.1 → v0.1.0</p>
-<p>New Super Mario Bros. Wii - v1.0.0 → v1.3.0</p>
-<p>GTA IV - WIP</p>
-<p>Dark Souls II: Scholar of the First Sin - v0.0.5 → v0.0.4</p>
-<p>Max Payne - v0.1.48 → v0.1.47</p>
-<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (794 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
+<p><a href="https://starkillervv.github.io/switch-ports-daily/catalogue.html">Full catalogue (807 games)</a> - <a href="https://github.com/StarkillerVv/switch-ports-daily">GitHub repo</a></p>]]></description>
 </item>
 </channel></rss>

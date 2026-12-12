@@ -19,7 +19,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-12**, 10 new ports, catalogue now 804 games ([full day](findings/2026-12-12.md))
+**2026-12-12**, 13 new ports, catalogue now 807 games ([full day](findings/2026-12-12.md))
 
 - **Metal Gear Solid V: The Phantom Pain** (Xbox 360), alpha, Early
 - **Pokemon Battle Advanced** (PC fan game), WIP, source-build only
@@ -31,7 +31,10 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Heroes Lore: Zero** (Mobile), v1.0.18, released
 - **Heroes Lore 2: The Knight of Frozen Sea** (Mobile), v0.2.18, Early
 - **Heroes Lore 5: Covenant of Darkness** (Mobile), v1.1.6, released
-- Updates: Sonic Riders -> v0.14.4 - Prototype -> 1.2.1 - Ocarina of Time 3D -> v0.3.4 - Gran Turismo 4 main port is now GT4-revisited (switch-v1.1) - Fallout 3 gained the Project_G.E.C.K. additional port (v0.7.0) - 15 more additional ports folded into existing cards
+- **Heroes Lore 3: Stigmata of Gaia** (Mobile), v1.0.9, released
+- **LEGO The Hobbit** (Xbox 360), WIP, source only
+- **Five Nights in Anime v5** (PC fan game), WIP, source only
+- Updates: Sonic Riders -> v0.14.4 - Prototype -> 1.2.1 - Ocarina of Time 3D -> v0.3.4 - Gran Turismo 4 main port is now GT4-revisited (switch-v1.1) - Fallout 3 gained the Project_G.E.C.K. additional port (v0.7.0) - 15 more additional ports folded into existing cards - Evening: The SpongeBob SquarePants Movie -> v0.9.10 - Sunset Riders -> v1.0.4 - The Simpsons -> v1.0.6 - Kid Icarus: Uprising -> v0.4.1 - 9Dragons -> v1.0.5 - Ghostship -> 3.2.0 - Mario Kart DS -> v1.0.2 - Call of Duty: Advanced Warfare -> v0.3.4 - Gran Turismo 4 Spec II -> v1.1 - Sonic Time Twisted, Crash Twinsanity and American McGee's Alice gained additional ports
 
 **2026-12-11**, 86 new ports, catalogue now 794 games ([full day](findings/2026-12-11.md))
 
