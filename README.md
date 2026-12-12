@@ -17,6 +17,20 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-12**, 10 new ports, catalogue now 804 games ([full day](findings/2026-12-12.md))
+
+- **Metal Gear Solid V: The Phantom Pain** (Xbox 360), alpha, Early
+- **Pokemon Battle Advanced** (PC fan game), WIP, source-build only
+- **Guitar Hero II** (PlayStation 2), WIP, source-build only
+- **Grand Theft Auto: Episodes From Liberty City** (Xbox 360), WIP, source only
+- **Tekken Tag Tournament 2** (Wii U), WIP, source-build only
+- **Asphalt 8: Airborne** (Android), v1.1.0, released
+- **Class of '09** (PC), v1, Early
+- **Heroes Lore: Zero** (Mobile), v1.0.18, released
+- **Heroes Lore 2: The Knight of Frozen Sea** (Mobile), v0.2.18, Early
+- **Heroes Lore 5: Covenant of Darkness** (Mobile), v1.1.6, released
+- Updates: Sonic Riders -> v0.14.4 - Prototype -> 1.2.1 - Ocarina of Time 3D -> v0.3.4 - Gran Turismo 4 main port is now GT4-revisited (switch-v1.1) - Fallout 3 gained the Project_G.E.C.K. additional port (v0.7.0) - 15 more additional ports folded into existing cards
+
 **2026-12-11**, 86 new ports, catalogue now 794 games ([full day](findings/2026-12-11.md))
 
 - Updates: Fuzion Frenzy -> v0.1.4 - Sunset Riders -> v1.0.3 - Sonic Riders -> v0.14.1 - Need for Speed: Pro Street -> 0.11.1 Beta4 - Need for Speed: Most Wanted (2012) gained the mw12-nx additional port (v0.1.0) - gtav-nx activity noted (v0.1.0 source-only tag, no prebuilt release)
