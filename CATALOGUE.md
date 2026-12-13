@@ -173,7 +173,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | One Must Fall: 2097 | PC (DOS), 1994 | Source port (OpenOMF) | Thorhax (OpenOMF-NX-Modern) | v0.8.7-nx, 10 Sep 2026, Early; own game files required | [source](https://github.com/Thorhax/OpenOMF-NX-Modern) |
 | OpenRA | PC, 2010 | Source port | zqzhuhai-commits (OpenRA-switch) | v1.0, 15 Oct 2026; free engine (Command & Conquer / Red Alert / Dune 2000) | [source](https://github.com/zqzhuhai-commits/OpenRA-switch) |
 | Osmos | Android | Android loader | ChanseyIsTheBest (osmos_nx) | v1.0.0, 1 Sep 2026, own Android game files required | [source](https://github.com/ChanseyIsTheBest/osmos_nx) |
-| OutRun 2006: Coast 2 Coast | Xbox, 2006 | Decompilation port | r4dius (outrun2-decomp) | v0.9, 1 Dec 2026, Early; own copy of the game required | [source](https://github.com/r4dius/outrun2-decomp) |
+| OutRun 2006: Coast 2 Coast | PC, 2006 | Decompilation port | r4dius (outrun2-decomp) | v0.9, 1 Dec 2026, Early; own copy of the game required | [source](https://github.com/r4dius/outrun2-decomp) |
 | Papa Pear Saga | Android, 2013 | Android loader | ChanseyIsTheBest (papapear_nx) | v1.0.0, 9 Sep 2026; own Android game required | [source](https://github.com/ChanseyIsTheBest/papapear_nx) |
 | Papa's Burgeria To Go! | Android, 2013 | Android loader | xflipperkast (papasburgeria_nx) | v1.0.0, 19 Oct 2026; own Android game required | [source](https://github.com/xflipperkast/papasburgeria_nx) |
 | Papa's Cluckeria To Go! | Android, 2022 | Android loader | xflipperkast (papascluckeria_nx) | v1.0.0, 18 Oct 2026; own Android game required | [source](https://github.com/xflipperkast/papascluckeria_nx) |
