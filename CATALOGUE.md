@@ -2,7 +2,7 @@
 
 Every unofficial game port for Nintendo Switch we have verified so far. Plain-language version of the full catalogue, the same list that lives on the [All Games Ported to Switch](https://github.com/StarkillerVv/switch-ports-daily) page.
 
-**Last updated:** 2026-12-12, evening run: 3 new games (Heroes Lore 3: Stigmata of Gaia, LEGO The Hobbit, Five Nights in Anime v5), 3 additional ports folded into existing cards (Sonic Time Twisted, Crash Twinsanity, American McGee's Alice), and 9 release bumps (The SpongeBob SquarePants Movie v0.9.10, Sunset Riders v1.0.4, The Simpsons v1.0.6, Kid Icarus: Uprising v0.4.1, 9Dragons v1.0.5, Ghostship 3.2.0, Mario Kart DS v1.0.2, Call of Duty: Advanced Warfare v0.3.4, Gran Turismo 4 Spec II v1.1). Catalogue total: **809 games** (per-game counting, one card per game). (Switch 1 only).
+**Last updated:** 2026-12-13, SwitchPorts full-list reconciliation: 3 new games (Zombotron Re-Boot, Prey, Deus Ex), Super Mario All-Stars gained its port repo link, and both Command & Conquer cards gained the capsterx-switch/vanilla-conquer source link. Catalogue total: **812 games** (per-game counting, one card per game). (Switch 1 only).
 
 ## How to read this list
 
@@ -81,6 +81,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Crimson Skies: High Road to Revenge | Xbox, 2003 | Static recompilation | falk (crimson-skies-hrr-nx) | WIP, source only, no releases; own disc required | [source](https://github.com/falk/crimson-skies-hrr-nx) |
 | CrossCraft | PC, 2009 | Engine reimplementation (Minecraft Classic) | CrossCraft team (CrossCraft) | classic-client v1.1, 8 Aug 2026, release ships game_switch.zip | [source](https://github.com/CrossCraft/CrossCraft) |
 | Destinia | Android, 2011 | Clean-room port | malinkin-s (destinia-nx) | v1.0.0, 25 Oct 2026, own DESTINIA_v1_06.apk required | [source](https://github.com/malinkin-s/destinia-nx) |
+| Deus Ex | PC, 2000 | Rust/Bevy reimplementation | johnuzoka (dx-rust-nx) | switch-v0.1.0, 5 Nov 2026; own GOTY files required | [source](https://github.com/johnuzoka/dx-rust-nx) |
 | Dragon's Crown Pro | PS4, 2018 | Port (Box64 dynarec, shadPS4-derived renderer) | DevCrashDay (dragons-crown-pro-nx) | v1.0.0, 24 Nov 2026, release ships dragons_crown_pro.nro; own decrypted PS4 package required | [source](https://github.com/DevCrashDay/dragons-crown-pro-nx) |
 | Duke Dashington Remastered | Android | Android loader | ChanseyIsTheBest (dukedashington_nx) | v1.0.0, 20 Sep 2026, own Android game files required | [source](https://github.com/ChanseyIsTheBest/dukedashington_nx) |
 | Dungeon Defenders | Xbox 360 | Static recompilation (ReXGlue) | Zumoly (dungeon-defenders-nx) | v0.1.0, 3 Dec 2026, Early; own Xbox 360 copy required | [source](https://github.com/Zumoly/dungeon-defenders-nx) |
@@ -190,6 +191,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Poor Bunny! | Android | Android loader | ChanseyIsTheBest (poorbunny_nx) | v1.0.0, 20 Sep 2026, own Android game files required | [source](https://github.com/ChanseyIsTheBest/poorbunny_nx) |
 | Pou | Android, 2012 | Native port | xflipperkast (pou_nx) | v1.0.0, 24 Aug 2026; own copy of the game required | [source](https://github.com/xflipperkast/pou_nx) |
 | Pro Evolution Soccer 2013 | PC, 2012 | PC port (FEX) | Ibnuard (pes13_nx) | v0.4.2, 12 Oct 2026, Early; own PC game required | [source](https://github.com/Ibnuard/pes13_nx) |
+| Prey | PC, 2006 | OpenPrey (id Tech 4) source port | hazevauks (openpreyswitch) | v0.1.0, 1 Oct 2026; own game files required | [source](https://github.com/hazevauks/openpreyswitch) |
 | Prototype | Xbox 360 | Static recompilation | lemasterxar5 (blacklight_reswitch) | 1.2.1, 11 Dec 2026, full release ships renut.nro + deko3d shaders; own Xbox 360 copy required; additional port: fungalspores/prototype-switch v1.5.0, 28 Nov 2026 (ReXGlue, Vulkan) | [source](https://github.com/lemasterxar5/blacklight_reswitch) |
 | Prototype 2 | Xbox 360, 2012 | Static recompilation (ReXGlue) | penettrator (prototype2-nx) | v1.1, 5 Dec 2026, full release ships Prototype2-NX.zip + Prototype2-forwarder.nsp; own Xbox 360 copy required; completable start to finish not stated by the author; additional bundled build in fungalspores/prototype-switch | [source](https://github.com/penettrator/prototype2-nx) |
 | Pure | Xbox 360, 2008 | Static recompilation | cznn999 (pure-nx) | v0.25, 12 Nov 2026, Early; own Xbox 360 game required | [source](https://github.com/cznn999/pure-nx) |
@@ -427,6 +429,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Zelda: Return of the Hylian | PC (fan game), 2005 | Engine port (Solarus) | worthis (ZeldaROTH-new-engine) | v1.1.4, 25 Aug 2026; free fan game | [source](https://github.com/worthis/ZeldaROTH-new-engine) |
 | Zenonia | Android, 2009 | Android loader | DI4VOLO-dev (Zenonia_nx) | zenonia1-v1.0.3, 17 Oct 2026; own Android game required | [source](https://github.com/DI4VOLO-dev/Zenonia_nx) |
 | Zenonia 2 | Android, 2010 | Android loader | DI4VOLO-dev (Zenonia_nx) | zenonia2-v1.0.4, 18 Oct 2026; own Android game required | [source](https://github.com/DI4VOLO-dev/Zenonia_nx) |
+| Zombotron Re-Boot | Android | Android loader | stevensnd (zombotron_nx) | v1.0.2, 16 Aug 2026; own Android game required | [source](https://github.com/stevensnd/zombotron_nx) |
 | ZeroRanger | PC, 2018 | Source port | D-Official (ZeroRangerSwitch) | FIX-9, 31 May 2024, own ZeroRanger data.win (Steam/itch) required to build the NSP | [source](https://github.com/D-Official/ZeroRangerSwitch) |
 | Zombieville USA | Android, 2009 | Android wrapper | simplePsyduck (ZombievilleUSA_nx) | v1.0, 1 Dec 2026, Playable, ships zombievilleusa_nx.nro. First game; Zombieville USA 2 was already listed | [source](https://github.com/simplePsyduck/ZombievilleUSA_nx) |
 | ZOOKEEPER DX | Android | Android loader | ChanseyIsTheBest (zookeeperdx_nx) | v1.0.2, 23 Sep 2026, own Android game files required | [source](https://github.com/ChanseyIsTheBest/zookeeperdx_nx) |
@@ -759,6 +762,8 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Hexen | PC, 1993/94 | Chocolate Doom NX (lantus/MVG, 27 Jul 2018); kgDoom (2018); GZDoom (fgsfdsfgs, nx4.11pre, 10 Jul 2023; Thorhax GZDoom-NX-2026 v4.10.0 Aug 2026 [SP]) | multiple | 2018–2026 | [catalogue](https://github.com/robzilla10001/switchports) |
 | Doom 64 (Doom64EX) | N64, 1997 | Doom64EX reverse-engineering port, fgsfdsfgs | fgsfdsfgs | v0.2.0-nx, 24 Oct 2019 | [catalogue](https://www.gamebrew.org/index.php?title=List_of_Switch_homebrew_games) |
 | Doom 3 | PC, 2004 | dhewm3, fgsfdsfgs | fgsfdsfgs | v0.1.0_nx, 22 Oct 2018 | [catalogue](https://www.gamebrew.org/index.php?title=List_of_Switch_homebrew_games) |
+| Prey | PC, 2006 | OpenPrey (id Tech 4) source port | hazevauks (openpreyswitch) | v0.1.0, 1 Oct 2026; own game files required | [source](https://github.com/hazevauks/openpreyswitch) |
+| Deus Ex | PC, 2000 | Rust/Bevy reimplementation | johnuzoka (dx-rust-nx) | switch-v0.1.0, 5 Nov 2026; own GOTY files required | [source](https://github.com/johnuzoka/dx-rust-nx) |
 | Quake | PC, 1996 | NXQuake (TyrQuake, 2018); QuakespasmNX (fgsfdsfgs, v0.92.3-nx, 21 Apr 2021; Thorhax Modern v0.93.3 Sep 2026 [SP]) | fgsfdsfgs | 2018–2026; additional port: Rinnegatamante (SwitchQuake), 2018, source-build only, [additional port](https://github.com/Rinnegatamante/SwitchQuake)| [catalogue](https://github.com/robzilla10001/switchports) |
 | Quake II | PC, 1997 | NXQuake2 (Yamagi Quake II), fgsfdsfgs | fgsfdsfgs | build 060, 20 Dec 2022; additional port: Thorhax (Quake2-NX-Modern) v8.21-nx, 1 Sep 2026 | [catalogue](https://www.gamebrew.org/index.php?title=List_of_Switch_homebrew_games) |
 | Quake III Arena | PC, 1999 | ioquake3-nx, fgsfdsfgs (2019) / danifunker update (2021) | fgsfdsfgs | v0.3.0-nx, 18 Sep 2019 | [catalogue](https://www.gamebrew.org/index.php?title=List_of_Switch_homebrew_games) |
