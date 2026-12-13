@@ -1697,9 +1697,9 @@
         <div class="alt-view" id="view-mods" hidden>
           <h2 class="view-title" data-i18n="viewMods">Mods &amp; Tools</h2>
           <p class="section-note">Mods, mod loaders and tools for games on the Switch, grouped by the game they mod. Each entry lists its latest version and what it needs to run.</p>
-          <p class="view-count">64 mods and tools</p>
+          <p class="view-count">65 mods and tools</p>
           <div class="mod-group is-collapsed">
-            <h3><button type="button" class="mod-toggle" aria-expanded="false"><span class="mod-toggle-icon" aria-hidden="true">+</span><span class="mod-toggle-label">Multi-game tools <span class="mod-count">(6)</span></span></button></h3>
+            <h3><button type="button" class="mod-toggle" aria-expanded="false"><span class="mod-toggle-icon" aria-hidden="true">+</span><span class="mod-toggle-label">Multi-game tools <span class="mod-count">(7)</span></span></button></h3>
             <div class="mod-grid" hidden>
               <article class="mod-card" data-added="2026-12-11" data-checked="2026-12-13">
                 <h4>RecompNX</h4>
@@ -1790,6 +1790,21 @@
                   <p class="mod-checked">Checked Dec 13, 2026</p>
                 </div>
                 <button type="button" class="show-more" aria-expanded="false" aria-controls="mod-details-usb-botbase-switch-botbase-mcp">Show more</button>
+              </article>
+              <article class="mod-card" data-added="2026-12-13" data-checked="2026-12-13">
+                <h4>Ounce2NX</h4>
+                <div class="badges"><span class="badge status-testing">Early</span><span class="mod-version">v0.1.4.1, Dec 12, 2026</span></div>
+                <div class="card-details mod-details" id="mod-details-ounce2nx" hidden>
+                  <dl class="mod-facts">
+                    <dt>Game</dt><dd>Switch 2 games on Switch 1 (multi-game)</dd>
+                    <dt>Author</dt><dd>traumzip</dd>
+                    <dt>Needs</dt><dd>Your own Switch 2 game dumps and prod.keys, a Linux PC (Windows works through WSL2), and a hacked Switch 1 with Atmosphère and an NSP installer</dd>
+                  </dl>
+                  <p>Plays your own Switch 2 game dumps natively on a Switch 1. The desktop app takes a dump's exefs and romfs folders (or a .nup file), builds an installable NSP for the game, converts its shaders for the Switch 1 GPU, and copies everything to the console. Work in progress: Pokopia, Mario Tennis Fever and Fast Fusion are the tested games so far, other games are untested. You need your own dumped copy of each game.</p>
+                  <div class="mod-src"><span>Source</span><a href="https://github.com/traumzip/Ounce2NX">github.com/traumzip/Ounce2NX</a></div>
+                  <p class="mod-checked">Checked Dec 13, 2026</p>
+                </div>
+                <button type="button" class="show-more" aria-expanded="false" aria-controls="mod-details-ounce2nx">Show more</button>
               </article>
             </div>
           </div>
