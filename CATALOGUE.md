@@ -2,7 +2,7 @@
 
 Every unofficial game port for Nintendo Switch we have verified so far. Plain-language version of the full catalogue, the same list that lives on the [All Games Ported to Switch](https://github.com/StarkillerVv/switch-ports-daily) page.
 
-**Last updated:** 2026-12-13, SwitchPorts full-list reconciliation: 3 new games (Zombotron Re-Boot, Prey, Deus Ex), Super Mario All-Stars gained its port repo link, and both Command & Conquer cards gained the capsterx-switch/vanilla-conquer source link. Catalogue total: **812 games** (per-game counting, one card per game). (Switch 1 only).
+**Last updated:** 2026-12-13 (morning run), 7 new games (Gambonanza, Salamander HD, MiSide, CLANNAD, Dead Island, The Darkness, Lost Planet 2), 2 headline promotions (The Simpsons: Hit and Run, Donkey Kong Country) and 13 additional ports folded into existing cards. Catalogue total: **819 games** (per-game counting, one card per game). (Switch 1 only).
 
 ## How to read this list
 
@@ -21,7 +21,7 @@ Every unofficial game port for Nintendo Switch we have verified so far. Plain-la
 
 One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump to a title, then look it up in the grouped sections below for the full note. Every game has its own row here (per-game counting since 2026-11-20); sections 1D–1F below summarise the 2026 waves in prose.
 
-**804 games listed.**
+**819 games listed.**
 
 
    - **Android-loader flood** (mainly NaGaa95, ChanseyIsTheBest, aks796, Thorhax, etc.): a generic minimal-Android compatibility layer loads the original Android ARM/ARM64 `libGame.so`, dozens of Android games ported in Aug–Nov 2026 alone.
@@ -39,12 +39,14 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Call of Duty (2003) | PC, 2003 | Static recompilation | cznn999 (cod-nx) | v0.40/0.30, 2 Nov 2026, Early; includes United Offensive; own Steam copies required | [source](https://github.com/cznn999/cod-nx) |
 | Castlevania: Rondo of Blood | PC Engine CD, 1993 | Static recompilation | FurryLilManChild (rondo-nx) | v1.2.1, 12 Nov 2026; played on hardware, runs well; own disc image and System Card 3.0 BIOS required | [source](https://github.com/FurryLilManChild/rondo-nx) |
 | Chicken Gun | Android, 2019 | Native port | nonogamer9 | v1.9.0 per GameBrew; online crossplay with Android players; distributed via itch.io | [source](https://nonogamer9-youtube.itch.io/chicken-gun-nintendo-switch-port) |
+| CLANNAD | PC, 2004 | Fan remake (Rust, redrawn art) | niceboat0 (CLANNAD-remake-Switch) | switch-fixed32, 7 Dec 2026; release ships clannad-remake.nro + CLANNAD.nsp | [source](https://github.com/niceboat0/CLANNAD-remake-Switch) |
 | Class of '09 | PC, 2021 | Native port | Arceler0 (Class-of-09-NSW) | v1, 28 Mar 2025, release zip is the Switch download, tested on HOS 19.0.1; Early; own copy required | [source](https://github.com/Arceler0/Class-of-09-NSW) |
 | Class of '09: The Re-Up | PC, 2023 | Native port (Ren'Py runtime) | dannyboyjaros (switchclassof09thereup) | v1.0.1, 10 Nov 2026; own copy of the game required | [source](https://github.com/dannyboyjaros/switchclassof09thereup) |
 | Clay Jam | Android, 2012 | Android loader | ChanseyIsTheBest (clayjamclassic_nx) | v1.0.0, 27 Jul 2026; own Android game required | [source](https://github.com/ChanseyIsTheBest/clayjamclassic_nx) |
 | CloverPit | PC, 2025 | Android loader | ChanseyIsTheBest (cloverpit_nx) | v1.0.0, 24 Jul 2026; own copy of the game required | [source](https://github.com/ChanseyIsTheBest/cloverpit_nx) |
 | Cosmology of Kyoto | PC, 1993 | Static recompilation | seamusduncmcgrath (CosmologyOfKyoto-Recompiled) | v1.0.0, 30 Oct 2026, release ships cok.nro; own game files required | [source](https://github.com/seamusduncmcgrath/CosmologyOfKyoto-Recompiled) |
 | Data Defense | Android, 2016 | Android loader | ChanseyIsTheBest (datadefense_nx) | v1.0.0, 3 Sep 2026; own Android game required | [source](https://github.com/ChanseyIsTheBest/datadefense_nx) |
+| Dead Island | Xbox 360, 2011 | Static recompilation (ReXGlue) | ramonDias07 (DI-nx) | WIP, source-build only, no releases; alpha, reaches single-player gameplay | [source](https://github.com/ramonDias07/DI-nx) |
 | Disney Crossy Road | Android, 2016 | Android loader | aks796 (dcr_sea_nx) | v1.0.2, 1 Oct 2026; own Android game required | [source](https://github.com/aks796/dcr_sea_nx) |
 | Dr. Mario Mania | PC (fan game), 2024 | Native port | delsonazevedo (drmariomania_nx) | v1.0.0, 3 Aug 2026; free fan game | [source](https://github.com/delsonazevedo/drmariomania_nx) |
 | Fable II | Xbox 360, 2008 | Static recompilation | Ad0ky (Fable-2-Recomp) | v0.0.3 pre-alpha, 27 Nov 2026, Early; own Xbox 360 game required | [source](https://github.com/Ad0ky/Fable-2-Recomp) |
@@ -52,6 +54,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Flappy Bird | Android, 2013 | Android loader | aks796 (flappy_bird_nx) | v1.0.0, 29 Aug 2026; own Android game required | [source](https://github.com/aks796/flappy_bird_nx) |
 | Flappy Birds Family | Android, 2014 | Android loader | aks796 (flappybirdsfamily_nx) | v1.0.2, 1 Oct 2026; own Android game required | [source](https://github.com/aks796/flappybirdsfamily_nx) |
 | Galaxy on Fire 3D | Mobile, 2006 | Native port (Godot) | artslay (galaxian_nx) | v1.0.4, 3 Oct 2026; own game files required | [source](https://github.com/artslay/galaxian_nx) |
+| Gambonanza | Android, 2025 | Android loader | lucarchives (Gambonanza-NX) | v1.1.6, 13 Dec 2026; fully playable at 60 fps per README; own APK required | [source](https://github.com/lucarchives/Gambonanza-NX) |
 | Gizmoduck | Android, 2024 | Android loader | Thorhax (Gizmoduck-NX-Modern) | v1.1.8, 16 Sep 2026; own Android game required | [source](https://github.com/Thorhax/Gizmoduck-NX-Modern) |
 | Grand Theft Auto: Episodes From Liberty City | Xbox 360, 2009 | Native port | kabba536 | WIP, source only, repo created 12 Dec 2026; no releases yet | [source](https://github.com/kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch) |
 | Gravity Rush | PS Vita, 2012 | Dedicated emulator build (Vita3K) | Electr0Whale (nx-gravityrush) | v1.0.0, 2 Dec 2026; own PS Vita game required | [source](https://github.com/Electr0Whale/nx-gravityrush) |
@@ -147,6 +150,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | LEGO The Hobbit | Xbox 360, 2014 | Native port | LaLemniscata (hobbit-nx) | WIP, source only, no releases yet; unfinished native port, no game files included | [source](https://github.com/LaLemniscata/hobbit-nx) |
 | LEGO The Lord of the Rings | Xbox 360, 2012 | Static recompilation | g-brrzzn (lego-lord-of-the-rings-nx) | v0.1.1, 10 Dec 2026, Early, ships lotr-v0.1.1.zip; own game files required | [source](https://github.com/g-brrzzn/lego-lord-of-the-rings-nx) |
 | Level UP: Mario's Minigames Mayhem | Android (fan game), 2023 | Android loader | aks796 (lummm_nx) | v1.0.0, 14 Sep 2026; fan game | [source](https://github.com/aks796/lummm_nx) |
+| Lost Planet 2 | Xbox 360, 2010 | Static recompilation (ReXGlue) | ramonDias07 (LP2-nx) | WIP, source-build only, no releases; chapter 1 played to the end on Switch | [source](https://github.com/ramonDias07/LP2-nx) |
 | Luanti | PC, 2011 | Native port | adumah (Luanti-NX) | v0.1.0, 16 Oct 2026, Early; free and open source (formerly Minetest) | [source](https://github.com/adumah/Luanti-NX) |
 | Marble Blast Collection | PC | Haxe source port | ChanseyIsTheBest (MBHaxe-Switch) | v1.7.3s, 30 Aug 2026, collects the Marble Blast games; own game files required | [source](https://github.com/ChanseyIsTheBest/MBHaxe-Switch) |
 | Mari0 | PC (fan game), 2012 | Native port | delsonazevedo (mari0-switch) | v1.0.0, 13 Aug 2026; free fan game; additional port: Mari0 A.E. (aks796) | [source](https://github.com/delsonazevedo/mari0-switch) |
@@ -156,6 +160,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | MiiBumms Mega Item Mod | PC (fan game) | Native port | aks796 (mmim_nx) | v1.0.3, 20 Nov 2026, full release ships MMIM_Switch_v1.0.3.zip; port of MiiBumms item mod of the fan game NSMB Mario vs. Luigi; split-screen local for 1 to 4 players and online crossplay | [source](https://github.com/aks796/mmim_nx) |
 | Midnight Club 2 | PS2, 2003 | Static recompilation (MC2Recomp) | DevCrashDay (mc22nx) | WIP, no releases, build-it-yourself from your own ISO | [source](https://github.com/DevCrashDay/mc22nx) |
 | MinerCraft Switch | PSP (homebrew) | Homebrew port (libnx) | cagatay179 (minercraft-switch1) | WIP, source only, CI builds, no releases. No cover on the card: no art or screenshot of the PSP original could be found | [source](https://github.com/cagatay179/minercraft-switch1) |
+| MiSide | PC, 2024 | Android Unity loader | BanhMi93P (miside-nx) | v1.0, 12 Dec 2026; release ships miside_nx.nro; own copy required | [source](https://github.com/BanhMi93P/miside-nx) |
 | Modern Combat 2: Black Pegasus | Android, 2011 | Port | mzy1996 (mc2bp_nx) | v1.0.0, 28 Nov 2026, release ships mc2bp_nx_v1.0.0.zip; own game files required | [source](https://github.com/mzy1996/mc2bp_nx) |
 | Modern Combat 4: Zero Hour | Android, 2012 | Android loader (32-bit, android32 runtime) | Kaays (mc4_nx) | v1.0.1, 27 Oct 2026, native port of the Android 1.2.3e release; playable, hardware-tested through the campaign, 60 FPS target, 720p handheld / 1080p docked; own APK + OBB files required; multiplayer does not work (Gameloft servers gone) | [source](https://github.com/Kaays/mc4_nx) |
 | Modern Combat: Sandstorm | Android, 2010 | Android port | mzy1996 (mc1_nx); also iqbalriz | v1.0.0, 29 Nov 2026, Playable, ships a Switch zip. The iqbalriz build (v0.1.0) is Early | [source](https://github.com/mzy1996/mc1_nx) |
@@ -205,6 +210,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Heart of Darkness | PC, 1998 | Engine rewrites, usineur | usineur | 2020 | [catalogue](https://www.gamebrew.org/index.php?title=List_of_Switch_homebrew_games) |
 | Biko 3 | PS2, 2001 | Native port | ruje0504-2 | NRO v1.0.79 | [source](https://github.com/ruje0504-2/biko3-switch-runtime) |
 | Ridge Racer 6 | Xbox 360, 2005 | Static recompilation (ReXGlue, deko3d/reNut) | ChanseyIsTheBest (rr6-nx) | v1.0.3.1, 2 Dec 2026, release ships rr6-nx.nro; web installer builds package from your own Xbox 360 disc | [source](https://github.com/ChanseyIsTheBest/rr6-nx) |
+| Salamander HD | Android | Android 32-bit port | sodasoba1 (salamander_nx) | v0.0.1, 13 Dec 2026; playable start to finish on hardware per README; own APK required | [source](https://github.com/sodasoba1/salamander_nx) |
 | Samurai II: Vengeance | Android | Android wrapper | Zumoly (samurai-ii-android-nx) | v0.1.0, 21 Nov 2026, release ships a Switch zip; own game files required | [source](https://github.com/Zumoly/samurai-ii-android-nx) |
 | SCP: Containment Breach | PC, 2012 | Native port | r4lix (scpcb-nx) | v0.2.0-ue22-pre1, 6 Oct 2026, Early prerelease; free game | [source](https://github.com/r4lix/scpcb-nx) |
 | Shadow of the Colossus | PS2, 2005 | Native recompilation port (celosia-nx) | lemasterxar5 | Released 21 Nov 2026 via its web installer, the installer ZIP always includes celosia_nx.nro; own NTSC-U disc (SCUS-97472) required | [source](https://github.com/lemasterxar5/celosia-nx) |
@@ -240,6 +246,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Tekken Tag Tournament 2 | Wii U, 2012 | Static recompilation | Erikssen04 (ttt2-nx) | WIP, source-build only; the 1.0.0 tag (11 Dec 2026) carries no release assets, so no downloadable Switch build is proven | [source](https://github.com/Erikssen04/ttt2-nx) |
 | The Beatles: Rock Band | Xbox 360, 2009 | Static recompilation | SantiBros (Pepperland-NX) | v1.0.0, 27 Nov 2026, own copy of the game required | [source](https://github.com/SantiBros/Pepperland-NX) |
 | The Amazing Spider-Man 2 | Android, 2014 | Android loader (32-bit) | boraeskicioglu (tasm2_nx) | v1.0.0, 6 Oct 2026, release ships tasm2_nx.nro; own game files required | [source](https://github.com/boraeskicioglu/tasm2_nx) |
+| The Darkness | Xbox 360, 2007 | Static recompilation (ReXGlue) | ramonDias07 (TD-nx) | WIP, source-build only, no releases; pre-alpha, menu and gameplay with sound | [source](https://github.com/ramonDias07/TD-nx) |
 | The Executive | Android, 2015 | Android loader | ChanseyIsTheBest (the_executive_nx) | v1.0.0, 3 Sep 2026, own Android game files required | [source](https://github.com/ChanseyIsTheBest/the_executive_nx) |
 | The Legend of Zelda: A Link Between Worlds | 3DS, 2013 | Switch port | FurryLilManChild (ALBW-nx) | 0.5.0 (prerelease), 30 Nov 2026, Early, ships a Switch zip | [source](https://github.com/FurryLilManChild/ALBW-nx) |
 | The Powder Toy | PC, 2008 | Source port | VelocityRa (powder-nx) | v1.0, 15 Sep 2019, release ships powder-nx_v1.0.nro | [source](https://github.com/VelocityRa/powder-nx) |
@@ -381,6 +388,9 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | LEGO Star Wars: The Complete Saga | Xbox 360, 2007 | Static recompilation (XenonRecomp) | lswtcs-nx | v0.6.0, 10 Dec 2026 (native Xbox 360 port; an Android-loader port by NaGaa95 is also listed in §1D) | [source](https://github.com/lswtcs-nx/lswtcs-nx) |
 | The Lord of the Rings: The Return of the King | GameCube, 2003 | Static recompilation | NiceneNerd (Reditus-Regis-NX) | v0.1.0, 29 Nov 2026, WIP; release ships a Switch ZIP (rotk.nro); Switch build proven in an emulator in its docs, real-hardware play not yet stated; own GameCube disc image required | [source](https://github.com/NiceneNerd/Reditus-Regis-NX) |
 | The Lord of the Rings: The Two Towers | GameCube, 2002 | Static recompilation | NiceneNerd (Turres-Duae-NX) | v0.1.0, 29 Nov 2026, release ships a Switch ZIP (tt.nro); runs on real hardware through the opening movie, main menu and level select per its README; own GameCube disc image required | [source](https://github.com/NiceneNerd/Turres-Duae-NX) |
+| Dead Island | Xbox 360, 2011 | Static recompilation (ReXGlue), ramonDias07 (DI-nx) | WIP, source-build only, no releases; alpha, opens, passes menus and reaches single-player gameplay, not yet stable | GitHub scrub / porter watch | [source](https://github.com/ramonDias07/DI-nx) |
+| The Darkness | Xbox 360, 2007 | Static recompilation (ReXGlue), ramonDias07 (TD-nx) | WIP, source-build only, no releases; pre-alpha, menu and gameplay with sound, not playable end to end yet | GitHub scrub / porter watch | [source](https://github.com/ramonDias07/TD-nx) |
+| Lost Planet 2 | Xbox 360, 2010 | Static recompilation (ReXGlue), ramonDias07 (LP2-nx) | WIP, source-build only, no releases; campaign chapter 1 played to the end on Switch, later parts untested | GitHub scrub / porter watch | [source](https://github.com/ramonDias07/LP2-nx) |
 | Lost Planet 3 | Xbox 360, 2013 | Static recompilation (ReXGlue, reNut/deko3d) | ramonDias07 (LP3-nx) | v0.3, 9 Dec 2026, first public release ships lp3-nx-v0.3.zip + installer; Early: physical Switch tests boot through logos, videos, title and menus into first-area gameplay at 4–15 FPS; freezes after a few minutes; own Xbox 360 disc dump required | [source](https://github.com/ramonDias07/LP3-nx) |
 | Lugaru HD | PC, 2005 | Lugaru port, usineur | usineur | 1.3-nx1, 5 Jan 2019 | [catalogue](https://www.gamebrew.org/index.php?title=List_of_Switch_homebrew_games) |
 | Madagascar | Xbox, 2005 | Static recompilation | gerisson1996 | v0.1.8, 12 Nov 2026 | [source](https://gbatemp.net/threads/release-madagascar-xbox-for-nintendo-switch-native-static-recompilation-port-v0-1-8.686468/) |
@@ -1071,6 +1081,11 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 - **LEGO The Hobbit** (Xbox 360, 2014), LaLemniscata (hobbit-nx), WIP, source only, [source](https://github.com/LaLemniscata/hobbit-nx)
 - **Five Nights in Anime v5** (PC fan game), Bizzerowasnotavailable (fnia-nx), WIP, source only, [source](https://github.com/Bizzerowasnotavailable/fnia-nx)
 - Additional ports: Sonic Time Twisted (ninjaclub2, unversioned NRO in repo tree), Crash Twinsanity (ELBURRITOCALIENT, TwinsanityEvolved-Switch, WIP source only), American McGee's Alice (huntergdavis, LookingGlassNX, WIP source only). Updates: The SpongeBob SquarePants Movie v0.9.10, Sunset Riders v1.0.4, The Simpsons v1.0.6, Kid Icarus: Uprising v0.4.1, 9Dragons v1.0.5, Ghostship 3.2.0, Mario Kart DS v1.0.2, Call of Duty: Advanced Warfare v0.3.4, Gran Turismo 4 Spec II v1.1.
+
+- **Gambonanza** (Android, 2025), Android loader, lucarchives (Gambonanza-NX), **v1.1.6, 13 Dec 2026**, fully playable at 60 fps per README; own APK required, [source](https://github.com/lucarchives/Gambonanza-NX)
+- **Salamander HD** (Android), Android 32-bit port, sodasoba1 (salamander_nx), **v0.0.1, 13 Dec 2026** (Early), playable start to finish on hardware per README; own APK required, [source](https://github.com/sodasoba1/salamander_nx)
+- **MiSide** (PC, 2024), Android Unity loader, BanhMi93P (miside-nx), **v1.0, 12 Dec 2026**, release ships miside_nx.nro; own copy required, [source](https://github.com/BanhMi93P/miside-nx)
+- **CLANNAD** (PC, 2004), fan remake with redrawn art, niceboat0 (CLANNAD-remake-Switch), **switch-fixed32, 7 Dec 2026** (Early), release ships clannad-remake.nro + CLANNAD.nsp, [source](https://github.com/niceboat0/CLANNAD-remake-Switch)
 
 ### 2. In Development / Announced (no playable public release yet, or WIP-only)
 

@@ -19,6 +19,22 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-13**, 12 new ports so far, catalogue now 819 games ([full day](findings/2026-12-13.md))
+
+- **Halo 2** (Xbox), WIP, build-it-yourself, no prebuilt release
+- **Prototype 2** (Xbox 360), v1.1, released
+- **Zombotron Re-Boot** (Android), v1.0.2, released
+- **Prey** (PC), v0.1.0, Early
+- **Deus Ex** (PC), v0.1.0, Early
+- **Gambonanza** (Android), v1.1.6, released
+- **Salamander HD** (Android), v0.0.1, Early
+- **MiSide** (PC), v1.0, released
+- **CLANNAD** (PC), switch-fixed32, Early
+- **Dead Island** (Xbox 360), WIP, source-build only
+- **The Darkness** (Xbox 360), WIP, source-build only
+- **Lost Planet 2** (Xbox 360), WIP, source-build only
+- Updates: The Simpsons: Hit and Run main port is now thorhax v0.7.0 - Donkey Kong Country main port is now mrot4 v1.0.3 - Lost Planet 3 -> v0.4 - ClanBomber 2 -> v1.2 - Super Mario Kart -> v0.2.1 - Secret of Evermore -> v1.1.2 - 13 additional ports folded into existing cards
+
 **2026-12-12**, 13 new ports, catalogue now 807 games ([full day](findings/2026-12-12.md))
 
 - **Metal Gear Solid V: The Phantom Pain** (Xbox 360), alpha, Early
