@@ -2,7 +2,7 @@
 
 Every unofficial game port for Nintendo Switch we have verified so far. Plain-language version of the full catalogue, the same list that lives on the [All Games Ported to Switch](https://github.com/StarkillerVv/switch-ports-daily) page.
 
-**Last updated:** 2026-12-12, evening run: 3 new games (Heroes Lore 3: Stigmata of Gaia, LEGO The Hobbit, Five Nights in Anime v5), 3 additional ports folded into existing cards (Sonic Time Twisted, Crash Twinsanity, American McGee's Alice), and 9 release bumps (The SpongeBob SquarePants Movie v0.9.10, Sunset Riders v1.0.4, The Simpsons v1.0.6, Kid Icarus: Uprising v0.4.1, 9Dragons v1.0.5, Ghostship 3.2.0, Mario Kart DS v1.0.2, Call of Duty: Advanced Warfare v0.3.4, Gran Turismo 4 Spec II v1.1). Catalogue total: **808 games** (per-game counting, one card per game). (Switch 1 only).
+**Last updated:** 2026-12-12, evening run: 3 new games (Heroes Lore 3: Stigmata of Gaia, LEGO The Hobbit, Five Nights in Anime v5), 3 additional ports folded into existing cards (Sonic Time Twisted, Crash Twinsanity, American McGee's Alice), and 9 release bumps (The SpongeBob SquarePants Movie v0.9.10, Sunset Riders v1.0.4, The Simpsons v1.0.6, Kid Icarus: Uprising v0.4.1, 9Dragons v1.0.5, Ghostship 3.2.0, Mario Kart DS v1.0.2, Call of Duty: Advanced Warfare v0.3.4, Gran Turismo 4 Spec II v1.1). Catalogue total: **809 games** (per-game counting, one card per game). (Switch 1 only).
 
 ## How to read this list
 
@@ -191,6 +191,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Pou | Android, 2012 | Native port | xflipperkast (pou_nx) | v1.0.0, 24 Aug 2026; own copy of the game required | [source](https://github.com/xflipperkast/pou_nx) |
 | Pro Evolution Soccer 2013 | PC, 2012 | PC port (FEX) | Ibnuard (pes13_nx) | v0.4.2, 12 Oct 2026, Early; own PC game required | [source](https://github.com/Ibnuard/pes13_nx) |
 | Prototype | Xbox 360 | Static recompilation | lemasterxar5 (blacklight_reswitch) | 1.2.1, 11 Dec 2026, full release ships renut.nro + deko3d shaders; own Xbox 360 copy required | [source](https://github.com/lemasterxar5/blacklight_reswitch) |
+| Prototype 2 | Xbox 360, 2012 | Static recompilation (ReXGlue) | penettrator (prototype2-nx) | v1.1, 5 Dec 2026, full release ships Prototype2-NX.zip + Prototype2-forwarder.nsp; own Xbox 360 copy required; completable start to finish not stated by the author; additional bundled build in fungalspores/prototype-switch | [source](https://github.com/penettrator/prototype2-nx) |
 | Pure | Xbox 360, 2008 | Static recompilation | cznn999 (pure-nx) | v0.25, 12 Nov 2026, Early; own Xbox 360 game required | [source](https://github.com/cznn999/pure-nx) |
 | Rayman Origins | Xbox 360, 2011 | Static recompilation | Hihoffff (RaymanOriginsRecomp-Switch) | WIP, source only, no releases; own copy required | [source](https://github.com/Hihoffff/RaymanOriginsRecomp-Switch) |
 | Real Drift Car Racing | Android, 2014 | Android loader | dpadninja (realdrift_nx) | v1.5.3, 4 Nov 2026; own Android game required | [source](https://github.com/dpadninja/realdrift_nx) |
