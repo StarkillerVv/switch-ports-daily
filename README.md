@@ -19,7 +19,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-14**, 11 new ports, catalogue now 836 games ([full day](findings/2026-12-14.md))
+**2026-12-14**, 18 new ports, catalogue now 843 games ([full day](findings/2026-12-14.md))
 
 - **Project Gotham Racing 4** (Xbox 360), v1.0.0, released
 - **Crash Bash** (PlayStation), 1.0, released
@@ -32,7 +32,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Call of Duty 2** (Xbox 360), WIP, source only
 - **Dark Cloud** (PlayStation 2), WIP, source only
 - **Dark Cloud 2** (PlayStation 2), v0.1.2 packager, Early
-- Updates: Halo 2 -> v1.0.0 (WIP -> Playable) - Beautiful Katamari -> v1.0.3 - Fallout: New Vegas -> v1.2 - Death Rally gained the Open Death Rally additional port (v1.0.0) - Super Mario 3D Land gained the starboard-nx additional port (v0.1.1, Early) - Doom gained the GZDoom-NX-2026 additional port - Shadow of the Colossus -> source v0.5.0 - Granny -> v1.0.4 - Wolfenstein -> v0.2.9 - SRPE Graphics Menu Unlocker added to Mods and Tools (66 entries)
+- **Animal Crossing: City Folk** (Wii), v0.1.0, Early
+- **Spider-Man: Edge of Time** (Xbox 360), v1.0.0, released
+- **Ben 10 Ultimate Alien: Cosmic Destruction** (Xbox 360), WIP, source only
+- **Quadropus Rampage** (Android), v0.1.0, Early
+- **Wii Sports** (Wii), WIP, web installer only
+- **Wii Sports Resort** (Wii), WIP, web installer only
+- **I Am Fish** (PC), WIP, source only
+- Updates: Halo 2 -> v1.0.0 (WIP -> Playable) - Need for Speed: Pro Street -> v1.0.0 (Early -> Playable) - N+ main port is now JediSolar1 (release-0.1.3, Early) - Beautiful Katamari -> v1.0.3 - Fallout: New Vegas -> v1.2 - Rainbow Six: Vegas 2 -> v0.1.21 - Psychonauts -> v0.5.9 - Sunset Riders -> v1.0.5 - Mount and Blade: Warband -> v1.0.1 - Death Rally gained the Open Death Rally additional port (v1.0.0) - Super Mario 3D Land gained the starboard-nx additional port (v0.1.2, Early) - Doom gained the GZDoom-NX-2026 and GZDoom-NX-Modern additional ports - Yu-Gi-Oh! Forbidden Memories gained the hitaloose additional port (v0.3.0-switch.2, Early) - Bully gained the Bully-NX additional port (WIP) - Shadow of the Colossus -> source v0.5.0 - Granny -> v1.0.4 - Wolfenstein -> v0.2.9 - SRPE Graphics Menu Unlocker added to Mods and Tools (66 entries)
 
 **2026-12-13**, 18 new ports, catalogue now 825 games ([full day](findings/2026-12-13.md))
 
