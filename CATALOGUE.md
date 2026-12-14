@@ -2,7 +2,7 @@
 
 Every unofficial game port for Nintendo Switch we have verified so far. Plain-language version of the full catalogue, the same list that lives on the [All Games Ported to Switch](https://github.com/StarkillerVv/switch-ports-daily) page.
 
-**Last updated:** 2026-12-14 (morning run), 3 new games (Project Gotham Racing 4, Ben 10 Alien Force: Vilgax Attacks, Crash Bash), 1 additional port (Open Death Rally on the Death Rally card) and 1 label flip (Halo 2, WIP to Playable on its v1.0.0 full release). Catalogue total: **828 games** (per-game counting, one card per game). (Switch 1 only).
+**Last updated:** 2026-12-14 (morning run, plus the GitHub issue #11 add), 4 new games (Project Gotham Racing 4, Ben 10 Alien Force: Vilgax Attacks, Crash Bash, Remember Me), 1 additional port (Open Death Rally on the Death Rally card) and 1 label flip (Halo 2, WIP to Playable on its v1.0.0 full release). Catalogue total: **829 games** (per-game counting, one card per game). (Switch 1 only).
 
 ## How to read this list
 
@@ -21,7 +21,7 @@ Every unofficial game port for Nintendo Switch we have verified so far. Plain-la
 
 One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump to a title, then look it up in the grouped sections below for the full note. Every game has its own row here (per-game counting since 2026-11-20); sections 1D–1F below summarise the 2026 waves in prose.
 
-**828 games listed.**
+**829 games listed.**
 
 
    - **Android-loader flood** (mainly NaGaa95, ChanseyIsTheBest, aks796, Thorhax, etc.): a generic minimal-Android compatibility layer loads the original Android ARM/ARM64 `libGame.so`, dozens of Android games ported in Aug–Nov 2026 alone.
@@ -210,6 +210,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Rayman Jungle Run | Android | Android loader (32-bit) | iqbalriz (rayman_nx) | v0.1.1, 7 Oct 2026, Early, release ships rayman_nx.nro; own Android game required | [source](https://github.com/iqbalriz/rayman_nx) |
 | Rayman Origins | Xbox 360, 2011 | Static recompilation | Hihoffff (RaymanOriginsRecomp-Switch) | WIP, source only, no releases; own copy required | [source](https://github.com/Hihoffff/RaymanOriginsRecomp-Switch) |
 | Real Drift Car Racing | Android, 2014 | Android loader | dpadninja (realdrift_nx) | v1.5.3, 4 Nov 2026; own Android game required | [source](https://github.com/dpadninja/realdrift_nx) |
+| Remember Me | Xbox 360, 2013 | Static recompilation (ReXGlue, deko3d) | mcmxi (remember-me-nx) | WIP, source build only, 14 Dec 2026, no releases yet; every episode starts and plays, about 30 fps in Episode 1 on overclocked clocks; own Xbox 360 copy required | [source](https://github.com/mcmxi/remember-me-nx) |
 | Resident Evil Outbreak | PS2, 2003 | Native recompilation port (deko3d) | alexyt2021es (REO-NX) | v1.0.0, 27 Nov 2026, ~30 FPS in most areas at stock clocks handheld; own NTSC-U copy (SLUS-20765) required | [source](https://gitlab.com/alexyt2021es/REO-NX) |
 | Rise of the Tomb Raider | Xbox 360, 2015 | ReXGlue research port | zqzhuhai-commits (Rise-of-the-Tomb-Raider-switch) | WIP, research build never tested on hardware, no releases | [source](https://github.com/zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch) |
 | Robert Ludlum's The Bourne Conspiracy | Xbox 360, 2008 | Static recompilation | zhtipu (Bourne-NX) | v0.1.0, 28 Nov 2026, beta: boots and plays, every mission map loads, ~30 FPS at 1428 MHz per README; NSP built from your own copy | [source](https://github.com/zhtipu/Bourne-NX) |
@@ -1122,6 +1123,10 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 - **Crash Bash** (PlayStation, 2000), native port, alexyt2021es (CrashBash-NX, GitLab), **1.0, 14 Dec 2026**, Playable, release ships CrashBash-NX-1.0.zip; own NTSC-U disc required, [source](https://gitlab.com/alexyt2021es/CrashBash-NX)
 - **Ben 10 Alien Force: Vilgax Attacks** (Xbox 360, 2009), static recompilation, jvsulista (Vilgax-NX), WIP, source version 0.07, 14 Dec 2026, no releases and no linked NRO yet, [source](https://github.com/jvsulista/Vilgax-NX)
 - Additional port: **Death Rally**, Open Death Rally, sergiou87, **v1.0.0, 14 Dec 2026**, Playable, [additional port](https://github.com/sergiou87/open-death-rally). Updates: Halo 2 v1.0.0 (label WIP to Playable, repo renamed milkydino to dukeflywalker), Beautiful Katamari v1.0.3, Shadow of the Colossus source v0.5.0, Fallout: New Vegas FNV-NX v1.2, Oblivion viblivion v0.0.5, Granny v1.0.4, Ghost Ship 3.6.0, Wolfenstein v0.2.9, SVPC-NX 0.2.0 (still patcher-only, WIP).
+#### Additions, 2026-12-14 (GitHub issue #11)
+
+- **Remember Me** (Xbox 360, 2013), static recompilation (ReXGlue, deko3d renderer Renut), mcmxi (remember-me-nx), WIP, source build only, 14 Dec 2026, no releases yet; every episode starts and plays, about 30 fps in Episode 1 on overclocked clocks, slower at stock; own Xbox 360 copy required, [source](https://github.com/mcmxi/remember-me-nx)
+
 ### 2. In Development / Announced (no playable public release yet, or WIP-only)
 
 | Game | Original | Type / author | Status detail | Source |  | Link |
