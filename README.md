@@ -19,13 +19,20 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-14**, 4 new ports, catalogue now 829 games ([full day](findings/2026-12-14.md))
+**2026-12-14**, 11 new ports, catalogue now 836 games ([full day](findings/2026-12-14.md))
 
 - **Project Gotham Racing 4** (Xbox 360), v1.0.0, released
 - **Crash Bash** (PlayStation), 1.0, released
 - **Ben 10 Alien Force: Vilgax Attacks** (Xbox 360), WIP, source only
 - **Remember Me** (Xbox 360), WIP, source only
-- Updates: Halo 2 -> v1.0.0 (WIP -> Playable) - Beautiful Katamari -> v1.0.3 - Fallout: New Vegas -> v1.2 - Death Rally gained the Open Death Rally additional port (v1.0.0) - Shadow of the Colossus -> source v0.5.0 - Granny -> v1.0.4 - Wolfenstein -> v0.2.9
+- **The Sims** (PC), v1.0.0, released
+- **Fear & Hunger** (PC), v1.2.1, released
+- **Fear & Hunger 2: Termina** (PC), WIP, source only
+- **S.T.A.L.K.E.R.: Shadow of Chernobyl** (PC), WIP, source only
+- **Call of Duty 2** (Xbox 360), WIP, source only
+- **Dark Cloud** (PlayStation 2), WIP, source only
+- **Dark Cloud 2** (PlayStation 2), v0.1.2 packager, Early
+- Updates: Halo 2 -> v1.0.0 (WIP -> Playable) - Beautiful Katamari -> v1.0.3 - Fallout: New Vegas -> v1.2 - Death Rally gained the Open Death Rally additional port (v1.0.0) - Super Mario 3D Land gained the starboard-nx additional port (v0.1.1, Early) - Doom gained the GZDoom-NX-2026 additional port - Shadow of the Colossus -> source v0.5.0 - Granny -> v1.0.4 - Wolfenstein -> v0.2.9 - SRPE Graphics Menu Unlocker added to Mods and Tools (66 entries)
 
 **2026-12-13**, 18 new ports, catalogue now 825 games ([full day](findings/2026-12-13.md))
 
