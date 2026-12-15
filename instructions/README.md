@@ -1,6 +1,6 @@
-# Scan runbooks
+# Scan instructions
 
-These files are the working runbooks the catalogue jobs follow: the twice-daily port scans, the mods scan and the two audits. Each one is the full instruction set for its run, kept in the repo source for reference and backup. They live here in the source only; they are not part of the site and nothing on the catalogue page links to them.
+These files are the working instructions the catalogue jobs follow: the twice-daily port scans, the mods scan and the two audits. Each one is the full instruction set for its run, kept in the repo source for reference and backup. They live here in the source only; they are not part of the site and nothing on the catalogue page links to them.
 
 - port-scan-morning.md: port scan, daily 05:00 (job switch-ports-daily-update)
 - port-scan-evening.md: port scan, daily 17:00 (job switch-ports-evening-update)
