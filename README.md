@@ -19,13 +19,17 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-16**, 4 new ports, catalogue now 897 games ([full day](findings/2026-12-16.md))
+**2026-12-16**, 8 new ports, catalogue now 901 games ([full day](findings/2026-12-16.md))
 
 - **Senran Kagura: Estival Versus** (PS Vita), v0.2-switch, Early
 - **Pro Evolution Soccer 2017** (Xbox 360), WIP, source only
 - **2010 FIFA World Cup South Africa** (Xbox 360), WIP, source only
 - **Wolfenstein: The New Order** (Xbox 360), WIP, source only
-- Updates: GTA V (gtav-nx) v0.2.0, source-only, WIP stands - Barnyard v1.0.0, Early to Playable - Stardew Valley (SVPC-NX) 1.0.0, WIP to Playable - Super Paper Mario v0.5.5 - Pokemon (Gen 2) v0.8.69 - Tekken Tag Tournament 2 1.1.0, source only - Pro Evolution Soccer 2013 gained the pes13-nx additional port (v1.0.1) - God of War III additional port OlympusPort v0.1.4-alpha - GTA San Andreas CarlNX v0.4.0-beta prerelease noted
+- **Scarface: The World Is Yours** (Xbox), v0.1.0, Early
+- **Hydro Thunder Hurricane** (Xbox 360), WIP, source only
+- **F.E.A.R. 2: Project Origin** (Xbox 360), WIP, source only
+- **Dragon Ball Z: Infinite World** (PS2), v1.2.1, Released
+- Updates: GTA V (gtav-nx) v0.2.0, source-only, WIP stands - Barnyard v1.0.0, Early to Playable - Stardew Valley (SVPC-NX) 1.0.0, WIP to Playable - GTA IV (GTA4NX) v163-master-edition, Early stands - Test Drive Unlimited v0.1, WIP to Early - Stardew Valley gained the SAMPI-NX additional port (v0.1.0) - Pro Evolution Soccer 2013 additional port pes13-nx v1.0.2 - Pokemon (Gen 1) v0.4.16 - OutRunners v1.4.5 - Mount & Blade: Warband v1.0.3 - CLANNAD v2.2.0-switch - The Sims (VitaSim-NX) v1.1.0 - Mario Kart DS v1.0.3 - El Chavo Kart 0.0.2
 
 **2026-12-15**, 50 new ports, catalogue now 893 games ([full day](findings/2026-12-15.md))
 

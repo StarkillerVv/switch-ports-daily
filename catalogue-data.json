@@ -2,10 +2,10 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-15",
+    "generated": "2026-12-16",
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 893,
+      "games": 901,
       "mods_and_tools": 67
     }
   },
@@ -306,14 +306,14 @@
       "genre": "Open World",
       "genre2": "Action",
       "multiplayer": null,
-      "stars": 55,
+      "stars": 77,
       "added": null,
       "first_release": null,
-      "latest_release": "2026-12-08",
+      "latest_release": "2026-12-16",
       "updated": "2026-12-16",
       "original": "PS3/Xbox 360, 2008, Xbox 360 version (USA + TU8) used",
       "author": "kabba536 (GTA4NX)",
-      "switch_release": "v158-best-build-stable, 8 Dec 2026, full release ships gta4nx.nro",
+      "switch_release": "v163-master-edition, 16 Dec 2026, full release ships GTA4NX.v163.Master.Edition.zip",
       "description": "A static recompilation of the Xbox 360 version (USA release + TU8) via LibertyRecomp/ReXGlue. Five public releases so far (v35, v50, v75, v128, v158); the headline build, v158-best-build-stable (8 Dec 2026), is a full release shipping gta4nx.nro. Per the v158 release notes it runs at 20–25 FPS at stock clocks (lows of 15–16), and 25–30 overclocked; the README's higher figures (26–30 stock, up to 41) are community reports and are contradicted by those release notes. v128's own log statistics show a 21.55 FPS mean overclocked. The Episodes (TLAD/TBOGT) are not playable yet.\n\nAdditional project, lijeuki/gta4nx-switch-perf: WIP a tuning profile for GTA4NX v35; its independent profiler runs measured 14.4–16.8 FPS on a Switch V1. github.com/lijeuki/gta4nx-switch-perf",
       "source_links": [
         "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
@@ -324,7 +324,7 @@
       "ports": [
         {
           "repo": "kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
-          "version": null,
+          "version": "v163-master-edition",
           "label": "Early",
           "is_main": true
         },
@@ -1145,14 +1145,14 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": "local",
-      "stars": 11,
+      "stars": 15,
       "added": "2026-12-09",
       "first_release": "2026-12-09",
-      "latest_release": "2026-12-12",
-      "updated": "2026-12-12",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "Nintendo DS, 2005",
       "author": "xflipperkast (MKDS_RE_NX)",
-      "switch_release": "v1.0.2, 12 Dec 2026, release ships MKDS_RE_NX-v1.0.2.nro",
+      "switch_release": "v1.0.3, 16 Dec 2026, release ships MKDS_RE_NX-v1.0.3.nro",
       "description": "Runs natively, in widescreen, with up to 4 players on one console, plus the CTGP Nitro extra cups. Needs your own European MKDS ROM.",
       "source_links": [
         "https://github.com/xflipperkast/MKDS_RE_NX"
@@ -1160,7 +1160,7 @@
       "ports": [
         {
           "repo": "xflipperkast/MKDS_RE_NX",
-          "version": "v1.0.2",
+          "version": "v1.0.3",
           "label": "Released",
           "is_main": true
         }
@@ -2315,11 +2315,11 @@
       "genre": "Platformer",
       "genre2": null,
       "multiplayer": "local",
-      "stars": 16,
+      "stars": 20,
       "added": "2026-12-08",
       "first_release": "2026-12-07",
       "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "original": "Nintendo 3DS, 2011",
       "author": "Thorhax (sm3dl-nx)",
       "switch_release": "v1.0.1, 8 Dec 2026",
@@ -5152,11 +5152,11 @@
       "stars": null,
       "added": null,
       "first_release": null,
-      "latest_release": "2026-12-04",
-      "updated": "2026-12-04",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "Arcade",
       "author": "cheviman (outrunners-port)",
-      "switch_release": "v1.4.4, 4 Dec 2026, release ships the Switch zip",
+      "switch_release": "v1.4.5, 16 Dec 2026, release ships the Switch zip",
       "description": "Note: this version's Switch build was not hardware-checked by the author.",
       "source_links": [
         "https://github.com/cheviman/outrunners-port"
@@ -5164,7 +5164,7 @@
       "ports": [
         {
           "repo": "cheviman/outrunners-port",
-          "version": "v1.4.4",
+          "version": "v1.4.5",
           "label": "Released",
           "is_main": true
         }
@@ -6415,7 +6415,7 @@
       "genre": "Sports",
       "genre2": null,
       "multiplayer": null,
-      "stars": 18,
+      "stars": 19,
       "added": "2026-12-11",
       "first_release": "2026-09-30",
       "latest_release": "2026-12-16",
@@ -6437,7 +6437,7 @@
         },
         {
           "repo": "Erikssen04/pes13-nx",
-          "version": "v1.0.1",
+          "version": "v1.0.2",
           "label": "Early",
           "is_main": false
         }
@@ -13676,11 +13676,11 @@
       "stars": 2,
       "added": "2026-12-13",
       "first_release": "2026-12-03",
-      "latest_release": "2026-12-07",
-      "updated": "2026-12-12",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "PC (visual novel)",
       "author": "niceboat0 (CLANNAD-remake-Switch)",
-      "switch_release": "switch-fixed32, 7 Dec 2026, release ships clannad-remake.nro and CLANNAD.nsp",
+      "switch_release": "v2.2.0-switch, 16 Dec 2026, release ships CLANNAD.nsp and the CLANNAD data zips",
       "description": "Fan remake of the CLANNAD visual novel with redrawn art, built natively for Switch. The latest release tag is switch-fixed32, which is not a 1.0 version tag, so the port is labelled Early.",
       "source_links": [
         "https://github.com/niceboat0/CLANNAD-remake-Switch"
@@ -13688,7 +13688,7 @@
       "ports": [
         {
           "repo": "niceboat0/CLANNAD-remake-Switch",
-          "version": null,
+          "version": "v2.2.0-switch",
           "label": "Early",
           "is_main": true
         }
@@ -14387,6 +14387,40 @@
         "https://www.gamebrew.org/wiki/Hydronaut_Switch"
       ],
       "ports": []
+    },
+    {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": null,
+      "latest_release": null,
+      "id": "port-hydro-thunder-hurricane",
+      "title": "Hydro Thunder Hurricane",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "WIP",
+      "method": "Static recompilation · ReXGlue",
+      "genre": "Racing",
+      "stars": 1,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "original": "Xbox 360, 2010",
+      "author": "falk (hydro-thunder-nx)",
+      "switch_release": "WIP, no releases yet; buildable source, build from your own Xbox 360 copy",
+      "description": "Static recompilation of the Xbox 360 version (ReXGlue, deko3d renderer). The author does not distribute a compiled NRO, since it would contain game code; you build it yourself from your own Xbox 360 copy via Docker. The README reports menus and Lake Powell races playing on a Switch Lite on real hardware, locked at 30 fps in Quality mode at 720p.",
+      "source_links": [
+        "https://github.com/falk/hydro-thunder-nx"
+      ],
+      "ports": [
+        {
+          "repo": "falk/hydro-thunder-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": true
+        }
+      ]
     },
     {
       "id": "port-universal-paperclips-nx",
@@ -20195,11 +20229,11 @@
       "stars": 3,
       "added": "2026-12-13",
       "first_release": "2026-12-11",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "PC, 2010",
       "author": "Kaays (warband_nx)",
-      "switch_release": "v1.0.2, 15 Dec 2026, release ships warband_nx.nro",
+      "switch_release": "v1.0.3, 16 Dec 2026, release ships warband_nx.nro",
       "description": "Android (Tegra) loader wrapper for the medieval action RPG. You supply your own APK and OBB from your own copy of the game. Per its README the full campaign is playable at stock clocks, tested on a Switch Lite.",
       "source_links": [
         "https://github.com/Kaays/warband_nx"
@@ -20207,7 +20241,7 @@
       "ports": [
         {
           "repo": "Kaays/warband_nx",
-          "version": "v1.0.2",
+          "version": "v1.0.3",
           "label": "Released",
           "is_main": true
         }
@@ -21385,11 +21419,11 @@
       "genre": "RPG",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 11,
+      "stars": 13,
       "added": "2026-12-07",
       "first_release": "2026-12-07",
       "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "original": "Xbox 360, 2008",
       "author": "YottaImoto (F3NX)",
       "switch_release": "v1.0.4, 15 Dec 2026",
@@ -21415,7 +21449,7 @@
         },
         {
           "repo": "jose-guilherme93/megaton",
-          "version": "v0.2.1-alpha",
+          "version": "v0.3-alpha",
           "label": "Early",
           "is_main": false
         },
@@ -22799,6 +22833,40 @@
       ]
     },
     {
+      "status_note": null,
+      "genre2": "Horror",
+      "multiplayer": null,
+      "playable": false,
+      "first_release": null,
+      "latest_release": null,
+      "id": "port-fear-2-project-origin",
+      "title": "F.E.A.R. 2: Project Origin",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "WIP",
+      "method": "Static recompilation · ReXGlue",
+      "genre": "Shooter",
+      "stars": 1,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "original": "Xbox 360, 2009",
+      "author": "ipungsx (fear2X360-Port-Switch)",
+      "switch_release": "WIP, no releases yet; buildable source, early bring-up, not playable yet",
+      "description": "Static recompilation of the Xbox 360 version (ReXGlue, native deko3d renderer), from the same author as the Wolfenstein: The New Order port. The NRO is built from your own copy; the repo contains no game data. The README calls the current state early bring-up, not playable yet, so there is no public build.",
+      "source_links": [
+        "https://github.com/ipungsx/fear2X360-Port-Switch"
+      ],
+      "ports": [
+        {
+          "repo": "ipungsx/fear2X360-Port-Switch",
+          "version": null,
+          "label": "WIP",
+          "is_main": true
+        }
+      ]
+    },
+    {
       "id": "port-guitar-hero-ii",
       "title": "Guitar Hero II",
       "group": "The 2026 explosion, static recompilations",
@@ -23623,6 +23691,40 @@
         "https://gitlab.com/alexyt2021es/Tenkaichi4-NX"
       ],
       "ports": []
+    },
+    {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": "2026-12-15",
+      "latest_release": "2026-12-16",
+      "id": "port-dragon-ball-z-infinite-world",
+      "title": "Dragon Ball Z: Infinite World",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "ps2",
+      "status": "released",
+      "status_label": "Released",
+      "method": "Native port · Recompilation",
+      "genre": "Fighting",
+      "stars": 0,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "original": "PS2, 2008",
+      "author": "alexyt2021es (DBZIW-NX, GitLab)",
+      "switch_release": "v1.2.1, 16 Dec 2026, GitLab release ships the Switch NRO package",
+      "description": "Native Switch port of the PS2 game (USA release SLUS-21842): the EE executable is recompiled to C, VU1 to C/NEON, and the GS is rendered directly with deko3d; this is not an emulator. The repo contains no game files; a file preparer builds the Switch folder from your own original USA image. Version 1.2.1 (16 Dec 2026) fixes the automatic updater. Local two-player Dragon Duel is supported; online play is compiled but not yet tested between two consoles.",
+      "source_links": [
+        "https://gitlab.com/alexyt2021es/DBZIW-NX"
+      ],
+      "ports": [
+        {
+          "repo": "alexyt2021es/DBZIW-NX",
+          "version": "v1.2.1",
+          "label": "Released",
+          "is_main": true
+        }
+      ]
     },
     {
       "id": "port-shadow-of-the-colossus",
@@ -25829,11 +25931,11 @@
       "stars": 1,
       "added": "2026-12-15",
       "first_release": "2026-12-15",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "Xbox 360, 2014",
       "author": "FelipheStival (chaves-kart-nx)",
-      "switch_release": "v0.0.1, 15 Dec 2026, Early; the release package contains the prebuilt chaves.nro",
+      "switch_release": "0.0.2, 16 Dec 2026, Early; the release package contains the prebuilt chaves.nro",
       "description": "Static recompilation of the Xbox 360 disc version of El Chavo Kart (Title ID 475807D7) with ReXGlue and the reNut deko3d renderer. The v0.0.1 release (15 Dec 2026) ships a zip whose package contains the prebuilt chaves.nro plus a small shader patch; you supply your own extracted Xbox 360 copy and run a setup step that builds the shaders on a PC. The PS3 and Android versions do not work with this port.",
       "source_links": [
         "https://github.com/FelipheStival/chaves-kart-nx"
@@ -25841,7 +25943,7 @@
       "ports": [
         {
           "repo": "FelipheStival/chaves-kart-nx",
-          "version": "v0.0.1",
+          "version": "0.0.2",
           "label": "Early",
           "is_main": true
         }
@@ -27594,7 +27696,7 @@
       "group": "The 2026 explosion, static recompilations",
       "console": "pc",
       "status": "wip",
-      "status_label": "WIP",
+      "status_label": "Early",
       "status_note": null,
       "method": "Source port · OpenTDU",
       "playable": false,
@@ -27603,12 +27705,12 @@
       "multiplayer": null,
       "stars": 1,
       "added": "2026-12-15",
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-15",
+      "first_release": "2026-12-16",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "PC, 2007",
       "author": "cellux1002 (TDU-nx)",
-      "switch_release": "WIP, no release yet",
+      "switch_release": "v0.1, 16 Dec 2026, first numbered release ships tdu-nx-v0.1.nro",
       "description": "OpenTDU-based source; BUILD.md documents a devkitA64 plus libnx build producing tdu-nx.nro. The README states it boots to the login screen and is not playable yet.",
       "source_links": [
         "https://github.com/cellux1002/TDU-nx"
@@ -27616,8 +27718,8 @@
       "ports": [
         {
           "repo": "cellux1002/TDU-nx",
-          "version": null,
-          "label": "WIP",
+          "version": "v0.1",
+          "label": "Early",
           "is_main": true
         }
       ]
@@ -28391,14 +28493,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 4281,
+      "stars": 4286,
       "added": null,
       "first_release": "2026-07-18",
-      "latest_release": "2026-12-14",
-      "updated": "2026-12-14",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "GB",
       "author": null,
-      "switch_release": "v0.4.13, 14 Dec 2026",
+      "switch_release": "v0.4.16, 16 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/bryanthaboi/gen1recomp"
@@ -28406,7 +28508,7 @@
       "ports": [
         {
           "repo": "bryanthaboi/gen1recomp",
-          "version": "v0.4.13",
+          "version": "v0.4.16",
           "label": "Early",
           "is_main": true
         }
@@ -28493,14 +28595,14 @@
       "genre": "Simulation",
       "genre2": null,
       "multiplayer": null,
-      "stars": 4,
+      "stars": 6,
       "added": "2026-12-14",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-13",
-      "updated": "2026-12-14",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "PC, 2000",
       "author": "Reyanon (VitaSim-NX)",
-      "switch_release": "v1.0.0, 13 Dec 2026, full release ships VitaSimNX-v1.0.0.zip",
+      "switch_release": "v1.1.0, 16 Dec 2026, full release ships VitaSimNX-v1.1.0.zip",
       "description": "VitaSim NX, Reyanon's native Switch port of the VitaSim engine, plays The Sims with every complete PC edition and all expansion packs, from your own game files. It has a touch interface with smooth pinch zoom, a picture-in-picture view of another Sim, and the full live, buy and build modes. You need your own copy of the game.",
       "source_links": [
         "https://github.com/Reyanon/VitaSim-NX"
@@ -28508,7 +28610,7 @@
       "ports": [
         {
           "repo": "Reyanon/VitaSim-NX",
-          "version": "v1.0.0",
+          "version": "v1.1.0",
           "label": "Released",
           "is_main": true
         }
@@ -29851,6 +29953,40 @@
       ]
     },
     {
+      "status_note": null,
+      "genre2": "Open World",
+      "multiplayer": null,
+      "playable": false,
+      "first_release": "2026-12-16",
+      "latest_release": "2026-12-16",
+      "id": "port-scarface-the-world-is-yours",
+      "title": "Scarface: The World Is Yours",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox",
+      "status": "wip",
+      "status_label": "Early",
+      "method": "Static recompilation",
+      "genre": "Action",
+      "stars": 1,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "original": "Xbox, 2006",
+      "author": "VadimVF2312 (scarface-nx)",
+      "switch_release": "v0.1.0, 16 Dec 2026, Early; the release ships scarfacenx.nro",
+      "description": "Static recompilation of the original Xbox version (default.xbe recompiled to an AArch64 NRO, libnx, NVK / Vulkan), based on the scarface-recomp project. The v0.1.0 release (16 Dec 2026) ships a real Switch NRO, about 35 MB. You supply your own legal Xbox copy; the PS2, PC and Xbox 360 versions do not work.",
+      "source_links": [
+        "https://github.com/VadimVF2312/scarface-nx"
+      ],
+      "ports": [
+        {
+          "repo": "VadimVF2312/scarface-nx",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": true
+        }
+      ]
+    },
+    {
       "id": "port-sheep-dog-n-wolf",
       "title": "Sheep, Dog 'n' Wolf",
       "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
@@ -30251,7 +30387,7 @@
       "genre": "Simulation",
       "genre2": "RPG",
       "multiplayer": null,
-      "stars": 2,
+      "stars": 3,
       "added": "2026-12-13",
       "first_release": "2026-12-13",
       "latest_release": "2026-12-16",
@@ -30261,7 +30397,8 @@
       "switch_release": "1.0.0, 16 Dec 2026, release ships SVPC-NX-1.0.0.zip with an on-device launcher; your own game files required",
       "description": "Port of the PC version, built on mono-nx with SMAPI mod support. Version 1.0.0 (16 Dec 2026) is the first full release: it ships SVPC-NX-1.0.0.zip with a launcher that patches the game on the device itself (a hybrid runtime, with Harmony mod support). No game files or SMAPI binaries are included; you supply your own PC copy of Stardew Valley.",
       "source_links": [
-        "https://github.com/zxkzxx/SVPC-NX"
+        "https://github.com/zxkzxx/SVPC-NX",
+        "https://github.com/BlackDes1/SAMPI-NX"
       ],
       "ports": [
         {
@@ -30269,6 +30406,12 @@
           "version": "1.0.0",
           "label": "Released",
           "is_main": true
+        },
+        {
+          "repo": "BlackDes1/SAMPI-NX",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": false
         }
       ]
     },
