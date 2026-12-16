@@ -21392,7 +21392,7 @@
       "updated": "2026-12-15",
       "original": "Xbox 360, 2008",
       "author": "YottaImoto (F3NX)",
-      "switch_release": "v1.0.3, 8 Dec 2026",
+      "switch_release": "v1.0.4, 15 Dec 2026",
       "description": "Static recompilation of the Xbox 360 release with ReXGlue and the Renut deko3d renderer. Its README status table rates gameplay an unqualified “Playable”: the Capital Wasteland, Megaton, VATS and saves/loads all work, and all five DLC load, about 30 fps at around stock clocks, with some interiors nearer 20 fps. Needs your own Xbox 360 copy.",
       "source_links": [
         "https://github.com/YottaImoto/F3NX",
