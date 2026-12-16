@@ -19,6 +19,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-16**, 4 new ports, catalogue now 897 games ([full day](findings/2026-12-16.md))
+
+- **Senran Kagura: Estival Versus** (PS Vita), v0.2-switch, Early
+- **Pro Evolution Soccer 2017** (Xbox 360), WIP, source only
+- **2010 FIFA World Cup South Africa** (Xbox 360), WIP, source only
+- **Wolfenstein: The New Order** (Xbox 360), WIP, source only
+- Updates: GTA V (gtav-nx) v0.2.0, source-only, WIP stands - Barnyard v1.0.0, Early to Playable - Stardew Valley (SVPC-NX) 1.0.0, WIP to Playable - Super Paper Mario v0.5.5 - Pokemon (Gen 2) v0.8.69 - Tekken Tag Tournament 2 1.1.0, source only - Pro Evolution Soccer 2013 gained the pes13-nx additional port (v1.0.1) - God of War III additional port OlympusPort v0.1.4-alpha - GTA San Andreas CarlNX v0.4.0-beta prerelease noted
+
 **2026-12-15**, 50 new ports, catalogue now 893 games ([full day](findings/2026-12-15.md))
 
 - **El Chavo Kart** (Xbox 360), v0.0.1, Early
@@ -96,26 +104,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: Halo 2 -> v1.0.0 (WIP -> Playable) - Need for Speed: Pro Street -> v1.0.0 (Early -> Playable) - N+ main port is now JediSolar1 (release-0.1.3, Early) - Beautiful Katamari -> v1.0.3 - Fallout: New Vegas -> v1.2 - Rainbow Six: Vegas 2 -> v0.1.21 - Psychonauts -> v0.5.9 - Sunset Riders -> v1.0.5 - Mount and Blade: Warband -> v1.0.1 - Death Rally gained the Open Death Rally additional port (v1.0.0) - Super Mario 3D Land gained the starboard-nx additional port (v0.1.2, Early) - Doom gained the GZDoom-NX-2026 and GZDoom-NX-Modern additional ports - Yu-Gi-Oh! Forbidden Memories gained the hitaloose additional port (v0.3.0-switch.2, Early) - Bully gained the Bully-NX additional port (WIP) - Shadow of the Colossus -> source v0.5.0 - Granny -> v1.0.4 - Wolfenstein -> v0.2.9 - SRPE Graphics Menu Unlocker added to Mods and Tools (66 entries)
 
 **2026-12-13**, 18 new ports, catalogue now 825 games ([full day](findings/2026-12-13.md))
-
-- **Halo 2** (Xbox), WIP, build-it-yourself, no prebuilt release
-- **Prototype 2** (Xbox 360), v1.1, released
-- **Zombotron Re-Boot** (Android), v1.0.2, released
-- **Prey** (PC), v0.1.0, Early
-- **Deus Ex** (PC), v0.1.0, Early
-- **Gambonanza** (Android), v1.1.6, released
-- **Salamander HD** (Android), v0.0.1, Early
-- **MiSide** (PC), v1.0, released
-- **CLANNAD** (PC), switch-fixed32, Early
-- **Dead Island** (Xbox 360), WIP, source-build only
-- **The Darkness** (Xbox 360), WIP, source-build only
-- **Lost Planet 2** (Xbox 360), WIP, source-build only
-- **Mount and Blade: Warband** (PC), v1.0.0, released
-- **World of Demons** (Android), v1.0, released
-- **Mega Man W** (PC fan game), v0.1.0, Early
-- **Marathon** (Mac), v0.1.0, Early
-- **ClassiCube** (PC), v1.3.8, released
-- **Stardew Valley** (PC), WIP, source-build only
-- Updates: The Simpsons: Hit and Run main port is now thorhax v0.7.0 - Donkey Kong Country main port is now mrot4 v1.0.3 - Watch Dogs main port is now BanhMi93P v1.0.0 - Lost Planet 3 -> v0.4 - ClanBomber 2 -> v1.2 - Super Mario Kart -> v0.2.1 - Secret of Evermore -> v1.1.2 - Buckshot Roulette -> v1.0.1 - Salamander HD -> v0.0.2 - 22 additional ports folded into existing cards
 
 **2026-12-12**, 13 new ports, catalogue now 807 games ([full day](findings/2026-12-12.md))
 

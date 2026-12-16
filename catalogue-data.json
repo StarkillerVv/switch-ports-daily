@@ -310,7 +310,7 @@
       "added": null,
       "first_release": null,
       "latest_release": "2026-12-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-16",
       "original": "PS3/Xbox 360, 2008, Xbox 360 version (USA + TU8) used",
       "author": "kabba536 (GTA4NX)",
       "switch_release": "v158-best-build-stable, 8 Dec 2026, full release ships gta4nx.nro",
@@ -389,15 +389,15 @@
       "genre": "Open World",
       "genre2": "Action",
       "multiplayer": null,
-      "stars": 75,
+      "stars": 91,
       "added": null,
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-05",
+      "first_release": "2026-12-10",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "Xbox 360, 2013",
       "author": "LoLrD (gtav-nx)",
-      "switch_release": "WIP, source-build only (Xbox 360 TU27 recomp)",
-      "description": "A static recompilation of the Xbox 360 version (Title Update 27) using ReXGlue, with a native deko3d renderer, a Switch branch of gtav-recomp. In development and source-build only: there is no prebuilt release, so you build the NRO yourself from your own Xbox 360 discs and title update; nothing is included. Per its README it boots, menus work, and the prologue and the first mission play through, and free roam in Los Santos runs at 20–30 FPS on stock clocks; audio and saving work. A few rendering problems remain; the goal is a stable 30 FPS without overclocking.\n\ngithub.com/LoLrD/gtav-nxGTA5-NX Tutorial (install guide for the PC-based GTA5NX port, by Geekmaxxer)\n\nSecond project, GTA5NX (Paralympics Productions, lead Mojso / M0jso), cancelled: a native port reportedly based on GTA V Legacy v1.0.2699 and allegedly on leaked source code (an allegation, not confirmed). Rockstar's mod guidelines of 10 Sep 2026 banned ports to platforms where games were not officially released; the team's Discord was removed 23 Sep 2026, Mojso announced 28 Sep 2026 that Take-Two lawyers had contacted the team, and Paralympics Productions shut down on 3 Oct 2026. The code was never released and no legitimate download exists, any “GTA5NX download” is fake. While it existed it reportedly ran at ~10–25 FPS on an unmodified Switch.",
+      "switch_release": "v0.2.0, 16 Dec 2026, source-only release, no NRO shipped; WIP, source-build only (Xbox 360 TU27 recomp)",
+      "description": "A static recompilation of the Xbox 360 version (Title Update 27) using ReXGlue, with a native deko3d renderer, a Switch branch of gtav-recomp. In development and source-build only: there is no prebuilt release, so you build the NRO yourself from your own Xbox 360 discs and title update; nothing is included. Per its README it boots, menus work, and the prologue and the first mission play through, and free roam in Los Santos runs at 20–30 FPS on stock clocks; audio and saving work. A few rendering problems remain; the goal is a stable 30 FPS without overclocking.\n\ngithub.com/LoLrD/gtav-nxGTA5-NX Tutorial (install guide for the PC-based GTA5NX port, by Geekmaxxer)\n\nSecond project, GTA5NX (Paralympics Productions, lead Mojso / M0jso), cancelled: a native port reportedly based on GTA V Legacy v1.0.2699 and allegedly on leaked source code (an allegation, not confirmed). Rockstar's mod guidelines of 10 Sep 2026 banned ports to platforms where games were not officially released; the team's Discord was removed 23 Sep 2026, Mojso announced 28 Sep 2026 that Take-Two lawyers had contacted the team, and Paralympics Productions shut down on 3 Oct 2026. The code was never released and no legitimate download exists, any “GTA5NX download” is fake. While it existed it reportedly ran at ~10–25 FPS on an unmodified Switch. Update, v0.2.0 (16 Dec 2026, source-only release, no NRO shipped): the release notes report a 30 fps median in the tested scenes (benchmark drive, Legion Square, open country, a street at night), with heavy moments such as chases and explosions still dropping to about 20 fps, plus a cheat menu (L + R + Minus), resolution and FSR settings, and rain and snow restored; crashes and rendering bugs remain and the author still calls it not finished.",
       "source_links": [
         "https://github.com/LoLrD/gtav-nx",
         "https://geekmaxxer.github.io/GTA5-NX-Tutorial/"
@@ -405,7 +405,7 @@
       "ports": [
         {
           "repo": "LoLrD/gtav-nx",
-          "version": null,
+          "version": "v0.2.0",
           "label": "WIP",
           "is_main": true
         }
@@ -1597,11 +1597,11 @@
       "stars": 12,
       "added": "2026-11-16",
       "first_release": "2026-11-09",
-      "latest_release": "2026-12-10",
-      "updated": "2026-12-10",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "Wii, 2007",
       "author": "Eladerino",
-      "switch_release": "v0.5.4, 10 Dec 2026",
+      "switch_release": "v0.5.5, 16 Dec 2026",
       "description": "static recompilation (spm-nx), Switch port of New Super Paper Bros (JosiahG's static recompilation) · Early: boots and plays on real hardware, heavy areas have performance problems · needs your own USA disc files (R8PE01 rev 0). GitHub scrub find, in none of SwitchPorts, GameBrew or AllRecomps",
       "source_links": [
         "https://github.com/Eladerino/spm-nx"
@@ -1609,7 +1609,7 @@
       "ports": [
         {
           "repo": "Eladerino/spm-nx",
-          "version": "v0.5.4",
+          "version": "v0.5.5",
           "label": "Early",
           "is_main": true
         }
@@ -6415,23 +6415,64 @@
       "genre": "Sports",
       "genre2": null,
       "multiplayer": null,
-      "stars": 14,
+      "stars": 18,
       "added": "2026-12-11",
       "first_release": "2026-09-30",
-      "latest_release": "2026-10-12",
-      "updated": "2026-10-12",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "PC, 2012",
       "author": "Ibnuard (pes13_nx)",
       "switch_release": "v0.4.2, 12 Oct 2026",
       "description": "Switch port of the PC version of PES 2013 running through FEX; the release ships pes13-fex.nro and an NSP. Own copy of the PC game required.",
       "source_links": [
-        "https://github.com/Ibnuard/pes13_nx"
+        "https://github.com/Ibnuard/pes13_nx",
+        "https://github.com/Erikssen04/pes13-nx"
       ],
       "ports": [
         {
           "repo": "Ibnuard/pes13_nx",
           "version": "v0.4.2",
           "label": "Early",
+          "is_main": true
+        },
+        {
+          "repo": "Erikssen04/pes13-nx",
+          "version": "v1.0.1",
+          "label": "Early",
+          "is_main": false
+        }
+      ]
+    },
+    {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": null,
+      "latest_release": null,
+      "id": "port-pro-evolution-soccer-2017",
+      "title": "Pro Evolution Soccer 2017",
+      "group": "Konami",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "WIP",
+      "method": "Static recompilation · XenonRecomp",
+      "genre": "Sports",
+      "stars": 1,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "original": "Xbox 360, 2016",
+      "author": "imnotsharingmyname (PES2017NX)",
+      "switch_release": "WIP, no releases yet; buildable source, build from your own Xbox 360 Europe dump",
+      "description": "Native Switch port of the Xbox 360 version by AOT recompilation (XenonRecomp base, about 73,000 recompiled functions), with a native Horizon OS runtime, a deko3d renderer, libnx input and audout audio. Full build-from-source instructions (devkitPro, libnx, deko3d) are in the repo; there is no prebuilt release yet.",
+      "source_links": [
+        "https://github.com/imnotsharingmyname/PES2017NX"
+      ],
+      "ports": [
+        {
+          "repo": "imnotsharingmyname/PES2017NX",
+          "version": null,
+          "label": "WIP",
           "is_main": true
         }
       ]
@@ -25179,14 +25220,14 @@
       "genre": "Fighting",
       "genre2": null,
       "multiplayer": null,
-      "stars": 4,
+      "stars": 9,
       "added": "2026-12-12",
       "first_release": "2026-12-06",
       "latest_release": null,
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "original": "Wii U",
       "author": "Erikssen04 (ttt2-nx)",
-      "switch_release": "v1.0.0 tag, 11 Dec 2026, no release assets, source-build only",
+      "switch_release": "1.1.0 tag, 15 Dec 2026, source only, no prebuilt NRO, source-build only",
       "description": "Static recompilation. Its 1.0.0 tag (11 Dec 2026) carries no release assets, so no downloadable Switch build is proven; source-build only.",
       "source_links": [
         "https://github.com/Erikssen04/ttt2-nx"
@@ -25194,7 +25235,7 @@
       "ports": [
         {
           "repo": "Erikssen04/ttt2-nx",
-          "version": "v1.0.0",
+          "version": "1.1.0",
           "label": "WIP",
           "is_main": true
         }
@@ -25801,6 +25842,40 @@
         {
           "repo": "FelipheStival/chaves-kart-nx",
           "version": "v0.0.1",
+          "label": "Early",
+          "is_main": true
+        }
+      ]
+    },
+    {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": "2026-12-14",
+      "latest_release": "2026-12-14",
+      "id": "port-senran-kagura-estival-versus",
+      "title": "Senran Kagura: Estival Versus",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "vita",
+      "status": "wip",
+      "status_label": "Early",
+      "method": "Static recompilation",
+      "genre": "Action",
+      "stars": 5,
+      "added": "2026-12-16",
+      "updated": "2026-12-14",
+      "original": "PS Vita, 2015",
+      "author": "roger719 (EstivalRecomp)",
+      "switch_release": "v0.2-switch, 14 Dec 2026, Early; the release ships sk_estival_versus.nro",
+      "description": "Static recompilation of the PS Vita version (AOT ARM/Thumb-2 to C++20, Switch target via libnx and OpenGL). The v0.2-switch release (14 Dec 2026) ships a real Switch NRO, about 86 MB; you supply your own decrypted PS Vita game files, and the game boots silently to the title screen. The release notes describe Switch optimisations, a Photo Mode, a settings menu and DLC VFS support.",
+      "source_links": [
+        "https://github.com/roger719/EstivalRecomp"
+      ],
+      "ports": [
+        {
+          "repo": "roger719/EstivalRecomp",
+          "version": "v0.2-switch",
           "label": "Early",
           "is_main": true
         }
@@ -26861,6 +26936,40 @@
       ]
     },
     {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": null,
+      "latest_release": null,
+      "id": "port-wolfenstein-the-new-order",
+      "title": "Wolfenstein: The New Order",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "WIP",
+      "method": "Static recompilation · ReXGlue",
+      "genre": "Shooter",
+      "stars": 1,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "original": "Xbox 360, 2014",
+      "author": "ipungsx (wolfensteinTNOX360-Port-Switch)",
+      "switch_release": "WIP 0.3.8, no releases, source-build only from your own four Xbox 360 discs",
+      "description": "Static recompilation of the Xbox 360 version (ReXGlue, deko3d), from the same author as the Wolfenstein (2009) port. The README status (WIP 0.3.8, experimental) reports that it boots, reaches the main menu and plays Chapter 1 gameplay on the bomber, with all 402 shaders compiling. There are no releases; you build it yourself from your own four Xbox 360 discs.",
+      "source_links": [
+        "https://github.com/ipungsx/wolfensteinTNOX360-Port-Switch"
+      ],
+      "ports": [
+        {
+          "repo": "ipungsx/wolfensteinTNOX360-Port-Switch",
+          "version": null,
+          "label": "WIP",
+          "is_main": true
+        }
+      ]
+    },
+    {
       "id": "port-shrek-2",
       "title": "Shrek 2",
       "group": "The 2026 explosion, static recompilations",
@@ -27009,11 +27118,11 @@
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 27,
+      "stars": 34,
       "added": "2026-12-10",
       "first_release": "2026-12-11",
       "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "original": "PS3, 2010",
       "author": "tbittech (gow3-nx)",
       "switch_release": "WIP, about 25 percent complete, not playable yet, no releases",
@@ -27031,7 +27140,7 @@
         },
         {
           "repo": "KaueSantosOFC/OlympusPort",
-          "version": "v0.1.3-alpha",
+          "version": "v0.1.4-alpha",
           "label": "Early",
           "is_main": false
         }
@@ -28316,14 +28425,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 488,
+      "stars": 493,
       "added": null,
       "first_release": "2026-08-08",
-      "latest_release": "2026-12-11",
-      "updated": "2026-12-11",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "GBC",
       "author": null,
-      "switch_release": "v0.8.68, 11 Dec 2026",
+      "switch_release": "v0.8.69, 16 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/UNDERdecoded/Gen2Recomped"
@@ -28331,7 +28440,7 @@
       "ports": [
         {
           "repo": "UNDERdecoded/Gen2Recomped",
-          "version": "v0.8.68",
+          "version": "v0.8.69",
           "label": "Early",
           "is_main": true
         }
@@ -29290,8 +29399,8 @@
       "title": "Barnyard",
       "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
       "console": "pc",
-      "status": "wip",
-      "status_label": "Early",
+      "status": "released",
+      "status_label": "Released",
       "status_note": null,
       "method": "Native port · OpenBarnyard",
       "playable": false,
@@ -29301,11 +29410,11 @@
       "stars": 1,
       "added": "2026-12-08",
       "first_release": "2026-12-07",
-      "latest_release": "2026-12-07",
-      "updated": "2026-12-12",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "PC, 2006",
       "author": "JohnJames29 (Barnyard-NX)",
-      "switch_release": "v0.90.0, 7 Dec 2026, release ships Barnyard-NX.nro",
+      "switch_release": "v1.0.0, 16 Dec 2026, full release; the web installer builds the package from your own PC copy",
       "description": "Native port based on OpenBarnyard. Tested on a Switch OLED at stock clocks: 30 FPS, 720p handheld / 1080p docked, and saves work. Needs your own PC game files. The v0.92.0 release, 12 Dec 2026, carries no assets on the release.",
       "source_links": [
         "https://github.com/JohnJames29/Barnyard-NX"
@@ -29313,8 +29422,8 @@
       "ports": [
         {
           "repo": "JohnJames29/Barnyard-NX",
-          "version": "v0.90.0",
-          "label": "Early",
+          "version": "v1.0.0",
+          "label": "Released",
           "is_main": true
         }
       ]
@@ -30134,31 +30243,31 @@
       "title": "Stardew Valley",
       "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
       "console": "pc",
-      "status": "wip",
-      "status_label": "WIP",
+      "status": "released",
+      "status_label": "Released",
       "status_note": null,
       "method": "Native port, mono-nx",
       "playable": false,
       "genre": "Simulation",
       "genre2": "RPG",
       "multiplayer": null,
-      "stars": 1,
+      "stars": 2,
       "added": "2026-12-13",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-13",
-      "updated": "2026-12-13",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "PC, 2016",
       "author": "zxkzxx (SVPC-NX)",
-      "switch_release": "WIP, source-build only, no public Switch build",
-      "description": "Work in progress port of the PC version. Version 0.2.0, 14 Dec 2026, is still patcher-only, with no public Switch NRO: its release ships only a patcher executable, and you build SVPC-NX.nro yourself from your own PC copy of Stardew Valley 1.6.15. Built on mono-nx, with SMAPI 4.5.2 mod support.",
+      "switch_release": "1.0.0, 16 Dec 2026, release ships SVPC-NX-1.0.0.zip with an on-device launcher; your own game files required",
+      "description": "Port of the PC version, built on mono-nx with SMAPI mod support. Version 1.0.0 (16 Dec 2026) is the first full release: it ships SVPC-NX-1.0.0.zip with a launcher that patches the game on the device itself (a hybrid runtime, with Harmony mod support). No game files or SMAPI binaries are included; you supply your own PC copy of Stardew Valley.",
       "source_links": [
         "https://github.com/zxkzxx/SVPC-NX"
       ],
       "ports": [
         {
           "repo": "zxkzxx/SVPC-NX",
-          "version": null,
-          "label": "WIP",
+          "version": "1.0.0",
+          "label": "Released",
           "is_main": true
         }
       ]
@@ -30176,14 +30285,14 @@
       "genre": "Sports",
       "genre2": "Fighting",
       "multiplayer": null,
-      "stars": 2,
+      "stars": 4,
       "added": "2026-12-15",
       "first_release": null,
       "latest_release": null,
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "original": "PSP, 2010",
       "author": "MisterARP (Undisputed10NX)",
-      "switch_release": "No release yet, work in progress; a web installer builds the port from your own ISO",
+      "switch_release": "v1.0.0, 15 Dec 2026, source-only release with no assets and no prebuilt build; work in progress, a web installer builds the NRO from your own ULES01410 ISO",
       "description": "Native port of the PSP version (European edition, ULES01410): the game's MIPS (Allegrex) code is statically recompiled to C and built for ARM64 as an .nro, with an HLE runtime replacing the PSP firmware, GPU, audio and IO. The repo was renamed from UndisputedNX to Undisputed10NX on 15 Dec 2026. The README now reports it playable in development: Exhibition and Career modes run on a real Switch at about 29 fps at stock clocks. Still no releases, the installer builds the .nro from your own ISO, so the WIP label stands. A different game from UFC Undisputed 3.",
       "source_links": [
         "https://github.com/MisterARP/Undisputed10NX"
@@ -30192,6 +30301,40 @@
         {
           "repo": "MisterARP/Undisputed10NX",
           "version": "v1.0.0",
+          "label": "WIP",
+          "is_main": true
+        }
+      ]
+    },
+    {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": null,
+      "latest_release": null,
+      "id": "port-2010-fifa-world-cup-south-africa",
+      "title": "2010 FIFA World Cup South Africa",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "WIP",
+      "method": "Static recompilation",
+      "genre": "Sports",
+      "stars": 2,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "original": "Xbox 360, 2010",
+      "author": "MisterARP (JabulaniNX)",
+      "switch_release": "WIP, no releases yet; milestone 1 of 9 in progress, no buildable game yet",
+      "description": "Native Switch port of the Xbox 360 game via static recompilation, started 16 Dec 2026. The README milestone table has milestone 0 (repository base) done and milestone 1 (clean code generation) in progress, with milestones 2 to 9 pending, so there is no buildable game yet. No game files are included; a build will need your own legal disc copy.",
+      "source_links": [
+        "https://github.com/MisterARP/JabulaniNX"
+      ],
+      "ports": [
+        {
+          "repo": "MisterARP/JabulaniNX",
+          "version": null,
           "label": "WIP",
           "is_main": true
         }
