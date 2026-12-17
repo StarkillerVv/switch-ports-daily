@@ -8154,7 +8154,8 @@
       "switch_release": "v0.1.0_nx, 30 Sep 2018",
       "description": null,
       "source_links": [
-        "https://github.com/fgsfdsfgs/dhewm3"
+        "https://github.com/fgsfdsfgs/dhewm3",
+        "https://github.com/Akeruz/doom3-switch-port"
       ],
       "ports": [
         {
@@ -8162,6 +8163,12 @@
           "version": "v0.1.0",
           "label": "Early",
           "is_main": true
+        },
+        {
+          "repo": "Akeruz/doom3-switch-port",
+          "version": null,
+          "label": "Early",
+          "is_main": false
         }
       ]
     },
@@ -20365,11 +20372,11 @@
       "stars": 1,
       "added": "2026-12-15",
       "first_release": "2026-12-15",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-17",
+      "updated": "2026-12-17",
       "original": "Android, 2013",
       "author": "iqbalriz (ridgeracer_nx)",
-      "switch_release": "v0.1.0, 15 Dec 2026",
+      "switch_release": "0.1.1, 17 Dec 2026, Early; own APK and OBB required",
       "description": "Native wrapper running the 32-bit Android build of Ridge Racer Slipstream 2.3.7 on the Tegra X1, up to 60 fps per its README; the release ships ridgeracer_nx.nro and a zip. You supply your own APK and OBB. Built and tested against the Slipstream Premium fan mod by Techboy1997; an unmodified 2.3.7 copy is expected to work but untested. A different game from Ridge Racer 6.",
       "source_links": [
         "https://github.com/iqbalriz/ridgeracer_nx"
@@ -20377,7 +20384,7 @@
       "ports": [
         {
           "repo": "iqbalriz/ridgeracer_nx",
-          "version": "v0.1.0",
+          "version": "0.1.1",
           "label": "Early",
           "is_main": true
         }
@@ -21793,14 +21800,15 @@
       "added": "2026-11-18",
       "first_release": "2026-11-17",
       "latest_release": "2026-11-26",
-      "updated": "2026-12-04",
+      "updated": "2026-12-17",
       "original": "Xbox 360",
       "author": "ramonDias07 (Budokai3-nx)",
       "switch_release": "v0.1.62, 26 Nov 2026",
       "description": "Source-build: the release tools generate B3.nro from your own USA/Japan Xbox 360 dump of the HD Collection (2012). Battles, campaign and menus tested on a physical Switch; about 46 FPS average in the heaviest measured scenes on mildly overclocked test clocks. A second Switch port also exists, Budokai-NX by alexyt2021es (GitLab), displayed version 0.4, deko3d renderer, based on NovaPowers’ PC upstream (that upstream itself ships Windows/Linux/macOS only and is not a Switch port).",
       "source_links": [
         "https://github.com/ramonDias07/Budokai3-nx",
-        "https://gitlab.com/alexyt2021es/Budokai-NX"
+        "https://gitlab.com/alexyt2021es/Budokai-NX",
+        "https://gitlab.com/alexyt2021es/DBZB3-NX"
       ],
       "ports": [
         {
@@ -21808,6 +21816,12 @@
           "version": "v0.1.62",
           "label": "Early",
           "is_main": true
+        },
+        {
+          "repo": "alexyt2021es/DBZB3-NX",
+          "version": "1.0",
+          "label": "Released",
+          "is_main": false
         }
       ]
     },
@@ -26501,6 +26515,74 @@
       ]
     },
     {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": null,
+      "latest_release": null,
+      "id": "port-atv-offroad-fury-2",
+      "title": "ATV Offroad Fury 2",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "ps2",
+      "status": "wip",
+      "status_label": "WIP",
+      "method": "Static recompilation",
+      "genre": "Racing",
+      "stars": 1,
+      "added": "2026-12-17",
+      "updated": "2026-12-17",
+      "original": "PS2, 2002",
+      "author": "Eladerino (atv2-nx)",
+      "switch_release": "WIP, no releases yet; source-build only from your own USA v2.00 disc",
+      "description": "Switch port of the Quadzilla ps2x recompilation of the PS2 game: the repo carries a Switch host layer and SWITCH.md build instructions (devkitA64, libnx, deko3d) that build the NRO from your own USA v2.00 disc. Per the repo notes it was run on hardware on 13 Dec 2026: it boots, menus work and a Prospect Springs race loads and moves with textures, but not at playable speed yet, and saves and audio are unproven. No prebuilt release yet.",
+      "source_links": [
+        "https://github.com/Eladerino/atv2-nx"
+      ],
+      "ports": [
+        {
+          "repo": "Eladerino/atv2-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": true
+        }
+      ]
+    },
+    {
+      "status_note": null,
+      "genre2": "Simulation",
+      "multiplayer": null,
+      "playable": false,
+      "first_release": "2026-11-08",
+      "latest_release": "2026-12-16",
+      "id": "port-gran-turismo-3-a-spec",
+      "title": "Gran Turismo 3: A-Spec",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "ps2",
+      "status": "wip",
+      "status_label": "Early",
+      "method": "Static recompilation",
+      "genre": "Racing",
+      "stars": 39,
+      "added": "2026-12-17",
+      "updated": "2026-12-16",
+      "original": "PS2, 2001",
+      "author": "tomplayer07 (GT3-revisited-switch)",
+      "switch_release": "v0.6.1-deko, 16 Dec 2026, Early; the release ships gt3r.nro",
+      "description": "Switch build of the GT3-revisited recompilation (a fork of matt-pulsipher/GT3-revisited with its own Switch branch and deko3d build). The v0.6.1-deko release (16 Dec 2026) ships gt3r.nro, a native NRO for Atmosphere; you supply your own PS2 disc image (.iso or .chd). Its README says the whole game is playable, at 60 FPS on daytime tracks and about 25 to 38 FPS on night tracks, so it is playable in part at best for now and the label is Early.",
+      "source_links": [
+        "https://github.com/tomplayer07/GT3-revisited-switch"
+      ],
+      "ports": [
+        {
+          "repo": "tomplayer07/GT3-revisited-switch",
+          "version": "v0.6.1-deko",
+          "label": "Early",
+          "is_main": true
+        }
+      ]
+    },
+    {
       "id": "port-gran-turismo-4",
       "title": "Gran Turismo 4",
       "group": "The 2026 explosion, static recompilations",
@@ -27016,14 +27098,14 @@
       "genre": "Shooter",
       "genre2": null,
       "multiplayer": null,
-      "stars": 2,
+      "stars": 5,
       "added": "2026-12-10",
       "first_release": "2026-12-07",
-      "latest_release": "2026-12-14",
-      "updated": "2026-12-14",
+      "latest_release": "2026-12-17",
+      "updated": "2026-12-17",
       "original": "Xbox 360, 2009",
       "author": "ipungsx (wolfensteinX360-Port-Switch)",
-      "switch_release": "v0.2.9, 14 Dec 2026, release ships wolfenstein.nro",
+      "switch_release": "v0.2.15, 17 Dec 2026, release ships wolfenstein.nro",
       "description": "Static recompilation of the Xbox 360 version of Raven’s 2009 Wolfenstein, a different game from Wolfenstein 3D, which has its own entry in §04. Needs your own copy of the game; no game files are included.",
       "source_links": [
         "https://github.com/ipungsx/wolfensteinX360-Port-Switch"
@@ -27031,7 +27113,7 @@
       "ports": [
         {
           "repo": "ipungsx/wolfensteinX360-Port-Switch",
-          "version": "v0.2.9",
+          "version": "v0.2.15",
           "label": "Early",
           "is_main": true
         }
@@ -28125,17 +28207,18 @@
       "genre": "Action",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 11,
+      "stars": 12,
       "added": "2026-11-16",
       "first_release": "2026-11-13",
       "latest_release": "2026-11-15",
-      "updated": "2026-11-19",
+      "updated": "2026-12-17",
       "original": "PC, 2005",
       "author": "the-deshpande (usm_switch)",
       "switch_release": "v1.1.0, 15 Nov 2026",
       "description": "early, 720p handheld 30 FPS stock clocks per README",
       "source_links": [
-        "https://github.com/the-deshpande/usm_switch"
+        "https://github.com/the-deshpande/usm_switch",
+        "https://github.com/Eladerino/usm_switch"
       ],
       "ports": [
         {
@@ -28143,6 +28226,12 @@
           "version": "v1.1.0",
           "label": "Released",
           "is_main": true
+        },
+        {
+          "repo": "Eladerino/usm_switch",
+          "version": null,
+          "label": "WIP",
+          "is_main": false
         }
       ]
     },
@@ -28298,6 +28387,40 @@
         {
           "repo": "DomazinUS/CBFD-Switch",
           "version": null,
+          "label": "Early",
+          "is_main": true
+        }
+      ]
+    },
+    {
+      "status_note": null,
+      "genre2": null,
+      "multiplayer": null,
+      "playable": false,
+      "first_release": "2026-12-16",
+      "latest_release": "2026-12-16",
+      "id": "port-mega-man-regeared-up",
+      "title": "Mega Man Regeared Up",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "android",
+      "status": "wip",
+      "status_label": "Early",
+      "method": "Android loader",
+      "genre": "Platformer",
+      "stars": 1,
+      "added": "2026-12-17",
+      "updated": "2026-12-16",
+      "original": "Game Gear, 1995",
+      "author": "slashieeee (megamangg_nx)",
+      "switch_release": "v0.3.4, 16 Dec 2026, Early; the release ships megamangg_nx.nro",
+      "description": "Android loader for Mega Man Regeared Up, the Restart Team's modern re-release of the 1995 Game Gear Mega Man. The release ships only the loader (megamangg_nx.nro); you supply the Restart Team Modern Devices APK plus your own 512 KiB Mega Man (USA) Game Gear ROM.",
+      "source_links": [
+        "https://github.com/slashieeee/megamangg_nx"
+      ],
+      "ports": [
+        {
+          "repo": "slashieeee/megamangg_nx",
+          "version": "v0.3.4",
           "label": "Early",
           "is_main": true
         }
@@ -28530,11 +28653,11 @@
       "stars": 493,
       "added": null,
       "first_release": "2026-08-08",
-      "latest_release": "2026-12-16",
-      "updated": "2026-12-16",
+      "latest_release": "2026-12-17",
+      "updated": "2026-12-17",
       "original": "GBC",
       "author": null,
-      "switch_release": "v0.8.69, 16 Dec 2026",
+      "switch_release": "v0.8.72, 17 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/UNDERdecoded/Gen2Recomped"
@@ -28542,7 +28665,7 @@
       "ports": [
         {
           "repo": "UNDERdecoded/Gen2Recomped",
-          "version": "v0.8.69",
+          "version": "v0.8.72",
           "label": "Early",
           "is_main": true
         }
@@ -29720,14 +29843,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 20,
+      "stars": 21,
       "added": "2026-12-11",
       "first_release": "2026-10-05",
-      "latest_release": "2026-11-13",
-      "updated": "2026-11-15",
+      "latest_release": "2026-12-17",
+      "updated": "2026-12-17",
       "original": "Mobile (J2ME), 2007",
       "author": "davidkalil10 (Heroes-Lore-Wind-Of-Soltia-Recomp)",
-      "switch_release": "v1.2.8, 4 Nov 2026",
+      "switch_release": "v1.2.9, 17 Dec 2026",
       "description": "Recompilation of the J2ME action RPG Heroes Lore: Winds of Soltia, based on the official Brazilian 240x320 release of the game. Its README badges it 100% playable with working saves, and documents a frame limiter switching between 15 FPS (the classic J2ME cadence) and 30 FPS Turbo. The release ships heroes_lore.nro. Own game files required.",
       "source_links": [
         "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
@@ -29736,7 +29859,7 @@
       "ports": [
         {
           "repo": "davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
-          "version": "v1.2.8",
+          "version": "v1.2.9",
           "label": "Released",
           "is_main": true
         },
@@ -29798,11 +29921,11 @@
       "stars": 8,
       "added": "2026-12-12",
       "first_release": "2026-10-12",
-      "latest_release": "2026-10-25",
-      "updated": "2026-11-15",
+      "latest_release": "2026-12-17",
+      "updated": "2026-12-17",
       "original": "Mobile",
       "author": "davidkalil10 (Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp)",
-      "switch_release": "v0.2.18, 25 Oct 2026, release ships heroes_lore_2.nro",
+      "switch_release": "v0.2.19, 17 Dec 2026, release ships heroes_lore_2.nro",
       "description": "Static recompilation of the mobile action RPG. Own game files required.",
       "source_links": [
         "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp"
@@ -29810,7 +29933,7 @@
       "ports": [
         {
           "repo": "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
-          "version": "v0.2.18",
+          "version": "v0.2.19",
           "label": "Early",
           "is_main": true
         }

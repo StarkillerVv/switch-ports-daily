@@ -19,6 +19,13 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-17**, 3 new ports, catalogue now 904 games ([full day](findings/2026-12-17.md))
+
+- **Gran Turismo 3: A-Spec** (PS2), v0.6.1-deko, Early
+- **ATV Offroad Fury 2** (PS2), WIP, source only
+- **Mega Man Regeared Up** (Game Gear), v0.3.4, Early
+- Updates: Wolfenstein (2009) v0.2.15 - Pokemon (Gen 2) v0.8.72 - Heroes Lore v1.2.9 - Heroes Lore 2 v0.2.19 - Ridge Racer Slipstream 0.1.1 - Ultimate Spider-Man gained the Eladerino/usm_switch additional port (WIP) - Doom 3 gained the Akeruz/doom3-switch-port additional port (binary only, 2020) - Dragon Ball Z: Budokai 3 HD gained the DBZB3-NX additional port (GitLab, 1.0, Released)
+
 **2026-12-16**, 8 new ports, catalogue now 901 games ([full day](findings/2026-12-16.md))
 
 - **Senran Kagura: Estival Versus** (PS Vita), v0.2-switch, Early
@@ -86,26 +93,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: Halo 2 -> v1.0.4 - Super Mario 3D Land additional port (starboard-nx) -> v0.1.3 - Mario Strikers Charged prerelease test build noted (headline stays v1.2.8) - Jet Set Radio Future: Eladerino port repo renamed to jsrf-encore-nx - Metal Gear Rising: Revengeance -> v1.0 (now Playable) - Tekken 6 -> v2.0.0 - NieR Gestalt -> v1.0.4 - Twilight Princess -> v1.2.0 - Watch Dogs -> v1.0.1 - Mount and Blade: Warband -> v1.0.2 - Kingdom Hearts: Chain of Memories -> v3.0.0 - Pokemon (Generation 1) -> v0.4.13 - 12 additional ports added (Pokemon Emerald, Fallout: New Vegas, God of War III, Fallout 3, Majora's Mask 3D, Angry Birds slingshot builder on six cards, Minecraft Horizon YOUlauncher, Heart of Darkness, Jazz Jackrabbit, Minish Cap, PokeMMO, 2048) - Mods and Tools: 3ds-nx added, now 67 - Evening: Angry Birds Go! -> v1.0.0 (first release, source-only, WIP stands) - UFC Undisputed 2010 repo renamed to Undisputed10NX and now reported playable in development - Fallout 3 (F3NX) -> v1.0.4 - Shank -> v1.0.3 - Shank 2 -> v1.0.2 - Rampage: Total Destruction -> v1.2.9 - Need for Speed: Most Wanted (2012) -> v0.4.0 - YOUlauncher -> v1.0.3 - TMNT (arcade) testing-build prerelease noted - Tekken 6 data fix (the port is xsaja/tekken6-nx, v2.0.0)
 
 **2026-12-14**, 18 new ports, catalogue now 843 games ([full day](findings/2026-12-14.md))
-
-- **Project Gotham Racing 4** (Xbox 360), v1.0.0, released
-- **Crash Bash** (PlayStation), 1.0, released
-- **Ben 10 Alien Force: Vilgax Attacks** (Xbox 360), WIP, source only
-- **Remember Me** (Xbox 360), WIP, source only
-- **The Sims** (PC), v1.0.0, released
-- **Fear & Hunger** (PC), v1.2.1, released
-- **Fear & Hunger 2: Termina** (PC), WIP, source only
-- **S.T.A.L.K.E.R.: Shadow of Chernobyl** (PC), WIP, source only
-- **Call of Duty 2** (Xbox 360), WIP, source only
-- **Dark Cloud** (PlayStation 2), WIP, source only
-- **Dark Cloud 2** (PlayStation 2), v0.1.2 packager, Early
-- **Animal Crossing: City Folk** (Wii), v0.1.0, Early
-- **Spider-Man: Edge of Time** (Xbox 360), v1.0.0, released
-- **Ben 10 Ultimate Alien: Cosmic Destruction** (Xbox 360), WIP, source only
-- **Quadropus Rampage** (Android), v0.1.0, Early
-- **Wii Sports** (Wii), WIP, web installer only
-- **Wii Sports Resort** (Wii), WIP, web installer only
-- **I Am Fish** (PC), WIP, source only
-- Updates: Halo 2 -> v1.0.0 (WIP -> Playable) - Need for Speed: Pro Street -> v1.0.0 (Early -> Playable) - N+ main port is now JediSolar1 (release-0.1.3, Early) - Beautiful Katamari -> v1.0.3 - Fallout: New Vegas -> v1.2 - Rainbow Six: Vegas 2 -> v0.1.21 - Psychonauts -> v0.5.9 - Sunset Riders -> v1.0.5 - Mount and Blade: Warband -> v1.0.1 - Death Rally gained the Open Death Rally additional port (v1.0.0) - Super Mario 3D Land gained the starboard-nx additional port (v0.1.2, Early) - Doom gained the GZDoom-NX-2026 and GZDoom-NX-Modern additional ports - Yu-Gi-Oh! Forbidden Memories gained the hitaloose additional port (v0.3.0-switch.2, Early) - Bully gained the Bully-NX additional port (WIP) - Shadow of the Colossus -> source v0.5.0 - Granny -> v1.0.4 - Wolfenstein -> v0.2.9 - SRPE Graphics Menu Unlocker added to Mods and Tools (66 entries)
 
 **2026-12-13**, 18 new ports, catalogue now 825 games ([full day](findings/2026-12-13.md))
 
@@ -276,6 +263,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-829-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-904-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
