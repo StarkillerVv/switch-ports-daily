@@ -13680,7 +13680,7 @@
       "updated": "2026-12-16",
       "original": "PC (visual novel)",
       "author": "niceboat0 (CLANNAD-remake-Switch)",
-      "switch_release": "v2.2.0-switch, 16 Dec 2026, release ships CLANNAD.nsp and the CLANNAD data zips",
+      "switch_release": "v2.2.0-switch.20261217, 16 Dec 2026, release ships CLANNAD.nsp and the CLANNAD data zips",
       "description": "Fan remake of the CLANNAD visual novel with redrawn art, built natively for Switch. The latest release tag is switch-fixed32, which is not a 1.0 version tag, so the port is labelled Early.",
       "source_links": [
         "https://github.com/niceboat0/CLANNAD-remake-Switch"
@@ -13688,7 +13688,7 @@
       "ports": [
         {
           "repo": "niceboat0/CLANNAD-remake-Switch",
-          "version": "v2.2.0-switch",
+          "version": "v2.2.0-switch.20261217",
           "label": "Early",
           "is_main": true
         }
@@ -27638,11 +27638,11 @@
       "stars": 1,
       "added": "2026-12-15",
       "first_release": "2026-12-15",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-16",
+      "updated": "2026-12-16",
       "original": "Xbox 360, 2006",
       "author": "FurryLilManChild (MUA-nx)",
-      "switch_release": "v0.8.0, 15 Dec 2026",
+      "switch_release": "v0.9.0, 16 Dec 2026",
       "description": "Xbox 360 static recompilation (ReXGlue, renut base). The release tag carries no assets by design; a companion installer builds the full Switch package in the browser from your own Xbox 360 Gold Edition disc. The author rates it 0.8.0 because the game is not played through yet.",
       "source_links": [
         "https://github.com/FurryLilManChild/MUA-nx"
@@ -27650,7 +27650,7 @@
       "ports": [
         {
           "repo": "FurryLilManChild/MUA-nx",
-          "version": "v0.8.0",
+          "version": "v0.9.0",
           "label": "Early",
           "is_main": true
         }
