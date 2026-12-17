@@ -19,12 +19,16 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-17**, 3 new ports, catalogue now 904 games ([full day](findings/2026-12-17.md))
+**2026-12-17**, 7 new ports, catalogue now 908 games ([full day](findings/2026-12-17.md))
 
 - **Gran Turismo 3: A-Spec** (PS2), v0.6.1-deko, Early
 - **ATV Offroad Fury 2** (PS2), WIP, source only
 - **Mega Man Regeared Up** (Game Gear), v0.3.4, Early
-- Updates: Wolfenstein (2009) v0.2.15 - Pokemon (Gen 2) v0.8.72 - Heroes Lore v1.2.9 - Heroes Lore 2 v0.2.19 - Ridge Racer Slipstream 0.1.1 - Ultimate Spider-Man gained the Eladerino/usm_switch additional port (WIP) - Doom 3 gained the Akeruz/doom3-switch-port additional port (binary only, 2020) - Dragon Ball Z: Budokai 3 HD gained the DBZB3-NX additional port (GitLab, 1.0, Released)
+- **The Evil Within** (Xbox 360), v1.0.0, Released
+- **Marvel: Ultimate Alliance 2** (Xbox 360), v0.5.0, Early
+- **Captain America: Super Soldier** (Xbox 360), WIP, source only
+- **NieR Re[in]carnation** (Android), WIP, source only
+- Updates: Wolfenstein (2009) v0.2.15 - Pokemon (Gen 2) v0.8.72 - Heroes Lore v1.2.9 - Heroes Lore 2 v0.2.19 - Ridge Racer Slipstream 0.1.1 - Ultimate Spider-Man gained the Eladerino/usm_switch additional port (WIP) - Doom 3 gained the Akeruz/doom3-switch-port additional port (binary only, 2020) - Dragon Ball Z: Budokai 3 HD gained the DBZB3-NX additional port (GitLab, 1.0, Released) - SSX Tricky main port flip to sBananz OpenTrickyNX 1.0.0, Released - Yu-Gi-Oh! Forbidden Memories main port renamed to yugiohfmr-nx, v0.3.1.2 - Super Mario 3D Land additional port v0.2.0 - Transformers: War for Cybertron build-101 - Heroes Lore: Zero v1.0.19 - Star Fox Adventures v1.0.9 - Pokemon (Gen 1) v0.4.18 - Fallout 3 megaton additional port v0.4.1-alpha - God of War III OlympusPort additional port v0.1.5-alpha - To Heart gained the lvns3-decomp additional port (WIP)
 
 **2026-12-16**, 8 new ports, catalogue now 901 games ([full day](findings/2026-12-16.md))
 
@@ -263,6 +267,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-904-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-908-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
