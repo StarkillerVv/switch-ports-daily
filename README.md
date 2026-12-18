@@ -19,9 +19,15 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-18**, 0 new ports, catalogue now 908 games ([full day](findings/2026-12-18.md))
+**2026-12-18**, 6 new ports, catalogue now 914 games ([full day](findings/2026-12-18.md))
 
-- Updates: N.O.V.A. 2 main port flip to iqbalriz/nova2_nx v0.1.0, Early (first public build; the WIP mzy1996 port stays as an additional port) - Kid Icarus: Uprising v0.4.2 - Project Gotham Racing 3 v1.0.1 - Project Gotham Racing 4 v1.0.1 - Heroes Lore 3: Stigmata of Gaia v1.0.10 - El Chavo Kart 0.0.3 - Mirror's Edge launcher-v1.5.0 - Jet Set Radio Future Encore additional port v0.6.0 prerelease - Grand Theft Auto: San Andreas CarlNX additional port v0.5.0-beta prerelease - Super Mario 3D Land starboard-nx additional port v0.2.1-rc.6 test build noted (headline stays v0.2.0)
+- **Road Rash: Jailbreak** (PlayStation), v0.4-alpha, Early
+- **Warhammer 40,000: Space Marine** (Xbox 360), v1.0.0, Released
+- **Burnout Revenge** (Xbox 360), release-0.1.0, Early
+- **WWE All Stars** (Xbox 360), v0.1.0, Early
+- **Mega Man X DiVE Offline** (Android), v1.0.0, Released
+- **Call of Duty 4: Modern Warfare** (PC), switch-R1, Early
+- Updates: N.O.V.A. 2 main port flip to iqbalriz/nova2_nx v0.1.0, Early (first public build; the WIP mzy1996 port stays as an additional port, its repo went 404 the same day, link kept) - Kid Icarus: Uprising v0.4.2 - Project Gotham Racing 3 v1.0.1 - Project Gotham Racing 4 v1.0.1 - Heroes Lore 3: Stigmata of Gaia v1.0.10 - El Chavo Kart 0.0.3 - Mirror's Edge launcher-v1.5.0 - Jet Set Radio Future Encore additional port v0.6.0 prerelease - Grand Theft Auto: San Andreas CarlNX additional port v0.5.0-beta prerelease - Super Mario 3D Land starboard-nx additional port v0.2.1-rc.6 test build noted (headline stays v0.2.0) - Super Robot Wars 64 v0.5.5 - Splinter Cell: Pandora Tomorrow v0.4.2 - Sonic Adventure label corrected to Released - 9Dragons v1.0.6 - Test Drive Unlimited v0.2 - Deus Ex v0.2.0 - Fallout 3 megaton additional port v0.5-alpha - The Sims (VitaSim-NX) v1.2.0 - Animal Crossing: Pocket Camp 1.0.3 - Angry Birds Journey 1.0.2 - Oblivion NoXblivion additional port v1.2 (source-only, no label change)
 
 **2026-12-17**, 7 new ports, catalogue now 908 games ([full day](findings/2026-12-17.md))
 
@@ -219,6 +225,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-908-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-914-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.

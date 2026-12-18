@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-18",
-    "generated_at": "2026-12-18T16:14:04+00:00",
-    "page_sha256": "3eb921ab3c2612617e33b5509fe7e5107199a174a93e43b9b0ab6031b904d87f",
+    "generated_at": "2026-12-18T22:52:04+00:00",
+    "page_sha256": "e0f9ab6e4ff4f2517f8c19a56ce0af9ae4a184393faad2c7e8026db3caccafb5",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 908,
+      "games": 914,
       "mods_and_tools": 70
     }
   },
@@ -3479,14 +3479,14 @@
       "genre": "Simulation",
       "genre2": null,
       "multiplayer": null,
-      "stars": 27,
+      "stars": 29,
       "added": null,
       "first_release": "2026-07-18",
-      "latest_release": "2026-11-03",
-      "updated": "2026-11-04",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
       "original": "Android",
       "author": "NaGaa95 (acpc_nx)",
-      "switch_release": "v1.0.2, 3 Nov 2026",
+      "switch_release": "1.0.3, 18 Dec 2026, release ships acpc_nx.nro",
       "description": "Android loader port of Pocket Camp Complete, listed in the 64-bit Android wave (§09).",
       "source_links": [
         "https://github.com/NaGaa95/acpc_nx"
@@ -3494,14 +3494,14 @@
       "ports": [
         {
           "repo": "NaGaa95/acpc_nx",
-          "version": "v1.0.2",
+          "version": "1.0.3",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/NaGaa95/acpc_nx",
           "host": "github",
           "author": "NaGaa95",
-          "released": "2026-11-03",
-          "asset_hint": null
+          "released": "2026-12-18",
+          "asset_hint": "acpc_nx.nro"
         }
       ],
       "status_full": "Released",
@@ -10317,14 +10317,14 @@
       "genre": "RPG",
       "genre2": "Shooter",
       "multiplayer": null,
-      "stars": 5,
+      "stars": 8,
       "added": "2026-12-13",
       "first_release": "2026-10-31",
-      "latest_release": "2026-11-05",
-      "updated": "2026-11-28",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
       "original": "PC, 2000",
       "author": "johnuzoka (dx-rust-nx)",
-      "switch_release": "v0.1.0, 5 Nov 2026, release ships DX-RUST-Switch-0.1.0.zip",
+      "switch_release": "v0.2.0, 18 Dec 2026, release ships DX-RUST-Switch-0.2.0.zip and dxview.nro",
       "description": "From-scratch reimplementation of Deus Ex (2000) in Rust on the Bevy engine. It reads the maps, textures, sounds, music and conversations from your own copy of the game and reproduces the whole game: every mission, the three endings, skills, augmentations and saves. No game files are included.",
       "source_links": [
         "https://github.com/johnuzoka/dx-rust-nx"
@@ -10332,14 +10332,14 @@
       "ports": [
         {
           "repo": "johnuzoka/dx-rust-nx",
-          "version": "v0.1.0",
+          "version": "v0.2.0",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/johnuzoka/dx-rust-nx",
           "host": "github",
           "author": "johnuzoka",
-          "released": "2026-11-05",
-          "asset_hint": null
+          "released": "2026-12-18",
+          "asset_hint": "dxview.nro"
         }
       ],
       "status_full": "Early",
@@ -11033,6 +11033,47 @@
       ],
       "status_full": "WIP",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-2.webp"
+    },
+    {
+      "id": "port-call-of-duty-4-modern-warfare",
+      "title": "Call of Duty 4: Modern Warfare",
+      "group": "Call of Duty",
+      "console": "pc",
+      "status": "wip",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Source port · KisakCOD",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": null,
+      "multiplayer": "online",
+      "stars": 108,
+      "added": "2026-12-18",
+      "first_release": "2026-12-18",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
+      "original": "PC, 2007",
+      "author": "DevZer0D4Y (ReCoD4)",
+      "switch_release": "switch-R1, 18 Dec 2026, Early; the release ships cod4sp.nro and cod4mp.nro",
+      "description": "A port of Call of Duty 4 for iOS, Android and Switch, based on KisakCOD. The repo is a fork of KisakCOD, but it ships its own Switch build, so it is listed on its own merits: the first Switch release (switch-R1, 18 Dec 2026) carries single-player and multiplayer NROs, with cross-play against PC. The port is still in development per its README. Your own PC copy of CoD4 (2007) is required; Modern Warfare Remastered files do not work. Found by the porter watch.",
+      "source_links": [
+        "https://github.com/DevZer0D4Y/ReCoD4"
+      ],
+      "ports": [
+        {
+          "repo": "DevZer0D4Y/ReCoD4",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/DevZer0D4Y/ReCoD4",
+          "host": "github",
+          "author": "DevZer0D4Y",
+          "released": "2026-12-18",
+          "asset_hint": "cod4sp.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-4-modern-warfare.webp"
     },
     {
       "id": "port-call-of-duty-modern-warfare-2",
@@ -11868,6 +11909,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-perfect-dark.webp"
+    },
+    {
+      "id": "port-road-rash-jailbreak",
+      "title": "Road Rash: Jailbreak",
+      "group": "Decompilations & console classics",
+      "console": "ps1",
+      "status": "wip",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Decompilation",
+      "playable": false,
+      "genre": "Racing",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 6,
+      "added": "2026-12-18",
+      "first_release": "2026-12-18",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
+      "original": "PlayStation, 2000",
+      "author": "toxicUnicorn (roadrash-jailbreak-decomp)",
+      "switch_release": "v0.4-alpha, 18 Dec 2026, Early; the release ships RoadRashJailbreak-Switch-0.4-alpha.zip with rrj.nro",
+      "description": "Matching decompilation of the PS1 original (SLUS-01053) to C, with a native Switch port on PsyCross (SDL2) and a deko3d renderer. Races run at 60 fps per the README, at 720p handheld and 1080p docked, with widescreen and a settings menu. About 89 percent of the functions compile back byte-identical so far, and the game has not been played through to the end yet, so expect bugs. Your own disc image is required, no game assets are included. A different game from the 1996 Road Rash listed separately. GitHub scrub find, announced on GBAtemp the same day.",
+      "source_links": [
+        "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp"
+      ],
+      "ports": [
+        {
+          "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
+          "version": "v0.4-alpha",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
+          "host": "github",
+          "author": "toxicUnicorn",
+          "released": "2026-12-18",
+          "asset_hint": "rrj.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-road-rash-jailbreak.webp"
     },
     {
       "id": "port-space-cadet-pinball-3d-pinball",
@@ -19573,14 +19655,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 3,
+      "stars": 5,
       "added": "2026-12-08",
       "first_release": "2026-12-08",
-      "latest_release": "2026-12-12",
-      "updated": "2026-12-12",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
       "original": "PC / Android MMO",
       "author": "BanhMi93P (9dragons-nx)",
-      "switch_release": "v1.0.5, 12 Dec 2026, release ships 9dragons_nx_v1.0.5_base.zip plus pack zips",
+      "switch_release": "v1.0.6, 18 Dec 2026, release ships 9dragons_nx_v1.0.6_base.zip plus pack zips",
       "description": "Offline single-player port of the martial-arts MMO: an Android-ARM64 runtime layer on libnx/deko3d runs the game against a local fake server, character creation, maps, combat, quests and saves all work locally. Needs your own game files.",
       "source_links": [
         "https://github.com/BanhMi93P/9dragons-nx"
@@ -19588,18 +19670,59 @@
       "ports": [
         {
           "repo": "BanhMi93P/9dragons-nx",
-          "version": "v1.0.5",
+          "version": "v1.0.6",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/9dragons-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-12",
+          "released": "2026-12-18",
           "asset_hint": null
         }
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-9dragons.webp"
+    },
+    {
+      "id": "port-mega-man-x-dive-offline",
+      "title": "Mega Man X DiVE Offline",
+      "group": "The 2026 explosion, Android-loader ports",
+      "console": "android",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Android wrapper · 64-bit",
+      "playable": false,
+      "genre": "Platformer",
+      "genre2": "Action",
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-18",
+      "first_release": "2026-12-18",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
+      "original": "Android, 2023",
+      "author": "NaGaa95 (xdive_nx)",
+      "switch_release": "v1.0.0, 18 Dec 2026; the release ships xdive_nx.nro",
+      "description": "A wrapper port that loads the Android ARM64 build of Mega Man X DiVE Offline (Unity IL2CPP) in a minimal Android-compatible environment on Switch. The v1.0.0 release (18 Dec 2026) ships xdive_nx.nro. Your own ARM64 copy of Mega Man X DiVE Offline v1.0.1 is required, no game files are included. Found by the porter watch.",
+      "source_links": [
+        "https://github.com/NaGaa95/xdive_nx"
+      ],
+      "ports": [
+        {
+          "repo": "NaGaa95/xdive_nx",
+          "version": "v1.0.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/NaGaa95/xdive_nx",
+          "host": "github",
+          "author": "NaGaa95",
+          "released": "2026-12-18",
+          "asset_hint": "xdive_nx.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mega-man-x-dive-offline.webp"
     },
     {
       "id": "port-nova-3",
@@ -20395,11 +20518,11 @@
       "genre": "Puzzle",
       "genre2": null,
       "multiplayer": null,
-      "stars": null,
+      "stars": 7,
       "added": null,
       "first_release": "2026-08-06",
-      "latest_release": null,
-      "updated": null,
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
       "original": "Android",
       "author": null,
       "switch_release": "64-bit Android wave",
@@ -20410,13 +20533,13 @@
       "ports": [
         {
           "repo": "NaGaa95/angrybirdsjourney_nx",
-          "version": null,
+          "version": "1.0.2",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/NaGaa95/angrybirdsjourney_nx",
           "host": "github",
           "author": "NaGaa95",
-          "released": null,
+          "released": "2026-12-18",
           "asset_hint": null
         }
       ],
@@ -25658,6 +25781,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-black.webp"
     },
     {
+      "id": "port-burnout-revenge",
+      "title": "Burnout Revenge",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Racing",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-18",
+      "first_release": "2026-12-18",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
+      "original": "Xbox 360, 2006",
+      "author": "JediSolar1 (burnout-nx)",
+      "switch_release": "release-0.1.0, 18 Dec 2026, Early; the release ships burnout-nx.nro",
+      "description": "Static recompilation of the Xbox 360 version with ReXGlue and the reNut renderer on deko3d. The first release (release-0.1.0, 18 Dec 2026) ships burnout-nx.nro, and the README badges the port beta. Your own Xbox 360 copy is required, no game files are included. A different game from Burnout 3: Takedown, listed separately. Found by the porter watch.",
+      "source_links": [
+        "https://github.com/JediSolar1/burnout-nx"
+      ],
+      "ports": [
+        {
+          "repo": "JediSolar1/burnout-nx",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/JediSolar1/burnout-nx",
+          "host": "github",
+          "author": "JediSolar1",
+          "released": "2026-12-18",
+          "asset_hint": "burnout-nx.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-burnout-revenge.webp"
+    },
+    {
       "id": "port-burnout-3-takedown",
       "title": "Burnout 3: Takedown",
       "group": "The 2026 explosion, static recompilations",
@@ -26820,11 +26984,11 @@
       "genre": "RPG",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 16,
+      "stars": 17,
       "added": "2026-12-07",
       "first_release": "2026-12-07",
       "latest_release": "2026-12-15",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "original": "Xbox 360, 2008",
       "author": "YottaImoto (F3NX)",
       "switch_release": "v1.0.4, 15 Dec 2026",
@@ -26871,13 +27035,13 @@
         },
         {
           "repo": "jose-guilherme93/megaton",
-          "version": "v0.4.1-alpha",
+          "version": "v0.5-alpha",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/jose-guilherme93/megaton",
           "host": "github",
           "author": "jose-guilherme93",
-          "released": "2026-12-17",
+          "released": "2026-12-18",
           "asset_hint": null
         }
       ],
@@ -27203,11 +27367,11 @@
       "genre": "RPG",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 97,
+      "stars": 100,
       "added": "2026-12-03",
       "first_release": "2026-11-20",
       "latest_release": null,
-      "updated": "2026-12-10",
+      "updated": "2026-12-18",
       "original": "Xbox 360, 2006",
       "author": "nxoblivion (NXOblivion)",
       "switch_release": "v0.1.23, 20 Nov 2026",
@@ -27231,13 +27395,13 @@
         },
         {
           "repo": "jorgespfear/NoXblivion",
-          "version": "v1.1",
+          "version": "v1.2",
           "label": "WIP",
           "is_main": false,
           "url": "https://github.com/jorgespfear/NoXblivion",
           "host": "github",
           "author": "jorgespfear",
-          "released": "2026-12-14",
+          "released": "2026-12-18",
           "asset_hint": null
         },
         {
@@ -28457,6 +28621,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shank-2.webp"
+    },
+    {
+      "id": "port-wwe-all-stars",
+      "title": "WWE All Stars",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Fighting",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-18",
+      "first_release": "2026-12-18",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
+      "original": "Xbox 360, 2011",
+      "author": "kabba536 (wwenx)",
+      "switch_release": "v0.1.0, 18 Dec 2026, Early; the release ships wwenx_0.1.0.zip",
+      "description": "Native Switch port of the Xbox 360 version by static recompilation; the README claims a steady 60 fps at stock clocks. The v0.1.0 release (18 Dec 2026) ships wwenx_0.1.0.zip. Your own Xbox 360 copy and Title Update 2 are required, no game files are included. Found by the porter watch, from the GTA4NX author.",
+      "source_links": [
+        "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch"
+      ],
+      "ports": [
+        {
+          "repo": "kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
+          "host": "github",
+          "author": "kabba536",
+          "released": "2026-12-18",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-all-stars.webp"
     },
     {
       "id": "port-wwe-smackdown-vs-raw-2011",
@@ -31493,6 +31698,47 @@
       ],
       "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-afro-samurai.webp"
+    },
+    {
+      "id": "port-warhammer-40000-space-marine",
+      "title": "Warhammer 40,000: Space Marine",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": "Action",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-18",
+      "first_release": "2026-12-18",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
+      "original": "Xbox 360, 2011",
+      "author": "BanhMi93P (spacemarine-nx)",
+      "switch_release": "v1.0.0, 18 Dec 2026; the release ships spacemarine-nx-v1.0.0.zip with spacemarine-nx.nro",
+      "description": "Static recompilation of the Xbox 360 version (TU4) for Switch, via ReXGlue and deko3d. The v1.0.0 release (18 Dec 2026) ships spacemarine-nx-v1.0.0.zip. Your own Xbox 360 copy and its TU4 update are required, no game files are included. Found by the porter watch.",
+      "source_links": [
+        "https://github.com/BanhMi93P/spacemarine-nx"
+      ],
+      "ports": [
+        {
+          "repo": "BanhMi93P/spacemarine-nx",
+          "version": "v1.0.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/BanhMi93P/spacemarine-nx",
+          "host": "github",
+          "author": "BanhMi93P",
+          "released": "2026-12-18",
+          "asset_hint": "spacemarine-nx.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-warhammer-40000-space-marine.webp"
     },
     {
       "id": "port-sleeping-dogs",
@@ -34800,14 +35046,14 @@
       "genre": "Racing",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 1,
+      "stars": 5,
       "added": "2026-12-15",
       "first_release": "2026-12-16",
-      "latest_release": "2026-12-16",
-      "updated": "2026-12-16",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
       "original": "PC, 2007",
       "author": "cellux1002 (TDU-nx)",
-      "switch_release": "v0.1, 16 Dec 2026, first numbered release ships tdu-nx-v0.1.nro",
+      "switch_release": "v0.2, 18 Dec 2026, release ships tdu-nx.nro",
       "description": "OpenTDU-based source; BUILD.md documents a devkitA64 plus libnx build producing tdu-nx.nro. The README states it boots to the login screen and is not playable yet.",
       "source_links": [
         "https://github.com/cellux1002/TDU-nx"
@@ -34815,13 +35061,13 @@
       "ports": [
         {
           "repo": "cellux1002/TDU-nx",
-          "version": "v0.1",
+          "version": "v0.2",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/cellux1002/TDU-nx",
           "host": "github",
           "author": "cellux1002",
-          "released": "2026-12-16",
+          "released": "2026-12-18",
           "asset_hint": "tdu-nx.nro"
         }
       ],
@@ -35950,14 +36196,14 @@
       "genre": "Simulation",
       "genre2": null,
       "multiplayer": null,
-      "stars": 6,
+      "stars": 10,
       "added": "2026-12-14",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-16",
-      "updated": "2026-12-16",
+      "latest_release": "2026-12-18",
+      "updated": "2026-12-18",
       "original": "PC, 2000",
       "author": "Reyanon (VitaSim-NX)",
-      "switch_release": "v1.1.0, 16 Dec 2026, full release ships VitaSimNX-v1.1.0.zip",
+      "switch_release": "v1.2.0, 18 Dec 2026, full release ships VitaSimNX-v1.2.0.zip",
       "description": "VitaSim NX, Reyanon's native Switch port of the VitaSim engine, plays The Sims with every complete PC edition and all expansion packs, from your own game files. It has a touch interface with smooth pinch zoom, a picture-in-picture view of another Sim, and the full live, buy and build modes. You need your own copy of the game.",
       "source_links": [
         "https://github.com/Reyanon/VitaSim-NX"
@@ -35965,13 +36211,13 @@
       "ports": [
         {
           "repo": "Reyanon/VitaSim-NX",
-          "version": "v1.1.0",
+          "version": "v1.2.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Reyanon/VitaSim-NX",
           "host": "github",
           "author": "Reyanon",
-          "released": "2026-12-16",
+          "released": "2026-12-18",
           "asset_hint": null
         }
       ],
