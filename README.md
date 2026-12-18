@@ -19,6 +19,10 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-18**, 0 new ports, catalogue now 908 games ([full day](findings/2026-12-18.md))
+
+- Updates: N.O.V.A. 2 main port flip to iqbalriz/nova2_nx v0.1.0, Early (first public build; the WIP mzy1996 port stays as an additional port) - Kid Icarus: Uprising v0.4.2 - Project Gotham Racing 3 v1.0.1 - Project Gotham Racing 4 v1.0.1 - Heroes Lore 3: Stigmata of Gaia v1.0.10 - El Chavo Kart 0.0.3 - Mirror's Edge launcher-v1.5.0 - Jet Set Radio Future Encore additional port v0.6.0 prerelease - Grand Theft Auto: San Andreas CarlNX additional port v0.5.0-beta prerelease - Super Mario 3D Land starboard-nx additional port v0.2.1-rc.6 test build noted (headline stays v0.2.0)
+
 **2026-12-17**, 7 new ports, catalogue now 908 games ([full day](findings/2026-12-17.md))
 
 - **Gran Turismo 3: A-Spec** (PS2), v0.6.1-deko, Early
@@ -43,58 +47,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: GTA V (gtav-nx) v0.2.0, source-only, WIP stands - Barnyard v1.0.0, Early to Playable - Stardew Valley (SVPC-NX) 1.0.0, WIP to Playable - GTA IV (GTA4NX) v163-master-edition, Early stands - Test Drive Unlimited v0.1, WIP to Early - Stardew Valley gained the SAMPI-NX additional port (v0.1.0) - Pro Evolution Soccer 2013 additional port pes13-nx v1.0.2 - Pokemon (Gen 1) v0.4.16 - OutRunners v1.4.5 - Mount & Blade: Warband v1.0.3 - CLANNAD v2.2.0-switch - The Sims (VitaSim-NX) v1.1.0 - Mario Kart DS v1.0.3 - El Chavo Kart 0.0.2
 
 **2026-12-15**, 50 new ports, catalogue now 893 games ([full day](findings/2026-12-15.md))
-
-- **El Chavo Kart** (Xbox 360), v0.0.1, Early
-- **The Dishwasher: Vampire Smile** (Xbox 360), v0.1.0, Early
-- **UFC Undisputed 2010** (PSP), WIP, source only
-- **Angry Birds Go!** (Android), WIP, source only
-- **Aliens vs Predator 2** (PC), WIP, source only
-- **Marvel: Ultimate Alliance (Gold Edition)** (Xbox 360), v0.8.0, Early
-- **Ridge Racer Slipstream** (Android), v0.1.0, Early
-- **Mercenaries 2: World in Flames** (Xbox 360), v0.3.0 prerelease, Early
-- **Blobby Volley 2** (PC), v0.3.1, Early
-- **Colin McRae Rally 2.0** (PC), v1.0.0, Playable
-- **Virtua Racing Deluxe** (Sega 32X), v1.0.0-switch, Playable
-- **Brogue: Community Edition** (PC), v1.9.2-r2, Playable
-- **Test Drive Unlimited** (PC), WIP, source only
-- **Oni** (PC), built NRO in repo, Early
-- **Super Robot Wars 64** (N64), v0.5.4.1, Early
-- **Minecraft Beta 1.7.3 (Oxide client)** (PC), WIP, source only
-- **S.C.A.R.S.** (N64), WIP, source only
-- **Monster High: New Ghoul in School** (Xbox 360), WIP, source only
-- **Zelda: Time To Triumph** (PC fan game), WIP, source only
-- **Space Rangers HD: A War Apart** (PC), WIP, source only
-- **Omikron: The Nomad Soul** (PC), WIP, source only
-- **2048** (Web), v1.2.0, Playable
-- **Adastra** (PC), v1.0.0, Playable
-- **The Wanderer** (PC), v1.0.0, Playable
-- **Minecraft PE (MCPE Alpha 0.6.1)** (Android), v1.0.0, Playable
-- **PokeRogue** (PC), v0.3.0-beta.4, Early
-- **osu!stream (Nx!Stream)** (Mobile), v1.0, Playable
-- **Sandboxels** (Web), v1.0.0, Playable
-- **Super Squat Simulator** (PC), v1.0.0, Playable
-- **Webfishing Demo (SwitchFishing)** (PC), v1.0, Playable
-- **Cannon Fodder** (Amiga), v1.4, Playable
-- **Rick Dangerous** (Amiga), v0.0.1, Early
-- **Super Methane Brothers** (Amiga), beta, Early
-- **Therapy with Dr. Albert Krueger** (PC), v1.0, Playable
-- **Milk outside a bag of milk outside a bag of milk** (PC), v1.0, Playable
-- **Untold** (PC), v1.0, Playable
-- **Resurgent** (PC), v1.0, Playable
-- **John Cena's Sexy High School Adventure** (PC), v1.0.0, Playable
-- **Girls Are Weird** (PC), v1.0.0, Playable
-- **Sealed Bite** (PC), v1.0, Playable
-- **Hunt for the Shadow Rider** (PC), v1.0, Playable
-- **Pocket Tactics** (PC), v1.0, Playable
-- **Titan Tactics** (PC), v1.0, Playable
-- **Unlucky** (Android), v1.0, Playable
-- **Jewel Thief** (PC), v2.0, Playable
-- **DinoRunNX** (Web), v1.2, Playable
-- **Hydronaut** (PC), v1.0, Playable
-- **Universal Paperclips NX** (Web), 2025 build, Playable
-- **Goomy Clicker** (Web), 2026 build, Playable
-- **Angry Birds Stella** (Android), v1.3.7, Playable
-- Updates: Halo 2 -> v1.0.4 - Super Mario 3D Land additional port (starboard-nx) -> v0.1.3 - Mario Strikers Charged prerelease test build noted (headline stays v1.2.8) - Jet Set Radio Future: Eladerino port repo renamed to jsrf-encore-nx - Metal Gear Rising: Revengeance -> v1.0 (now Playable) - Tekken 6 -> v2.0.0 - NieR Gestalt -> v1.0.4 - Twilight Princess -> v1.2.0 - Watch Dogs -> v1.0.1 - Mount and Blade: Warband -> v1.0.2 - Kingdom Hearts: Chain of Memories -> v3.0.0 - Pokemon (Generation 1) -> v0.4.13 - 12 additional ports added (Pokemon Emerald, Fallout: New Vegas, God of War III, Fallout 3, Majora's Mask 3D, Angry Birds slingshot builder on six cards, Minecraft Horizon YOUlauncher, Heart of Darkness, Jazz Jackrabbit, Minish Cap, PokeMMO, 2048) - Mods and Tools: 3ds-nx added, now 67 - Evening: Angry Birds Go! -> v1.0.0 (first release, source-only, WIP stands) - UFC Undisputed 2010 repo renamed to Undisputed10NX and now reported playable in development - Fallout 3 (F3NX) -> v1.0.4 - Shank -> v1.0.3 - Shank 2 -> v1.0.2 - Rampage: Total Destruction -> v1.2.9 - Need for Speed: Most Wanted (2012) -> v0.4.0 - YOUlauncher -> v1.0.3 - TMNT (arcade) testing-build prerelease noted - Tekken 6 data fix (the port is xsaja/tekken6-nx, v2.0.0)
 
 **2026-12-14**, 18 new ports, catalogue now 843 games ([full day](findings/2026-12-14.md))
 
