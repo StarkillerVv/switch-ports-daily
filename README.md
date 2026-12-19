@@ -21,6 +21,12 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-19**, 2 new ports, catalogue now 916 games ([full day](findings/2026-12-19.md))
+
+- **RimWorld** (PC), v0.20.23-beta.1, Early
+- **Gravity Defied** (Mobile), v0.1.0, Early
+- Updates: Warhammer 40,000: Space Marine v1.0.1 - Fallout: New Vegas v1.3 - Mario Kart: Double Dash!! v2.1.2 - LEGO The Lord of the Rings v0.2.0 - Grand Theft Auto: San Andreas CarlNX additional port v0.6.0-beta - Splinter Cell: Pandora Tomorrow v0.4.3 - Pokemon Black and White v0.2.10 (WIP stands) - The Beatles: Rock Band v1.1.0 - Super Mario 3D Land additional port v0.3.0 - Sonic Riders v0.15.1 - Mass Effect additional port v0.1.2 - Pokemon (Gen 2) v0.8.73 - F-Zero GX v0.1.0-rc1 (WIP to Early, first public release)
+
 **2026-12-18**, 6 new ports, catalogue now 914 games ([full day](findings/2026-12-18.md))
 
 - **Road Rash: Jailbreak** (PlayStation), v0.4-alpha, Early
@@ -43,16 +49,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: Wolfenstein (2009) v0.2.15 - Pokemon (Gen 2) v0.8.72 - Heroes Lore v1.2.9 - Heroes Lore 2 v0.2.19 - Ridge Racer Slipstream 0.1.1 - Ultimate Spider-Man gained the Eladerino/usm_switch additional port (WIP) - Doom 3 gained the Akeruz/doom3-switch-port additional port (binary only, 2020) - Dragon Ball Z: Budokai 3 HD gained the DBZB3-NX additional port (GitLab, 1.0, Released) - SSX Tricky main port flip to sBananz OpenTrickyNX 1.0.0, Released - Yu-Gi-Oh! Forbidden Memories main port renamed to yugiohfmr-nx, v0.3.1.2 - Super Mario 3D Land additional port v0.2.0 - Transformers: War for Cybertron build-101 - Heroes Lore: Zero v1.0.19 - Star Fox Adventures v1.0.9 - Pokemon (Gen 1) v0.4.18 - Fallout 3 megaton additional port v0.4.1-alpha - God of War III OlympusPort additional port v0.1.5-alpha - To Heart gained the lvns3-decomp additional port (WIP)
 
 **2026-12-16**, 8 new ports, catalogue now 901 games ([full day](findings/2026-12-16.md))
-
-- **Senran Kagura: Estival Versus** (PS Vita), v0.2-switch, Early
-- **Pro Evolution Soccer 2017** (Xbox 360), WIP, source only
-- **2010 FIFA World Cup South Africa** (Xbox 360), WIP, source only
-- **Wolfenstein: The New Order** (Xbox 360), WIP, source only
-- **Scarface: The World Is Yours** (Xbox), v0.1.0, Early
-- **Hydro Thunder Hurricane** (Xbox 360), WIP, source only
-- **F.E.A.R. 2: Project Origin** (Xbox 360), WIP, source only
-- **Dragon Ball Z: Infinite World** (PS2), v1.2.1, Released
-- Updates: GTA V (gtav-nx) v0.2.0, source-only, WIP stands - Barnyard v1.0.0, Early to Playable - Stardew Valley (SVPC-NX) 1.0.0, WIP to Playable - GTA IV (GTA4NX) v163-master-edition, Early stands - Test Drive Unlimited v0.1, WIP to Early - Stardew Valley gained the SAMPI-NX additional port (v0.1.0) - Pro Evolution Soccer 2013 additional port pes13-nx v1.0.2 - Pokemon (Gen 1) v0.4.16 - OutRunners v1.4.5 - Mount & Blade: Warband v1.0.3 - CLANNAD v2.2.0-switch - The Sims (VitaSim-NX) v1.1.0 - Mario Kart DS v1.0.3 - El Chavo Kart 0.0.2
 
 **2026-12-15**, 50 new ports, catalogue now 893 games ([full day](findings/2026-12-15.md))
 
@@ -227,6 +223,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-914-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-916-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
