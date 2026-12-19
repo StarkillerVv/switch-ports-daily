@@ -15,6 +15,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 **Discussion:** the [Ultimate Switch Port Thread](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/) on GBAtemp, by ChanseyIsTheBest, is the discussion home of the SwitchPorts list and a good place to talk ports.
 
+**Archive:** every project in this catalogue is preserved by [switch-ports-daily](https://github.com/switch-ports-daily), the archive account, which keeps a private mirror of each port so nothing is lost when a repo disappears.
+
 
 
 ## What's new
