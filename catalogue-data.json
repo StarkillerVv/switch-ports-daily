@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-19",
-    "generated_at": "2026-12-19T16:25:43+00:00",
-    "page_sha256": "eee86eb0609085399e71511e49ed309056e411f2a03014c0d72ad5a4176a713d",
+    "generated_at": "2026-12-19T23:03:35+00:00",
+    "page_sha256": "5dd0c62d40af6608d4a222514e3c996583a174dd0c2771443b236d77fc7cd2dc",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 916,
+      "games": 919,
       "mods_and_tools": 70
     }
   },
@@ -2810,15 +2810,15 @@
       "genre": "Sports",
       "genre2": null,
       "multiplayer": "local",
-      "stars": 260,
+      "stars": 267,
       "added": "2026-12-08",
       "first_release": null,
-      "latest_release": "2026-12-10",
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Wii, 2007",
       "author": "previouslevelgames (recharged)",
-      "switch_release": "v1.2.8, 10 Dec 2026, releases ship a switch-aarch64.zip",
-      "description": "Decompilation port of the Wii game, a different game from Super Mario Strikers (GameCube). A newer prerelease test build (test-pr247-ca5088fc231a, 15 Dec 2026) also exists, but the headline stays on the v1.2.8 full release. Needs your own disc image.",
+      "switch_release": "v1.2.9, 19 Dec 2026, releases ship a switch-aarch64.zip",
+      "description": "Decompilation port of the Wii game, a different game from Super Mario Strikers (GameCube). A newer prerelease test build of 1.2.10 (19 Dec 2026) also exists, but the headline stays on the v1.2.9 full release. Needs your own disc image.",
       "source_links": [
         "https://github.com/previouslevelgames/recharged",
         "https://github.com/markaurel13/recharged_nx"
@@ -2826,13 +2826,13 @@
       "ports": [
         {
           "repo": "previouslevelgames/recharged",
-          "version": "v1.2.8",
+          "version": "v1.2.9",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/previouslevelgames/recharged",
           "host": "github",
           "author": "previouslevelgames",
-          "released": "2026-12-10",
+          "released": "2026-12-19",
           "asset_hint": null
         },
         {
@@ -5629,7 +5629,7 @@
       "updated": "2026-12-19",
       "original": "GameCube",
       "author": "teclilla18 (sonic-riders-recomp · RidersRebuilt)",
-      "switch_release": "RidersRebuilt v0.15.1, 19 Dec 2026, release ships SonicRiders-Switch-Setup-v0.15.1.zip",
+      "switch_release": "RidersRebuilt v0.15.2, 19 Dec 2026, release ships SonicRiders-Switch-Setup-v0.15.2.zip",
       "description": null,
       "source_links": [
         "https://github.com/teclilla18/sonic-riders-recomp"
@@ -5637,7 +5637,7 @@
       "ports": [
         {
           "repo": "teclilla18/sonic-riders-recomp",
-          "version": "v0.15.1",
+          "version": "v0.15.2",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/teclilla18/sonic-riders-recomp",
@@ -9650,14 +9650,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 26,
+      "stars": 30,
       "added": "2026-11-17",
       "first_release": "2026-11-17",
-      "latest_release": "2026-11-20",
-      "updated": "2026-12-02",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Xbox 360",
       "author": "recomp-nx (fnxf_xiii)",
-      "switch_release": "v1.0.1, 20 Nov 2026",
+      "switch_release": "v1.0.2, 19 Dec 2026",
       "description": "Early.",
       "source_links": [
         "https://github.com/recomp-nx/fnxf_xiii"
@@ -9665,13 +9665,13 @@
       "ports": [
         {
           "repo": "recomp-nx/fnxf_xiii",
-          "version": "v1.0.1",
+          "version": "v1.0.2",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/recomp-nx/fnxf_xiii",
           "host": "github",
           "author": "recomp-nx",
-          "released": "2026-11-20",
+          "released": "2026-12-19",
           "asset_hint": null
         }
       ],
@@ -9691,14 +9691,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 19,
+      "stars": 20,
       "added": "2026-11-17",
       "first_release": "2026-11-13",
-      "latest_release": "2026-12-05",
-      "updated": "2026-12-12",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Xbox 360",
       "author": "recomp-nx (fnxf_xiii-2)",
-      "switch_release": "v1.0.1, 5 Dec 2026, release ships fnxf_xiii-2.zip",
+      "switch_release": "v1.0.2, 19 Dec 2026, release ships fnxf_xiii-2.zip",
       "description": "Static recompilation of the Xbox 360 version. Its README documents performance in detail: prologue cutscenes run at almost locked 30 FPS at stock handheld clocks, prologue battles drop to around 20 FPS, later areas drop to 10-20 FPS at stock, and with the CPU overclocked to 1963 MHz about 99% of the game runs at 30 FPS. Own Xbox 360 copy + title update required.",
       "source_links": [
         "https://github.com/recomp-nx/fnxf_xiii-2",
@@ -9707,13 +9707,13 @@
       "ports": [
         {
           "repo": "recomp-nx/fnxf_xiii-2",
-          "version": "v1.0.1",
+          "version": "v1.0.2",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/recomp-nx/fnxf_xiii-2",
           "host": "github",
           "author": "recomp-nx",
-          "released": "2026-12-05",
+          "released": "2026-12-19",
           "asset_hint": null
         },
         {
@@ -9982,40 +9982,40 @@
       "title": "NieR Re[in]carnation",
       "group": "Square Enix",
       "console": "android",
-      "status": "wip",
-      "status_label": "WIP",
+      "status": "early",
+      "status_label": "Early",
       "status_note": null,
       "method": "Android loader",
       "playable": false,
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 1,
+      "stars": 3,
       "added": "2026-12-17",
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-17",
+      "first_release": "2026-12-19",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Android, 2021",
       "author": "Vichrov (ReinNX)",
-      "switch_release": "WIP, v0.5.2 in the repo, no releases yet; source-build only",
-      "description": "An Android loader style native port that runs the original Android ARM64 client directly on Horizon OS, with an integrated offline Bunker server. The README reports hardware testing on a Switch Lite reaching the first playable 3D area with touch controls; a complete playthrough is not verified. Build instructions are in the repo (libnx toolchain); binaries so far are only CI artifacts, so the label is WIP. A different game from NieR Gestalt above.",
+      "switch_release": "v0.5.2, 19 Dec 2026, Early; first public release, a prerelease Development Preview shipping rein-nx.nro",
+      "description": "An Android loader style native port that runs the original Android ARM64 client directly on Horizon OS, with an integrated offline Bunker server. The README reports hardware testing on a Switch Lite reaching the first playable 3D area with touch controls; a complete playthrough is not verified. Build instructions are in the repo (libnx toolchain). The first public release (v0.5.2, 19 Dec 2026) is a prerelease Development Preview shipping rein-nx.nro, so the label is now Early. A different game from NieR Gestalt above.",
       "source_links": [
         "https://github.com/Vichrov/ReinNX"
       ],
       "ports": [
         {
           "repo": "Vichrov/ReinNX",
-          "version": null,
-          "label": "WIP",
+          "version": "v0.5.2",
+          "label": "Early",
           "is_main": true,
           "url": "https://github.com/Vichrov/ReinNX",
           "host": "github",
           "author": "Vichrov",
-          "released": null,
-          "asset_hint": null
+          "released": "2026-12-19",
+          "asset_hint": "rein-nx.nro"
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nier-reincarnation.webp"
     },
     {
@@ -11677,14 +11677,14 @@
       "genre": "Racing",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": null,
+      "stars": 296,
       "added": null,
       "first_release": "2026-09-27",
-      "latest_release": null,
-      "updated": null,
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Xbox / Xbox 360",
       "author": "StevensND",
-      "switch_release": "v1.0.0, 27 Sep 2026",
+      "switch_release": "v2.0.0, 19 Dec 2026, release ships nfsmw-nx.nro",
       "description": "Distinct from the 2012 Android loader port, which has its own card in this section.",
       "source_links": [
         "https://github.com/StevensND/nfsmw-nx"
@@ -11692,14 +11692,14 @@
       "ports": [
         {
           "repo": "StevensND/nfsmw-nx",
-          "version": "v1.0.0",
+          "version": "v2.0.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/StevensND/nfsmw-nx",
           "host": "github",
           "author": "StevensND",
-          "released": "2026-09-27",
-          "asset_hint": null
+          "released": "2026-12-19",
+          "asset_hint": "nfsmw-nx.nro"
         }
       ],
       "status_full": "Released",
@@ -11936,14 +11936,14 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
-      "stars": 6,
+      "stars": 8,
       "added": "2026-12-18",
       "first_release": "2026-12-18",
-      "latest_release": "2026-12-18",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "PlayStation, 2000",
       "author": "toxicUnicorn (roadrash-jailbreak-decomp)",
-      "switch_release": "v0.4-alpha, 18 Dec 2026, Early; the release ships RoadRashJailbreak-Switch-0.4-alpha.zip with rrj.nro",
+      "switch_release": "v0.5.2-alpha, 19 Dec 2026, Early; the release ships RoadRashJailbreak-Switch-0.5.2-alpha.zip (the v0.5-alpha build from the same evening is marked broken by its author, use v0.5.2-alpha)",
       "description": "Matching decompilation of the PS1 original (SLUS-01053) to C, with a native Switch port on PsyCross (SDL2) and a deko3d renderer. Races run at 60 fps per the README, at 720p handheld and 1080p docked, with widescreen and a settings menu. About 89 percent of the functions compile back byte-identical so far, and the game has not been played through to the end yet, so expect bugs. Your own disc image is required, no game assets are included. A different game from the 1996 Road Rash listed separately. GitHub scrub find, announced on GBAtemp the same day.",
       "source_links": [
         "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp"
@@ -11951,14 +11951,14 @@
       "ports": [
         {
           "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
-          "version": "v0.4-alpha",
+          "version": "v0.5.2-alpha",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
           "host": "github",
           "author": "toxicUnicorn",
-          "released": "2026-12-18",
-          "asset_hint": "rrj.nro"
+          "released": "2026-12-19",
+          "asset_hint": null
         }
       ],
       "status_full": "Early",
@@ -14798,13 +14798,14 @@
       "added": "2026-11-22",
       "first_release": "2026-11-01",
       "latest_release": "2026-11-11",
-      "updated": "2026-11-11",
+      "updated": "2026-12-19",
       "original": "PC, 2000",
       "author": "Thorhax (ra2-engine-switch)",
       "switch_release": "v1.4.3, 11 Nov 2026, release ships Switch zips",
       "description": "Engine port. Needs your own PC game files.",
       "source_links": [
-        "https://github.com/Thorhax/ra2-engine-switch"
+        "https://github.com/Thorhax/ra2-engine-switch",
+        "https://github.com/falk/redalert2-modern-nx"
       ],
       "ports": [
         {
@@ -14817,6 +14818,17 @@
           "author": "Thorhax",
           "released": "2026-11-11",
           "asset_hint": null
+        },
+        {
+          "repo": "falk/redalert2-modern-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": false,
+          "url": "https://github.com/falk/redalert2-modern-nx",
+          "host": "github",
+          "author": "falk",
+          "released": "2026-12-19",
+          "asset_hint": "ra2-native.nro"
         }
       ],
       "status_full": "Released",
@@ -21976,7 +21988,7 @@
       "title": "Samurai II: Vengeance",
       "group": "The 2026 explosion, Android-loader ports",
       "console": "android",
-      "status": "wip",
+      "status": "early",
       "status_label": "Early",
       "status_note": null,
       "method": "Android wrapper",
@@ -21984,14 +21996,14 @@
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 1,
+      "stars": 2,
       "added": "2026-11-22",
       "first_release": "2026-11-21",
-      "latest_release": "2026-11-21",
-      "updated": "2026-11-21",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Android",
       "author": "Zumoly (samurai-ii-android-nx)",
-      "switch_release": "v0.1.0, 21 Nov 2026, release ships a Switch zip",
+      "switch_release": "v0.2.0, 19 Dec 2026, release ships samurai_ii_android.nro",
       "description": "Android wrapper, early. Needs your own Android game files.",
       "source_links": [
         "https://github.com/Zumoly/samurai-ii-android-nx"
@@ -21999,14 +22011,14 @@
       "ports": [
         {
           "repo": "Zumoly/samurai-ii-android-nx",
-          "version": "v0.1.0",
+          "version": "v0.2.0",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/Zumoly/samurai-ii-android-nx",
           "host": "github",
           "author": "Zumoly",
-          "released": "2026-11-21",
-          "asset_hint": null
+          "released": "2026-12-19",
+          "asset_hint": "samurai_ii_android.nro"
         }
       ],
       "status_full": "Early",
@@ -25888,15 +25900,15 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
-      "stars": 1,
+      "stars": 3,
       "added": "2026-12-18",
       "first_release": "2026-12-18",
-      "latest_release": "2026-12-18",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Xbox 360, 2006",
       "author": "JediSolar1 (burnout-nx)",
-      "switch_release": "release-0.1.0, 18 Dec 2026, Early; the release ships burnout-nx.nro",
-      "description": "Static recompilation of the Xbox 360 version with ReXGlue and the reNut renderer on deko3d. The first release (release-0.1.0, 18 Dec 2026) ships burnout-nx.nro, and the README badges the port beta. Your own Xbox 360 copy is required, no game files are included. A different game from Burnout 3: Takedown, listed separately. Found by the porter watch.",
+      "switch_release": "release-0.1.1, 19 Dec 2026, Early; the release ships burnout-nx.nro",
+      "description": "Static recompilation of the Xbox 360 version with ReXGlue and the reNut renderer on deko3d. The latest release (release-0.1.1, 19 Dec 2026) ships burnout-nx.nro, and the README badges the port beta. Your own Xbox 360 copy is required, no game files are included. A different game from Burnout 3: Takedown, listed separately. Found by the porter watch.",
       "source_links": [
         "https://github.com/JediSolar1/burnout-nx"
       ],
@@ -25909,7 +25921,7 @@
           "url": "https://github.com/JediSolar1/burnout-nx",
           "host": "github",
           "author": "JediSolar1",
-          "released": "2026-12-18",
+          "released": "2026-12-19",
           "asset_hint": "burnout-nx.nro"
         }
       ],
@@ -27462,11 +27474,11 @@
       "genre": "RPG",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 115,
+      "stars": 116,
       "added": "2026-12-03",
       "first_release": "2026-11-20",
       "latest_release": null,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "original": "Xbox 360, 2006",
       "author": "nxoblivion (NXOblivion)",
       "switch_release": "v0.1.23, 20 Nov 2026",
@@ -27490,13 +27502,13 @@
         },
         {
           "repo": "jorgespfear/NoXblivion",
-          "version": "v1.2",
+          "version": "v1.3.1",
           "label": "WIP",
           "is_main": false,
           "url": "https://github.com/jorgespfear/NoXblivion",
           "host": "github",
           "author": "jorgespfear",
-          "released": "2026-12-18",
+          "released": "2026-12-19",
           "asset_hint": null
         },
         {
@@ -27633,7 +27645,7 @@
       "description": "Slow startup, fps dips, black title planet [AR]. Mass Effect 2 is pre-release (§12).",
       "source_links": [
         "https://github.com/nebadasSwifty/masseffect-nx",
-        "https://github.com/The1Day/masseffect_nx"
+        "https://github.com/The1Day/meinfiltrator_nx"
       ],
       "ports": [
         {
@@ -27648,11 +27660,11 @@
           "asset_hint": "masseffect-nx.nro"
         },
         {
-          "repo": "The1Day/masseffect_nx",
+          "repo": "The1Day/meinfiltrator_nx",
           "version": "v0.1.2.1",
           "label": "Early",
           "is_main": false,
-          "url": "https://github.com/The1Day/masseffect_nx",
+          "url": "https://github.com/The1Day/meinfiltrator_nx",
           "host": "github",
           "author": "The1Day",
           "released": "2026-12-19",
@@ -30682,11 +30694,11 @@
       "stars": 24,
       "added": "2026-11-16",
       "first_release": "2026-11-15",
-      "latest_release": "2026-11-20",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Xbox 360, 2011",
       "author": "recomp-nx (tw2de_nx) and v1ab1 (witcher2nx), two separate Switch builds",
-      "switch_release": "tw2de_nx v0.2.0, 20 Nov 2026, with a release zip; witcher2nx source-build only",
+      "switch_release": "tw2de_nx v0.3.0, 19 Dec 2026, with a release zip; witcher2nx source-build only",
       "description": "Early. tw2de_nx: tutorial, prologue and start of Act 1 tested per its README, at 30 FPS at stock clocks in the tutorial. witcher2nx: build 0.1.32 reached the tutorial in an emulator build; its hardware figures come from an overclocked 8 GB-modded OLED, treat with caution; Disc 2 unsupported. The witcher2nx repository has since been deleted, so that port can no longer be verified. SwitchPorts catch-up (rows added 16 Nov 2026), each verified against its own repo.",
       "source_links": [
         "https://github.com/recomp-nx/tw2de_nx",
@@ -30695,13 +30707,13 @@
       "ports": [
         {
           "repo": "recomp-nx/tw2de_nx",
-          "version": "v0.2.0",
+          "version": "v0.3.0",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/recomp-nx/tw2de_nx",
           "host": "github",
           "author": "recomp-nx",
-          "released": "2026-11-20",
+          "released": "2026-12-19",
           "asset_hint": null
         }
       ],
@@ -31359,6 +31371,47 @@
       ],
       "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tmnt-turtles-in-time-re-shelled.webp"
+    },
+    {
+      "id": "port-transformers-the-game",
+      "title": "Transformers: The Game",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Static recompilation · ReXGlue",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": "Action",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-19",
+      "first_release": "2026-12-19",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
+      "original": "Xbox 360, 2007",
+      "author": "iqbalriz (transformers-nx)",
+      "switch_release": "v1.3.0, 19 Dec 2026, Released; the release ships transformers-nx.nro",
+      "description": "ReXGlue static recompilation of the Xbox 360 version (Title Update 1 code) with the Renut renderer on deko3d. The README reports 1280x720 in handheld and docked modes at up to 60 frames per second, about 56 fps in gameplay. The browser installer builds the package from your own copy of the game; no game files are included. A different game from War for Cybertron, Revenge of the Fallen and Dark of the Moon, listed separately. Found by the porter watch. Same-run sibling check: no other Switch port of Transformers: The Game found.",
+      "source_links": [
+        "https://github.com/iqbalriz/transformers-nx"
+      ],
+      "ports": [
+        {
+          "repo": "iqbalriz/transformers-nx",
+          "version": "v1.3.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/iqbalriz/transformers-nx",
+          "host": "github",
+          "author": "iqbalriz",
+          "released": "2026-12-19",
+          "asset_hint": "transformers-nx.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-transformers-the-game.webp"
     },
     {
       "id": "port-transformers-war-for-cybertron",
@@ -32147,6 +32200,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-poker-smash.webp"
     },
     {
+      "id": "port-ssx-on-tour",
+      "title": "SSX On Tour",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "gamecube",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Sports",
+      "genre2": "Racing",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-19",
+      "first_release": "2026-12-19",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
+      "original": "GameCube, 2005",
+      "author": "sBananz (SSXOnTourNX)",
+      "switch_release": "v0.9.0, 19 Dec 2026, Early; the release ships ssxot.nro, and the README badges this build preview",
+      "description": "Static recompilation of the GameCube version, running natively on Switch with widescreen, Switch controls and button prompts. The browser installer builds the package from your own USA disc image (GXOE69); no game data is included. A different game from SSX 3, listed separately. Found by the porter watch. Same-run sibling check: no other Switch port of SSX On Tour found (a Linux recomp and a GameCube decompilation exist, neither builds for Switch).",
+      "source_links": [
+        "https://github.com/sBananz/SSXOnTourNX"
+      ],
+      "ports": [
+        {
+          "repo": "sBananz/SSXOnTourNX",
+          "version": "v0.9.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/sBananz/SSXOnTourNX",
+          "host": "github",
+          "author": "sBananz",
+          "released": "2026-12-19",
+          "asset_hint": "ssxot.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ssx-on-tour.webp"
+    },
+    {
       "id": "port-ssx-3",
       "title": "SSX 3",
       "group": "The 2026 explosion, static recompilations",
@@ -32827,6 +32921,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-remember-me.webp"
     },
     {
+      "id": "port-cars-2",
+      "title": "Cars 2",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "WIP",
+      "status_note": null,
+      "method": "Static recompilation · ReXGlue",
+      "playable": false,
+      "genre": "Racing",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-19",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-19",
+      "original": "Xbox 360, 2011",
+      "author": "Bizzerowasnotavailable (cars2-nx)",
+      "switch_release": "WIP, no public release yet; buildable source with Switch build tooling",
+      "description": "Static recompilation of the Xbox 360 version with ReXGlue and the renut ultimate base renderer. The README status table (19 Dec 2026) states the Switch NRO builds, the game boots, plays the intro movies and opening cutscene and reaches the title screen, but the title 3D scene renders black and the title runs at about 2 fps. No public build yet, so the label is WIP. Found by the porter watch. Same-run sibling check: no other Switch port of Cars 2 found.",
+      "source_links": [
+        "https://github.com/Bizzerowasnotavailable/cars2-nx"
+      ],
+      "ports": [
+        {
+          "repo": "Bizzerowasnotavailable/cars2-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": true,
+          "url": "https://github.com/Bizzerowasnotavailable/cars2-nx",
+          "host": "github",
+          "author": "Bizzerowasnotavailable",
+          "released": null,
+          "asset_hint": null
+        }
+      ],
+      "status_full": "WIP",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cars-2.webp"
+    },
+    {
       "id": "port-el-chavo-kart",
       "title": "El Chavo Kart",
       "group": "The 2026 explosion, static recompilations",
@@ -32842,11 +32977,11 @@
       "stars": 4,
       "added": "2026-12-15",
       "first_release": "2026-12-15",
-      "latest_release": "2026-12-17",
-      "updated": "2026-12-17",
+      "latest_release": "2026-12-19",
+      "updated": "2026-12-19",
       "original": "Xbox 360, 2014",
       "author": "FelipheStival (chaves-kart-nx)",
-      "switch_release": "0.0.3, 17 Dec 2026, Early; the release package contains the prebuilt chaves.nro",
+      "switch_release": "0.0.4, 19 Dec 2026, Early; the release package contains the prebuilt chaves.nro",
       "description": "Static recompilation of the Xbox 360 disc version of El Chavo Kart (Title ID 475807D7) with ReXGlue and the reNut deko3d renderer. The v0.0.1 release (15 Dec 2026) ships a zip whose package contains the prebuilt chaves.nro plus a small shader patch; you supply your own extracted Xbox 360 copy and run a setup step that builds the shaders on a PC. The PS3 and Android versions do not work with this port.",
       "source_links": [
         "https://github.com/FelipheStival/chaves-kart-nx"
@@ -32854,13 +32989,13 @@
       "ports": [
         {
           "repo": "FelipheStival/chaves-kart-nx",
-          "version": "0.0.3",
+          "version": "0.0.4",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/FelipheStival/chaves-kart-nx",
           "host": "github",
           "author": "FelipheStival",
-          "released": "2026-12-17",
+          "released": "2026-12-19",
           "asset_hint": "chaves.nro"
         }
       ],
@@ -34193,7 +34328,7 @@
       "updated": "2026-12-19",
       "original": "Xbox 360, 2012",
       "author": "g-brrzzn (lego-lord-of-the-rings-nx)",
-      "switch_release": "v0.2.0, 19 Dec 2026, release ships lotr-v0.2.0.zip",
+      "switch_release": "v0.2.1, 19 Dec 2026, release ships lotr-v0.2.1.zip; shaders were removed from the release and the web installer now builds the package and all shader variants from your own Xbox 360 disc",
       "description": "Static recompilation of the Xbox 360 version of Traveller’s Tales’ LEGO take on the film trilogy. Needs your own game files. None are included.",
       "source_links": [
         "https://github.com/g-brrzzn/lego-lord-of-the-rings-nx"
@@ -34201,7 +34336,7 @@
       "ports": [
         {
           "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
-          "version": "v0.2.0",
+          "version": "v0.2.1",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/g-brrzzn/lego-lord-of-the-rings-nx",

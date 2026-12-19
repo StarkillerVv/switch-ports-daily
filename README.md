@@ -21,11 +21,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-19**, 2 new ports, catalogue now 916 games ([full day](findings/2026-12-19.md))
+**2026-12-19**, 5 new ports, catalogue now 919 games ([full day](findings/2026-12-19.md))
 
 - **RimWorld** (PC), v0.20.23-beta.1, Early
 - **Gravity Defied** (Mobile), v0.1.0, Early
-- Updates: Warhammer 40,000: Space Marine v1.0.1 - Fallout: New Vegas v1.3 - Mario Kart: Double Dash!! v2.1.2 - LEGO The Lord of the Rings v0.2.0 - Grand Theft Auto: San Andreas CarlNX additional port v0.6.0-beta - Splinter Cell: Pandora Tomorrow v0.4.3 - Pokemon Black and White v0.2.10 (WIP stands) - The Beatles: Rock Band v1.1.0 - Super Mario 3D Land additional port v0.3.0 - Sonic Riders v0.15.1 - Mass Effect additional port v0.1.2 - Pokemon (Gen 2) v0.8.73 - F-Zero GX v0.1.0-rc1 (WIP to Early, first public release)
+- **SSX On Tour** (GameCube), v0.9.0, Early
+- **Transformers: The Game** (Xbox 360), v1.3.0, Playable
+- **Cars 2** (Xbox 360), WIP, no public build yet
+- Updates: Warhammer 40,000: Space Marine v1.0.1 - Fallout: New Vegas v1.3 - Mario Kart: Double Dash!! v2.1.2 - LEGO The Lord of the Rings v0.2.0 - Grand Theft Auto: San Andreas CarlNX additional port v0.6.0-beta - Splinter Cell: Pandora Tomorrow v0.4.3 - Pokemon Black and White v0.2.10 (WIP stands) - The Beatles: Rock Band v1.1.0 - Super Mario 3D Land additional port v0.3.0 - Sonic Riders v0.15.1 - Mass Effect additional port v0.1.2 - Pokemon (Gen 2) v0.8.73 - F-Zero GX v0.1.0-rc1 (WIP to Early, first public release) - Command & Conquer: Red Alert 2 additional port redalert2-modern-nx (WIP) - El Chavo Kart 0.0.4 - LEGO The Lord of the Rings v0.2.1 - Burnout Revenge release-0.1.1 - Oblivion NoXblivion additional port v1.3.1 - Mario Strikers Charged v1.2.9 - The Witcher 2 v0.3.0 - Final Fantasy XIII v1.0.2 - Final Fantasy XIII-2 v1.0.2 - Need for Speed: Most Wanted (2005) v2.0.0 - Sonic Riders v0.15.2 - Road Rash: Jailbreak v0.5.2-alpha - Samurai II: Vengeance v0.2.0 - NieR Re[in]carnation v0.5.2 (WIP to Early, first public release) - Mass Effect additional port repo renamed to meinfiltrator_nx
 
 **2026-12-18**, 6 new ports, catalogue now 914 games ([full day](findings/2026-12-18.md))
 
