@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-18",
-    "generated_at": "2026-12-19T02:53:26+00:00",
-    "page_sha256": "c812969dcbb1aebba91234b10894f210fd9a9b9b3208fb4d862eac3470e0a699",
+    "generated_at": "2026-12-19T03:03:17+00:00",
+    "page_sha256": "c758e6b36b9dd38302fdc3f00a98b7f99c3c9220e7750b136dc90176daf51c8e",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -723,22 +723,33 @@
       "latest_release": null,
       "updated": null,
       "original": "PS2, 2006, Android 64-bit v1.4.311 used",
-      "author": "givethesourceplox (bully_nx)",
-      "switch_release": "v0.0.2, 3–6 Apr 2026",
-      "description": "v0.0.2 (Apr 2026) is the last public release, and the repository has been deleted. Players report it plays into Chapter 3, where it crashes during the “Tagging” mission; saves are not fully implemented, and it is not completable.",
+      "author": "Wiredlainn (Bully-NX continuation)",
+      "switch_release": "Dec 2026, no version stated",
+      "description": "A continuation of givethesourceplox's Bully-NX, rebuilt on a Deko3d reimplementation for better graphics and stable fps. It restores the original blur, fog and colour palette (toggleable), adds native Brazilian Portuguese, extra visual options and mod support, and a 60 fps cap option in the graphics menu (30 fps by default). The author played it start to finish. Downloads are under the GitLab repo's releases, with a separate optional download bundling popular mods.",
       "source_links": [
+        "https://gitlab.com/wiredlainn/Bully-NX",
+        "https://gbatemp.net/threads/bully-anniversary-edition-bully-nx-continued.687719/",
         "https://github.com/givethesourceplox/bully_nx",
         "https://gbatemp.net/threads/bully-switch-port-wip.680904/",
-        "https://github.com/jvsulista/Bully-NX",
-        "https://gitlab.com/wiredlainn/Bully-NX",
-        "https://gbatemp.net/threads/bully-anniversary-edition-bully-nx-continued.687719/"
+        "https://github.com/jvsulista/Bully-NX"
       ],
       "ports": [
+        {
+          "repo": null,
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://gitlab.com/wiredlainn/Bully-NX",
+          "host": "gitlab",
+          "author": "Wiredlainn",
+          "released": "2026-12-18",
+          "asset_hint": null
+        },
         {
           "repo": "givethesourceplox/bully_nx",
           "version": "v0.0.2",
           "label": "Early",
-          "is_main": true,
+          "is_main": false,
           "url": "https://github.com/givethesourceplox/bully_nx",
           "host": "github",
           "author": "givethesourceplox",
@@ -754,17 +765,6 @@
           "host": "github",
           "author": "jvsulista",
           "released": "2026-12-14",
-          "asset_hint": null
-        },
-        {
-          "repo": null,
-          "version": null,
-          "label": "Early",
-          "is_main": false,
-          "url": "https://gitlab.com/wiredlainn/Bully-NX",
-          "host": "gitlab",
-          "author": "Wiredlainn",
-          "released": "2026-12-18",
           "asset_hint": null
         }
       ],
