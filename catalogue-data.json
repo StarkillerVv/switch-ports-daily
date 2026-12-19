@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-18",
-    "generated_at": "2026-12-19T01:22:44+00:00",
-    "page_sha256": "b5d0042dc74e79aad8faaf2cb27349304aa1588d0abd47858075fb95c19fd167",
+    "generated_at": "2026-12-19T01:25:41+00:00",
+    "page_sha256": "8457346b2f04086f280db0f663ed01c81898f2cc41afdec8058f9519120db5a7",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -40379,10 +40379,12 @@
       "added": "2026-12-11",
       "checked": "2026-12-18",
       "checked_text": "Checked Dec 18, 2026",
-      "description": "QoL engine mods and animated textures for Black Ops on Switch, plus a Solo Zombies match save and load system (ZMS) shipped as an NRO.\n\nOn the compressed-nsp branch, Bap also ships the packer tools that build a compressed NSP install of the port, plus a mods pack with ZMSaver, Animated Camos v3.1 and 13 custom maps and mods. Source and packer: github.com/Geekmaxxer/T5-NX-Mods/tree/compressed-nsp. Bring your own game files.",
+      "description": "QoL engine mods and animated textures for Black Ops on Switch, plus a Solo Zombies match save and load system (ZMS) shipped as an NRO.\n\nOn the compressed-nsp branch, Bap also ships the packer tools that build a compressed NSP install of the port, plus a mods pack with ZMSaver, Animated Camos v3.1 and 13 custom maps and mods. Source and packer: github.com/Geekmaxxer/T5-NX-Mods/tree/compressed-nsp. The NSP is the port executable only, you still need your own game files. Game NSPs (Switch 1 and 2, about 10.4 GiB): Google Drive. Mods Pack (about 11.0 GiB): Google Drive.",
       "source_link": "https://github.com/Geekmaxxer/T5-NX-Mods",
       "source_links": [
         "https://github.com/Geekmaxxer/T5-NX-Mods/tree/compressed-nsp",
+        "https://drive.google.com/file/d/1QUfT7Z8APb5lTn40VYWNNW6LoSZDDslw/view?usp=sharing",
+        "https://drive.google.com/file/d/1KSBx9xrqPsoTOI-Lopg5uOZxK24I13Fr/view?usp=sharing",
         "https://github.com/Geekmaxxer/T5-NX-Mods"
       ]
     },
