@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-18",
-    "generated_at": "2026-12-18T22:52:04+00:00",
-    "page_sha256": "e0f9ab6e4ff4f2517f8c19a56ce0af9ae4a184393faad2c7e8026db3caccafb5",
+    "generated_at": "2026-12-19T01:22:44+00:00",
+    "page_sha256": "b5d0042dc74e79aad8faaf2cb27349304aa1588d0abd47858075fb95c19fd167",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -40379,9 +40379,10 @@
       "added": "2026-12-11",
       "checked": "2026-12-18",
       "checked_text": "Checked Dec 18, 2026",
-      "description": "QoL engine mods and animated textures for Black Ops on Switch, plus a Solo Zombies match save and load system (ZMS) shipped as an NRO.",
+      "description": "QoL engine mods and animated textures for Black Ops on Switch, plus a Solo Zombies match save and load system (ZMS) shipped as an NRO.\n\nOn the compressed-nsp branch, Bap also ships the packer tools that build a compressed NSP install of the port, plus a mods pack with ZMSaver, Animated Camos v3.1 and 13 custom maps and mods. Source and packer: github.com/Geekmaxxer/T5-NX-Mods/tree/compressed-nsp. Bring your own game files.",
       "source_link": "https://github.com/Geekmaxxer/T5-NX-Mods",
       "source_links": [
+        "https://github.com/Geekmaxxer/T5-NX-Mods/tree/compressed-nsp",
         "https://github.com/Geekmaxxer/T5-NX-Mods"
       ]
     },
