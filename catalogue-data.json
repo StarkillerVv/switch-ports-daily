@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-18",
-    "generated_at": "2026-12-19T01:25:41+00:00",
-    "page_sha256": "8457346b2f04086f280db0f663ed01c81898f2cc41afdec8058f9519120db5a7",
+    "generated_at": "2026-12-19T02:53:26+00:00",
+    "page_sha256": "c812969dcbb1aebba91234b10894f210fd9a9b9b3208fb4d862eac3470e0a699",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -729,7 +729,9 @@
       "source_links": [
         "https://github.com/givethesourceplox/bully_nx",
         "https://gbatemp.net/threads/bully-switch-port-wip.680904/",
-        "https://github.com/jvsulista/Bully-NX"
+        "https://github.com/jvsulista/Bully-NX",
+        "https://gitlab.com/wiredlainn/Bully-NX",
+        "https://gbatemp.net/threads/bully-anniversary-edition-bully-nx-continued.687719/"
       ],
       "ports": [
         {
@@ -752,6 +754,17 @@
           "host": "github",
           "author": "jvsulista",
           "released": "2026-12-14",
+          "asset_hint": null
+        },
+        {
+          "repo": null,
+          "version": null,
+          "label": "Early",
+          "is_main": false,
+          "url": "https://gitlab.com/wiredlainn/Bully-NX",
+          "host": "gitlab",
+          "author": "Wiredlainn",
+          "released": "2026-12-18",
           "asset_hint": null
         }
       ],
@@ -3569,7 +3582,7 @@
       "original": "Nintendo 3DS, 2013",
       "author": "FurryLilManChild (ALBW-nx)",
       "switch_release": "albw-nx-0.5.0 (pre-release), 30 Nov 2026, release ships albw-nx-v0.5.0-switch.zip",
-      "description": "Static recompilation of the 3DS game: its own ARM code is translated to C and compiled for the Switch, with a native 3DS system layer and a PICA200 renderer on deko3d, not an emulator. Per its README the game boots, plays and saves, and has been played from the start into the open overworld at 60 FPS in most places at stock clocks; it has not been played through to the end. No game data is included, you need your own decrypted USA cartridge dump.",
+      "description": "Static recompilation of the 3DS game: its own ARM code is translated to C and compiled for the Switch, with a native 3DS system layer and a PICA200 renderer on deko3d, not an emulator. Per its README the game boots, plays and saves, and has been played from the start into the open overworld at 60 FPS in most places at stock clocks; it has not been played through to the end. No game data is included, you need your own decrypted USA cartridge dump. Known issue: constant flickering when grabbing pots and grass and in certain locations, reported by players and confirmed by others, so treat the build as unstable for now.",
       "source_links": [
         "https://github.com/FurryLilManChild/ALBW-nx"
       ],
@@ -4097,7 +4110,7 @@
       "original": "Wii, 2008",
       "author": "cosmicbrownieabuser (suitcase-switch)",
       "switch_release": "v0.1.0, 14 Dec 2026, release ships suitcase.nro",
-      "description": "Decompilation port built on the ACreTeam cf-decomp project (about 98 percent complete, bugs expected). Tested on a stock Switch OLED at a steady 60 FPS during most gameplay, with motion controls and Wii save support. Needs your own .iso or .rvz plus keys.bin.",
+      "description": "Decompilation port built on the ACreTeam cf-decomp project (about 98 percent complete, bugs expected). Tested on a stock Switch OLED at a steady 60 FPS during most gameplay, with motion controls and Wii save support. Needs your own .iso or .rvz plus keys.bin. A Korean build (v0.1.0-KOR) is also available; its crash was traced to the undecompiled Korean keyboard, and with the author's fixed file the Korean build is confirmed working.",
       "source_links": [
         "https://github.com/cosmicbrownieabuser/suitcase-switch"
       ],
