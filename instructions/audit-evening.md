@@ -16,6 +16,8 @@ SLICE SIZE: at least 100 cards per audit. More whenever needed to keep the pass 
 For EVERY card in the slice, verify EVERY element against its live source (gh api on the repo and its releases), as a checklist, no element skipped:
 - headline version = the newest release WITH a Switch build (a newer PC-only release does not move the Switch version line);
 - status label re-derived from the current release data (Playable = full release 1.0+ not flagged prerelease; Early = public build but 0.x or prerelease; WIP = no public build; Cancelled = abandoned);
+
+FORMAT TAG CHECK (owner decision, 2026-12-20): for every card in the slice, verify the port's format tag against its actual distribution (release assets): no prebuilt binary and no installer means the Build it yourself tag must be present; an installer-only distribution must carry the Installer tag; a prebuilt download carries no tag. A build-only port documented as fully playable must not sit at WIP; it is Playable with the Build it yourself tag. Fix mismatches in the same audit edit. Markup and examples: see the port scan job body.
 - data-playable present only where the port's own status proves the game completable or fully playable;
 - source link present, live, and pointing at the port's own repo;
 - every additional port noted inside the card still exists, and its noted version is current;
