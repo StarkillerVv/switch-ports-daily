@@ -2,9 +2,9 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-19",
-    "generated_at": "2026-12-20T04:06:02+00:00",
-    "page_sha256": "01e3bd18e4abfc14a53260f3e6c4a3a738547f1d85c096234c12b991ee62a080",
+    "generated": "2026-12-20",
+    "generated_at": "2026-12-20T08:54:28+00:00",
+    "page_sha256": "20d77c3d8d434d4f6ee216b10ac1b8157193c23574841515fca9b99e8ad626a6",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
