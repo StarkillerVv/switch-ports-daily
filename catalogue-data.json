@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-20",
-    "generated_at": "2026-12-20T08:54:28+00:00",
-    "page_sha256": "20d77c3d8d434d4f6ee216b10ac1b8157193c23574841515fca9b99e8ad626a6",
+    "generated_at": "2026-12-20T10:49:07+00:00",
+    "page_sha256": "0810a0014ee9c2ee8523e32cf8a2cf54eb18a8a3905435f2830bcde133ae1425",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -724,7 +724,7 @@
       "updated": null,
       "original": "PS2, 2006, Android 64-bit v1.4.311 used",
       "author": "Wiredlainn (Bully-NX continuation)",
-      "switch_release": "Dec 2026, no version stated",
+      "switch_release": "v1.0.1, 18 Dec 2026 (GitLab release)",
       "description": "A continuation of givethesourceplox's Bully-NX, rebuilt on a Deko3d reimplementation for better graphics and stable fps. It restores the original blur, fog and colour palette (toggleable), adds native Brazilian Portuguese, extra visual options and mod support, and a 60 fps cap option in the graphics menu (30 fps by default). The author played it start to finish. Downloads are under the GitLab repo's releases, with a separate optional download bundling popular mods.",
       "source_links": [
         "https://gitlab.com/wiredlainn/Bully-NX",
@@ -736,7 +736,7 @@
       "ports": [
         {
           "repo": null,
-          "version": null,
+          "version": "v1.0.1",
           "label": "Early",
           "is_main": true,
           "url": "https://gitlab.com/wiredlainn/Bully-NX",
@@ -2690,11 +2690,11 @@
       "stars": 68,
       "added": null,
       "first_release": "2026-10-17",
-      "latest_release": "2026-12-18",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "GameCube",
       "author": "digdat0 (mkdd-nx)",
-      "switch_release": "mkdd-nx v2.1.2, 18 Dec 2026, static recompilation shipping MKDD-NX.nro, close to 60 FPS at stock clocks per its README",
+      "switch_release": "mkdd-nx v2.1.3, 20 Dec 2026, static recompilation shipping MKDD-NX.nro, close to 60 FPS at stock clocks per its README",
       "description": "Static recomp [AR].",
       "source_links": [
         "https://github.com/digdat0/mkdd-nx"
@@ -2702,13 +2702,13 @@
       "ports": [
         {
           "repo": "digdat0/mkdd-nx",
-          "version": "v2.1.2",
+          "version": "v2.1.3",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/digdat0/mkdd-nx",
           "host": "github",
           "author": "digdat0",
-          "released": "2026-12-18",
+          "released": "2026-12-20",
           "asset_hint": "MKDD-NX.nro"
         }
       ],
@@ -2990,7 +2990,7 @@
       "added": "2026-12-08",
       "first_release": "2026-12-07",
       "latest_release": "2026-12-15",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "original": "Nintendo 3DS, 2011",
       "author": "Thorhax (sm3dl-nx)",
       "switch_release": "v1.0.1, 8 Dec 2026",
@@ -3025,7 +3025,7 @@
         },
         {
           "repo": "starboard-nx/sm3dl-switch",
-          "version": "v0.3.0",
+          "version": "v0.3.1",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/starboard-nx/sm3dl-switch",
@@ -4105,11 +4105,11 @@
       "stars": 7,
       "added": "2026-12-14",
       "first_release": "2026-12-14",
-      "latest_release": "2026-12-14",
-      "updated": "2026-12-14",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Wii, 2008",
       "author": "cosmicbrownieabuser (suitcase-switch)",
-      "switch_release": "v0.1.0, 14 Dec 2026, release ships suitcase.nro",
+      "switch_release": "v0.1.1, 20 Dec 2026, release ships per-region NRO builds (RUUE01, RUUK01, RUUP01)",
       "description": "Decompilation port built on the ACreTeam cf-decomp project (about 98 percent complete, bugs expected). Tested on a stock Switch OLED at a steady 60 FPS during most gameplay, with motion controls and Wii save support. Needs your own .iso or .rvz plus keys.bin. A Korean build (v0.1.0-KOR) is also available; its crash was traced to the undecompiled Korean keyboard, and with the author's fixed file the Korean build is confirmed working.",
       "source_links": [
         "https://github.com/cosmicbrownieabuser/suitcase-switch"
@@ -4117,14 +4117,14 @@
       "ports": [
         {
           "repo": "cosmicbrownieabuser/suitcase-switch",
-          "version": "v0.1.0",
+          "version": "v0.1.1",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/cosmicbrownieabuser/suitcase-switch",
           "host": "github",
           "author": "cosmicbrownieabuser",
-          "released": "2026-12-14",
-          "asset_hint": "suitcase.nro"
+          "released": "2026-12-20",
+          "asset_hint": null
         }
       ],
       "status_full": "Early",
@@ -5625,11 +5625,11 @@
       "stars": 126,
       "added": null,
       "first_release": "2026-11-12",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "GameCube",
       "author": "teclilla18 (sonic-riders-recomp · RidersRebuilt)",
-      "switch_release": "RidersRebuilt v0.15.2, 19 Dec 2026, release ships SonicRiders-Switch-Setup-v0.15.2.zip",
+      "switch_release": "RidersRebuilt v0.15.5, 20 Dec 2026, release ships SonicRiders-Switch-Setup-v0.15.5.zip",
       "description": null,
       "source_links": [
         "https://github.com/teclilla18/sonic-riders-recomp"
@@ -5637,13 +5637,13 @@
       "ports": [
         {
           "repo": "teclilla18/sonic-riders-recomp",
-          "version": "v0.15.2",
+          "version": "v0.15.5",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/teclilla18/sonic-riders-recomp",
           "host": "github",
           "author": "teclilla18",
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
@@ -6507,14 +6507,14 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
-      "stars": null,
+      "stars": 165,
       "added": null,
       "first_release": null,
-      "latest_release": "2026-12-16",
-      "updated": "2026-12-16",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Arcade",
       "author": "cheviman (outrunners-port)",
-      "switch_release": "v1.4.5, 16 Dec 2026, release ships the Switch zip",
+      "switch_release": "v2.0.0, 20 Dec 2026, release ships the Switch zip",
       "description": "Note: this version's Switch build was not hardware-checked by the author.",
       "source_links": [
         "https://github.com/cheviman/outrunners-port"
@@ -6522,13 +6522,13 @@
       "ports": [
         {
           "repo": "cheviman/outrunners-port",
-          "version": "v1.4.5",
+          "version": "v2.0.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/cheviman/outrunners-port",
           "host": "github",
           "author": "cheviman",
-          "released": "2026-12-16",
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
@@ -9192,14 +9192,14 @@
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 7,
+      "stars": 8,
       "added": "2026-11-22",
       "first_release": "2026-11-21",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Xbox",
       "author": "itouchdennis (scpt-nx)",
-      "switch_release": "v0.4.3, 19 Dec 2026, source-build only: no prebuilt NRO by design (a built NRO contains recompiled game code); you build your own NRO from your own copy with the included Docker builder",
+      "switch_release": "v0.4.4, 20 Dec 2026, source-build only: no prebuilt NRO by design (a built NRO contains recompiled game code); you build your own NRO from your own copy with the included Docker builder",
       "description": "Menus and the first missions are playable on hardware; later missions are untested.",
       "source_links": [
         "https://github.com/itouchdennis/scpt-nx"
@@ -9207,13 +9207,13 @@
       "ports": [
         {
           "repo": "itouchdennis/scpt-nx",
-          "version": "v0.4.3",
+          "version": "v0.4.4",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/itouchdennis/scpt-nx",
           "host": "github",
           "author": "itouchdennis",
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
@@ -11677,14 +11677,14 @@
       "genre": "Racing",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 296,
+      "stars": 301,
       "added": null,
       "first_release": "2026-09-27",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Xbox / Xbox 360",
       "author": "StevensND",
-      "switch_release": "v2.0.0, 19 Dec 2026, release ships nfsmw-nx.nro",
+      "switch_release": "v2.0.1, 20 Dec 2026, release ships nfsmw-nx.nro",
       "description": "Distinct from the 2012 Android loader port, which has its own card in this section.",
       "source_links": [
         "https://github.com/StevensND/nfsmw-nx"
@@ -11692,13 +11692,13 @@
       "ports": [
         {
           "repo": "StevensND/nfsmw-nx",
-          "version": "v2.0.0",
+          "version": "v2.0.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/StevensND/nfsmw-nx",
           "host": "github",
           "author": "StevensND",
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "asset_hint": "nfsmw-nx.nro"
         }
       ],
@@ -27588,7 +27588,7 @@
       "original": "Xbox 360",
       "author": "ramonDias07 (Budokai3-nx)",
       "switch_release": "v0.1.62, 26 Nov 2026",
-      "description": "Source-build: the release tools generate B3.nro from your own USA/Japan Xbox 360 dump of the HD Collection (2012). Battles, campaign and menus tested on a physical Switch; about 46 FPS average in the heaviest measured scenes on mildly overclocked test clocks. A second Switch port also exists, Budokai-NX by alexyt2021es (GitLab), displayed version 0.4, deko3d renderer, based on NovaPowers’ PC upstream (that upstream itself ships Windows/Linux/macOS only and is not a Switch port).",
+      "description": "Source-build: the release tools generate B3.nro from your own USA/Japan Xbox 360 dump of the HD Collection (2012). Battles, campaign and menus tested on a physical Switch; about 46 FPS average in the heaviest measured scenes on mildly overclocked test clocks. A second Switch port also exists, Budokai-NX by alexyt2021es (GitLab), at version 1.0 (14 Nov 2026, Budokai-NX-v1.0.zip), deko3d renderer, based on NovaPowers’ PC upstream (that upstream itself ships Windows/Linux/macOS only and is not a Switch port).",
       "source_links": [
         "https://github.com/ramonDias07/Budokai3-nx",
         "https://gitlab.com/alexyt2021es/Budokai-NX",
@@ -32679,40 +32679,40 @@
       "title": "Dead Island",
       "group": "The 2026 explosion, static recompilations",
       "console": "xbox360",
-      "status": "wip",
-      "status_label": "WIP",
-      "status_note": "source-build only",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
       "method": "Static recompilation",
       "playable": false,
       "genre": "Action",
       "genre2": "RPG",
       "multiplayer": null,
-      "stars": 1,
+      "stars": 4,
       "added": "2026-12-13",
       "first_release": "2026-12-13",
-      "latest_release": null,
-      "updated": "2026-12-13",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Xbox 360, 2011",
       "author": "ramonDias07 (DI-nx)",
-      "switch_release": "No release yet, alpha, source-build only",
-      "description": "Xbox 360 static recompilation, in alpha. It reaches single-player gameplay on Switch but is not yet stable. Your own Xbox 360 copy is required.",
+      "switch_release": "v1.0.0, 20 Dec 2026, Playable; first public release ships di-nx-v1.0.0.zip plus an installer package",
+      "description": "Xbox 360 static recompilation. The v1.0.0 release is the first public build: the GBAtemp announcement reports single player playable from the start at 30 FPS in handheld mode, and the installer builds the package from your own Xbox 360 GOTY disc. No completable statement yet, so the completable flag is not set.",
       "source_links": [
         "https://github.com/ramonDias07/DI-nx"
       ],
       "ports": [
         {
           "repo": "ramonDias07/DI-nx",
-          "version": null,
-          "label": "WIP",
+          "version": "v1.0.0",
+          "label": "Released",
           "is_main": true,
           "url": "https://github.com/ramonDias07/DI-nx",
           "host": "github",
           "author": "ramonDias07",
-          "released": null,
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-island.webp"
     },
     {
@@ -33653,14 +33653,14 @@
       "genre": "Shooter",
       "genre2": null,
       "multiplayer": "lan local",
-      "stars": 0,
+      "stars": 6,
       "added": "2026-12-08",
       "first_release": "2026-12-08",
-      "latest_release": "2026-12-08",
-      "updated": "2026-12-08",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Xbox 360, 2007",
       "author": "iqbalriz (kanelynch-nx)",
-      "switch_release": "v1.0.0, 8 Dec 2026",
+      "switch_release": "v1.0.1, 20 Dec 2026, release ships kanelynch-nx.nro",
       "description": "Static recompilation (ReXGlue, Renut renderer on deko3d). The release ships kanelynch-nx.nro; a web installer builds the package from your own Xbox 360 disc plus Title Update #2. Campaign, split-screen co-op and Fragile Alliance via System Link; 720p, up to 60 FPS.",
       "source_links": [
         "https://github.com/iqbalriz/kanelynch-nx"
@@ -33668,13 +33668,13 @@
       "ports": [
         {
           "repo": "iqbalriz/kanelynch-nx",
-          "version": "v1.0.0",
+          "version": "v1.0.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/iqbalriz/kanelynch-nx",
           "host": "github",
           "author": "iqbalriz",
-          "released": "2026-12-08",
+          "released": "2026-12-20",
           "asset_hint": "kanelynch-nx.nro"
         }
       ],
@@ -35279,11 +35279,11 @@
       "stars": 5,
       "added": "2026-12-15",
       "first_release": "2026-12-16",
-      "latest_release": "2026-12-18",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "PC, 2007",
       "author": "cellux1002 (TDU-nx)",
-      "switch_release": "v0.2, 18 Dec 2026, release ships tdu-nx.nro",
+      "switch_release": "v0.2.1, 20 Dec 2026, release ships tdu-nx.nro",
       "description": "OpenTDU-based source; BUILD.md documents a devkitA64 plus libnx build producing tdu-nx.nro. The README states it boots to the login screen and is not playable yet.",
       "source_links": [
         "https://github.com/cellux1002/TDU-nx"
@@ -35291,13 +35291,13 @@
       "ports": [
         {
           "repo": "cellux1002/TDU-nx",
-          "version": "v0.2",
+          "version": "v0.2.1",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/cellux1002/TDU-nx",
           "host": "github",
           "author": "cellux1002",
-          "released": "2026-12-18",
+          "released": "2026-12-20",
           "asset_hint": "tdu-nx.nro"
         }
       ],
@@ -35928,11 +35928,11 @@
       "genre": "Simulation",
       "genre2": "Open World",
       "multiplayer": "online",
-      "stars": 50,
+      "stars": 51,
       "added": "2026-11-17",
       "first_release": "2026-11-19",
       "latest_release": "2026-12-13",
-      "updated": "2026-12-16",
+      "updated": "2026-12-19",
       "original": "PC, 2026",
       "author": "KoHaku743 (horizon-nx)",
       "switch_release": "v2.2.2, 26 Nov 2026 · earlier builds: KoHaku743 fork v1.0.0, 19 Nov 2026 · Lciarallo · v0.1.0, 16 Nov 2026",
@@ -35967,13 +35967,13 @@
         },
         {
           "repo": "B-loom/YOUlauncher",
-          "version": "v1.0.2",
+          "version": "v1.0.4",
           "label": "Released",
           "is_main": false,
           "url": "https://github.com/B-loom/YOUlauncher",
           "host": "github",
           "author": "B-loom",
-          "released": "2026-12-13",
+          "released": "2026-12-19",
           "asset_hint": "YOUlauncher-Horizon-1.0.1.nro"
         }
       ],
@@ -40568,11 +40568,11 @@
       "author": "traumzip",
       "needs": "Your own Switch 2 game dumps and prod.keys, a Linux PC (Windows works through WSL2), and a hacked Switch 1 with Atmosphère and an NSP installer",
       "status": "Early",
-      "version": "v0.1.6.1",
-      "release": "v0.1.6.1, Dec 18, 2026",
+      "version": "v0.1.6.3",
+      "release": "v0.1.6.3, Dec 19, 2026",
       "added": "2026-12-13",
-      "checked": "2026-12-19",
-      "checked_text": "Checked Dec 19, 2026",
+      "checked": "2026-12-20",
+      "checked_text": "Checked Dec 20, 2026",
       "description": "Plays your own Switch 2 game dumps natively on a Switch 1. The desktop app takes a dump's exefs and romfs folders (or a .nup file), builds an installable NSP for the game, converts its shaders for the Switch 1 GPU, and copies everything to the console. Work in progress: Pokopia, Mario Tennis Fever and Fast Fusion are the tested games so far, other games are untested. You need your own dumped copy of each game.",
       "source_link": "https://github.com/traumzip/Ounce2NX",
       "source_links": [

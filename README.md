@@ -21,6 +21,10 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-20**, 0 new ports, catalogue now 919 games ([full day](findings/2026-12-20.md))
+
+- Updates: Dead Island v1.0.0 (WIP to Playable, first public release) - Test Drive Unlimited v0.2.1 - OutRunners v2.0.0 - Animal Crossing: City Folk v0.1.1 - Mario Kart: Double Dash!! v2.1.3 - Kane & Lynch: Dead Men v1.0.1 - Splinter Cell: Pandora Tomorrow v0.4.4 - Super Mario 3D Land additional port v0.3.1 - Need for Speed: Most Wanted (2005) v2.0.1 - Sonic Riders v0.15.5 - Minecraft: Java Edition (Horizon NX) YOUlauncher additional port v1.0.4 - Bully: Anniversary Edition continuation version stated as v1.0.1 - Ounce2NX v0.1.6.3
+
 **2026-12-19**, 5 new ports, catalogue now 919 games ([full day](findings/2026-12-19.md))
 
 - **RimWorld** (PC), v0.20.23-beta.1, Early
@@ -41,15 +45,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: N.O.V.A. 2 main port flip to iqbalriz/nova2_nx v0.1.0, Early (first public build; the WIP mzy1996 port stays as an additional port, its repo went 404 the same day, link kept) - Kid Icarus: Uprising v0.4.2 - Project Gotham Racing 3 v1.0.1 - Project Gotham Racing 4 v1.0.1 - Heroes Lore 3: Stigmata of Gaia v1.0.10 - El Chavo Kart 0.0.3 - Mirror's Edge launcher-v1.5.0 - Jet Set Radio Future Encore additional port v0.6.0 prerelease - Grand Theft Auto: San Andreas CarlNX additional port v0.5.0-beta prerelease - Super Mario 3D Land starboard-nx additional port v0.2.1-rc.6 test build noted (headline stays v0.2.0) - Super Robot Wars 64 v0.5.5 - Splinter Cell: Pandora Tomorrow v0.4.2 - Sonic Adventure label corrected to Released - 9Dragons v1.0.6 - Test Drive Unlimited v0.2 - Deus Ex v0.2.0 - Fallout 3 megaton additional port v0.5-alpha - The Sims (VitaSim-NX) v1.2.0 - Animal Crossing: Pocket Camp 1.0.3 - Angry Birds Journey 1.0.2 - Oblivion NoXblivion additional port v1.2 (source-only, no label change)
 
 **2026-12-17**, 7 new ports, catalogue now 908 games ([full day](findings/2026-12-17.md))
-
-- **Gran Turismo 3: A-Spec** (PS2), v0.6.1-deko, Early
-- **ATV Offroad Fury 2** (PS2), WIP, source only
-- **Mega Man Regeared Up** (Game Gear), v0.3.4, Early
-- **The Evil Within** (Xbox 360), v1.0.0, Released
-- **Marvel: Ultimate Alliance 2** (Xbox 360), v0.5.0, Early
-- **Captain America: Super Soldier** (Xbox 360), WIP, source only
-- **NieR Re[in]carnation** (Android), WIP, source only
-- Updates: Wolfenstein (2009) v0.2.15 - Pokemon (Gen 2) v0.8.72 - Heroes Lore v1.2.9 - Heroes Lore 2 v0.2.19 - Ridge Racer Slipstream 0.1.1 - Ultimate Spider-Man gained the Eladerino/usm_switch additional port (WIP) - Doom 3 gained the Akeruz/doom3-switch-port additional port (binary only, 2020) - Dragon Ball Z: Budokai 3 HD gained the DBZB3-NX additional port (GitLab, 1.0, Released) - SSX Tricky main port flip to sBananz OpenTrickyNX 1.0.0, Released - Yu-Gi-Oh! Forbidden Memories main port renamed to yugiohfmr-nx, v0.3.1.2 - Super Mario 3D Land additional port v0.2.0 - Transformers: War for Cybertron build-101 - Heroes Lore: Zero v1.0.19 - Star Fox Adventures v1.0.9 - Pokemon (Gen 1) v0.4.18 - Fallout 3 megaton additional port v0.4.1-alpha - God of War III OlympusPort additional port v0.1.5-alpha - To Heart gained the lvns3-decomp additional port (WIP)
 
 **2026-12-16**, 8 new ports, catalogue now 901 games ([full day](findings/2026-12-16.md))
 
