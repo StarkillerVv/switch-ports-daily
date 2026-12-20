@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-20",
-    "generated_at": "2026-12-20T16:25:34+00:00",
-    "page_sha256": "4f9fb11ae73349e760c40f6dc892e02f68c0149b2ab2e288fd8870c157f61ab2",
+    "generated_at": "2026-12-20T22:50:43+00:00",
+    "page_sha256": "d7abe5b094261cc3864f74f97a73aa1a0762abd626a667c35d52a6d1f3f2104c",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 919,
+      "games": 920,
       "mods_and_tools": 71
     }
   },
@@ -2592,14 +2592,14 @@
       "genre": "Adventure",
       "genre2": null,
       "multiplayer": "online",
-      "stars": 234,
+      "stars": 237,
       "added": null,
       "first_release": "2026-10-05",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "GameCube",
       "author": null,
-      "switch_release": "v1.2.0 (latest full release), 15 Dec 2026",
+      "switch_release": "v1.2.1 (latest full release), 20 Dec 2026",
       "description": "dusklight v1.2.0, plus forks.\n\nA Dusklight-based Switch edition whose releases ship dusklight.nro, with online co-op and cross-save; you supply your own GameCube/Wii disc dump.\n\nAdditional repo, dusklight (hayatog): Released the upstream dusklight project these Switch editions build on; its Switch line is at switch-v1.4.3. github.com/hayatog/dusklight",
       "source_links": [
         "https://github.com/hayatog/dusklight",
@@ -2609,13 +2609,13 @@
       "ports": [
         {
           "repo": "Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
-          "version": "v1.2.0",
+          "version": "v1.2.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
           "host": "github",
           "author": "Alexgg1014",
-          "released": "2026-12-14",
+          "released": "2026-12-20",
           "asset_hint": "dusklight.nro"
         },
         {
@@ -2813,12 +2813,12 @@
       "stars": 268,
       "added": "2026-12-08",
       "first_release": null,
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Wii, 2007",
       "author": "previouslevelgames (recharged)",
-      "switch_release": "v1.2.9, 19 Dec 2026, releases ship a switch-aarch64.zip",
-      "description": "Decompilation port of the Wii game, a different game from Super Mario Strikers (GameCube). A newer prerelease test build of 1.2.10 (19 Dec 2026) also exists, but the headline stays on the v1.2.9 full release. Needs your own disc image.",
+      "switch_release": "v1.2.10, 20 Dec 2026, releases ship a switch-aarch64.zip",
+      "description": "Decompilation port of the Wii game, a different game from Super Mario Strikers (GameCube). The v1.2.10 full release shipped on 20 Dec 2026, following the prerelease test build of the same version. Needs your own disc image.",
       "source_links": [
         "https://github.com/previouslevelgames/recharged",
         "https://github.com/markaurel13/recharged_nx"
@@ -2826,13 +2826,13 @@
       "ports": [
         {
           "repo": "previouslevelgames/recharged",
-          "version": "v1.2.9",
+          "version": "v1.2.10",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/previouslevelgames/recharged",
           "host": "github",
           "author": "previouslevelgames",
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "asset_hint": null
         },
         {
@@ -9993,11 +9993,11 @@
       "stars": 3,
       "added": "2026-12-17",
       "first_release": "2026-12-19",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Android, 2021",
       "author": "Vichrov (ReinNX)",
-      "switch_release": "v0.5.2, 19 Dec 2026, Early; first public release, a prerelease Development Preview shipping rein-nx.nro",
+      "switch_release": "v0.6.0, 20 Dec 2026, Early; a development preview release shipping rein-nx.nro, with translation tools and runtime fixes",
       "description": "An Android loader style native port that runs the original Android ARM64 client directly on Horizon OS, with an integrated offline Bunker server. The README reports hardware testing on a Switch Lite reaching the first playable 3D area with touch controls; a complete playthrough is not verified. Build instructions are in the repo (libnx toolchain). The first public release (v0.5.2, 19 Dec 2026) is a prerelease Development Preview shipping rein-nx.nro, so the label is now Early. A different game from NieR Gestalt above.",
       "source_links": [
         "https://github.com/Vichrov/ReinNX"
@@ -10005,13 +10005,13 @@
       "ports": [
         {
           "repo": "Vichrov/ReinNX",
-          "version": "v0.5.2",
+          "version": "v0.6.0",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/Vichrov/ReinNX",
           "host": "github",
           "author": "Vichrov",
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "asset_hint": "rein-nx.nro"
         }
       ],
@@ -11771,14 +11771,14 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
-      "stars": 14,
+      "stars": 16,
       "added": "2026-12-07",
       "first_release": null,
-      "latest_release": "2026-12-14",
-      "updated": "2026-12-14",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Xbox 360, 2007",
       "author": "Wivi2013 (prostreet-nx)",
-      "switch_release": "v1.0.0, 14 Dec 2026, release ships nfsps.nro",
+      "switch_release": "v1.1.0, 20 Dec 2026, release ships nfsps.nro; the release notes route new installs through the porter's installer page and keep DLC support",
       "description": "ReXGlue static recompilation with DXVK; the v1.0.0 full release (release name \"Full release and DLC support\") shipped on 14 Dec 2026 and ships a prebuilt nfsps.nro. Its README reports about 29 FPS average. Needs your own Xbox 360 ISO (USA/EUR).\n\nEarlier project, nfsprostreet-nx (Kaays): an earlier project whose repository has since been deleted. github.com/Kaays/nfsprostreet-nx",
       "source_links": [
         "https://github.com/Kaays/nfsprostreet-nx",
@@ -11787,13 +11787,13 @@
       "ports": [
         {
           "repo": "Wivi2013/prostreet-nx",
-          "version": "v1.0.0",
+          "version": "v1.1.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Wivi2013/prostreet-nx",
           "host": "github",
           "author": "Wivi2013",
-          "released": "2026-12-14",
+          "released": "2026-12-20",
           "asset_hint": "nfsps.nro"
         }
       ],
@@ -11936,14 +11936,14 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
-      "stars": 9,
+      "stars": 12,
       "added": "2026-12-18",
       "first_release": "2026-12-18",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "PlayStation, 2000",
       "author": "toxicUnicorn (roadrash-jailbreak-decomp)",
-      "switch_release": "v0.5.2-alpha, 19 Dec 2026, Early; the release ships RoadRashJailbreak-Switch-0.5.2-alpha.zip (the v0.5-alpha build from the same evening is marked broken by its author, use v0.5.2-alpha)",
+      "switch_release": "v0.6.1-beta, 20 Dec 2026, Early; the release ships RoadRashJailbreak-Switch-0.6.1-beta.zip",
       "description": "Matching decompilation of the PS1 original (SLUS-01053) to C, with a native Switch port on PsyCross (SDL2) and a deko3d renderer. Races run at 60 fps per the README, at 720p handheld and 1080p docked, with widescreen and a settings menu. About 89 percent of the functions compile back byte-identical so far, and the game has not been played through to the end yet, so expect bugs. Your own disc image is required, no game assets are included. A different game from the 1996 Road Rash listed separately. GitHub scrub find, announced on GBAtemp the same day.",
       "source_links": [
         "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp"
@@ -11951,13 +11951,13 @@
       "ports": [
         {
           "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
-          "version": "v0.5.2-alpha",
+          "version": "v0.6.1-beta",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
           "host": "github",
           "author": "toxicUnicorn",
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
@@ -26141,17 +26141,18 @@
       "genre": "Fighting",
       "genre2": null,
       "multiplayer": null,
-      "stars": 17,
+      "stars": 18,
       "added": null,
       "first_release": "2026-10-09",
       "latest_release": "2026-10-09",
-      "updated": "2026-10-09",
+      "updated": "2026-12-20",
       "original": "Xbox",
       "author": null,
       "switch_release": "v1.0.0",
       "description": null,
       "source_links": [
-        "https://github.com/R-drg/defjam-sw"
+        "https://github.com/R-drg/defjam-sw",
+        "https://github.com/markaurel13/defjamHD_nx"
       ],
       "ports": [
         {
@@ -26164,6 +26165,17 @@
           "author": "R-drg",
           "released": null,
           "asset_hint": null
+        },
+        {
+          "repo": "markaurel13/defjamHD_nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": false,
+          "url": "https://github.com/markaurel13/defjamHD_nx",
+          "host": "github",
+          "author": "markaurel13",
+          "released": null,
+          "asset_hint": "defjam_recomp.nro"
         }
       ],
       "status_full": "Released",
@@ -29738,6 +29750,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ms-pac-man-maze-madness.webp"
     },
     {
+      "id": "port-injustice-gods-among-us",
+      "title": "Injustice: Gods Among Us",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Fighting",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-20",
+      "first_release": "2026-12-20",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
+      "original": "Xbox 360, 2013",
+      "author": "FelipheStival (injustice-nx)",
+      "switch_release": "v0.0.2, 20 Dec 2026, Early; release ships injustice-nx-0.0.2.zip with a prebuilt NRO, and the port's setup tool builds the SD card package from your own Xbox 360 Ultimate Edition copy",
+      "description": "Xbox 360 static recompilation (ReXGlue, reNut renderer on deko3d) of the Ultimate Edition. The prebuilt injustice.nro ships inside the release package; the setup tool reads the shaders from your own extracted Xbox 360 copy, compiles them on your computer and builds the SD card folder, about 9 GB free needed. The README reports 60 FPS in emulator testing; on a real Switch the port is still under test, with known texture and stutter bugs in 0.0.2. No game files are included.",
+      "source_links": [
+        "https://github.com/FelipheStival/injustice-nx"
+      ],
+      "ports": [
+        {
+          "repo": "FelipheStival/injustice-nx",
+          "version": "v0.0.2",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/FelipheStival/injustice-nx",
+          "host": "github",
+          "author": "FelipheStival",
+          "released": "2026-12-20",
+          "asset_hint": "injustice.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-injustice-gods-among-us.webp"
+    },
+    {
       "id": "port-jak-and-daxter-the-precursor-legacy",
       "title": "Jak and Daxter: The Precursor Legacy",
       "group": "The 2026 explosion, static recompilations",
@@ -33150,28 +33203,28 @@
       "genre": "Shooter",
       "genre2": null,
       "multiplayer": null,
-      "stars": 6,
+      "stars": 8,
       "added": "2026-11-25",
       "first_release": "2026-11-25",
-      "latest_release": "2026-12-13",
-      "updated": "2026-12-13",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Xbox 360, 2013",
       "author": "ramonDias07 (LP3-nx)",
-      "switch_release": "v0.4, 13 Dec 2026, release ships lp3-nx-v0.4.zip, plus an installer that builds the game files from your own Xbox 360 disc",
-      "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). Now released: v0.1 was the first release, v0.2 was a stability update, v0.3 followed on 9 Dec 2026, and v0.4 on 13 Dec 2026. The opening missions play through to the Diaz cave area (later missions untested), at mostly 30 FPS handheld at the 30 FPS cap, dipping to about 27 FPS in heavy scenes. Saving, loading and checkpoint restart work, with no crashes in the last test sessions, and audio is OK, a big step from the 25 Nov WIP test (4–15 FPS, freezes).",
+      "switch_release": "v0.5, 20 Dec 2026, release ships lp3-nx-v0.5.zip, plus an installer that builds the game files from your own Xbox 360 disc",
+      "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). Now released: v0.1 was the first release, v0.2 was a stability update, v0.3 followed on 9 Dec 2026, and v0.4 on 13 Dec 2026. V0.5 (20 Dec 2026) turns dynamic resolution (540p to 720p) on by default, adds resolution options and upscalers, gyro aiming and a new PGO training profile. The opening missions play through to the Diaz cave area (later missions untested), at mostly 30 FPS handheld at the 30 FPS cap, dipping to about 27 FPS in heavy scenes. Saving, loading and checkpoint restart work, with no crashes in the last test sessions, and audio is OK, a big step from the 25 Nov WIP test (4–15 FPS, freezes).",
       "source_links": [
         "https://github.com/ramonDias07/LP3-nx"
       ],
       "ports": [
         {
           "repo": "ramonDias07/LP3-nx",
-          "version": "v0.4",
+          "version": "v0.5",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/ramonDias07/LP3-nx",
           "host": "github",
           "author": "ramonDias07",
-          "released": "2026-12-13",
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
@@ -35940,11 +35993,11 @@
       "genre": "Simulation",
       "genre2": "Open World",
       "multiplayer": "online",
-      "stars": 51,
+      "stars": 114,
       "added": "2026-11-17",
       "first_release": "2026-11-19",
-      "latest_release": "2026-12-13",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "PC, 2026",
       "author": "KoHaku743 (horizon-nx)",
       "switch_release": "v2.2.2, 26 Nov 2026 · earlier builds: KoHaku743 fork v1.0.0, 19 Nov 2026 · Lciarallo · v0.1.0, 16 Nov 2026",
@@ -35968,13 +36021,13 @@
         },
         {
           "repo": "JohnUzoka/horizon-nx",
-          "version": "v0.3.7",
+          "version": "v0.3.8",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/JohnUzoka/horizon-nx",
           "host": "github",
           "author": "JohnUzoka",
-          "released": "2026-12-16",
+          "released": "2026-12-20",
           "asset_hint": "horizon.nro"
         },
         {
@@ -36356,14 +36409,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 497,
+      "stars": 496,
       "added": null,
       "first_release": "2026-08-08",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "GBC",
       "author": null,
-      "switch_release": "v0.8.73, 19 Dec 2026",
+      "switch_release": "v0.8.74, 20 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/UNDERdecoded/Gen2Recomped"
@@ -36371,13 +36424,13 @@
       "ports": [
         {
           "repo": "UNDERdecoded/Gen2Recomped",
-          "version": "v0.8.73",
+          "version": "v0.8.74",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/UNDERdecoded/Gen2Recomped",
           "host": "github",
           "author": "UNDERdecoded",
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
@@ -36438,14 +36491,14 @@
       "genre": "Simulation",
       "genre2": null,
       "multiplayer": null,
-      "stars": 10,
+      "stars": 12,
       "added": "2026-12-14",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-18",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "PC, 2000",
       "author": "Reyanon (VitaSim-NX)",
-      "switch_release": "v1.2.0, 18 Dec 2026, full release ships VitaSimNX-v1.2.0.zip",
+      "switch_release": "v1.3.0, 20 Dec 2026, full release ships VitaSimNX-v1.3.0.zip",
       "description": "VitaSim NX, Reyanon's native Switch port of the VitaSim engine, plays The Sims with every complete PC edition and all expansion packs, from your own game files. It has a touch interface with smooth pinch zoom, a picture-in-picture view of another Sim, and the full live, buy and build modes. You need your own copy of the game.",
       "source_links": [
         "https://github.com/Reyanon/VitaSim-NX"
@@ -36453,13 +36506,13 @@
       "ports": [
         {
           "repo": "Reyanon/VitaSim-NX",
-          "version": "v1.2.0",
+          "version": "v1.3.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Reyanon/VitaSim-NX",
           "host": "github",
           "author": "Reyanon",
-          "released": "2026-12-18",
+          "released": "2026-12-20",
           "asset_hint": null
         }
       ],
@@ -38622,14 +38675,14 @@
       "genre": "Simulation",
       "genre2": "RPG",
       "multiplayer": null,
-      "stars": 6,
+      "stars": 8,
       "added": "2026-12-13",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-16",
-      "updated": "2026-12-16",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "PC, 2016",
       "author": "zxkzxx (SVPC-NX)",
-      "switch_release": "1.0.0, 16 Dec 2026, release ships SVPC-NX-1.0.0.zip with an on-device launcher; your own game files required",
+      "switch_release": "1.0.1, 20 Dec 2026, release ships SVPC-NX-1.0.1.zip with an on-device launcher; your own game files required",
       "description": "Port of the PC version, built on mono-nx with SMAPI mod support. Version 1.0.0 (16 Dec 2026) is the first full release: it ships SVPC-NX-1.0.0.zip with a launcher that patches the game on the device itself (a hybrid runtime, with Harmony mod support). No game files or SMAPI binaries are included; you supply your own PC copy of Stardew Valley.",
       "source_links": [
         "https://github.com/zxkzxx/SVPC-NX",
@@ -38638,24 +38691,24 @@
       "ports": [
         {
           "repo": "zxkzxx/SVPC-NX",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/zxkzxx/SVPC-NX",
           "host": "github",
           "author": "zxkzxx",
-          "released": "2026-12-16",
+          "released": "2026-12-20",
           "asset_hint": null
         },
         {
           "repo": "BlackDes1/SAMPI-NX",
-          "version": "v0.1.0",
+          "version": "v0.2.0",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/BlackDes1/SAMPI-NX",
           "host": "github",
           "author": "BlackDes1",
-          "released": "2026-12-04",
+          "released": "2026-12-20",
           "asset_hint": "smapi_nx.nro"
         }
       ],
@@ -40156,8 +40209,8 @@
       "title": "Space Station Silicon Valley",
       "group": "In development / announced",
       "console": "n64",
-      "status": "wip",
-      "status_label": "WIP",
+      "status": "released",
+      "status_label": "Released",
       "status_note": null,
       "method": "Recompilation",
       "playable": false,
@@ -40166,30 +40219,30 @@
       "multiplayer": null,
       "stars": 2,
       "added": "2026-12-10",
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-18",
+      "first_release": "2026-12-20",
+      "latest_release": "2026-12-20",
+      "updated": "2026-12-20",
       "original": "Nintendo 64, 1998",
       "author": "Hellsing (sssv-nx)",
-      "switch_release": "No release yet, in development",
-      "description": "Native Switch port built by recompiling the N64 game's code to ARM64, reusing SSSV_Recomp's output. The switch/smoke test build passed a hardware test and a stub NRO builds, but no game code is in the tree yet (milestone M03 active, opened 10 Dec 2026).",
+      "switch_release": "v1.0.0, 20 Dec 2026, Playable; first public release ships sssv-nx-1.0.0.zip and sssv-nx.nro, bring your own US 1.0 N64 ROM",
+      "description": "Native Switch port built by recompiling the N64 game's code to ARM64, reusing SSSV_Recomp's output. The v1.0.0 release (20 Dec 2026) is the first public build: the Switch verifies your own US 1.0 ROM and prepares the game data on device, with music, sound effects and speech included. The release notes say a full playthrough has not been verified, so the completable flag is not set.",
       "source_links": [
         "https://github.com/Hellsing/sssv-nx"
       ],
       "ports": [
         {
           "repo": "Hellsing/sssv-nx",
-          "version": null,
-          "label": "WIP",
+          "version": "v1.0.0",
+          "label": "Released",
           "is_main": true,
           "url": "https://github.com/Hellsing/sssv-nx",
           "host": "github",
           "author": "Hellsing",
-          "released": null,
-          "asset_hint": null
+          "released": "2026-12-20",
+          "asset_hint": "sssv-nx.nro"
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-space-station-silicon-valley.webp"
     },
     {
@@ -41734,8 +41787,8 @@
       "author": "mugenrei",
       "needs": "Shin Megami Tensei V: Vengeance 1.0.3 on Switch 1 with Atmosphere.",
       "status": "Released",
-      "version": "v1.1.0",
-      "release": "v1.1.0, 19 Dec 2026",
+      "version": "1.2.0",
+      "release": "1.2.0, 20 Dec 2026",
       "added": "2026-12-20",
       "checked": "2026-12-20",
       "checked_text": "Checked Dec 20, 2026",

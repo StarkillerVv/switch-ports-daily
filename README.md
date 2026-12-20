@@ -21,9 +21,10 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-20**, 0 new ports, catalogue now 919 games ([full day](findings/2026-12-20.md))
+**2026-12-20**, 1 new port, catalogue now 920 games ([full day](findings/2026-12-20.md))
 
-- Updates: Dead Island v1.0.0 (WIP to Playable, first public release) - Test Drive Unlimited v0.2.1 - OutRunners v2.0.0 - Animal Crossing: City Folk v0.1.1 - Mario Kart: Double Dash!! v2.1.3 - Kane & Lynch: Dead Men v1.0.1 - Splinter Cell: Pandora Tomorrow v0.4.4 - Super Mario 3D Land additional port v0.3.1 - Need for Speed: Most Wanted (2005) v2.0.1 - Sonic Riders v0.15.5 - Minecraft: Java Edition (Horizon NX) YOUlauncher additional port v1.0.4 - Bully: Anniversary Edition continuation version stated as v1.0.1 - Ounce2NX v0.1.6.3
+- **Injustice: Gods Among Us** (Xbox 360), v0.0.2, Early
+- Updates: Space Station Silicon Valley v1.0.0 (WIP to Playable, first public release) - Twilight Princess (Alek) v1.2.1 - Stardew Valley 1.0.1 - Stardew Valley SAMPI-NX additional port v0.2.0 - Minecraft: Java Edition 26.3 Horizon NX (JohnUzoka) additional port v0.3.8 - The Sims v1.3.0 - Pokemon (Gen 2) v0.8.74 - NieR Re[in]carnation v0.6.0 - Need for Speed: Pro Street v1.1.0 - Lost Planet 3 v0.5 - Road Rash: Jailbreak v0.6.1-beta - Mario Strikers Charged v1.2.10 - Def Jam: Fight for NY additional port defjamHD_nx (WIP, build it yourself) - Infinifusion 1.2.0 - Dead Island v1.0.0 (WIP to Playable, first public release) - Test Drive Unlimited v0.2.1 - OutRunners v2.0.0 - Animal Crossing: City Folk v0.1.1 - Mario Kart: Double Dash!! v2.1.3 - Kane & Lynch: Dead Men v1.0.1 - Splinter Cell: Pandora Tomorrow v0.4.4 - Super Mario 3D Land additional port v0.3.1 - Need for Speed: Most Wanted (2005) v2.0.1 - Sonic Riders v0.15.5 - Minecraft: Java Edition (Horizon NX) YOUlauncher additional port v1.0.4 - Bully: Anniversary Edition continuation version stated as v1.0.1 - Ounce2NX v0.1.6.3
 
 **2026-12-19**, 5 new ports, catalogue now 919 games ([full day](findings/2026-12-19.md))
 
