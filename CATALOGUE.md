@@ -2,7 +2,7 @@
 
 Every unofficial game port for Nintendo Switch we have verified so far. Plain-language version of the full catalogue, the same list that lives on the [All Games Ported to Switch](https://github.com/StarkillerVv/switch-ports-daily) page.
 
-**Last updated:** 2026-12-20 (morning run), 0 new games and 13 updates (Dead Island v1.0.0, first public release, label WIP to Playable; Test Drive Unlimited v0.2.1; OutRunners v2.0.0; Animal Crossing: City Folk v0.1.1; Mario Kart: Double Dash!! v2.1.3; Kane & Lynch: Dead Men v1.0.1; Splinter Cell: Pandora Tomorrow v0.4.4; Super Mario 3D Land additional port (starboard-nx) v0.3.1; Need for Speed: Most Wanted (2005) v2.0.1; Sonic Riders v0.15.5; Minecraft: Java Edition (Horizon NX) YOUlauncher additional port v1.0.4; Dragon Ball Z: Budokai 3 HD Budokai-NX note corrected to v1.0; Bully: Anniversary Edition Wiredlainn continuation version stated as v1.0.1). One label flip: Dead Island WIP to Playable. Mod and tool update: Ounce2NX v0.1.6.3. Catalogue total: **919 games** and **70 mods and tools** (per-game counting, one card per game). (Switch 1 only).
+**Last updated:** 2026-12-20 (morning run), 0 new games and 13 updates (Dead Island v1.0.0, first public release, label WIP to Playable; Test Drive Unlimited v0.2.1; OutRunners v2.0.0; Animal Crossing: City Folk v0.1.1; Mario Kart: Double Dash!! v2.1.3; Kane & Lynch: Dead Men v1.0.1; Splinter Cell: Pandora Tomorrow v0.4.4; Super Mario 3D Land additional port (starboard-nx) v0.3.1; Need for Speed: Most Wanted (2005) v2.0.1; Sonic Riders v0.15.5; Minecraft: Java Edition (Horizon NX) YOUlauncher additional port v1.0.4; Dragon Ball Z: Budokai 3 HD Budokai-NX note corrected to v1.0; Bully: Anniversary Edition Wiredlainn continuation version stated as v1.0.1). One label flip: Dead Island WIP to Playable. Mod and tool update: Ounce2NX v0.1.6.3. Catalogue total: **919 games** and **71 mods and tools** (per-game counting, one card per game). (Switch 1 only).
 
 ## How to read this list
 
@@ -21,7 +21,7 @@ Every unofficial game port for Nintendo Switch we have verified so far. Plain-la
 
 One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump to a title, then look it up in the grouped sections below for the full note. Every game has its own row here (per-game counting since 2026-11-20); sections 1D–1F below summarise the 2026 waves in prose.
 
-**893 games listed.**
+**919 games listed.**
 
 
    - **Android-loader flood** (mainly NaGaa95, ChanseyIsTheBest, aks796, Thorhax, etc.): a generic minimal-Android compatibility layer loads the original Android ARM/ARM64 `libGame.so`, dozens of Android games ported in Aug–Nov 2026 alone.
