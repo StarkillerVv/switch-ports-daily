@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-20",
-    "generated_at": "2026-12-20T12:32:29+00:00",
-    "page_sha256": "c75c68ed574df86a3e3ff5ec592acf1e7a89c1c764c7fd3778131de21d327026",
+    "generated_at": "2026-12-20T12:45:58+00:00",
+    "page_sha256": "f82123ad0647d4f9b4d1ea51bfe89e75844a86c0d948c9069d6dbe1319b8d1ed",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -25524,17 +25524,18 @@
       "genre": "RPG",
       "genre2": "Action",
       "multiplayer": null,
-      "stars": 3,
+      "stars": 7,
       "added": "2026-12-13",
       "first_release": "2026-12-11",
       "latest_release": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "original": "PC, 2010",
       "author": "Kaays (warband_nx)",
       "switch_release": "v1.0.3, 16 Dec 2026, release ships warband_nx.nro",
       "description": "Android (Tegra) loader wrapper for the medieval action RPG. You supply your own APK and OBB from your own copy of the game. Per its README the full campaign is playable at stock clocks, tested on a Switch Lite.",
       "source_links": [
-        "https://github.com/Kaays/warband_nx"
+        "https://github.com/Kaays/warband_nx",
+        "https://github.com/SazukinPavel/warband-nx"
       ],
       "ports": [
         {
@@ -25547,6 +25548,17 @@
           "author": "Kaays",
           "released": "2026-12-16",
           "asset_hint": "warband_nx.nro"
+        },
+        {
+          "repo": "SazukinPavel/warband-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": false,
+          "url": "https://github.com/SazukinPavel/warband-nx",
+          "host": "github",
+          "author": "SazukinPavel",
+          "released": "2026-12-20",
+          "asset_hint": null
         }
       ],
       "status_full": "Released",
