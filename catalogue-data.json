@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-20",
-    "generated_at": "2026-12-20T12:45:58+00:00",
-    "page_sha256": "f82123ad0647d4f9b4d1ea51bfe89e75844a86c0d948c9069d6dbe1319b8d1ed",
+    "generated_at": "2026-12-20T13:38:34+00:00",
+    "page_sha256": "1ed460ef7b4338accdabfc5ccab30e0a5f62ea4f183ddc61f30ec1b65acd30ae",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -511,7 +511,7 @@
       "console": "xbox360",
       "status": "wip",
       "status_label": "WIP",
-      "status_note": "source-build only",
+      "status_note": null,
       "method": "Static recompilation · ReXGlue",
       "playable": false,
       "genre": "Open World",
@@ -25552,7 +25552,7 @@
         {
           "repo": "SazukinPavel/warband-nx",
           "version": null,
-          "label": "WIP",
+          "label": "Playable",
           "is_main": false,
           "url": "https://github.com/SazukinPavel/warband-nx",
           "host": "github",
