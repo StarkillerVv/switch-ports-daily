@@ -631,6 +631,12 @@
       .badge.status-planned { background: var(--info-bg); color: var(--info); }
       .badge.status-cancelled { background: var(--bad-bg); color: var(--bad); }
 .badge.badge-format { background: transparent; border: 1px solid var(--warn); color: var(--warn); }
+@media (max-width: 640px) {
+  .port-head-top { flex-wrap: wrap; row-gap: 6px; }
+  .port-meta { flex-wrap: wrap; }
+  .card-head-text { min-width: 0; }
+  .card-head-text .badges { flex-wrap: wrap; }
+}
       .facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; font-size: 14px; margin: 0; }
       .facts dt { color: var(--ink-3); font-weight: 600; white-space: nowrap; }
       .facts dd { margin: 0; color: var(--ink); }
