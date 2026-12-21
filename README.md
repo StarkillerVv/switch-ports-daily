@@ -21,6 +21,12 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-21**, 2 new ports, catalogue now 922 games ([full day](findings/2026-12-21.md))
+
+- **Driver: San Francisco** (Xbox 360), v1.0.0, Playable
+- **Tenchu Z** (Xbox 360), v0.5.0, Early
+- Updates: Injustice: Gods Among Us v0.0.4 - Pokemon (Gen 2) v0.8.75 - OutRunners v2.0.2 - 9Dragons v1.0.7 - Crash Tag Team Racing v0.1.3 - Phantom Hourglass additional port switch-v0.2.0 - Super Paper Mario v0.5.6 - Black Ops II additional port BO2-Requiem 0.5.1 - Mega Man X DiVE Offline v1.0.1 - Lost Planet 2 v1.0.2 (WIP to Playable, first public release) - RimWorld Colony-NX v0.20.24-beta.2 - The Sims v1.3.1 - A Link Between Worlds additional port albw-switch v0.1.0 - Ultimate Spider-Man additional port usm-nx v1.3.0
+
 **2026-12-20**, 1 new port, catalogue now 920 games ([full day](findings/2026-12-20.md))
 
 - **Injustice: Gods Among Us** (Xbox 360), v0.0.2, Early
@@ -36,14 +42,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: Warhammer 40,000: Space Marine v1.0.1 - Fallout: New Vegas v1.3 - Mario Kart: Double Dash!! v2.1.2 - LEGO The Lord of the Rings v0.2.0 - Grand Theft Auto: San Andreas CarlNX additional port v0.6.0-beta - Splinter Cell: Pandora Tomorrow v0.4.3 - Pokemon Black and White v0.2.10 (WIP stands) - The Beatles: Rock Band v1.1.0 - Super Mario 3D Land additional port v0.3.0 - Sonic Riders v0.15.1 - Mass Effect additional port v0.1.2 - Pokemon (Gen 2) v0.8.73 - F-Zero GX v0.1.0-rc1 (WIP to Early, first public release) - Command & Conquer: Red Alert 2 additional port redalert2-modern-nx (WIP) - El Chavo Kart 0.0.4 - LEGO The Lord of the Rings v0.2.1 - Burnout Revenge release-0.1.1 - Oblivion NoXblivion additional port v1.3.1 - Mario Strikers Charged v1.2.9 - The Witcher 2 v0.3.0 - Final Fantasy XIII v1.0.2 - Final Fantasy XIII-2 v1.0.2 - Need for Speed: Most Wanted (2005) v2.0.0 - Sonic Riders v0.15.2 - Road Rash: Jailbreak v0.5.2-alpha - Samurai II: Vengeance v0.2.0 - NieR Re[in]carnation v0.5.2 (WIP to Early, first public release) - Mass Effect additional port repo renamed to meinfiltrator_nx
 
 **2026-12-18**, 6 new ports, catalogue now 914 games ([full day](findings/2026-12-18.md))
-
-- **Road Rash: Jailbreak** (PlayStation), v0.4-alpha, Early
-- **Warhammer 40,000: Space Marine** (Xbox 360), v1.0.0, Released
-- **Burnout Revenge** (Xbox 360), release-0.1.0, Early
-- **WWE All Stars** (Xbox 360), v0.1.0, Early
-- **Mega Man X DiVE Offline** (Android), v1.0.0, Released
-- **Call of Duty 4: Modern Warfare** (PC), switch-R1, Early
-- Updates: N.O.V.A. 2 main port flip to iqbalriz/nova2_nx v0.1.0, Early (first public build; the WIP mzy1996 port stays as an additional port, its repo went 404 the same day, link kept) - Kid Icarus: Uprising v0.4.2 - Project Gotham Racing 3 v1.0.1 - Project Gotham Racing 4 v1.0.1 - Heroes Lore 3: Stigmata of Gaia v1.0.10 - El Chavo Kart 0.0.3 - Mirror's Edge launcher-v1.5.0 - Jet Set Radio Future Encore additional port v0.6.0 prerelease - Grand Theft Auto: San Andreas CarlNX additional port v0.5.0-beta prerelease - Super Mario 3D Land starboard-nx additional port v0.2.1-rc.6 test build noted (headline stays v0.2.0) - Super Robot Wars 64 v0.5.5 - Splinter Cell: Pandora Tomorrow v0.4.2 - Sonic Adventure label corrected to Released - 9Dragons v1.0.6 - Test Drive Unlimited v0.2 - Deus Ex v0.2.0 - Fallout 3 megaton additional port v0.5-alpha - The Sims (VitaSim-NX) v1.2.0 - Animal Crossing: Pocket Camp 1.0.3 - Angry Birds Journey 1.0.2 - Oblivion NoXblivion additional port v1.2 (source-only, no label change)
 
 **2026-12-17**, 7 new ports, catalogue now 908 games ([full day](findings/2026-12-17.md))
 
@@ -222,6 +220,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-916-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-922-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
