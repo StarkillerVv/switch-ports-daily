@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-22",
-    "generated_at": "2026-12-22T15:01:31+00:00",
-    "page_sha256": "adfa52f141abe85cb3e675d979edab603d2578a798a7bfe4bae7131598f61b97",
+    "generated_at": "2026-12-22T15:31:58+00:00",
+    "page_sha256": "847c92492980ea36ae08f91d95f3288aeae42b812a3ad769ff613b128f3d6804",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -22176,8 +22176,8 @@
       "title": "Saints Row",
       "group": "The 2026 explosion, Android-loader ports",
       "console": "xbox360",
-      "status": "wip",
-      "status_label": "WIP",
+      "status": "early",
+      "status_label": "Early",
       "status_note": null,
       "method": "Static recompilation",
       "playable": false,
@@ -22191,8 +22191,8 @@
       "updated": "2026-12-21",
       "original": "Xbox 360, 2006",
       "author": "youlaX (saintsrow-nx)",
-      "switch_release": "WIP, v0.1.0 per the README, no GitHub release yet; the porter web installer builds the package from your own Xbox 360 disc",
-      "description": "Xbox 360 static recompilation (ReXGlue, Renut renderer on deko3d) of the Volition open world game. Per the README the game boots, plays and renders on a Switch at stock clocks; the 60 FPS goal is not reached yet. No GitHub release yet, so WIP; the build comes from your own Xbox 360 disc (base version, no title update) through the porter web installer, or by building the NRO from source.",
+      "switch_release": "Early, v0.1.0 per the README, no GitHub release yet; the porter web installer builds the package from your own Xbox 360 disc",
+      "description": "Xbox 360 static recompilation (ReXGlue, Renut renderer on deko3d) of the Volition open world game. Per the README the game boots, plays and renders on a Switch at stock clocks; the 60 FPS goal is not reached yet. No GitHub release yet; the build comes from your own Xbox 360 disc (base version, no title update) through the porter web installer, or by building the NRO from source.",
       "source_links": [
         "https://github.com/youlaX/saintsrow-nx"
       ],
@@ -22200,7 +22200,7 @@
         {
           "repo": "youlaX/saintsrow-nx",
           "version": "v0.1.0",
-          "label": "WIP",
+          "label": "Early",
           "is_main": true,
           "url": "https://github.com/youlaX/saintsrow-nx",
           "host": "github",
@@ -22209,7 +22209,7 @@
           "asset_hint": null
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-saints-row.webp"
     },
     {
