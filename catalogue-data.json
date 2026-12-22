@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-21",
-    "generated_at": "2026-12-21T23:17:21+00:00",
-    "page_sha256": "2c76a557655f857e4e8c15c1bf89c67edba4b7d14fae9b7f7624017cad4d841f",
+    "generated_at": "2026-12-22T01:34:41+00:00",
+    "page_sha256": "95b8089ae26e59f86bf4fed1b9c13fd32b81151bdb6b0829168fb56c54797379",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -10958,49 +10958,49 @@
       "title": "Call of Duty: Black Ops II",
       "group": "Call of Duty",
       "console": "xbox360 pc",
-      "status": "released",
-      "status_label": "Released",
-      "status_note": "early",
-      "method": "Static recompilation · ReXGlue",
+      "status": "wip",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "PC decompilation",
       "playable": false,
       "genre": "Shooter",
       "genre2": null,
       "multiplayer": "online",
-      "stars": 245,
+      "stars": 246,
       "added": null,
       "first_release": "2026-10-31",
       "latest_release": "2026-12-21",
       "updated": "2026-12-21",
       "original": "Xbox 360 / PC",
       "author": null,
-      "switch_release": "v1.1.0",
-      "description": "A distinct Xbox 360 static recompilation covering Campaign, Multiplayer and Zombies, Release-1.1.0, 4 Nov 2026. The release ships a Switch PGO NRO zip.",
+      "switch_release": "0.5.1, 21 Dec 2026, Early; release ships bo2requiem.zip (Switch 1)",
+      "description": "PC decompilation port (Requiem) focused on Zombies and Multiplayer, with full mod support and an active online community; the campaign is not publicly available yet. V0.5.1 (21 Dec 2026) ships bo2requiem.zip for Switch 1; a separate Switch 2 package in the same release is out of scope here. Updated almost weekly; the author reports 60 FPS without overclock on Switch 1 since the last updates.",
       "source_links": [
-        "https://github.com/AlvaroEPena/bo2-360-nx",
         "https://github.com/HDErick/BO2-Requiem-NX",
+        "https://github.com/AlvaroEPena/bo2-360-nx",
         "https://github.com/techjunky90/bo2-zm-nx"
       ],
       "ports": [
         {
-          "repo": "AlvaroEPena/bo2-360-nx",
-          "version": "v1.1.0",
-          "label": "Released",
-          "is_main": true,
-          "url": "https://github.com/AlvaroEPena/bo2-360-nx",
-          "host": "github",
-          "author": "AlvaroEPena",
-          "released": "2026-11-04",
-          "asset_hint": null
-        },
-        {
           "repo": "HDErick/BO2-Requiem-NX",
           "version": "0.5.1",
           "label": "Early",
-          "is_main": false,
+          "is_main": true,
           "url": "https://github.com/HDErick/BO2-Requiem-NX",
           "host": "github",
           "author": "HDErick",
           "released": "2026-12-21",
+          "asset_hint": null
+        },
+        {
+          "repo": "AlvaroEPena/bo2-360-nx",
+          "version": "v1.1.0",
+          "label": "Released",
+          "is_main": false,
+          "url": "https://github.com/AlvaroEPena/bo2-360-nx",
+          "host": "github",
+          "author": "AlvaroEPena",
+          "released": "2026-11-04",
           "asset_hint": null
         },
         {
@@ -11015,7 +11015,7 @@
           "asset_hint": null
         }
       ],
-      "status_full": "Released",
+      "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops-ii.webp"
     },
     {
