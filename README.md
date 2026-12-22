@@ -21,6 +21,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-22**, 4 new ports, catalogue now 933 games ([full day](findings/2026-12-22.md))
+
+- **Alien Shooter** (PC), v1.0, Playable
+- **The House of the Dead 2** (Dreamcast), v9.6, Playable
+- **Terrordrome: Rise of the Boogeymen** (PC), v0.4.0, Early
+- **Metroid Prime 3: Corruption** (Wii), v0.1-build38, Early, Build it yourself
+- Updates: WWE All Stars v1.0.0 (Early to Playable) - Splinter Cell: Chaos Theory v0.4.1 (WIP to Early, Build it yourself) - Hero's Adventure v1.0.1 - OutRunners v2.0.5 - Mario Kart: Double Dash!! v2.1.4 - Far Cry 3 v1.6 - RimWorld Colony-NX v0.20.26-beta.5 - F.E.A.R. 2: Project Origin v0.13.10 - Splinter Cell: Double Agent v0.4.10 - Splinter Cell: Pandora Tomorrow v0.4.5 - Sonic the Hedgehog (2006) additional port sonic06-switch v0.2.0-alpha - Pokemon (Gen 1) v0.4.20 - Friday Night Funkin', Switch Funkin' 2.0.1
+
 **2026-12-21**, 9 new ports, catalogue now 929 games ([full day](findings/2026-12-21.md))
 
 - **Driver: San Francisco** (Xbox 360), v1.0.0, Playable
@@ -40,13 +48,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: Space Station Silicon Valley v1.0.0 (WIP to Playable, first public release) - Twilight Princess (Alek) v1.2.1 - Stardew Valley 1.0.1 - Stardew Valley SAMPI-NX additional port v0.2.0 - Minecraft: Java Edition 26.3 Horizon NX (JohnUzoka) additional port v0.3.8 - The Sims v1.3.0 - Pokemon (Gen 2) v0.8.74 - NieR Re[in]carnation v0.6.0 - Need for Speed: Pro Street v1.1.0 - Lost Planet 3 v0.5 - Road Rash: Jailbreak v0.6.1-beta - Mario Strikers Charged v1.2.10 - Def Jam: Fight for NY additional port defjamHD_nx (WIP, build it yourself) - Infinifusion 1.2.0 - Dead Island v1.0.0 (WIP to Playable, first public release) - Test Drive Unlimited v0.2.1 - OutRunners v2.0.0 - Animal Crossing: City Folk v0.1.1 - Mario Kart: Double Dash!! v2.1.3 - Kane & Lynch: Dead Men v1.0.1 - Splinter Cell: Pandora Tomorrow v0.4.4 - Super Mario 3D Land additional port v0.3.1 - Need for Speed: Most Wanted (2005) v2.0.1 - Sonic Riders v0.15.5 - Minecraft: Java Edition (Horizon NX) YOUlauncher additional port v1.0.4 - Bully: Anniversary Edition continuation version stated as v1.0.1 - Ounce2NX v0.1.6.3
 
 **2026-12-19**, 5 new ports, catalogue now 919 games ([full day](findings/2026-12-19.md))
-
-- **RimWorld** (PC), v0.20.23-beta.1, Early
-- **Gravity Defied** (Mobile), v0.1.0, Early
-- **SSX On Tour** (GameCube), v0.9.0, Early
-- **Transformers: The Game** (Xbox 360), v1.3.0, Playable
-- **Cars 2** (Xbox 360), WIP, no public build yet
-- Updates: Warhammer 40,000: Space Marine v1.0.1 - Fallout: New Vegas v1.3 - Mario Kart: Double Dash!! v2.1.2 - LEGO The Lord of the Rings v0.2.0 - Grand Theft Auto: San Andreas CarlNX additional port v0.6.0-beta - Splinter Cell: Pandora Tomorrow v0.4.3 - Pokemon Black and White v0.2.10 (WIP stands) - The Beatles: Rock Band v1.1.0 - Super Mario 3D Land additional port v0.3.0 - Sonic Riders v0.15.1 - Mass Effect additional port v0.1.2 - Pokemon (Gen 2) v0.8.73 - F-Zero GX v0.1.0-rc1 (WIP to Early, first public release) - Command & Conquer: Red Alert 2 additional port redalert2-modern-nx (WIP) - El Chavo Kart 0.0.4 - LEGO The Lord of the Rings v0.2.1 - Burnout Revenge release-0.1.1 - Oblivion NoXblivion additional port v1.3.1 - Mario Strikers Charged v1.2.9 - The Witcher 2 v0.3.0 - Final Fantasy XIII v1.0.2 - Final Fantasy XIII-2 v1.0.2 - Need for Speed: Most Wanted (2005) v2.0.0 - Sonic Riders v0.15.2 - Road Rash: Jailbreak v0.5.2-alpha - Samurai II: Vengeance v0.2.0 - NieR Re[in]carnation v0.5.2 (WIP to Early, first public release) - Mass Effect additional port repo renamed to meinfiltrator_nx
 
 **2026-12-18**, 6 new ports, catalogue now 914 games ([full day](findings/2026-12-18.md))
 
@@ -227,6 +228,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-929-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-933-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.

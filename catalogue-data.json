@@ -2,13 +2,13 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-21",
-    "generated_at": "2026-12-22T04:06:58+00:00",
-    "page_sha256": "392c74d9a457d94ec3a61dcac495526c46f643ea34a56a7dc6939b04b81652bc",
+    "generated": "2026-12-22",
+    "generated_at": "2026-12-22T11:05:47+00:00",
+    "page_sha256": "6ab272f39240e450b6c41d20266208893c9fe4547bc08b6400aad1dce360df59",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 929,
+      "games": 933,
       "mods_and_tools": 71
     }
   },
@@ -2690,11 +2690,11 @@
       "stars": 69,
       "added": null,
       "first_release": "2026-10-17",
-      "latest_release": "2026-12-20",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "GameCube",
       "author": "digdat0 (mkdd-nx)",
-      "switch_release": "mkdd-nx v2.1.3, 20 Dec 2026, static recompilation shipping MKDD-NX.nro, close to 60 FPS at stock clocks per its README",
+      "switch_release": "mkdd-nx v2.1.4, 22 Dec 2026, static recompilation shipping MKDD-NX.nro, close to 60 FPS at stock clocks per its README",
       "description": "Static recomp [AR].",
       "source_links": [
         "https://github.com/digdat0/mkdd-nx"
@@ -2702,13 +2702,13 @@
       "ports": [
         {
           "repo": "digdat0/mkdd-nx",
-          "version": "v2.1.3",
+          "version": "v2.1.4",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/digdat0/mkdd-nx",
           "host": "github",
           "author": "digdat0",
-          "released": "2026-12-20",
+          "released": "2026-12-22",
           "asset_hint": "MKDD-NX.nro"
         }
       ],
@@ -3037,6 +3037,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-3d-land.webp"
+    },
+    {
+      "id": "port-metroid-prime-3-corruption",
+      "title": "Metroid Prime 3: Corruption",
+      "group": "Nintendo, first-party ports",
+      "console": "wii",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 3,
+      "added": "2026-12-22",
+      "first_release": "2026-12-21",
+      "latest_release": "2026-12-21",
+      "updated": "2026-12-21",
+      "original": "Wii, 2007",
+      "author": "jrigdon1 (MP3nx)",
+      "switch_release": "v0.1-build38, 21 Dec 2026, Early; release ships Prime3NX-kit.zip, a builder kit, no prebuilt NRO",
+      "description": "A builder kit that turns your own Wii disc (USA RM3E01) into a Switch homebrew NRO: the game's PowerPC code is translated to C++ and compiled for Switch, with Aurora rendering on deko3d. No prebuilt binary and no game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/jrigdon1/MP3nx"
+      ],
+      "ports": [
+        {
+          "repo": "jrigdon1/MP3nx",
+          "version": "v0.1-build38",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/jrigdon1/MP3nx",
+          "host": "github",
+          "author": "jrigdon1",
+          "released": "2026-12-21",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metroid-prime-3-corruption.webp"
     },
     {
       "id": "port-metroid-samus-returns",
@@ -5478,8 +5519,8 @@
       "stars": 42,
       "added": null,
       "first_release": "2026-07-04",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox 360",
       "author": null,
       "switch_release": "MarathonRecomp-NX v1.0.3, 2 Oct 2026 (ChanseyIsTheBest); NaGaa95 build v1.0.2, 31 Jul 2026",
@@ -5514,13 +5555,13 @@
         },
         {
           "repo": "JatCool/sonic06-switch",
-          "version": "v0.1.0-alpha",
+          "version": "v0.2.0-alpha",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/JatCool/sonic06-switch",
           "host": "github",
           "author": "JatCool",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -6538,7 +6579,7 @@
       "updated": "2026-12-21",
       "original": "Arcade",
       "author": "cheviman (outrunners-port)",
-      "switch_release": "v2.0.4, 21 Dec 2026, release ships the Switch zip",
+      "switch_release": "v2.0.5, 22 Dec 2026, release ships the Switch zip",
       "description": "Note: this version's Switch build was not hardware-checked by the author.",
       "source_links": [
         "https://github.com/cheviman/outrunners-port"
@@ -6546,13 +6587,13 @@
       "ports": [
         {
           "repo": "cheviman/outrunners-port",
-          "version": "v2.0.4",
+          "version": "v2.0.5",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/cheviman/outrunners-port",
           "host": "github",
           "author": "cheviman",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -8404,11 +8445,11 @@
       "stars": 43,
       "added": "2026-11-23",
       "first_release": "2026-11-22",
-      "latest_release": "2026-12-08",
-      "updated": "2026-12-08",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox 360, 2012",
       "author": "plv890 (F-Cry3-NX)",
-      "switch_release": "v1.5, 8 Dec 2026 (first release v1.0.0, 22 Nov 2026, shipped F-Cry3-NX-v1.0.0.zip containing fc3.nro)",
+      "switch_release": "v1.6, 22 Dec 2026 (first release v1.0.0, 22 Nov 2026, shipped F-Cry3-NX-v1.0.0.zip containing fc3.nro)",
       "description": "Static recompilation (ReXGlue, deko3d renderer). Screenshots captured on a real Switch. Needs your own Xbox 360 disc + title update. GitHub scrub find.",
       "source_links": [
         "https://github.com/plv890/F-Cry3-NX",
@@ -8418,13 +8459,13 @@
       "ports": [
         {
           "repo": "plv890/F-Cry3-NX",
-          "version": "v1.5",
+          "version": "v1.6",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/plv890/F-Cry3-NX",
           "host": "github",
           "author": "plv890",
-          "released": "2026-12-08",
+          "released": "2026-12-22",
           "asset_hint": "fc3.nro"
         },
         {
@@ -9114,22 +9155,22 @@
       "title": "Splinter Cell: Chaos Theory",
       "group": "Ubisoft",
       "console": "xbox",
-      "status": "wip",
-      "status_label": "WIP",
-      "status_note": "source-build only",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
       "method": "Static recompilation",
       "playable": false,
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 14,
+      "stars": 16,
       "added": null,
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-09",
+      "first_release": "2026-12-09",
+      "latest_release": "2026-12-21",
+      "updated": "2026-12-21",
       "original": "Xbox",
       "author": "itouchdennis (scct-nx)",
-      "switch_release": "v0.4.0, 9 Dec 2026, source-build only (release ships builder scripts, no prebuilt NRO)",
+      "switch_release": "v0.4.1, 21 Dec 2026, Early; source-build only (release ships builder scripts, no prebuilt NRO)",
       "description": null,
       "source_links": [
         "https://github.com/itouchdennis/scct-nx",
@@ -9138,13 +9179,13 @@
       "ports": [
         {
           "repo": "itouchdennis/scct-nx",
-          "version": "v0.4.0",
-          "label": "WIP",
+          "version": "v0.4.1",
+          "label": "Early",
           "is_main": true,
           "url": "https://github.com/itouchdennis/scct-nx",
           "host": "github",
           "author": "itouchdennis",
-          "released": "2026-12-09",
+          "released": "2026-12-21",
           "asset_hint": null
         },
         {
@@ -9159,7 +9200,7 @@
           "asset_hint": null
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-chaos-theory.webp"
     },
     {
@@ -9216,14 +9257,14 @@
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 15,
+      "stars": 16,
       "added": null,
       "first_release": "2026-10-30",
-      "latest_release": "2026-11-04",
-      "updated": "2026-11-17",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox",
       "author": "itouchdennis (scda-nx)",
-      "switch_release": "scda-nx v0.4.9",
+      "switch_release": "scda-nx v0.4.10, 22 Dec 2026",
       "description": "SP campaign tested on V1 Switch, light OC; co-op/versus/docked untested.",
       "source_links": [
         "https://github.com/itouchdennis/scda-nx"
@@ -9231,13 +9272,13 @@
       "ports": [
         {
           "repo": "itouchdennis/scda-nx",
-          "version": "v0.4.9",
+          "version": "v0.4.10",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/itouchdennis/scda-nx",
           "host": "github",
           "author": "itouchdennis",
-          "released": null,
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -9260,11 +9301,11 @@
       "stars": 8,
       "added": "2026-11-22",
       "first_release": "2026-11-21",
-      "latest_release": "2026-12-20",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox",
       "author": "itouchdennis (scpt-nx)",
-      "switch_release": "v0.4.4, 20 Dec 2026, source-build only: no prebuilt NRO by design (a built NRO contains recompiled game code); you build your own NRO from your own copy with the included Docker builder",
+      "switch_release": "v0.4.5, 22 Dec 2026, source-build only: no prebuilt NRO by design (a built NRO contains recompiled game code); you build your own NRO from your own copy with the included Docker builder",
       "description": "Menus and the first missions are playable on hardware; later missions are untested.",
       "source_links": [
         "https://github.com/itouchdennis/scpt-nx"
@@ -9272,13 +9313,13 @@
       "ports": [
         {
           "repo": "itouchdennis/scpt-nx",
-          "version": "v0.4.4",
+          "version": "v0.4.5",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/itouchdennis/scpt-nx",
           "host": "github",
           "author": "itouchdennis",
-          "released": "2026-12-20",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -12815,14 +12856,14 @@
       "genre": "Simulation",
       "genre2": "Strategy",
       "multiplayer": null,
-      "stars": 9,
+      "stars": 10,
       "added": "2026-12-19",
       "first_release": "2026-12-19",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "PC, 2018",
       "author": "Lazzarov (Colony-NX)",
-      "switch_release": "v0.20.24-beta.2, 21 Dec 2026, Early; prerelease, the release ships Colony-NX-Installer.exe, a Windows installer that builds a personal package (RimWorld.nsp plus switch/RimWorld-NX/RimWorld.nro) from your own copy",
+      "switch_release": "v0.20.26-beta.5, 22 Dec 2026, Early; the release ships Colony-NX-Installer.exe, a Windows installer that builds a personal package (RimWorld.nsp plus switch/RimWorld-NX/RimWorld.nro) from your own copy",
       "description": "Unofficial Switch port of the colony simulation. The base game runs locally on Switch with controller and touchscreen support, saving and loading; the GBAtemp release post reports 29.5 FPS on average in a small colony on a 250 by 250 map, capped at 30 FPS. Controller support and performance in larger colonies still need work, and DLC and Steam Workshop are disabled in this build. Your own Windows copy of RimWorld 1.7.5021 rev1365 is required, no game files are included. Added from a catalogue submission (repo issue) and the porter announcement on GBAtemp.",
       "source_links": [
         "https://github.com/Lazzarov/Colony-NX"
@@ -12830,13 +12871,13 @@
       "ports": [
         {
           "repo": "Lazzarov/Colony-NX",
-          "version": "v0.20.24-beta.2",
+          "version": "v0.20.26-beta.5",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/Lazzarov/Colony-NX",
           "host": "github",
           "author": "Lazzarov",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": "RimWorld.nro"
         }
       ],
@@ -13182,6 +13223,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-unreal-unreal-gold.webp"
+    },
+    {
+      "id": "port-alien-shooter",
+      "title": "Alien Shooter",
+      "group": "PC game source ports, classic era",
+      "console": "pc",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-22",
+      "first_release": "2026-12-22",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
+      "original": "PC, 2003",
+      "author": "BanhMi93P (alien-shooter-nx)",
+      "switch_release": "v1.0, 22 Dec 2026, Playable; release ships alien_shooter-nx-v1.0.zip and alien_shooter-nx.nro",
+      "description": "A 1:1 x86-32 static recompilation of Sigma Team's isometric shooter (Alien Shooter v1.2), rendered with deko3d at 1280x720. Needs your own PC copy, no game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/BanhMi93P/alien-shooter-nx"
+      ],
+      "ports": [
+        {
+          "repo": "BanhMi93P/alien-shooter-nx",
+          "version": "v1.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/BanhMi93P/alien-shooter-nx",
+          "host": "github",
+          "author": "BanhMi93P",
+          "released": "2026-12-22",
+          "asset_hint": "alien_shooter-nx.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-alien-shooter.webp"
     },
     {
       "id": "port-alien-vs-predator-gold",
@@ -14571,11 +14653,11 @@
       "stars": 29,
       "added": "2026-12-07",
       "first_release": "2026-01-29",
-      "latest_release": "2026-11-30",
-      "updated": "2026-11-30",
+      "latest_release": "2026-12-21",
+      "updated": "2026-12-21",
       "original": "PC open-source",
       "author": "Slushi-Github (Switch-Funkin)",
-      "switch_release": "v2.0.0, 30 Nov 2026, release ships SwitchFunkin.nro",
+      "switch_release": "2.0.1, 21 Dec 2026, release ships SwitchFunkin.nro.zip",
       "description": "Psych Engine 1.0.4 running natively on Switch via lime-switch/libnx. Also on the HB App Store. A separate variant, the Rewritten and V-Slice ports have their own cards.",
       "source_links": [
         "https://github.com/Slushi-Github/Switch-Funkin"
@@ -14583,13 +14665,13 @@
       "ports": [
         {
           "repo": "Slushi-Github/Switch-Funkin",
-          "version": "v2.0.0",
+          "version": "2.0.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Slushi-Github/Switch-Funkin",
           "host": "github",
           "author": "Slushi-Github",
-          "released": "2026-11-30",
+          "released": "2026-12-21",
           "asset_hint": "SwitchFunkin.nro"
         }
       ],
@@ -25633,11 +25715,11 @@
       "stars": 1,
       "added": "2026-12-21",
       "first_release": "2026-12-21",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Android, 2023",
       "author": "BanhMi93P (heros-adventure-nx)",
-      "switch_release": "v1.0, 21 Dec 2026, Playable; release ships heros_adventure_nx-v1.0.zip and heros_adventure_nx.nro",
+      "switch_release": "v1.0.1, 22 Dec 2026, Playable; release ships heros_adventure_nx-v1.0.1.zip and heros_adventure_nx.nro",
       "description": "An Android Unity IL2CPP compatibility loader (switch-mesa) for the wuxia RPG, running the Android v1.2.131 build. Per the README it boots into gameplay maps and cutscenes at 1280x720, 30 to 60 FPS, with all 4 built-in DLCs unlocked. Needs your own copy of the game. No full playthrough statement, so the completable flag is not set. Found by the porter watch.",
       "source_links": [
         "https://github.com/BanhMi93P/heros-adventure-nx"
@@ -25645,13 +25727,13 @@
       "ports": [
         {
           "repo": "BanhMi93P/heros-adventure-nx",
-          "version": "v1.0",
+          "version": "v1.0.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/heros-adventure-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": "heros_adventure_nx.nro"
         }
       ],
@@ -28987,40 +29069,40 @@
       "title": "WWE All Stars",
       "group": "The 2026 explosion, static recompilations",
       "console": "xbox360",
-      "status": "early",
-      "status_label": "Early",
+      "status": "released",
+      "status_label": "Released",
       "status_note": null,
       "method": "Static recompilation",
       "playable": false,
       "genre": "Fighting",
       "genre2": null,
       "multiplayer": null,
-      "stars": 1,
+      "stars": 4,
       "added": "2026-12-18",
       "first_release": "2026-12-18",
-      "latest_release": "2026-12-18",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox 360, 2011",
       "author": "kabba536 (wwenx)",
-      "switch_release": "v0.1.0, 18 Dec 2026, Early; the release ships wwenx_0.1.0.zip",
-      "description": "Native Switch port of the Xbox 360 version by static recompilation; the README claims a steady 60 fps at stock clocks. The v0.1.0 release (18 Dec 2026) ships wwenx_0.1.0.zip. Your own Xbox 360 copy and Title Update 2 are required, no game files are included. Found by the porter watch, from the GTA4NX author.",
+      "switch_release": "v1.0.0, 22 Dec 2026, Playable; the release ships wwenx_1.0.0.zip",
+      "description": "Native Switch port of the Xbox 360 version by static recompilation; the README claims a steady 60 fps at stock clocks. The v1.0.0 release (22 Dec 2026) ships wwenx_1.0.0.zip. Your own Xbox 360 copy and Title Update 2 are required, no game files are included. Found by the porter watch, from the GTA4NX author.",
       "source_links": [
         "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch"
       ],
       "ports": [
         {
           "repo": "kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
-          "version": "v0.1.0",
-          "label": "Early",
+          "version": "v1.0.0",
+          "label": "Released",
           "is_main": true,
           "url": "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
           "host": "github",
           "author": "kabba536",
-          "released": "2026-12-18",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
-      "status_full": "Early",
+      "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-all-stars.webp"
     },
     {
@@ -29203,11 +29285,11 @@
       "stars": 2,
       "added": "2026-12-16",
       "first_release": "2026-11-04",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox 360, 2009",
       "author": "ipungsx (fear2X360-Port-Switch)",
-      "switch_release": "v0.13.8, 21 Dec 2026, Early; first public build, release ships fear2.zip",
+      "switch_release": "v0.13.10, 22 Dec 2026, Early; release ships fear2v0.13.10.zip",
       "description": "Static recompilation of the Xbox 360 version (ReXGlue, native deko3d renderer), from the same author as the Wolfenstein: The New Order port added this morning. The NRO is built from your own copy; the repo contains no game data. First public build on 21 Dec 2026: v0.13.8 ships fear2.zip (v0.13.7, published the same day with no assets, is superseded). Label flip this run: WIP to Early.",
       "source_links": [
         "https://github.com/ipungsx/fear2X360-Port-Switch"
@@ -29215,13 +29297,13 @@
       "ports": [
         {
           "repo": "ipungsx/fear2X360-Port-Switch",
-          "version": "v0.13.8",
+          "version": "v0.13.10",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/ipungsx/fear2X360-Port-Switch",
           "host": "github",
           "author": "ipungsx",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -34902,6 +34984,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-midnight-club-2.webp"
     },
     {
+      "id": "port-the-house-of-the-dead-2",
+      "title": "The House of the Dead 2",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "dreamcast",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Homebrew port",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": "Horror",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-22",
+      "first_release": "2026-12-22",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
+      "original": "Dreamcast, 1999",
+      "author": "MasterOfPorting (HOTD2-NX, repo gserect-gif)",
+      "switch_release": "v9.6, 22 Dec 2026, Playable; release ships hotd2.nro",
+      "description": "Unofficial homebrew port of Sega's light gun shooter. The v9.6 release (22 Dec 2026) ships hotd2.nro, with gyro and stick aiming and local two-player support. Needs your own Dreamcast USA v1.001 game files, no game data included. Repo starred.",
+      "source_links": [
+        "https://github.com/gserect-gif/HOTD2-NX"
+      ],
+      "ports": [
+        {
+          "repo": "gserect-gif/HOTD2-NX",
+          "version": "v9.6",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/gserect-gif/HOTD2-NX",
+          "host": "github",
+          "author": "MasterOfPorting",
+          "released": "2026-12-22",
+          "asset_hint": "hotd2.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-house-of-the-dead-2.webp"
+    },
+    {
       "id": "port-hogs-of-war",
       "title": "Hogs of War",
       "group": "The 2026 explosion, static recompilations",
@@ -35650,6 +35773,47 @@
       ],
       "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tenchu-z.webp"
+    },
+    {
+      "id": "port-terrordrome-rise-of-the-boogeymen",
+      "title": "Terrordrome: Rise of the Boogeymen",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "pc",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Homebrew port",
+      "playable": false,
+      "genre": "Fighting",
+      "genre2": "Horror",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-22",
+      "first_release": "2026-12-22",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
+      "original": "PC (free fan game), 2015",
+      "author": "DomazinUS (Terrordrome-Switch)",
+      "switch_release": "v0.4.0, 22 Dec 2026, Early; release ships Terrordrome-Switch-0.4.0.zip and terrordrome.nro",
+      "description": "Unofficial Switch port of Huracan Studio's free Windows fan fighting game, pitting classic horror movie icons against each other. Per the README it runs fights at 60 fps on deko3d, with story, versus and training modes and two local players. Needs your own copy of the free Windows version 2.10.3, no game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/DomazinUS/Terrordrome-Switch"
+      ],
+      "ports": [
+        {
+          "repo": "DomazinUS/Terrordrome-Switch",
+          "version": "v0.4.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/DomazinUS/Terrordrome-Switch",
+          "host": "github",
+          "author": "DomazinUS",
+          "released": "2026-12-22",
+          "asset_hint": "terrordrome.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-terrordrome-rise-of-the-boogeymen.webp"
     },
     {
       "id": "port-test-drive-unlimited",
@@ -36691,14 +36855,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 4289,
+      "stars": 4300,
       "added": null,
       "first_release": "2026-07-18",
-      "latest_release": "2026-12-17",
-      "updated": "2026-12-17",
+      "latest_release": "2026-12-21",
+      "updated": "2026-12-21",
       "original": "GB",
       "author": null,
-      "switch_release": "v0.4.18, 17 Dec 2026",
+      "switch_release": "v0.4.20, 21 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/bryanthaboi/gen1recomp"
@@ -36706,13 +36870,13 @@
       "ports": [
         {
           "repo": "bryanthaboi/gen1recomp",
-          "version": "v0.4.18",
+          "version": "v0.4.20",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/bryanthaboi/gen1recomp",
           "host": "github",
           "author": "bryanthaboi",
-          "released": "2026-12-17",
+          "released": "2026-12-21",
           "asset_hint": null
         }
       ],
