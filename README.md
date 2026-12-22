@@ -21,13 +21,17 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-22**, 4 new ports, catalogue now 933 games ([full day](findings/2026-12-22.md))
+**2026-12-22**, 8 new ports, catalogue now 937 games ([full day](findings/2026-12-22.md))
 
 - **Alien Shooter** (PC), v1.0, Playable
 - **The House of the Dead 2** (Dreamcast), v9.6, Playable
 - **Terrordrome: Rise of the Boogeymen** (PC), v0.4.0, Early
 - **Metroid Prime 3: Corruption** (Wii), v0.1-build38, Early, Build it yourself
-- Updates: WWE All Stars v1.0.0 (Early to Playable) - Splinter Cell: Chaos Theory v0.4.1 (WIP to Early, Build it yourself) - Hero's Adventure v1.0.1 - OutRunners v2.0.5 - Mario Kart: Double Dash!! v2.1.4 - Far Cry 3 v1.6 - RimWorld Colony-NX v0.20.26-beta.5 - F.E.A.R. 2: Project Origin v0.13.10 - Splinter Cell: Double Agent v0.4.10 - Splinter Cell: Pandora Tomorrow v0.4.5 - Sonic the Hedgehog (2006) additional port sonic06-switch v0.2.0-alpha - Pokemon (Gen 1) v0.4.20 - Friday Night Funkin', Switch Funkin' 2.0.1
+- **Ace Combat 6: Fires of Liberation** (Xbox 360), v1.0.3, Playable, Installer
+- **The Amazing Spider-Man** (Xbox 360), v1.0.0, Playable
+- **Mass Effect 3** (Xbox 360), WIP, Build it yourself
+- **WWE SmackDown! Here Comes the Pain** (PlayStation 2), Playable, Installer
+- Updates: WWE All Stars v1.0.0 (Early to Playable) - Splinter Cell: Chaos Theory v0.4.1 (WIP to Early, Build it yourself) - Summer Carnival '92: Recca main port flip to ReccaNX v1.0 (WIP to Playable, Build it yourself) - Sonic the Hedgehog (2006) additional port sonic06-switch v1.0.1 (Early to Playable) - Splinter Cell: Conviction additional port splintercell_nx v0.1.0 - Grand Theft Auto V additional port lossantos-nx (WIP, Build it yourself) - nds-nx v0.4.0 new multi-game tool - Hero's Adventure v1.0.1 - OutRunners v2.0.5 - Mario Kart: Double Dash!! v2.1.4 - Far Cry 3 v1.6a - RimWorld Colony-NX v0.20.26-beta.5 - F.E.A.R. 2: Project Origin v0.13.10 - Splinter Cell: Double Agent v0.4.10 - Splinter Cell: Pandora Tomorrow v0.4.7 - Pokemon (Gen 1) v0.4.20 - Friday Night Funkin', Switch Funkin' 2.0.1 - Zelda: The Minish Cap v2.0.4 - Space Station Silicon Valley v1.1.0 - Jak and Daxter: The Precursor Legacy, Jak II and Jak 3 v1.1.7-Beta-deko3D - Need for Speed: Most Wanted (2005) v2.0.3 - Halo 2 v1.1.0 (Installer) - X-Men Origins: Wolverine - Uncaged Edition v1.1 - Zelda: Ocarina of Time, Ship of Harkinian 9.3.3-nx1 - Zelda: Majora's Mask, 2 Ship 2 Harkinian additional port v5.0.1-v7.4 - Super Mario 64 (Ghostship) additional port ghostship-deko3d 3.7.0 - Super Smash Bros., Smash Remix v2.0.1-port.17 - Animal Crossing: City Folk v0.1.2
 
 **2026-12-21**, 9 new ports, catalogue now 929 games ([full day](findings/2026-12-21.md))
 
@@ -228,6 +232,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-933-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-937-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.

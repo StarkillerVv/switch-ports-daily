@@ -3,13 +3,13 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-22",
-    "generated_at": "2026-12-22T16:10:52+00:00",
-    "page_sha256": "cc298c1e84bd44e6cc3aae46673073a32e0c9ebe7e443f88d2c30b44fef5d235",
+    "generated_at": "2026-12-22T22:49:44+00:00",
+    "page_sha256": "f2513710e7da6bfa41701d64fd7e2d5d1aac122b144753fd6f8daeb0f21a876e",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 933,
-      "mods_and_tools": 72
+      "games": 937,
+      "mods_and_tools": 73
     }
   },
   "fields": {
@@ -521,14 +521,15 @@
       "added": null,
       "first_release": "2026-12-10",
       "latest_release": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "original": "Xbox 360, 2013",
       "author": "LoLrD (gtav-nx)",
       "switch_release": "v0.2.0, 16 Dec 2026, source-only release, no NRO shipped; WIP, source-build only (Xbox 360 TU27 recomp)",
       "description": "A static recompilation of the Xbox 360 version (Title Update 27) using ReXGlue, with a native deko3d renderer, a Switch branch of gtav-recomp. In development and source-build only: there is no prebuilt release, so you build the NRO yourself from your own Xbox 360 discs and title update; nothing is included. Per its README it boots, menus work, and the prologue and the first mission play through, and free roam in Los Santos runs at 20–30 FPS on stock clocks; audio and saving work. A few rendering problems remain; the goal is a stable 30 FPS without overclocking. Update, v0.2.0 (16 Dec 2026, source-only release, no NRO shipped): the release notes report a 30 fps median in the tested scenes (benchmark drive, Legion Square, open country, a street at night), with heavy moments such as chases and explosions still dropping to about 20 fps, plus a cheat menu (L + R + Minus), resolution and FSR settings, and rain and snow restored; crashes and rendering bugs remain and the author still calls it not finished.",
       "source_links": [
         "https://github.com/LoLrD/gtav-nx",
-        "https://geekmaxxer.github.io/GTA5-NX-Tutorial/"
+        "https://geekmaxxer.github.io/GTA5-NX-Tutorial/",
+        "https://github.com/JoaoDavi-201000/lossantos-nx"
       ],
       "ports": [
         {
@@ -550,6 +551,17 @@
           "url": null,
           "host": null,
           "author": "Paralympics Productions",
+          "released": null,
+          "asset_hint": null
+        },
+        {
+          "repo": "JoaoDavi-201000/lossantos-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": false,
+          "url": "https://github.com/JoaoDavi-201000/lossantos-nx",
+          "host": "github",
+          "author": "JoaoDavi-201000",
           "released": null,
           "asset_hint": null
         }
@@ -969,13 +981,13 @@
         },
         {
           "repo": "Parm-1/ghostship-deko3d",
-          "version": "v3.6.0",
+          "version": "v3.7.0",
           "label": null,
           "is_main": false,
           "url": "https://github.com/Parm-1/ghostship-deko3d",
           "host": "github",
           "author": "Parm-1",
-          "released": "2026-12-14",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -998,11 +1010,11 @@
       "stars": 6358,
       "added": null,
       "first_release": "2024-08-13",
-      "latest_release": "2026-12-07",
+      "latest_release": "2026-12-22",
       "updated": "2026-12-13",
       "original": "N64, 1998",
       "author": "timschneeb (Shipwright-Switch)",
-      "switch_release": "v9.3.2-nx1, 7 Dec 2026, release ships soh-nx.zip",
+      "switch_release": "v9.3.3-nx1, 22 Dec 2026, release ships soh-nx.zip",
       "description": "Nintendo Switch port revival of Ship of Harkinian 9.x: it ports every upstream Shipwright release to Switch within days, and the current build matches upstream 9.3.2. Needs your own ROM.",
       "source_links": [
         "https://github.com/timschneeb/Shipwright-Switch",
@@ -1011,13 +1023,13 @@
       "ports": [
         {
           "repo": "timschneeb/Shipwright-Switch",
-          "version": "v9.3.2-nx1",
+          "version": "v9.3.3-nx1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/timschneeb/Shipwright-Switch",
           "host": "github",
           "author": "timschneeb",
-          "released": "2026-12-07",
+          "released": "2026-12-22",
           "asset_hint": null
         },
         {
@@ -1088,13 +1100,13 @@
         },
         {
           "repo": "reflex909/2ship2harkinian-switch",
-          "version": "v5.0.1-v7.2",
+          "version": "v5.0.1-v7.4",
           "label": "Released",
           "is_main": false,
           "url": "https://github.com/reflex909/2ship2harkinian-switch",
           "host": "github",
           "author": "reflex909",
-          "released": "2026-12-12",
+          "released": "2026-12-22",
           "asset_hint": null
         },
         {
@@ -1226,7 +1238,7 @@
       "updated": "2026-11-27",
       "original": "GBA, 2004",
       "author": "HayatoG (tmc); NX fork Alexgg1014",
-      "switch_release": "v2.0.2, 27 Nov 2026",
+      "switch_release": "v2.0.4, 22 Dec 2026",
       "description": "The NX fork's v2.0.2 release ships tmc_aleks_ultimate_nx.nro.",
       "source_links": [
         "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
@@ -1235,13 +1247,13 @@
       "ports": [
         {
           "repo": "Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
-          "version": "v2.0.2",
+          "version": "v2.0.4",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
           "host": "github",
           "author": "HayatoG",
-          "released": "2026-11-27",
+          "released": "2026-12-22",
           "asset_hint": "tmc_aleks_ultimate_nx.nro"
         },
         {
@@ -1896,11 +1908,11 @@
       "stars": 33,
       "added": "2026-11-15",
       "first_release": "2026-11-06",
-      "latest_release": "2026-12-07",
+      "latest_release": "2026-12-22",
       "updated": "2026-12-07",
       "original": "N64 fan expansion (Smash Remix 2.0.1)",
       "author": "lucasliet",
-      "switch_release": "v2.0.1-port.16, 7 Dec 2026",
+      "switch_release": "v2.0.1-port.17, 22 Dec 2026",
       "description": "a separate entry from the BattleShipNX port of the original game above · needs your own US Super Smash Bros. 64 ROM and the Smash Remix patch (desktop build generates the .o2r). Updated to v2.0.1-port.16, major fixes including backdrop-only matches, Charge Smashes, combo meter and about 150 parity fixes. GitHub scrub find, in none of the master catalogues",
       "source_links": [
         "https://github.com/lucasliet/BattleShip-remix"
@@ -1908,13 +1920,13 @@
       "ports": [
         {
           "repo": "lucasliet/BattleShip-remix",
-          "version": "v2.0.1-port.16",
+          "version": "v2.0.1-port.17",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/lucasliet/BattleShip-remix",
           "host": "github",
           "author": "lucasliet",
-          "released": "2026-12-07",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -4158,11 +4170,11 @@
       "stars": 7,
       "added": "2026-12-14",
       "first_release": "2026-12-14",
-      "latest_release": "2026-12-20",
+      "latest_release": "2026-12-22",
       "updated": "2026-12-20",
       "original": "Wii, 2008",
       "author": "cosmicbrownieabuser (suitcase-switch)",
-      "switch_release": "v0.1.1, 20 Dec 2026, release ships per-region NRO builds (RUUE01, RUUK01, RUUP01)",
+      "switch_release": "v0.1.2, 22 Dec 2026, release ships per-region NRO builds (RUUE01, RUUK01, RUUP01)",
       "description": "Decompilation port built on the ACreTeam cf-decomp project (about 98 percent complete, bugs expected). Tested on a stock Switch OLED at a steady 60 FPS during most gameplay, with motion controls and Wii save support. Needs your own .iso or .rvz plus keys.bin. A Korean build (v0.1.0-KOR) is also available; its crash was traced to the undecompiled Korean keyboard, and with the author's fixed file the Korean build is confirmed working.",
       "source_links": [
         "https://github.com/cosmicbrownieabuser/suitcase-switch"
@@ -4170,13 +4182,13 @@
       "ports": [
         {
           "repo": "cosmicbrownieabuser/suitcase-switch",
-          "version": "v0.1.1",
+          "version": "v0.1.2",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/cosmicbrownieabuser/suitcase-switch",
           "host": "github",
           "author": "cosmicbrownieabuser",
-          "released": "2026-12-20",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -5555,8 +5567,8 @@
         },
         {
           "repo": "JatCool/sonic06-switch",
-          "version": "v0.2.0-alpha",
-          "label": "Early",
+          "version": "v1.0.1",
+          "label": "Released",
           "is_main": false,
           "url": "https://github.com/JatCool/sonic06-switch",
           "host": "github",
@@ -8459,7 +8471,7 @@
       "ports": [
         {
           "repo": "plv890/F-Cry3-NX",
-          "version": "v1.6",
+          "version": "v1.6a",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/plv890/F-Cry3-NX",
@@ -9216,17 +9228,18 @@
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 1,
+      "stars": 2,
       "added": "2026-12-07",
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-13",
+      "first_release": "2026-12-07",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Android, 2010",
       "author": "mzy1996 (SplinterCellConviction_nx)",
       "switch_release": "v0.0.1, 7 Dec 2026, source-build only; not yet run on hardware",
       "description": "Port of Gameloft’s Android version: the game’s own 32-bit ARM engine (libschp.so) runs as an AArch32 process over libnx32 with Mesa nouveau graphics. Per its README the 32-bit program and 64-bit launcher build and all 187 imports bind, but the first hardware run has not happened yet. Own Android 3.2.2 APK and game data required.",
       "source_links": [
-        "https://github.com/mzy1996/SplinterCellConviction_nx"
+        "https://github.com/mzy1996/SplinterCellConviction_nx",
+        "https://github.com/iqbalriz/splintercell_nx"
       ],
       "ports": [
         {
@@ -9239,6 +9252,17 @@
           "author": "mzy1996",
           "released": "2026-12-07",
           "asset_hint": null
+        },
+        {
+          "repo": "iqbalriz/splintercell_nx",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": false,
+          "url": "https://github.com/iqbalriz/splintercell_nx",
+          "host": "github",
+          "author": "iqbalriz",
+          "released": "2026-12-22",
+          "asset_hint": "splintercell_nx.nro"
         }
       ],
       "status_full": "WIP",
@@ -9305,7 +9329,7 @@
       "updated": "2026-12-22",
       "original": "Xbox",
       "author": "itouchdennis (scpt-nx)",
-      "switch_release": "v0.4.5, 22 Dec 2026, source-build only: no prebuilt NRO by design (a built NRO contains recompiled game code); you build your own NRO from your own copy with the included Docker builder",
+      "switch_release": "v0.4.7, 22 Dec 2026, source-build only: no prebuilt NRO by design (a built NRO contains recompiled game code); you build your own NRO from your own copy with the included Docker builder",
       "description": "Menus and the first missions are playable on hardware; later missions are untested.",
       "source_links": [
         "https://github.com/itouchdennis/scpt-nx"
@@ -9313,7 +9337,7 @@
       "ports": [
         {
           "repo": "itouchdennis/scpt-nx",
-          "version": "v0.4.5",
+          "version": "v0.4.7",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/itouchdennis/scpt-nx",
@@ -11827,11 +11851,11 @@
       "stars": 308,
       "added": null,
       "first_release": "2026-09-27",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox / Xbox 360",
       "author": "StevensND",
-      "switch_release": "v2.0.2, 21 Dec 2026, release ships nfsmw-nx.nro",
+      "switch_release": "v2.0.3, 22 Dec 2026, release ships nfsmw-nx.nro",
       "description": "Distinct from the 2012 Android loader port, which has its own card in this section.",
       "source_links": [
         "https://github.com/StevensND/nfsmw-nx"
@@ -11839,13 +11863,13 @@
       "ports": [
         {
           "repo": "StevensND/nfsmw-nx",
-          "version": "v2.0.2",
+          "version": "v2.0.3",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/StevensND/nfsmw-nx",
           "host": "github",
           "author": "StevensND",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": "nfsmw-nx.nro"
         }
       ],
@@ -13223,6 +13247,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-unreal-unreal-gold.webp"
+    },
+    {
+      "id": "port-ace-combat-6-fires-of-liberation",
+      "title": "Ace Combat 6: Fires of Liberation",
+      "group": "PC game source ports, classic era",
+      "console": "xbox360",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Simulation",
+      "genre2": "Action",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-22",
+      "first_release": "2026-12-22",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
+      "original": "Xbox 360, 2007",
+      "author": "Wivi2013 (gracemeria-nx)",
+      "switch_release": "v1.0.3, 22 Dec 2026, Playable; the web installer builds the package from your own game files",
+      "description": "A native ReXGlue static recompilation of the Xbox 360 flight combat game, rendered with deko3d. The release ships ac6-payload.zip, and the porter's web installer builds the Switch package in your browser from your own USA disc ISO plus Title Update 2, with DLC support. Per the README it runs without overclocking. No game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/Wivi2013/gracemeria-nx"
+      ],
+      "ports": [
+        {
+          "repo": "Wivi2013/gracemeria-nx",
+          "version": "v1.0.3",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/Wivi2013/gracemeria-nx",
+          "host": "github",
+          "author": "Wivi2013",
+          "released": "2026-12-22",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ace-combat-6-fires-of-liberation.webp"
     },
     {
       "id": "port-alien-shooter",
@@ -19668,6 +19733,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-geometry-wars-3.webp"
     },
     {
+      "id": "port-the-amazing-spider-man",
+      "title": "The Amazing Spider-Man",
+      "group": "The 2026 explosion, Android-loader ports",
+      "console": "xbox360",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": "Open World",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-22",
+      "first_release": "2026-12-22",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
+      "original": "Xbox 360, 2012",
+      "author": "daitama (re_tasm-nx)",
+      "switch_release": "v1.0.0, 22 Dec 2026, Playable; release ships re_tasm-nx.nro",
+      "description": "An unofficial native Switch port of the 2012 open world game by static recompilation (ReXGlue) with the reNut deko3d renderer, no emulation. Per the README it covers the whole game: story, open city and DLC challenges. Needs your own Xbox 360 disc files (title ID 415608B5), no game files are included. Repo starred.",
+      "source_links": [
+        "https://github.com/daitama/re_tasm-nx"
+      ],
+      "ports": [
+        {
+          "repo": "daitama/re_tasm-nx",
+          "version": "v1.0.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/daitama/re_tasm-nx",
+          "host": "github",
+          "author": "daitama",
+          "released": "2026-12-22",
+          "asset_hint": "re_tasm-nx.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-amazing-spider-man.webp"
+    },
+    {
       "id": "port-the-amazing-spider-man-2",
       "title": "The Amazing Spider-Man 2",
       "group": "The 2026 explosion, Android-loader ports",
@@ -26091,25 +26197,25 @@
       "stars": 23,
       "added": "2026-12-13",
       "first_release": "2026-12-12",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox, 2004",
       "author": "dukeflywalker (h2nx)",
-      "switch_release": "v1.0.4, 15 Dec 2026, full release",
-      "description": "Static recompilation of the original Xbox Halo 2, built on dalves408's halo2-recomp and the xboxrecomp toolkit. Version v1.0.4 (15 Dec 2026) is a full release: no ready-made build is published on purpose, a finished build contains game code, so the setup builds your own from your own USA or Europe disc image with one command. The author reports the campaign played on a real Switch from the Armory through part of The Arbiter at 30 fps, with an experimental interpolated 60 fps mode when docked, 1080p docked and 720p handheld with dynamic resolution, true 16:9 widescreen, and working split-screen multiplayer and saves. Levels after The Arbiter are untested on Switch, and online play and System Link are not done yet.",
+      "switch_release": "v1.1.0, 22 Dec 2026, full release; the release ships h2nx-setup.exe, an installer",
+      "description": "Static recompilation of the original Xbox Halo 2, built on dalves408's halo2-recomp and the xboxrecomp toolkit. Version v1.1.0 (22 Dec 2026) is a full release: no ready-made build is published on purpose, a finished build contains game code, so the setup builds your own from your own USA or Europe disc image with one command. The author reports the campaign played on a real Switch from the Armory through part of The Arbiter at 30 fps, with an experimental interpolated 60 fps mode when docked, 1080p docked and 720p handheld with dynamic resolution, true 16:9 widescreen, and working split-screen multiplayer and saves. Levels after The Arbiter are untested on Switch, and online play and System Link are not done yet.",
       "source_links": [
         "https://github.com/dukeflywalker/h2nx"
       ],
       "ports": [
         {
           "repo": "dukeflywalker/h2nx",
-          "version": "v1.0.4",
+          "version": "v1.1.0",
           "label": "Playable",
           "is_main": true,
           "url": "https://github.com/dukeflywalker/h2nx",
           "host": "github",
           "author": "dukeflywalker",
-          "released": "2026-12-15",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -27465,26 +27571,26 @@
       "stars": 13,
       "added": "2026-11-23",
       "first_release": "2026-11-22",
-      "latest_release": "2026-12-01",
-      "updated": "2026-12-10",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Xbox 360, 2009",
       "author": "ramonDias07 (XMOW-nx)",
-      "switch_release": "v1.0, 1 Dec 2026, release ships XMOW.nro (build 0.1.39) + installer",
-      "description": "Static recompilation (ReXGlue, deko3d, gears2-nx app layer). v1.0 (build 0.1.39), 1 Dec 2026, tested on a physical Switch, with a PGO + LTO-optimised build (average 28.9 → 29.8 FPS in the author's tests over 0.1.34s). The author has said the “final version” wording on 0.1.34s was a mistake: from v1.0 on, updates are mainly bug fixes.\n\nEarlier builds (to v0.1.16, 22 Nov 2026) were source-only WIP and reached gameplay on real hardware at 15–28 FPS with image defects; the author reported the first level playable in build 0.1.27 (25 Nov 2026) ahead of this release.",
+      "switch_release": "v1.1, 22 Dec 2026, release ships XMOW-nx-v1.1.zip + installer",
+      "description": "Static recompilation (ReXGlue, deko3d, gears2-nx app layer). v1.1, 22 Dec 2026, following v1.0 (build 0.1.39) of 1 Dec 2026, tested on a physical Switch, with a PGO + LTO-optimised build (average 28.9 → 29.8 FPS in the author's tests over 0.1.34s). The author has said the “final version” wording on 0.1.34s was a mistake: from v1.0 on, updates are mainly bug fixes.\n\nEarlier builds (to v0.1.16, 22 Nov 2026) were source-only WIP and reached gameplay on real hardware at 15–28 FPS with image defects; the author reported the first level playable in build 0.1.27 (25 Nov 2026) ahead of this release.",
       "source_links": [
         "https://github.com/ramonDias07/XMOW-nx"
       ],
       "ports": [
         {
           "repo": "ramonDias07/XMOW-nx",
-          "version": "v1.0",
+          "version": "v1.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/ramonDias07/XMOW-nx",
           "host": "github",
           "author": "ramonDias07",
-          "released": "2026-12-01",
-          "asset_hint": "XMOW.nro"
+          "released": "2026-12-22",
+          "asset_hint": null
         }
       ],
       "status_full": "Released",
@@ -29106,6 +29212,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-all-stars.webp"
     },
     {
+      "id": "port-wwe-smackdown-here-comes-the-pain",
+      "title": "WWE SmackDown! Here Comes the Pain",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "ps2",
+      "status": "released",
+      "status_label": "Playable",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Sports",
+      "genre2": "Fighting",
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-22",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-22",
+      "original": "PlayStation 2, 2003 (Europe, SLES-52036)",
+      "author": "youlaX (hctp-nx)",
+      "switch_release": "Playable; the web installer builds the package from your own disc, no GitHub release",
+      "description": "The game's program is translated ahead of time to native Switch code on deko3d, built on ps22switch. The web installer builds the Switch package from your own European disc ISO. Per the README, matches run at full speed (50 fps, the European game's own speed) at stock clocks, entrances run at 25 fps, and one fault is known: a see-through grey rectangle can show on the ring mat. No game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/youlaX/hctp-nx"
+      ],
+      "ports": [
+        {
+          "repo": "youlaX/hctp-nx",
+          "version": null,
+          "label": "Playable",
+          "is_main": true,
+          "url": "https://github.com/youlaX/hctp-nx",
+          "host": "github",
+          "author": "youlaX",
+          "released": "2026-12-22",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Playable",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-smackdown-here-comes-the-pain.webp"
+    },
+    {
       "id": "port-wwe-smackdown-vs-raw-2011",
       "title": "WWE SmackDown vs. Raw 2011",
       "group": "The 2026 explosion, static recompilations",
@@ -30117,11 +30264,11 @@
       "stars": 1,
       "added": null,
       "first_release": "2026-09-14",
-      "latest_release": "2026-11-19",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "PS2",
       "author": "fildicio (Jak Project Switch / OpenGOAL adaptation)",
-      "switch_release": "Oct 2026; latest beta v1.1.4-Beta-deko3D, 23 Nov 2026",
+      "switch_release": "Oct 2026; latest beta v1.1.7-Beta-deko3D, 22 Dec 2026",
       "description": "Note on the fildicio releases: the v.1.1.4-Beta-deko3D release carries extractor archives only; the NROs were last included in v.1.1.3 and v.1.1.2. All three games bootable, native .nro, 540p/720p internal; beta NROs + extraction tools [AR]. (A native Jak port was long considered blocked because OpenGOAL targeted x86, not ARM, this is a separate adaptation, not upstream OpenGOAL.)",
       "source_links": [
         "https://github.com/fildicio/jak-project-nx",
@@ -30131,13 +30278,13 @@
       "ports": [
         {
           "repo": "fildicio/jak-project-nx",
-          "version": "v1.1.4-Beta",
+          "version": "v1.1.7-Beta",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/fildicio/jak-project-nx",
           "host": "github",
           "author": "fildicio",
-          "released": "2026-11-23",
+          "released": "2026-12-22",
           "asset_hint": null
         },
         {
@@ -30171,8 +30318,8 @@
       "stars": 43,
       "added": null,
       "first_release": "2026-09-14",
-      "latest_release": "2026-11-19",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "PS2",
       "author": "fildicio (Jak Project Switch / OpenGOAL adaptation)",
       "switch_release": "Oct 2026",
@@ -30213,8 +30360,8 @@
       "stars": 43,
       "added": null,
       "first_release": "2026-09-14",
-      "latest_release": "2026-11-19",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "PS2",
       "author": "fildicio (Jak Project Switch / OpenGOAL adaptation)",
       "switch_release": "Oct 2026",
@@ -40159,6 +40306,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-2.webp"
     },
     {
+      "id": "port-mass-effect-3",
+      "title": "Mass Effect 3",
+      "group": "In development / announced",
+      "console": "xbox360",
+      "status": "wip",
+      "status_label": "WIP",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "RPG",
+      "genre2": "Shooter",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-22",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-22",
+      "original": "Xbox 360, 2012",
+      "author": "VibePorter (Palaven)",
+      "switch_release": "WIP, source-build only, no releases yet",
+      "description": "A static recompilation of the Xbox 360 version via ReXGlue, with deko3d and Vulkan rendering, by the author of the Mass Effect 2 Lazarus port. It builds from your own Xbox 360 copy plus Title Update 6, with detailed build and install docs in the repo. No public build yet, and no game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/VibePorter/Palaven"
+      ],
+      "ports": [
+        {
+          "repo": "VibePorter/Palaven",
+          "version": null,
+          "label": "WIP",
+          "is_main": true,
+          "url": "https://github.com/VibePorter/Palaven",
+          "host": "github",
+          "author": "VibePorter",
+          "released": null,
+          "asset_hint": null
+        }
+      ],
+      "status_full": "WIP",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-3.webp"
+    },
+    {
       "id": "port-singularity",
       "title": "Singularity",
       "group": "In development / announced",
@@ -40614,32 +40802,44 @@
       "title": "Summer Carnival ’92: Recca",
       "group": "In development / announced",
       "console": "nes",
-      "status": "wip",
-      "status_label": "WIP",
-      "status_note": "source-build only",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
       "method": "Static recompilation · NESRecomp",
       "playable": false,
       "genre": "Shooter",
       "genre2": null,
       "multiplayer": null,
-      "stars": 1,
+      "stars": 3,
       "added": "2026-12-08",
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-12",
+      "first_release": "2026-12-22",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "NES / Famicom, 1992",
-      "author": "sodasoba1 (Summer-Carnival-92-Recca-Recomp)",
-      "switch_release": "WIP, source-build only, no releases; the documented devkitPro/libnx build produces recca.nro",
-      "description": "Static recompilation (“ReccaNX”, via NESRecomp). Needs your own clean Japanese ROM; docked and handheld behaviour still needs hardware validation per its README.",
+      "author": "sodasoba1 (ReccaNX)",
+      "switch_release": "v1.0, 22 Dec 2026, Playable; the kit builds recca.nro from your own Japanese ROM",
+      "description": "A builder kit (release v1.0, 22 Dec 2026, asset ReccaNX-kit.zip) that builds recca.nro from your own clean Japanese ROM on a PC; the README carries photos of the game running on a Switch. It becomes the main port in this run: it is a full Playable release while the earlier Recomp repo below is still WIP with no build. Needs your own ROM, no game files are included. Repo starred.",
       "source_links": [
+        "https://github.com/sodasoba1/ReccaNX",
         "https://github.com/sodasoba1/Summer-Carnival-92-Recca-Recomp"
       ],
       "ports": [
         {
+          "repo": "sodasoba1/ReccaNX",
+          "version": "v1.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/sodasoba1/ReccaNX",
+          "host": "github",
+          "author": "sodasoba1",
+          "released": "2026-12-22",
+          "asset_hint": "recca.nro"
+        },
+        {
           "repo": "sodasoba1/Summer-Carnival-92-Recca-Recomp",
           "version": null,
           "label": "WIP",
-          "is_main": true,
+          "is_main": false,
           "url": "https://github.com/sodasoba1/Summer-Carnival-92-Recca-Recomp",
           "host": "github",
           "author": "sodasoba1",
@@ -40647,7 +40847,7 @@
           "asset_hint": "recca.nro"
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-summer-carnival-92-recca.webp"
     },
     {
@@ -40748,11 +40948,11 @@
       "stars": 2,
       "added": "2026-12-10",
       "first_release": "2026-12-20",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Nintendo 64, 1998",
       "author": "Hellsing (sssv-nx)",
-      "switch_release": "v1.0.1, 21 Dec 2026, Playable; release ships sssv-nx-1.0.1.zip and sssv-nx.nro, bring your own US 1.0 N64 ROM",
+      "switch_release": "v1.1.0, 22 Dec 2026, Playable; release ships sssv-nx-1.1.0.zip and sssv-nx.nro, bring your own US 1.0 N64 ROM",
       "description": "Native Switch port built by recompiling the N64 game's code to ARM64, reusing SSSV_Recomp's output. The v1.0.0 release (20 Dec 2026) is the first public build: the Switch verifies your own US 1.0 ROM and prepares the game data on device, with music, sound effects and speech included. The release notes say a full playthrough has not been verified, so the completable flag is not set.",
       "source_links": [
         "https://github.com/Hellsing/sssv-nx"
@@ -40760,13 +40960,13 @@
       "ports": [
         {
           "repo": "Hellsing/sssv-nx",
-          "version": "v1.0.1",
+          "version": "v1.1.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Hellsing/sssv-nx",
           "host": "github",
           "author": "Hellsing",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": "sssv-nx.nro"
         }
       ],
@@ -41229,6 +41429,24 @@
       "source_link": "https://github.com/Olmectron/3ds-nx",
       "source_links": [
         "https://github.com/Olmectron/3ds-nx"
+      ]
+    },
+    {
+      "name": "nds-nx",
+      "group": "Multi-game tools",
+      "game": "Nintendo DS games on Switch 1 (multi-game)",
+      "author": "toxicUnicorn",
+      "needs": "Your own dumped DS games and a hacked Switch 1",
+      "status": "Early",
+      "version": "v0.4.0",
+      "release": "v0.4.0, Dec 22, 2026",
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "checked_text": "Checked Dec 22, 2026",
+      "description": "Static recompilation tool that turns your own Nintendo DS game dumps into native Switch NROs (ARM to C++ to AArch64, deko3d via the ndskit runtime), the DS analogue of 3ds-nx above. The v0.4.0 release (Dec 22, 2026) ships a Windows installer, nds-nx-0.4.0-setup.exe, that builds the NRO from your own dump.",
+      "source_link": "https://github.com/toxicUnicorn/nds-nx",
+      "source_links": [
+        "https://github.com/toxicUnicorn/nds-nx"
       ]
     },
     {
