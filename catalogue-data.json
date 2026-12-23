@@ -2,13 +2,13 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-22",
-    "generated_at": "2026-12-23T04:05:10+00:00",
-    "page_sha256": "c379768c2ba0e1887d984249268bf2c64b1cdbb3e6732bb8df2d566baabacc95",
+    "generated": "2026-12-23",
+    "generated_at": "2026-12-23T10:42:23+00:00",
+    "page_sha256": "a3753266b07785a3eb4d1474c1916a130134c88c4af4d67dca1ab282aeea5856",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 937,
+      "games": 942,
       "mods_and_tools": 73
     }
   },
@@ -2088,7 +2088,7 @@
       "updated": null,
       "original": "Wii",
       "author": null,
-      "switch_release": "KartPadNX 0.6.0, 14 Dec 2026",
+      "switch_release": "KartPadNX 0.6.1, 23 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/KawaiiBunga/KartPadNX"
@@ -2096,13 +2096,13 @@
       "ports": [
         {
           "repo": "KawaiiBunga/KartPadNX",
-          "version": "v0.6.0",
+          "version": "v0.6.1",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/KawaiiBunga/KartPadNX",
           "host": "github",
           "author": "KawaiiBunga",
-          "released": "2026-12-14",
+          "released": "2026-12-23",
           "asset_hint": null
         }
       ],
@@ -2607,11 +2607,11 @@
       "stars": 237,
       "added": null,
       "first_release": "2026-10-05",
-      "latest_release": "2026-12-20",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "GameCube",
       "author": null,
-      "switch_release": "v1.2.1 (latest full release), 20 Dec 2026",
+      "switch_release": "v1.2.2 (latest full release), 22 Dec 2026",
       "description": "dusklight v1.2.0, plus forks.\n\nA Dusklight-based Switch edition whose releases ship dusklight.nro, with online co-op and cross-save; you supply your own GameCube/Wii disc dump.\n\nAdditional repo, dusklight (hayatog): Released the upstream dusklight project these Switch editions build on; its Switch line is at switch-v1.4.3. github.com/hayatog/dusklight",
       "source_links": [
         "https://github.com/hayatog/dusklight",
@@ -2621,13 +2621,13 @@
       "ports": [
         {
           "repo": "Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
-          "version": "v1.2.1",
+          "version": "v1.2.2",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
           "host": "github",
           "author": "Alexgg1014",
-          "released": "2026-12-20",
+          "released": "2026-12-22",
           "asset_hint": "dusklight.nro"
         },
         {
@@ -3063,14 +3063,14 @@
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 3,
+      "stars": 5,
       "added": "2026-12-22",
       "first_release": "2026-12-21",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-22",
+      "updated": "2026-12-22",
       "original": "Wii, 2007",
       "author": "jrigdon1 (MP3nx)",
-      "switch_release": "v0.1-build38, 21 Dec 2026, Early; release ships Prime3NX-kit.zip, a builder kit, no prebuilt NRO",
+      "switch_release": "v0.2-build39, 22 Dec 2026, Early; release ships Prime3NX-kit.zip, a builder kit, no prebuilt NRO",
       "description": "A builder kit that turns your own Wii disc (USA RM3E01) into a Switch homebrew NRO: the game's PowerPC code is translated to C++ and compiled for Switch, with Aurora rendering on deko3d. No prebuilt binary and no game files are included. Found by the porter watch. Repo starred.",
       "source_links": [
         "https://github.com/jrigdon1/MP3nx"
@@ -3078,13 +3078,13 @@
       "ports": [
         {
           "repo": "jrigdon1/MP3nx",
-          "version": "v0.1-build38",
+          "version": "v0.2-build39",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/jrigdon1/MP3nx",
           "host": "github",
           "author": "jrigdon1",
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "asset_hint": null
         }
       ],
@@ -5699,14 +5699,14 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": "online",
-      "stars": 128,
+      "stars": 127,
       "added": null,
       "first_release": "2026-11-12",
-      "latest_release": "2026-12-20",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "GameCube",
       "author": "teclilla18 (sonic-riders-recomp · RidersRebuilt)",
-      "switch_release": "RidersRebuilt v0.15.5, 20 Dec 2026, release ships SonicRiders-Switch-Setup-v0.15.5.zip",
+      "switch_release": "RidersRebuilt v0.15.6, 23 Dec 2026, release ships SonicRiders-Switch-Setup-v0.15.6.zip",
       "description": null,
       "source_links": [
         "https://github.com/teclilla18/sonic-riders-recomp"
@@ -5714,13 +5714,13 @@
       "ports": [
         {
           "repo": "teclilla18/sonic-riders-recomp",
-          "version": "v0.15.5",
+          "version": "v0.15.6",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/teclilla18/sonic-riders-recomp",
           "host": "github",
           "author": "teclilla18",
-          "released": "2026-12-20",
+          "released": "2026-12-23",
           "asset_hint": null
         }
       ],
@@ -13305,14 +13305,15 @@
       "stars": 1,
       "added": "2026-12-22",
       "first_release": "2026-12-22",
-      "latest_release": "2026-12-22",
-      "updated": "2026-12-22",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "PC, 2003",
       "author": "BanhMi93P (alien-shooter-nx)",
       "switch_release": "v1.0, 22 Dec 2026, Playable; release ships alien_shooter-nx-v1.0.zip and alien_shooter-nx.nro",
       "description": "A 1:1 x86-32 static recompilation of Sigma Team's isometric shooter (Alien Shooter v1.2), rendered with deko3d at 1280x720. Needs your own PC copy, no game files are included. Found by the porter watch. Repo starred.",
       "source_links": [
-        "https://github.com/BanhMi93P/alien-shooter-nx"
+        "https://github.com/BanhMi93P/alien-shooter-nx",
+        "https://github.com/Bonanno1234/AlienShooter-NX"
       ],
       "ports": [
         {
@@ -13325,6 +13326,17 @@
           "author": "BanhMi93P",
           "released": "2026-12-22",
           "asset_hint": "alien_shooter-nx.nro"
+        },
+        {
+          "repo": "Bonanno1234/AlienShooter-NX",
+          "version": "v1.0.0",
+          "label": "Released",
+          "is_main": false,
+          "url": "https://github.com/Bonanno1234/AlienShooter-NX",
+          "host": "github",
+          "author": "Bonanno1234",
+          "released": "2026-12-23",
+          "asset_hint": "AlienShooter.nro"
         }
       ],
       "status_full": "Released",
@@ -20018,11 +20030,11 @@
       "stars": 5,
       "added": "2026-12-08",
       "first_release": "2026-12-08",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "PC / Android MMO",
       "author": "BanhMi93P (9dragons-nx)",
-      "switch_release": "v1.0.7, 21 Dec 2026, release ships 9dragons_nx_v1.0.7_base.zip plus pack zips",
+      "switch_release": "v1.0.8, 23 Dec 2026, release ships 9dragons_nx_v1.0.8_base.zip plus pack zips",
       "description": "Offline single-player port of the martial-arts MMO: an Android-ARM64 runtime layer on libnx/deko3d runs the game against a local fake server, character creation, maps, combat, quests and saves all work locally. Needs your own game files.",
       "source_links": [
         "https://github.com/BanhMi93P/9dragons-nx"
@@ -20030,13 +20042,13 @@
       "ports": [
         {
           "repo": "BanhMi93P/9dragons-nx",
-          "version": "v1.0.7",
+          "version": "v1.0.8",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/9dragons-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-21",
+          "released": "2026-12-23",
           "asset_hint": null
         }
       ],
@@ -23708,6 +23720,182 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nova-2.webp"
     },
     {
+      "id": "port-vu-kiem-offline",
+      "title": "Vu Kiem Offline",
+      "group": "The 2026 explosion, Android-loader ports",
+      "console": "android",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Android runtime layer",
+      "playable": false,
+      "genre": "RPG",
+      "genre2": "Action",
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-23",
+      "first_release": "2026-12-23",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
+      "original": "Android",
+      "author": "BanhMi93P (vukiem-nx)",
+      "switch_release": "v1.36, 23 Dec 2026, Playable; release ships vukiem_nx.nro plus base and data packages",
+      "description": "Offline Switch port of DB Game's Vietnamese martial arts RPG (Android arm64 v1.36). The Android client and a local server both run on the Switch over loopback, so the game plays fully offline, with SDL2 audio, full Vietnamese fonts, the on-screen keyboard and Switch controls, and the game's companion bot systems kept. The release ships vukiem_nx.nro with the base and data packages. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/BanhMi93P/vukiem-nx"
+      ],
+      "ports": [
+        {
+          "repo": "BanhMi93P/vukiem-nx",
+          "version": "v1.36",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/BanhMi93P/vukiem-nx",
+          "host": "github",
+          "author": "BanhMi93P",
+          "released": "2026-12-23",
+          "asset_hint": "vukiem_nx.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-vu-kiem-offline.webp"
+    },
+    {
+      "id": "port-megabonk",
+      "title": "Megabonk",
+      "group": "The 2026 explosion, Android-loader ports",
+      "console": "pc android",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Android loader",
+      "playable": false,
+      "genre": "Action",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 3,
+      "added": "2026-12-23",
+      "first_release": "2026-12-23",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
+      "original": "PC / Android",
+      "author": "BanhMi93P (megabonk-nx)",
+      "switch_release": "v1.0.1, 23 Dec 2026, Playable; release ships megabonk_nx.nro",
+      "description": "Runs Megabonk on Switch through OpenBonk 0.1.45, an Android Unity IL2CPP compatibility loader. The release ships megabonk_nx.nro. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/BanhMi93P/megabonk-nx",
+        "https://github.com/falk/openbonk-nx"
+      ],
+      "ports": [
+        {
+          "repo": "BanhMi93P/megabonk-nx",
+          "version": "v1.0.1",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/BanhMi93P/megabonk-nx",
+          "host": "github",
+          "author": "BanhMi93P",
+          "released": "2026-12-23",
+          "asset_hint": "megabonk_nx.nro"
+        },
+        {
+          "repo": "falk/openbonk-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": false,
+          "url": "https://github.com/falk/openbonk-nx",
+          "host": "github",
+          "author": "falk",
+          "released": null,
+          "asset_hint": "openbonk-unity.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-megabonk.webp"
+    },
+    {
+      "id": "port-fate-seeker",
+      "title": "Fate Seeker",
+      "group": "The 2026 explosion, Android-loader ports",
+      "console": "pc",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "PC2Android wrapper",
+      "playable": false,
+      "genre": "RPG",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-23",
+      "first_release": "2026-12-23",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
+      "original": "PC",
+      "author": "BanhMi93P (fate-seeker-nx)",
+      "switch_release": "v1.0, 23 Dec 2026, Playable; release ships fate_seeker_nx.nro",
+      "description": "A PC2Android wrapper port of the wuxia martial arts RPG, with native deko3d rendering. The release ships fate_seeker_nx.nro and a map fix. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/BanhMi93P/fate-seeker-nx"
+      ],
+      "ports": [
+        {
+          "repo": "BanhMi93P/fate-seeker-nx",
+          "version": "v1.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/BanhMi93P/fate-seeker-nx",
+          "host": "github",
+          "author": "BanhMi93P",
+          "released": "2026-12-23",
+          "asset_hint": "fate_seeker_nx.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fate-seeker.webp"
+    },
+    {
+      "id": "port-six-guns",
+      "title": "Six Guns",
+      "group": "The 2026 explosion, Android-loader ports",
+      "console": "android",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Android loader",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": "Open World",
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-23",
+      "first_release": "2026-11-16",
+      "latest_release": "2026-11-18",
+      "updated": "2026-11-18",
+      "original": "Android (Gameloft)",
+      "author": "jorgechavezxyz (SixGuns-NX)",
+      "switch_release": "v0.1.4-preview, 18 Nov 2026, Early (prerelease); release ships sixguns.nro",
+      "description": "An Android-engine loader for Gameloft's western open-world shooter, with controller support, adapted menus, LAN multiplayer and mods, plus a Windows and macOS SD Builder. Needs your own game files, no game files are included. Released in November and found by this run's GitHub scrub. Repo starred.",
+      "source_links": [
+        "https://github.com/jorgechavezxyz/SixGuns-NX"
+      ],
+      "ports": [
+        {
+          "repo": "jorgechavezxyz/SixGuns-NX",
+          "version": "v0.1.4-preview",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/jorgechavezxyz/SixGuns-NX",
+          "host": "github",
+          "author": "jorgechavezxyz",
+          "released": "2026-11-18",
+          "asset_hint": "sixguns.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-six-guns.webp"
+    },
+    {
       "id": "port-genshin-impact",
       "title": "Genshin Impact",
       "group": "The 2026 explosion, Android-loader ports",
@@ -26720,6 +26908,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-godfather.webp"
+    },
+    {
+      "id": "port-mortal-kombat-deception",
+      "title": "Mortal Kombat: Deception",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "gamecube",
+      "status": "released",
+      "status_label": "Playable",
+      "status_note": null,
+      "method": "Native port",
+      "playable": false,
+      "genre": "Fighting",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-23",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-23",
+      "original": "GameCube, 2005",
+      "author": "youlaX (mkdeception-nx)",
+      "switch_release": "Playable; the web installer builds the game from your own USA disc image (GQNE5D), no GitHub release",
+      "description": "The GameCube game's code is translated ahead of time to C++ and drawn with deko3d, not an emulator. The web installer builds the game in your browser from your own USA disc image. Per the README, play was measured at 59.8 fps on average over ten minutes on one Switch. No game files are included. Found by the porter watch. Repo starred.",
+      "source_links": [
+        "https://github.com/youlaX/mkdeception-nx"
+      ],
+      "ports": [
+        {
+          "repo": "youlaX/mkdeception-nx",
+          "version": null,
+          "label": "Playable",
+          "is_main": true,
+          "url": "https://github.com/youlaX/mkdeception-nx",
+          "host": "github",
+          "author": "youlaX",
+          "released": "2026-12-23",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Playable",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mortal-kombat-deception.webp"
     },
     {
       "id": "port-mortal-kombat-shaolin-monks",
@@ -34232,11 +34461,11 @@
       "stars": 6,
       "added": "2026-12-08",
       "first_release": "2026-12-08",
-      "latest_release": "2026-12-20",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "Xbox 360, 2007",
       "author": "iqbalriz (kanelynch-nx)",
-      "switch_release": "v1.0.1, 20 Dec 2026, release ships kanelynch-nx.nro",
+      "switch_release": "v1.0.2, 23 Dec 2026, release ships kanelynch-nx.nro",
       "description": "Static recompilation (ReXGlue, Renut renderer on deko3d). The release ships kanelynch-nx.nro; a web installer builds the package from your own Xbox 360 disc plus Title Update #2. Campaign, split-screen co-op and Fragile Alliance via System Link; 720p, up to 60 FPS.",
       "source_links": [
         "https://github.com/iqbalriz/kanelynch-nx"
@@ -34244,13 +34473,13 @@
       "ports": [
         {
           "repo": "iqbalriz/kanelynch-nx",
-          "version": "v1.0.1",
+          "version": "v1.0.2",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/iqbalriz/kanelynch-nx",
           "host": "github",
           "author": "iqbalriz",
-          "released": "2026-12-20",
+          "released": "2026-12-23",
           "asset_hint": "kanelynch-nx.nro"
         }
       ],
@@ -35146,25 +35375,25 @@
       "stars": 1,
       "added": "2026-12-22",
       "first_release": "2026-12-22",
-      "latest_release": "2026-12-22",
-      "updated": "2026-12-22",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "Dreamcast, 1999",
       "author": "MasterOfPorting (HOTD2-NX, repo gserect-gif)",
-      "switch_release": "v9.6, 22 Dec 2026, Playable; release ships hotd2.nro",
-      "description": "Unofficial homebrew port of Sega's light gun shooter. The v9.6 release (22 Dec 2026) ships hotd2.nro, with gyro and stick aiming and local two-player support. Needs your own Dreamcast USA v1.001 game files, no game data included. Repo starred.",
+      "switch_release": "1.1.0, 23 Dec 2026, Playable; release ships hotd2.nro",
+      "description": "Unofficial homebrew port of Sega's light gun shooter. The newest release, 1.1.0 (23 Dec 2026), ships hotd2.nro, with gyro and stick aiming and local two-player support. The repo's first release is tagged v9.6 (22 Dec 2026), so its tag numbering is inconsistent. Needs your own Dreamcast USA v1.001 game files, no game data included. Repo starred.",
       "source_links": [
         "https://github.com/gserect-gif/HOTD2-NX"
       ],
       "ports": [
         {
           "repo": "gserect-gif/HOTD2-NX",
-          "version": "v9.6",
+          "version": "1.1.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/gserect-gif/HOTD2-NX",
           "host": "github",
           "author": "MasterOfPorting",
-          "released": "2026-12-22",
+          "released": "2026-12-23",
           "asset_hint": "hotd2.nro"
         }
       ],
@@ -37043,14 +37272,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 497,
+      "stars": 495,
       "added": null,
       "first_release": "2026-08-08",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "GBC",
       "author": null,
-      "switch_release": "v0.8.75, 21 Dec 2026",
+      "switch_release": "v0.8.80, 23 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/UNDERdecoded/Gen2Recomped"
@@ -37058,13 +37287,13 @@
       "ports": [
         {
           "repo": "UNDERdecoded/Gen2Recomped",
-          "version": "v0.8.75",
+          "version": "v0.8.80",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/UNDERdecoded/Gen2Recomped",
           "host": "github",
           "author": "UNDERdecoded",
-          "released": "2026-12-21",
+          "released": "2026-12-23",
           "asset_hint": null
         }
       ],
@@ -38188,21 +38417,21 @@
       "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
       "console": "ds",
       "status": "wip",
-      "status_label": "WIP",
-      "status_note": "unverified",
+      "status_label": "Early",
+      "status_note": null,
       "method": "Decompilation port",
       "playable": false,
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 195,
+      "stars": 199,
       "added": "2026-12-08",
       "first_release": "2026-12-06",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "Nintendo DS, 2010",
       "author": "Project-Holon (eidos)",
-      "switch_release": "v0.2.13, 19 Dec 2026, WIP",
+      "switch_release": "v0.3.0, 23 Dec 2026, Early",
       "description": "Unverified: native decompilation port. The releases ship a Switch build, but the project itself says that build is tested in emulators only, hardware verification is still pending. Needs your own ROM.",
       "source_links": [
         "https://github.com/Project-Holon/eidos"
@@ -38210,17 +38439,17 @@
       "ports": [
         {
           "repo": "Project-Holon/eidos",
-          "version": "v0.2.13",
-          "label": "WIP",
+          "version": "v0.3.0",
+          "label": "Early",
           "is_main": true,
           "url": "https://github.com/Project-Holon/eidos",
           "host": "github",
           "author": "Project-Holon",
-          "released": "2026-12-19",
+          "released": "2026-12-23",
           "asset_hint": null
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-black-and-white.webp"
     },
     {
@@ -39353,8 +39582,8 @@
       "stars": 10,
       "added": "2026-12-13",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-20",
-      "updated": "2026-12-20",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "PC, 2016",
       "author": "zxkzxx (SVPC-NX)",
       "switch_release": "1.0.1, 20 Dec 2026, release ships SVPC-NX-1.0.1.zip with an on-device launcher; your own game files required",
@@ -39377,13 +39606,13 @@
         },
         {
           "repo": "BlackDes1/SAMPI-NX",
-          "version": "v0.2.0",
+          "version": "v0.30",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/BlackDes1/SAMPI-NX",
           "host": "github",
           "author": "BlackDes1",
-          "released": "2026-12-20",
+          "released": "2026-12-23",
           "asset_hint": "smapi_nx.nro"
         }
       ],
@@ -41165,11 +41394,11 @@
       "stars": 1,
       "added": "2026-12-21",
       "first_release": "2026-12-21",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-23",
+      "updated": "2026-12-23",
       "original": "Xbox 360, 2013",
       "author": "iqbalriz (spongebob-nx)",
-      "switch_release": "v1.0.0, 21 Dec 2026, Playable; the web installer builds the full package from your own Xbox 360 copy",
+      "switch_release": "v1.0.1, 23 Dec 2026, Playable; the web installer builds the full package from your own Xbox 360 copy",
       "description": "Xbox 360 static recompilation (ReXGlue, Renut on deko3d) with the whole game recompiled, both code modules, at 1280x720 up to 60 FPS, with local co-op for up to 4 players. The web installer builds the full switch/spongebob-nx/ package from your own Xbox 360 copy; the release NRO on its own is for updating an installed copy. No completable statement, so the completable flag is not set. Found by the porter watch. A different game from The SpongeBob SquarePants Movie, listed separately.",
       "source_links": [
         "https://github.com/iqbalriz/spongebob-nx"
@@ -41177,13 +41406,13 @@
       "ports": [
         {
           "repo": "iqbalriz/spongebob-nx",
-          "version": "v1.0.0",
+          "version": "v1.0.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/iqbalriz/spongebob-nx",
           "host": "github",
           "author": "iqbalriz",
-          "released": "2026-12-21",
+          "released": "2026-12-23",
           "asset_hint": null
         }
       ],
@@ -42070,11 +42299,11 @@
       "author": "granule256",
       "needs": "The Binding of Isaac: Repentance on Switch (the NX version).",
       "status": "Released",
-      "version": "v2.0.0",
-      "release": "v2.0.0, 12 Dec 2026",
+      "version": "v2.1.2",
+      "release": "v2.1.2, 23 Dec 2026",
       "added": "2026-12-11",
-      "checked": "2026-12-22",
-      "checked_text": "Checked Dec 22, 2026",
+      "checked": "2026-12-23",
+      "checked_text": "Checked Dec 23, 2026",
       "description": "Compatibility layer that runs PC Lua mods for The Binding of Isaac: Repentance on Switch, with a mod menu, APIs, resource loading and compatibility fixes.",
       "source_link": "https://github.com/granule256/isaac-mod-runtime",
       "source_links": [
@@ -42574,11 +42803,11 @@
       "author": "mugenrei",
       "needs": "Shin Megami Tensei V: Vengeance 1.0.3 on Switch 1 with Atmosphere.",
       "status": "Released",
-      "version": "1.2.0",
-      "release": "1.2.0, 20 Dec 2026",
+      "version": "2026.0281",
+      "release": "2026.0281, 23 Dec 2026",
       "added": "2026-12-20",
-      "checked": "2026-12-22",
-      "checked_text": "Checked Dec 22, 2026",
+      "checked": "2026-12-23",
+      "checked_text": "Checked Dec 23, 2026",
       "description": "Mod loader for Shin Megami Tensei V: Vengeance: loads JSON mods that change stats, skills, fusions, names, cameras and demon sizes, and Lua mods that script reactions to the game, so mods no longer fight over the same game tables.",
       "source_link": "https://github.com/mugenrei/infinifusion",
       "source_links": [
