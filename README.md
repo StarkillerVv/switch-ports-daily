@@ -21,14 +21,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-24**, 20 new ports, catalogue now 970 games ([full day](findings/2026-12-24.md))
+**2026-12-24**, 23 new ports, catalogue now 973 games ([full day](findings/2026-12-24.md))
 
 - **Beach Head 2002** (PC), v1.0, Playable
 - **Dynomite! Deluxe** (PC), v1.0, Playable
 - **Far Cry 3: Blood Dragon** (Xbox 360), v0.1, Early
 - **Batman: Arkham Origins** (Xbox 360), 0.5.0 Beta, Early, Installer
-- **Command & Conquer: Red Alert 3** (Xbox 360), v1.0.0 prerelease, Early
-- **Forza Horizon** (Xbox 360), v0.3.0, Early
+- **Command & Conquer: Red Alert 3** (Xbox 360), v1.0.1, Playable
+- **Forza Horizon** (Xbox 360), v1.0.0, Playable
 - **The LEGO Movie Videogame** (Xbox 360), v0.1.0, Early
 - **Magi Nation** (Game Boy Color), v1.0.0, Playable
 - **Castlevania 64** (Nintendo 64), test release, Early
@@ -37,11 +37,14 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Doom II RPG** (Mobile), 1.0, Playable
 - **JellyCar** (PC), v1.1, Playable, a 2020 port every earlier sweep missed
 - **James Bond 007: Everything or Nothing**, **From Russia with Love** and **Nightfire** (Xbox), Early, Build it yourself
-- **Fire Emblem: Path of Radiance** (GameCube), v1.1.0, Early, Build it yourself
+- **Fire Emblem: Path of Radiance** (GameCube), v1.1.6, Early, Build it yourself
 - **MELTY BLOOD Actress Again Current Code** (PC), Early, Build it yourself
 - **Virtua Fighter** (Arcade), Playable, Build it yourself
 - **Forza Horizon 2** (Xbox 360), WIP, Build it yourself
-- Updates: 9Dragons v1.0.9 - Euphoria HD 2.1.0 - The Sims v1.3.5 - OutRunners v2.0.7 - The Amazing Spider-Man v1.1.0 and additional port kabba536 v0.1.0 (WIP to Early) - Super Mario 3D Land additional port sm3dl-switch v0.4.1 - Star Wars: Rogue Squadron additional port roguesquadronNX Switch-beta (Early) - Transformers: Dark of the Moon v1.0.1 (WIP to Playable) - Rise of the Tomb Raider first release (WIP to Early) - Heroes of Might and Magic II v1.1.18 - Kid Icarus: Uprising v0.4.3 - Twilight Princess v1.3.0 - Shank v1.0.4 and Shank 2 v1.0.3 - Splinter Cell: Chaos Theory v0.5.0 and Double Agent v0.5.1 - Far Cry 4 first prebuilt additional port v1.0 - plus 8 more additional ports and a dozen more version bumps in the full day notes
+- **Tom Clancy's Splinter Cell** (GameCube), v0.1.0, Early, Build it yourself
+- **True Crime: Streets of LA** (Xbox), WIP, Build it yourself
+- **Yu-Gi-Oh! The Falsebound Kingdom** (GameCube), Early, Build it yourself
+- Updates: 9Dragons v1.0.9 - Euphoria HD 2.1.0 - The Sims v1.3.5 - OutRunners v2.0.7 - The Amazing Spider-Man v1.1.0 and additional port kabba536 v0.1.0 (WIP to Early) - Super Mario 3D Land additional port sm3dl-switch v0.4.1 - Star Wars: Rogue Squadron additional port roguesquadronNX Switch-beta (Early) - Transformers: Dark of the Moon v1.0.1 (WIP to Playable) - Rise of the Tomb Raider first release (WIP to Early) - Heroes of Might and Magic II v1.1.18 - Kid Icarus: Uprising v0.4.3 - Twilight Princess v1.3.0 - Shank v1.0.4 and Shank 2 v1.0.3 - Splinter Cell: Chaos Theory v0.5.0 and Double Agent v0.5.1 - Far Cry 4 first prebuilt additional port v1.0 - Far Cry 3 v1.7 - Far Cry 4 main port first releases v0.1.1 - Stardew Valley v1.1.0 - Quake III Arena additional port v0.5.0 - God of War III OlympusPort note v0.1.10-alpha - Super Metroid greeny-ports note v1.1 - IsaacRecomp note v1.9.0 - True Crime: New York City GameCube additional port v0.1.1 - Forza Horizon fh1-switch additional port - plus 8 more additional ports and a dozen more version bumps in the full day notes
 
 **2026-12-23**, 13 new ports, catalogue now 950 games ([full day](findings/2026-12-23.md))
 
@@ -257,6 +260,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-950-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-973-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.

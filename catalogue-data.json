@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-24",
-    "generated_at": "2026-12-24T16:13:31+00:00",
-    "page_sha256": "84831f0d012774008615b1e37d3c9fae2319fe43e63e38de69691a2c75f7212c",
+    "generated_at": "2026-12-24T23:09:42+00:00",
+    "page_sha256": "bffe46c5b99cc340161c6a2658b79a6d8f77f8466dc99df91cbd41ec93f8168d",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 970,
+      "games": 973,
       "mods_and_tools": 77
     }
   },
@@ -300,11 +300,11 @@
       "stars": 3,
       "added": "2026-12-24",
       "first_release": "2026-12-21",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "GameCube, 2005",
       "author": "seaman-271 (fepor-nx)",
-      "switch_release": "Early, Build it yourself; v1.1.0 tag, 23 Dec 2026, no assets by design, build the NRO from your own USA copy",
+      "switch_release": "Early, Build it yourself; v1.1.6 tag, 24 Dec 2026, no assets by design, build the NRO from your own USA copy",
       "description": "The Switch side of the fepor-recomp project: a recompilation of the GameCube original with a deko3d renderer. Releases carry no assets by design, since a built NRO contains the game’s code; you build it yourself from your own USA copy (GFEE01). The author played from the prologue into chapter 2 on a real Switch, mostly at 60 FPS at stock clocks; a full-game completion is not claimed. Repo starred.",
       "source_links": [
         "https://github.com/seaman-271/fepor-nx"
@@ -312,13 +312,13 @@
       "ports": [
         {
           "repo": "seaman-271/fepor-nx",
-          "version": "v1.1.0",
+          "version": "v1.1.6",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/seaman-271/fepor-nx",
           "host": "github",
           "author": "seaman-271",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
@@ -330,40 +330,52 @@
       "title": "Forza Horizon",
       "group": "Rockstar & open-world",
       "console": "xbox360",
-      "status": "early",
-      "status_label": "Early",
+      "status": "released",
+      "status_label": "Playable",
       "status_note": null,
       "method": "Static recompilation",
       "playable": false,
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
-      "stars": 32,
+      "stars": 34,
       "added": "2026-12-24",
       "first_release": "2026-10-27",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "Xbox 360, 2012",
       "author": "KazekiKitten (fh1-nx)",
-      "switch_release": "v0.3.0, 21 Dec 2026, test build zip; v0.2.0 shipped fh1nx.nro",
-      "description": "A static recompilation of the original Xbox 360 Forza Horizon for Switch (deko3d). It boots and plays: free roam and races run with sound at about 24 to 26 FPS in typical play at stock clocks, more with an overclock. Your own copy of the 360 game is required; a companion web installer repo can build the package. Repo starred.",
+      "switch_release": "v1.0.0, 24 Dec 2026, full release shipping fh1-nx-v1.zip",
+      "description": "A static recompilation of the original Xbox 360 Forza Horizon for Switch (deko3d). It boots and plays: free roam and races run with sound, and the v1.0.0 release notes report 30 FPS with short dips in free roam and ordinary races. Your own copy of the 360 game is required; a companion web installer repo can build the package. Repo starred.",
       "source_links": [
-        "https://github.com/KazekiKitten/fh1-nx"
+        "https://github.com/KazekiKitten/fh1-nx",
+        "https://github.com/ArakiW/fh1-switch"
       ],
       "ports": [
         {
           "repo": "KazekiKitten/fh1-nx",
-          "version": "v0.3.0",
-          "label": "Early",
+          "version": "v1.0.0",
+          "label": "Playable",
           "is_main": true,
           "url": "https://github.com/KazekiKitten/fh1-nx",
           "host": "github",
           "author": "KazekiKitten",
-          "released": "2026-12-21",
-          "asset_hint": "fh1nx.nro"
+          "released": "2026-12-24",
+          "asset_hint": null
+        },
+        {
+          "repo": "ArakiW/fh1-switch",
+          "version": null,
+          "label": "Early",
+          "is_main": false,
+          "url": "https://github.com/ArakiW/fh1-switch",
+          "host": "github",
+          "author": "ArakiW",
+          "released": null,
+          "asset_hint": null
         }
       ],
-      "status_full": "Early",
+      "status_full": "Playable",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-forza-horizon.webp"
     },
     {
@@ -9387,14 +9399,14 @@
       "genre": "Shooter",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 43,
+      "stars": 46,
       "added": "2026-11-23",
       "first_release": "2026-11-22",
-      "latest_release": "2026-12-22",
-      "updated": "2026-12-22",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "Xbox 360, 2012",
       "author": "plv890 (F-Cry3-NX)",
-      "switch_release": "v1.6, 22 Dec 2026 (first release v1.0.0, 22 Nov 2026, shipped F-Cry3-NX-v1.0.0.zip containing fc3.nro)",
+      "switch_release": "v1.7, 24 Dec 2026 (first release v1.0.0, 22 Nov 2026, shipped F-Cry3-NX-v1.0.0.zip containing fc3.nro)",
       "description": "Static recompilation (ReXGlue, deko3d renderer). Screenshots captured on a real Switch. Needs your own Xbox 360 disc + title update. GitHub scrub find.",
       "source_links": [
         "https://github.com/plv890/F-Cry3-NX",
@@ -9404,13 +9416,13 @@
       "ports": [
         {
           "repo": "plv890/F-Cry3-NX",
-          "version": "v1.6a",
+          "version": "v1.7",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/plv890/F-Cry3-NX",
           "host": "github",
           "author": "plv890",
-          "released": "2026-12-22",
+          "released": "2026-12-24",
           "asset_hint": "fc3.nro"
         },
         {
@@ -9459,7 +9471,7 @@
       "updated": "2026-12-24",
       "original": "Xbox 360, 2014",
       "author": "Steammaker212 (FC4-NX)",
-      "switch_release": "Listed pre-release 12 Nov 2026, source-build only, no GitHub release yet",
+      "switch_release": "v0.1.1, 24 Dec 2026, first GitHub releases (v0.1.0 and v0.1.1 the same day), shipping fc4-nx.nro.locked",
       "description": "Early. Its README reports it in-game on a real console at about 15–20 FPS (540p handheld / 648p docked), with dark water and occasional black frames. Needs your own disc image. SwitchPorts catch-up (row added 16 Nov 2026), verified against its own repo.",
       "source_links": [
         "https://github.com/Steammaker212/FC4-NX",
@@ -9468,14 +9480,14 @@
       "ports": [
         {
           "repo": "Steammaker212/FC4-NX",
-          "version": null,
+          "version": "v0.1.1",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Steammaker212/FC4-NX",
           "host": "github",
           "author": "Steammaker212",
-          "released": "2026-11-12",
-          "asset_hint": null
+          "released": "2026-12-24",
+          "asset_hint": "fc4-nx.nro"
         },
         {
           "repo": "plv890/F-Cry4-NX",
@@ -10306,6 +10318,47 @@
       ],
       "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-double-agent.webp"
+    },
+    {
+      "id": "port-tom-clancys-splinter-cell",
+      "title": "Tom Clancy's Splinter Cell",
+      "group": "Ubisoft",
+      "console": "gamecube",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-24",
+      "first_release": "2026-12-24",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
+      "original": "GameCube, 2002",
+      "author": "VadimVF2312 (Splinter Cell GC recomp)",
+      "switch_release": "v0.1.0, 24 Dec 2026, Early, Build it yourself; release is source only, build the NRO from your own European GameCube disc",
+      "description": "A static recompilation of the European GameCube version (GCEP41): the game code is translated to C ahead of time and built with a runtime that replaces the GameCube hardware, on libnx. On a real Switch it reaches the first level, with menus, the intro video, sound and profile saving confirmed; progress past the first level is untested. No ready NRO is distributed, since it would contain the game code. Repo starred.",
+      "source_links": [
+        "https://github.com/VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch"
+      ],
+      "ports": [
+        {
+          "repo": "VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
+          "host": "github",
+          "author": "VadimVF2312",
+          "released": "2026-12-24",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tom-clancys-splinter-cell.webp"
     },
     {
       "id": "port-splinter-cell-pandora-tomorrow",
@@ -11632,8 +11685,8 @@
       "stars": 24,
       "added": null,
       "first_release": "2018-09-20",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "PC, 1999",
       "author": "fgsfdsfgs / danifunker",
       "switch_release": "v0.3.0-nx, 18 Sep 2019",
@@ -11656,13 +11709,13 @@
         },
         {
           "repo": "SixSilica/quake3-switch",
-          "version": "v0.4.4",
+          "version": "v0.5.0",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/SixSilica/quake3-switch",
           "host": "github",
           "author": "SixSilica",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": "ioquake3nx.nro"
         }
       ],
@@ -25120,6 +25173,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-six-guns.webp"
     },
     {
+      "id": "port-true-crime-streets-of-la",
+      "title": "True Crime: Streets of LA",
+      "group": "The 2026 explosion, Android-loader ports",
+      "console": "xbox",
+      "status": "wip",
+      "status_label": "WIP",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": "Open World",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-24",
+      "first_release": "2026-12-24",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
+      "original": "Xbox, 2003",
+      "author": "VadimVF2312 (ReKANGED)",
+      "switch_release": "switch-port-v0.1, 24 Dec 2026, WIP, Build it yourself; the release carries the Switch NRO build instructions, no prebuilt binary",
+      "description": "A Switch build of ReKANGED, the static recompilation of the Xbox original (x86 to AArch64, Vulkan). The Switch release documents the full NRO build from your own PAL Xbox disc with devkitPro; no game files and no ready NRO are distributed, and the author has not documented a play state on Switch yet, so the card stays WIP. Repo starred.",
+      "source_links": [
+        "https://github.com/VadimVF2312/ReKANGED"
+      ],
+      "ports": [
+        {
+          "repo": "VadimVF2312/ReKANGED",
+          "version": null,
+          "label": "WIP",
+          "is_main": true,
+          "url": "https://github.com/VadimVF2312/ReKANGED",
+          "host": "github",
+          "author": "VadimVF2312",
+          "released": "2026-12-24",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "WIP",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-true-crime-streets-of-la.webp"
+    },
+    {
       "id": "port-true-crime-new-york-city",
       "title": "True Crime: New York City",
       "group": "The 2026 explosion, Android-loader ports",
@@ -25132,17 +25226,18 @@
       "genre": "Action",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 1,
+      "stars": 2,
       "added": "2026-12-23",
       "first_release": "2026-12-23",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "Xbox, 2005",
       "author": "VadimVF2312 (true-crime-nyc-nx)",
       "switch_release": "v1.0.5-switch.2, 23 Dec 2026, Early (prerelease); release ships TrueCrimeNYCPALEU.nro",
       "description": "A Switch build of the True Crime: New York City recompilation, with its own libnx and OpenGL (Mesa) work on top of the upstream recomp project. Both December releases are flagged prerelease and ship TrueCrimeNYCPALEU.nro (PAL/EU build) with install notes and checksums. Your own game files are required. Repo starred.",
       "source_links": [
-        "https://github.com/VadimVF2312/true-crime-nyc-nx"
+        "https://github.com/VadimVF2312/true-crime-nyc-nx",
+        "https://github.com/VadimVF2312/true-crime-nyc-gc-nx"
       ],
       "ports": [
         {
@@ -25155,6 +25250,17 @@
           "author": "VadimVF2312",
           "released": "2026-12-23",
           "asset_hint": "TrueCrimeNYCPALEU.nro"
+        },
+        {
+          "repo": "VadimVF2312/true-crime-nyc-gc-nx",
+          "version": "v0.1.1",
+          "label": "Early",
+          "is_main": false,
+          "url": "https://github.com/VadimVF2312/true-crime-nyc-gc-nx",
+          "host": "github",
+          "author": "VadimVF2312",
+          "released": "2026-12-24",
+          "asset_hint": null
         }
       ],
       "status_full": "Early",
@@ -36914,11 +37020,11 @@
       "genre": "Action",
       "genre2": null,
       "multiplayer": null,
-      "stars": 44,
+      "stars": 50,
       "added": "2026-12-10",
       "first_release": "2026-12-11",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-16",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "PS3, 2010",
       "author": "tbittech (gow3-nx)",
       "switch_release": "WIP, about 25 percent complete, not playable yet, no releases",
@@ -36941,13 +37047,13 @@
         },
         {
           "repo": "KaueSantosOFC/OlympusPort",
-          "version": "v0.1.5-alpha",
+          "version": "v0.1.10-alpha",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/KaueSantosOFC/OlympusPort",
           "host": "github",
           "author": "KaueSantosOFC",
-          "released": "2026-12-17",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
@@ -41022,6 +41128,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-warcraft-iii.webp"
     },
     {
+      "id": "port-yu-gi-oh-the-falsebound-kingdom",
+      "title": "Yu-Gi-Oh! The Falsebound Kingdom",
+      "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
+      "console": "gamecube",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Recompilation",
+      "playable": false,
+      "genre": "RPG",
+      "genre2": "Strategy",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-24",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-24",
+      "original": "GameCube, 2003",
+      "author": "bgabrielescobar (fbk-nx)",
+      "switch_release": "Early, Build it yourself; no releases yet, build from your own USA revision 0 GameCube dump",
+      "description": "A native Switch port of the GameCube game: its PowerPC code is translated to C and compiled for ARM64, with deko3d graphics. The author documents menus, War Campaign and Challenge battles running on Switch V1 and OLED at the game target of 30 FPS, with real memory card saves and .gci import and export; the whole story from start to finish is not verified. There is no ready NRO, since it would contain the game code. Repo starred.",
+      "source_links": [
+        "https://github.com/bgabrielescobar/fbk-nx"
+      ],
+      "ports": [
+        {
+          "repo": "bgabrielescobar/fbk-nx",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/bgabrielescobar/fbk-nx",
+          "host": "github",
+          "author": "bgabrielescobar",
+          "released": null,
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-yu-gi-oh-the-falsebound-kingdom.webp"
+    },
+    {
       "id": "port-yu-gi-oh-forbidden-memories",
       "title": "Yu-Gi-Oh! Forbidden Memories",
       "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
@@ -41087,14 +41234,14 @@
       "genre": "Simulation",
       "genre2": "RPG",
       "multiplayer": null,
-      "stars": 10,
+      "stars": 13,
       "added": "2026-12-13",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "PC, 2016",
       "author": "zxkzxx (SVPC-NX)",
-      "switch_release": "1.0.2a, 23 Dec 2026, release ships SVPC-NX-1.0.2a.zip with an on-device launcher; your own game files required",
+      "switch_release": "v1.1.0, 24 Dec 2026, release ships SVPC-NX-1.1.0.zip with an on-device launcher; your own game files required",
       "description": "Port of the PC version, built on mono-nx with SMAPI mod support. Version 1.0.0 (16 Dec 2026) is the first full release: it ships SVPC-NX-1.0.0.zip with a launcher that patches the game on the device itself (a hybrid runtime, with Harmony mod support). No game files or SMAPI binaries are included; you supply your own PC copy of Stardew Valley.",
       "source_links": [
         "https://github.com/zxkzxx/SVPC-NX",
@@ -41103,13 +41250,13 @@
       "ports": [
         {
           "repo": "zxkzxx/SVPC-NX",
-          "version": "1.0.2a",
+          "version": "v1.1.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/zxkzxx/SVPC-NX",
           "host": "github",
           "author": "zxkzxx",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": null
         },
         {
@@ -41987,12 +42134,12 @@
       "stars": 148,
       "added": null,
       "first_release": null,
-      "latest_release": "2026-12-10",
-      "updated": "2026-12-10",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "PC, 2021",
       "author": "antoniotorres02",
       "switch_release": null,
-      "description": "SwitchPorts lists it as “*unreleased*”, 1 Nov 2026. A separate Flash-Isaac recomp, IsaacRecomp, IS released [AR], a different project (v1.8.0, 4 Dec 2026, ships IsaacRecomp_Switch.zip). github.com/whylurking/IsaacRecomp\n\nSource-build, repo created 25 Nov 2026, builds on antoniotorres02's isaac-switch-native; a guided builder produces the NRO/SD layout from your own Repentance+ (PC v1.9.7.17). Adds performance settings and on-console Steam Workshop/Cloud; the author reports real-Switch testing.",
+      "description": "SwitchPorts lists it as “*unreleased*”, 1 Nov 2026. A separate Flash-Isaac recomp, IsaacRecomp, IS released [AR], a different project (v1.9.0, 24 Dec 2026, ships IsaacRecomp_Switch.zip). github.com/whylurking/IsaacRecomp\n\nSource-build, repo created 25 Nov 2026, builds on antoniotorres02's isaac-switch-native; a guided builder produces the NRO/SD layout from your own Repentance+ (PC v1.9.7.17). Adds performance settings and on-console Steam Workshop/Cloud; the author reports real-Switch testing.",
       "source_links": [
         "https://github.com/whylurking/IsaacRecomp",
         "https://github.com/NiHuShu/IsaacNX-Plus",
