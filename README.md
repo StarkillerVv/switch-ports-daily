@@ -21,14 +21,21 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-23**, 5 new ports, catalogue now 942 games ([full day](findings/2026-12-23.md))
+**2026-12-23**, 12 new ports, catalogue now 949 games ([full day](findings/2026-12-23.md))
 
 - **Vu Kiem Offline** (Android), v1.36, Playable
 - **Megabonk** (PC), v1.0.1, Playable
 - **Fate Seeker** (PC), v1.0, Playable
 - **Mortal Kombat: Deception** (GameCube), Playable, Installer
 - **Six Guns** (Android), v0.1.4-preview, Early
-- Updates: Pokemon Black and White v0.3.0 (WIP to Early) - Alien Shooter additional port AlienShooter-NX v1.0.0 - The House of the Dead 2 1.1.0 - Zelda: Twilight Princess (Alek Ultimate NX) v1.2.2 - 9Dragons v1.0.8 - SpongeBob SquarePants: Plankton's Robotic Revenge v1.0.1 - Kane and Lynch: Dead Men v1.0.2 - Metroid Prime 3: Corruption v0.2-build39 - Sonic Riders v0.15.6 - Pokemon (Gen 2) v0.8.80 - Mario Kart Wii (KartPadNX) 0.6.1 - Stardew Valley SAMPI-NX additional port v0.30 - Isaac Switch Mod Runtime v2.1.2 - infinifusion 2026.0281
+- **Mario vs. Luigi Online** (PC fan game), v1.0.0, Playable
+- **The Crew** (Xbox 360), WIP, Build it yourself
+- **True Crime: New York City** (Xbox), v1.0.5-switch.2, Early
+- **Prince of Persia: Warrior Within** (Xbox), Playable, Installer
+- **Sonic Riders: Zero Gravity** (Wii), 0.29.3, Early
+- **Hexen II** (PC), WIP, Build it yourself
+- **Class of '09: The Flip Side** (PC), WIP, Build it yourself
+- Updates: Euphoria HD v2.0.0 (WIP to Playable) - Pokemon Black and White v0.3.0 (WIP to Early) - The Sims v1.3.3 - Grand Theft Auto V gtav-nx v0.3.0 - Dead Island v1.0.1 - Ace Combat 6 1.2.2 - Need for Speed: Pro Street v1.2.0 - Call of Duty: Black Ops 1.2.0 - Stardew Valley SVPC-NX 1.0.2a and SAMPI-NX v1.0 - Test Drive Unlimited v0.2.2 - Sonic Riders v0.15.7 - Pokemon (Gen 2) v0.8.81 - Torchlight v1.0.7 - OutRunners v2.0.6 - Mario Strikers Charged v1.2.11 - 22 additional ports including Descent and Descent II (dxx-rebirth-switch), Dark Souls II (DS2_switch), Castlevania: Symphony of the Night (castlevania-nx) and Quake III Arena (quake3-switch)
 
 **2026-12-22**, 8 new ports, catalogue now 937 games ([full day](findings/2026-12-22.md))
 
@@ -238,6 +245,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-942-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-949-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
