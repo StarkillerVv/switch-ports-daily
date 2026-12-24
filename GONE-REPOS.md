@@ -7,7 +7,6 @@ GitHub repos referenced by catalogue cards that no longer answer, with the date 
 - toniisound/sc2-nx 2026-12-12
 - v1ab1/witcher2nx 2026-12-12
 - christphe/project-dam-nx 2026-12-12
-- digdat0/RogueLeaderNX 2026-12-12
 - Exvat/CorsixTH 2026-12-12
 - Flex1911/re3 2026-12-12
 - heyjoeway/Kart-Public 2026-12-12
