@@ -21,7 +21,7 @@ Every unofficial game port for Nintendo Switch we have verified so far. Plain-la
 
 One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump to a title, then look it up in the grouped sections below for the full note. Every game has its own row here (per-game counting since 2026-11-20); sections 1D–1F below summarise the 2026 waves in prose.
 
-**949 games listed.**
+**950 games listed.**
 
 
    - **Android-loader flood** (mainly NaGaa95, ChanseyIsTheBest, aks796, Thorhax, etc.): a generic minimal-Android compatibility layer loads the original Android ARM/ARM64 `libGame.so`, dozens of Android games ported in Aug–Nov 2026 alone.
@@ -780,7 +780,7 @@ One line per game, alphabetical. Use Ctrl+F / Cmd+F (or GitHub search) to jump t
 | Zelda: Return of the Hylian | PC (fan game), 2005 | Engine port (Solarus) | worthis (ZeldaROTH-new-engine) | v1.1.4, 25 Aug 2026; free fan game | [source](https://github.com/worthis/ZeldaROTH-new-engine) |
 | Zelda: The Minish Cap | GBA, 2004 | Decompilation port | HayatoG (tmc); Alexgg1014 NX fork | v0.25 Jun 2026 / v2.0.4, 22 Dec 2026 | [source](https://github.com/robzilla10001/switchports) |
 | Zelda: Time To Triumph | PC (fan game) | Source port | worthis (zelda3t) | WIP, buildable source | [source](https://github.com/worthis/zelda3t) |
-| Zenonia | Android, 2009 | Android loader | DI4VOLO-dev (Zenonia_nx) | zenonia1-v1.0.3, 17 Oct 2026; own Android game required | [source](https://github.com/DI4VOLO-dev/Zenonia_nx) |
+| Zenonia | Android, 2009 | Android loader | DI4VOLO-dev (Zenonia_nx) | zenonia1-v1.0.4, 18 Oct 2026; own Android game required | [source](https://github.com/DI4VOLO-dev/Zenonia_nx) |
 | Zenonia 2 | Android, 2010 | Android loader | DI4VOLO-dev (Zenonia_nx) | zenonia2-v1.0.4, 18 Oct 2026; own Android game required | [source](https://github.com/DI4VOLO-dev/Zenonia_nx) |
 | ZeroRanger | PC, 2018 | Source port | D-Official (ZeroRangerSwitch) | FIX-9, 31 May 2024, own ZeroRanger data.win (Steam/itch) required to build the NSP | [source](https://github.com/D-Official/ZeroRangerSwitch) |
 | Zombie Infection | iOS/iPad, 2010 (Gameloft) | iOS runtime port | mzy1996 (zombieInfection_nx) | Source-build only, Dec 2026, buildable Switch source producing an .nro; repo docs record a real-hardware boot (runtime starts, guest entry point reached), decoder bugs fixed afterwards; gameplay not proven yet | [source](https://github.com/mzy1996/zombieInfection_nx) |
