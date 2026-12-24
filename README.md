@@ -21,6 +21,12 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-24**, 2 new ports, catalogue now 952 games ([full day](findings/2026-12-24.md))
+
+- **Beach Head 2002** (PC), v1.0, Playable
+- **Dynomite! Deluxe** (PC), v1.0, Playable
+- Updates: 9Dragons v1.0.9 - Euphoria HD 2.1.0 - The Sims v1.3.5 - OutRunners v2.0.7 - The Amazing Spider-Man v1.1.0 and additional port kabba536 v0.1.0 (WIP to Early) - Super Mario 3D Land additional port sm3dl-switch v0.4.1 - Star Wars: Rogue Squadron additional port roguesquadronNX Switch-beta (Early)
+
 **2026-12-23**, 13 new ports, catalogue now 950 games ([full day](findings/2026-12-23.md))
 
 - **Vu Kiem Offline** (Android), v1.36, Playable
@@ -51,17 +57,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: WWE All Stars v1.0.0 (Early to Playable) - Splinter Cell: Chaos Theory v0.4.1 (WIP to Early, Build it yourself) - Summer Carnival '92: Recca main port flip to ReccaNX v1.0 (WIP to Playable, Build it yourself) - Sonic the Hedgehog (2006) additional port sonic06-switch v1.0.1 (Early to Playable) - Splinter Cell: Conviction additional port splintercell_nx v0.1.0 - Grand Theft Auto V additional port lossantos-nx (WIP, Build it yourself) - nds-nx v0.4.0 new multi-game tool - Hero's Adventure v1.0.1 - OutRunners v2.0.5 - Mario Kart: Double Dash!! v2.1.4 - Far Cry 3 v1.6a - RimWorld Colony-NX v0.20.26-beta.5 - F.E.A.R. 2: Project Origin v0.13.10 - Splinter Cell: Double Agent v0.4.10 - Splinter Cell: Pandora Tomorrow v0.4.7 - Pokemon (Gen 1) v0.4.20 - Friday Night Funkin', Switch Funkin' 2.0.1 - Zelda: The Minish Cap v2.0.4 - Space Station Silicon Valley v1.1.0 - Jak and Daxter: The Precursor Legacy, Jak II and Jak 3 v1.1.7-Beta-deko3D - Need for Speed: Most Wanted (2005) v2.0.3 - Halo 2 v1.1.0 (Installer) - X-Men Origins: Wolverine - Uncaged Edition v1.1 - Zelda: Ocarina of Time, Ship of Harkinian 9.3.3-nx1 - Zelda: Majora's Mask, 2 Ship 2 Harkinian additional port v5.0.1-v7.4 - Super Mario 64 (Ghostship) additional port ghostship-deko3d 3.7.0 - Super Smash Bros., Smash Remix v2.0.1-port.17 - Animal Crossing: City Folk v0.1.2
 
 **2026-12-21**, 9 new ports, catalogue now 929 games ([full day](findings/2026-12-21.md))
-
-- **Driver: San Francisco** (Xbox 360), v1.0.0, Playable
-- **Tenchu Z** (Xbox 360), v0.5.0, Early
-- **Devil May Cry 4** (Xbox 360), v1.0, Playable, Installer
-- **Hero's Adventure** (Android), v1.0, Playable
-- **SpongeBob SquarePants: Plankton's Robotic Revenge** (Xbox 360), v1.0.0, Playable, Installer
-- **Dragon Ball Z: Burst Limit** (Xbox 360), v1.0, Playable
-- **Need for Speed: High Stakes** (PC), v1.0.0, Playable, Installer
-- **Saints Row** (Xbox 360), v0.1.0, WIP, Installer
-- **The Lost Vikings 2** (SNES), WIP, Build it yourself
-- Updates: Injustice: Gods Among Us v0.0.5 - Pokemon (Gen 2) v0.8.75 - OutRunners v2.0.4 - 9Dragons v1.0.7 - Crash Tag Team Racing v0.1.3 - Phantom Hourglass additional port switch-v0.2.0 - Super Paper Mario v0.5.6 - Black Ops II additional port BO2-Requiem 0.5.1 - Mega Man X DiVE Offline v1.0.1 - Lost Planet 2 v1.0.2 (WIP to Playable, first public release) - RimWorld Colony-NX v0.20.24-beta.2 - The Sims v1.3.1 - A Link Between Worlds additional port albw-switch v0.1.0 - Ultimate Spider-Man additional port usm-nx v1.3.0 - Tenchu Z v0.5.2-fix2 - F.E.A.R. 2: Project Origin v0.13.8 (WIP to Early, first public build) - Need for Speed: Underground 2 v0.6.0 - Jet Force Gemini v1.2.0 - Space Station Silicon Valley v1.0.1 - CarlNX v0.7.0 - Transformers: The Game v1.4.0 - Need for Speed: Most Wanted (2005) v2.0.2 - Call of Duty: Advanced Warfare v0.3.5 - Blur additional port blur-nx v1.2.0 - Sonic the Hedgehog (2006) additional port sonic06-switch v0.1.0-alpha - Jazz Jackrabbit 2 main port correction (jazz2 v3.9.0, Playable) - Legend of Sword and Fairy correction (WIP)
 
 **2026-12-20**, 1 new port, catalogue now 920 games ([full day](findings/2026-12-20.md))
 

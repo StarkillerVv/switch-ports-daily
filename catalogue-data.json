@@ -2,13 +2,13 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-23",
-    "generated_at": "2026-12-24T04:41:12+00:00",
-    "page_sha256": "9deb1685fbf6964e5b8d717ddcffc87b7e957bd0ea430e429f004560351e1beb",
+    "generated": "2026-12-24",
+    "generated_at": "2026-12-24T12:28:17+00:00",
+    "page_sha256": "c9b2e774612ae1d98e47fba4da9af757ab77b7166efca2ad40af907ac0c7674a",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 950,
+      "games": 952,
       "mods_and_tools": 74
     }
   },
@@ -3051,11 +3051,11 @@
       "genre": "Platformer",
       "genre2": null,
       "multiplayer": "local",
-      "stars": 39,
+      "stars": 42,
       "added": "2026-12-08",
       "first_release": "2026-12-07",
-      "latest_release": "2026-12-15",
-      "updated": "2026-12-08",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "Nintendo 3DS, 2011",
       "author": "Thorhax (sm3dl-nx)",
       "switch_release": "v1.0.1, 8 Dec 2026",
@@ -3090,13 +3090,13 @@
         },
         {
           "repo": "starboard-nx/sm3dl-switch",
-          "version": "v0.4.0",
+          "version": "v0.4.1",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/starboard-nx/sm3dl-switch",
           "host": "github",
           "author": "starboard-nx",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": "sm3dl.nro"
         }
       ],
@@ -6678,14 +6678,14 @@
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
-      "stars": 178,
+      "stars": 185,
       "added": null,
       "first_release": "2026-10-29",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "Arcade",
       "author": "cheviman (outrunners-port)",
-      "switch_release": "v2.0.6, 23 Dec 2026, release ships the Switch zip",
+      "switch_release": "v2.0.7, 24 Dec 2026, release ships the Switch zip",
       "description": "Note: this version's Switch build was not hardware-checked by the author.",
       "source_links": [
         "https://github.com/cheviman/outrunners-port"
@@ -6693,13 +6693,13 @@
       "ports": [
         {
           "repo": "cheviman/outrunners-port",
-          "version": "v2.0.6",
+          "version": "v2.0.7",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/cheviman/outrunners-port",
           "host": "github",
           "author": "cheviman",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
@@ -11043,6 +11043,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quake-4.webp"
     },
     {
+      "id": "port-dynomite-deluxe",
+      "title": "Dynomite! Deluxe",
+      "group": "id Software, Doom, Quake & Wolfenstein",
+      "console": "pc",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Native port",
+      "playable": false,
+      "genre": "Puzzle",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-24",
+      "first_release": "2026-12-24",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
+      "original": "PC, 2001",
+      "author": "Bonanno1234 (Dynomite-NX)",
+      "switch_release": "v1.0, 24 Dec 2026, Playable; release ships Dynomite-NX-v1.0-EN-GitHubRelease.zip plus a standalone NSP",
+      "description": "A native port of PopCap's arcade puzzle shooter: a dinosaur launches coloured eggs to match three of a kind and clear the board before the eggs reach the line. The release ships the SD package zip, a standalone NSP and a Vietnamese language pack; your own PC game files are required. Repo starred.",
+      "source_links": [
+        "https://github.com/Bonanno1234/Dynomite-NX"
+      ],
+      "ports": [
+        {
+          "repo": "Bonanno1234/Dynomite-NX",
+          "version": "v1.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/Bonanno1234/Dynomite-NX",
+          "host": "github",
+          "author": "Bonanno1234",
+          "released": "2026-12-24",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dynomite-deluxe.webp"
+    },
+    {
       "id": "port-doom",
       "title": "Doom",
       "group": "id Software, Doom, Quake & Wolfenstein",
@@ -13034,6 +13075,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ultima-vii.webp"
     },
     {
+      "id": "port-beach-head-2002",
+      "title": "Beach Head 2002",
+      "group": "PC game source ports, classic era",
+      "console": "pc",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Native port",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-24",
+      "first_release": "2026-12-24",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
+      "original": "PC, 2001",
+      "author": "Bonanno1234 (BH2002-NX)",
+      "switch_release": "v1.0, 24 Dec 2026, Playable; release ships BH2002-NX-v1.0-EN-GitHubRelease.zip",
+      "description": "A native port of Digital Fusion's PC turret shooter: you man a beach defence gun against waves of aircraft, ships and landing troops. Written in C++20 with OpenGL ES 2.0 and libnx, and tested on real hardware per its GBAtemp release thread. The release zip carries the NRO and an NSP; your own PC game files are required. Repo starred.",
+      "source_links": [
+        "https://github.com/Bonanno1234/BH2002-NX"
+      ],
+      "ports": [
+        {
+          "repo": "Bonanno1234/BH2002-NX",
+          "version": "v1.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/Bonanno1234/BH2002-NX",
+          "host": "github",
+          "author": "Bonanno1234",
+          "released": "2026-12-24",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beach-head-2002.webp"
+    },
+    {
       "id": "port-bejeweled-deluxe",
       "title": "Bejeweled Deluxe",
       "group": "PC game source ports, classic era",
@@ -14904,14 +14986,14 @@
       "genre": "Visual Novel",
       "genre2": "Horror",
       "multiplayer": null,
-      "stars": 21,
+      "stars": 22,
       "added": "2026-12-08",
       "first_release": "2026-12-08",
       "latest_release": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "original": "PC (visual novel)",
       "author": "syhily (euphoria-switch)",
-      "switch_release": "2.0.0, 23 Dec 2026, Playable; full release ships euphoria-switch-headless-2.0.0.nsp",
+      "switch_release": "2.1.0, 24 Dec 2026, Playable; full release ships Euphoria.HD-2.1.0-Switch-headless.nsp",
       "description": "Port of the YU-RIS engine the visual novel runs on. Boot is confirmed on Switch hardware. Needs your own Japanese copy. The 2.0.0 full release (23 Dec 2026) ships a Switch build, euphoria-switch-headless-2.0.0.nsp, so the card flips from WIP to Playable.",
       "source_links": [
         "https://github.com/syhily/euphoria-switch"
@@ -20041,14 +20123,14 @@
       "genre": "Action",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 3,
+      "stars": 6,
       "added": "2026-12-22",
       "first_release": "2026-12-22",
-      "latest_release": "2026-12-22",
-      "updated": "2026-12-22",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "Xbox 360, 2012",
       "author": "daitama (re_tasm-nx)",
-      "switch_release": "v1.0.0, 22 Dec 2026, Playable; release ships re_tasm-nx.nro",
+      "switch_release": "v1.1.0, 24 Dec 2026, Playable; release ships re_tasm-nx.nro, adds optional LSFG frame generation",
       "description": "An unofficial native Switch port of the 2012 open world game by static recompilation (ReXGlue) with the reNut deko3d renderer, no emulation. Per the README it covers the whole game: story, open city and DLC challenges. Needs your own Xbox 360 disc files (title ID 415608B5), no game files are included. Repo starred.",
       "source_links": [
         "https://github.com/daitama/re_tasm-nx",
@@ -20057,24 +20139,24 @@
       "ports": [
         {
           "repo": "daitama/re_tasm-nx",
-          "version": "v1.0.0",
+          "version": "v1.1.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/daitama/re_tasm-nx",
           "host": "github",
           "author": "daitama",
-          "released": "2026-12-22",
+          "released": "2026-12-24",
           "asset_hint": "re_tasm-nx.nro"
         },
         {
           "repo": "kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch",
-          "version": null,
-          "label": "WIP",
+          "version": "v0.1.0",
+          "label": "Early",
           "is_main": false,
           "url": "https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch",
           "host": "github",
           "author": "kabba536",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
@@ -20326,11 +20408,11 @@
       "stars": 5,
       "added": "2026-12-08",
       "first_release": "2026-12-08",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "PC / Android MMO",
       "author": "BanhMi93P (9dragons-nx)",
-      "switch_release": "v1.0.8, 23 Dec 2026, release ships 9dragons_nx_v1.0.8_base.zip plus pack zips",
+      "switch_release": "v1.0.9, 24 Dec 2026, release ships 9dragons_nx_v1.0.9_base.zip plus pack zips",
       "description": "Offline single-player port of the martial-arts MMO: an Android-ARM64 runtime layer on libnx/deko3d runs the game against a local fake server, character creation, maps, combat, quests and saves all work locally. Needs your own game files.",
       "source_links": [
         "https://github.com/BanhMi93P/9dragons-nx"
@@ -20338,13 +20420,13 @@
       "ports": [
         {
           "repo": "BanhMi93P/9dragons-nx",
-          "version": "v1.0.8",
+          "version": "v1.0.9",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/9dragons-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
@@ -37676,17 +37758,18 @@
       "genre": "Shooter",
       "genre2": null,
       "multiplayer": null,
-      "stars": 4,
+      "stars": 6,
       "added": null,
       "first_release": "2026-10-26",
-      "latest_release": "2026-11-19",
-      "updated": "2026-11-19",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "N64",
       "author": null,
       "switch_release": "v1.0.1, 19 Nov 2026",
       "description": null,
       "source_links": [
-        "https://github.com/FurryLilManChild/rs64-nx"
+        "https://github.com/FurryLilManChild/rs64-nx",
+        "https://github.com/hardran3/roguesquadronNX"
       ],
       "ports": [
         {
@@ -37698,6 +37781,17 @@
           "host": "github",
           "author": "FurryLilManChild",
           "released": "2026-11-19",
+          "asset_hint": null
+        },
+        {
+          "repo": "hardran3/roguesquadronNX",
+          "version": null,
+          "label": "Early",
+          "is_main": false,
+          "url": "https://github.com/hardran3/roguesquadronNX",
+          "host": "github",
+          "author": "hardran3",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
@@ -37896,11 +37990,11 @@
       "stars": 13,
       "added": "2026-12-14",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "PC, 2000",
       "author": "Reyanon (VitaSim-NX)",
-      "switch_release": "v1.3.3, 23 Dec 2026, full release ships VitaSimNX-v1.3.3.zip",
+      "switch_release": "v1.3.5, 24 Dec 2026, full release ships VitaSimNX-v1.3.5.zip",
       "description": "VitaSim NX, Reyanon's native Switch port of the VitaSim engine, plays The Sims with every complete PC edition and all expansion packs, from your own game files. It has a touch interface with smooth pinch zoom, a picture-in-picture view of another Sim, and the full live, buy and build modes. You need your own copy of the game.",
       "source_links": [
         "https://github.com/Reyanon/VitaSim-NX"
@@ -37908,13 +38002,13 @@
       "ports": [
         {
           "repo": "Reyanon/VitaSim-NX",
-          "version": "v1.3.3",
+          "version": "v1.3.5",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Reyanon/VitaSim-NX",
           "host": "github",
           "author": "Reyanon",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
