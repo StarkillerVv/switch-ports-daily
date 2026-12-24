@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-23",
-    "generated_at": "2026-12-24T01:30:35+00:00",
-    "page_sha256": "1c91bcd8a444db55ffb6d380460b46692eda4af91e8c05bce06b1e6166966972",
+    "generated_at": "2026-12-24T01:55:17+00:00",
+    "page_sha256": "85309699a7da2ad8dbec7e2917ba9b467d814717602ae1ce265602a37fe7e49b",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 949,
+      "games": 950,
       "mods_and_tools": 74
     }
   },
@@ -30176,6 +30176,47 @@
       ],
       "status_full": "WIP",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-guitar-hero-ii.webp"
+    },
+    {
+      "id": "port-freekstyle",
+      "title": "Freekstyle",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "ps2",
+      "status": "released",
+      "status_label": "Playable",
+      "status_note": null,
+      "method": "Static recompilation · PS2Recomp",
+      "playable": false,
+      "genre": "Racing",
+      "genre2": "Sports",
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-23",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-23",
+      "original": "PlayStation 2, 2002",
+      "author": "AlexMonroy69 (Freekstyle-NX)",
+      "switch_release": "Playable, Installer; web installer builds the game from your own PAL disc ISO, no GitHub release",
+      "description": "A native port of the PS2 motocross game by static recompilation (PS2Recomp): the game's code is translated to C++ and compiled for Switch. The author reports races holding 50 fps in handheld mode, full speed for the PAL version, at up to 1024x768, tested on his own console. A web installer checks your own PAL disc ISO (SLES-50753) in the browser and builds the SD package; the ISO is never uploaded and no game files are included. Known issues: brief ground glitches on some tracks, one controller only, no rumble, docked mode untested. Repo starred.",
+      "source_links": [
+        "https://github.com/AlexMonroy69/Freekstyle-NX"
+      ],
+      "ports": [
+        {
+          "repo": "AlexMonroy69/Freekstyle-NX",
+          "version": "v1.0.0",
+          "label": "Playable",
+          "is_main": true,
+          "url": "https://github.com/AlexMonroy69/Freekstyle-NX",
+          "host": "github",
+          "author": "AlexMonroy69",
+          "released": "2026-12-23",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Playable",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-freekstyle.webp"
     },
     {
       "id": "port-guitar-hero-iii-legends-of-rock",

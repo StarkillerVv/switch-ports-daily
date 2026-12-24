@@ -21,7 +21,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-23**, 12 new ports, catalogue now 949 games ([full day](findings/2026-12-23.md))
+**2026-12-23**, 13 new ports, catalogue now 950 games ([full day](findings/2026-12-23.md))
 
 - **Vu Kiem Offline** (Android), v1.36, Playable
 - **Megabonk** (PC), v1.0.1, Playable
@@ -35,6 +35,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Sonic Riders: Zero Gravity** (Wii), 0.29.3, Early
 - **Hexen II** (PC), WIP, Build it yourself
 - **Class of '09: The Flip Side** (PC), WIP, Build it yourself
+- **Freekstyle** (PlayStation 2), v1.0.0, Playable, Installer
 - Updates: Euphoria HD v2.0.0 (WIP to Playable) - Pokemon Black and White v0.3.0 (WIP to Early) - The Sims v1.3.3 - Grand Theft Auto V gtav-nx v0.3.0 - Dead Island v1.0.1 - Ace Combat 6 1.2.2 - Need for Speed: Pro Street v1.2.0 - Call of Duty: Black Ops 1.2.0 - Stardew Valley SVPC-NX 1.0.2a and SAMPI-NX v1.0 - Test Drive Unlimited v0.2.2 - Sonic Riders v0.15.7 - Pokemon (Gen 2) v0.8.81 - Torchlight v1.0.7 - OutRunners v2.0.6 - Mario Strikers Charged v1.2.11 - 22 additional ports including Descent and Descent II (dxx-rebirth-switch), Dark Souls II (DS2_switch), Castlevania: Symphony of the Night (castlevania-nx) and Quake III Arena (quake3-switch)
 
 **2026-12-22**, 8 new ports, catalogue now 937 games ([full day](findings/2026-12-22.md))
