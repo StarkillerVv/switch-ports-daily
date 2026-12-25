@@ -2,13 +2,13 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-24",
-    "generated_at": "2026-12-25T04:06:15+00:00",
-    "page_sha256": "bbb68cb14f1541b5c1f5ff1437779fa40fc2e2964d8f0bb4a1f08e636c4c0514",
+    "generated": "2026-12-25",
+    "generated_at": "2026-12-25T11:00:03+00:00",
+    "page_sha256": "282ea4fa9d7a7b3ce8298180720208e77aaafcce12493729a00a8756ce580ec8",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 973,
+      "games": 977,
       "mods_and_tools": 77
     }
   },
@@ -1167,13 +1167,14 @@
       "added": "2026-12-24",
       "first_release": "2026-12-24",
       "latest_release": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "original": "Xbox 360, 2014",
       "author": "16bryxn (legomovie-nx)",
       "switch_release": "v0.1.0, 24 Dec 2026, the release ships legomovie-nx-0.1.0.zip",
       "description": "A static recompilation of the Xbox 360 version of The LEGO Movie Videogame (ReXGlue, Renut renderer on deko3d), from the author of the NCAA Football 14 port. The README reports the whole game playing on a real Switch at a steady 30 FPS, dipping to about 20 in the busiest scenes, from console runs documented on 22 and 23 Dec 2026. Your own 360 disc is required. Repo starred.",
       "source_links": [
-        "https://github.com/16bryxn/legomovie-nx"
+        "https://github.com/16bryxn/legomovie-nx",
+        "https://github.com/makaka393/brick-movie-nx"
       ],
       "ports": [
         {
@@ -1185,6 +1186,17 @@
           "host": "github",
           "author": "16bryxn",
           "released": "2026-12-24",
+          "asset_hint": null
+        },
+        {
+          "repo": "makaka393/brick-movie-nx",
+          "version": null,
+          "label": "Early",
+          "is_main": false,
+          "url": "https://github.com/makaka393/brick-movie-nx",
+          "host": "github",
+          "author": "makaka393",
+          "released": "2026-12-25",
           "asset_hint": null
         }
       ],
@@ -1401,7 +1413,7 @@
       "updated": "2026-12-20",
       "original": "PC, 2016",
       "author": "Bread1Bekon (MBAA-native-port)",
-      "switch_release": "Early, Build it yourself; no releases, the build reads your own Steam copy",
+      "switch_release": "Early, Build it yourself; a v0.18 test build tag, 25 Dec 2026, ships no assets, and the build reads your own Steam copy",
       "description": "A native port of the Steam version of MELTY BLOOD Actress Again Current Code: the game executable is translated from x86 to C and compiled for ARM, with SDL2 and OpenGL replacing the Windows stack. The author checked it on a real Switch (firmware 23.0.1); arcade mode and two-controller versus are not yet tested on hardware, the intro movie does not play and some menu text is blank. The repo’s own warning says the project is 100 percent AI-generated with no human line-by-line review. Repo starred.",
       "source_links": [
         "https://github.com/Bread1Bekon/MBAA-native-port"
@@ -3888,13 +3900,13 @@
         },
         {
           "repo": "starboard-nx/sm3dl-switch",
-          "version": "v0.4.1",
+          "version": "v0.4.2",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/starboard-nx/sm3dl-switch",
           "host": "github",
           "author": "starboard-nx",
-          "released": "2026-12-24",
+          "released": "2026-12-25",
           "asset_hint": "sm3dl.nro"
         }
       ],
@@ -5987,7 +5999,7 @@
       "updated": "2026-12-18",
       "original": "Xbox",
       "author": "skeammer (jsrf-nx) · Eladerino (JSRF Encore)",
-      "switch_release": "jsrf-nx v0.1.0, 1 Nov 2026 · Unleashed v0.5.7-switch, 30 Nov 2026",
+      "switch_release": "jsrf-nx v0.1.0, 1 Nov 2026 · Unleashed v0.6.0 (prerelease), 18 Dec 2026",
       "description": "Two separate static recomps. jsrf-nx: playable, ~60fps handheld on stock clocks.",
       "source_links": [
         "https://github.com/skeammer/jsrf-nx",
@@ -8665,7 +8677,8 @@
       "switch_release": "v1.0, 1 Dec 2026, GitLab package ships pes6-nx.nro",
       "description": "Static recompilation (deko3d). Needs your own PSP ISO (ULES00476).",
       "source_links": [
-        "https://gitlab.com/alexyt2021es/PES6-NX"
+        "https://gitlab.com/alexyt2021es/PES6-NX",
+        "https://github.com/minhthien711/PES6-NX"
       ],
       "ports": [
         {
@@ -8678,6 +8691,17 @@
           "author": "alexyt2021es",
           "released": "2026-12-01",
           "asset_hint": "pes6-nx.nro"
+        },
+        {
+          "repo": "minhthien711/PES6-NX",
+          "version": null,
+          "label": "WIP",
+          "is_main": false,
+          "url": "https://github.com/minhthien711/PES6-NX",
+          "host": "github",
+          "author": "minhthien711",
+          "released": null,
+          "asset_hint": null
         }
       ],
       "status_full": "Released",
@@ -16953,7 +16977,7 @@
       "updated": "2026-12-24",
       "original": "PC, 1996",
       "author": "diasurgical (DevilutionX)",
-      "switch_release": "DevilutionX v1.5.5, 31 Oct 2025",
+      "switch_release": "DevilutionX v1.5.5, 30 Oct 2025",
       "description": "DevilutionX (from Devilution reverse-engineering); first Switch build lantus 2019. The Hellfire expansion has its own card.",
       "source_links": [
         "https://github.com/diasurgical/DevilutionX",
@@ -16970,7 +16994,7 @@
           "url": "https://github.com/diasurgical/DevilutionX",
           "host": "github",
           "author": "diasurgical",
-          "released": "2025-10-31",
+          "released": "2025-10-30",
           "asset_hint": null
         },
         {
@@ -25053,11 +25077,11 @@
       "stars": 18,
       "added": "2026-12-23",
       "first_release": "2026-12-23",
-      "latest_release": "2026-12-24",
-      "updated": "2026-12-24",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-25",
       "original": "PC / Android",
       "author": "BanhMi93P (megabonk-nx)",
-      "switch_release": "v1.0.3, 24 Dec 2026, Playable; release ships megabonk_nx.nro",
+      "switch_release": "v1.0.4, 25 Dec 2026, Playable; release ships megabonk_nx-v1.0.4.zip, megabonk_nx.nro and shaders",
       "description": "Runs Megabonk on Switch through OpenBonk 0.1.45, an Android Unity IL2CPP compatibility loader. The release ships megabonk_nx.nro. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
       "source_links": [
         "https://github.com/BanhMi93P/megabonk-nx",
@@ -25066,13 +25090,13 @@
       "ports": [
         {
           "repo": "BanhMi93P/megabonk-nx",
-          "version": "v1.0.3",
+          "version": "v1.0.4",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/megabonk-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-24",
+          "released": "2026-12-25",
           "asset_hint": "megabonk_nx.nro"
         },
         {
@@ -27729,6 +27753,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ridge-racer-slipstream.webp"
     },
     {
+      "id": "port-call-of-cthulhu-dark-corners-of-the-earth",
+      "title": "Call of Cthulhu: Dark Corners of the Earth",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Horror",
+      "genre2": "Adventure",
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-25",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-25",
+      "original": "Xbox, 2005",
+      "author": "VadimVF2312 (call-of-cthulhu-dcote-nx)",
+      "switch_release": "No releases yet, 25 Dec 2026, Early, Build it yourself; build_nro.sh builds the NRO from your own Xbox copy",
+      "description": "A static recompilation of Headfirst’s Lovecraft horror adventure for the original Xbox. The Switch build boots; on-console play is not yet verified by the author. Build the NRO from your own copy with the included script. Repo starred.",
+      "source_links": [
+        "https://github.com/VadimVF2312/call-of-cthulhu-dcote-nx"
+      ],
+      "ports": [
+        {
+          "repo": "VadimVF2312/call-of-cthulhu-dcote-nx",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/VadimVF2312/call-of-cthulhu-dcote-nx",
+          "host": "github",
+          "author": "VadimVF2312",
+          "released": "2026-12-25",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-cthulhu-dark-corners-of-the-earth.webp"
+    },
+    {
       "id": "port-halo-combat-evolved-opence",
       "title": "Halo: Combat Evolved (OpenCE-nx)",
       "group": "The 2026 explosion, static recompilations",
@@ -28317,6 +28382,88 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-flatout-2.webp"
     },
     {
+      "id": "port-test-drive-unlimited-2",
+      "title": "Test Drive Unlimited 2",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Racing",
+      "genre2": "Open World",
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-25",
+      "first_release": "2026-12-25",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-25",
+      "original": "Xbox 360, 2011",
+      "author": "YottaImoto (TDU2-NX)",
+      "switch_release": "v1.0.0, 25 Dec 2026, Playable; full release ships TDU2-NX-1.0.0.zip with a prebuilt NRO",
+      "description": "Eden Games’ open-world racer (Ibiza and Oahu) recompiled from the Xbox 360 version with ReXGlue and drawn with deko3d. The README documents open-world play with saves and loads working, at 25.3 to 28.6 fps on stock clocks; your own Xbox 360 copy is required for the game data. Repo starred.",
+      "source_links": [
+        "https://github.com/YottaImoto/TDU2-NX"
+      ],
+      "ports": [
+        {
+          "repo": "YottaImoto/TDU2-NX",
+          "version": "v1.0.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/YottaImoto/TDU2-NX",
+          "host": "github",
+          "author": "YottaImoto",
+          "released": "2026-12-25",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-test-drive-unlimited-2.webp"
+    },
+    {
+      "id": "port-the-getaway-black-monday",
+      "title": "The Getaway: Black Monday",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "ps2",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": "Open World",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-25",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-25",
+      "original": "PS2, 2004",
+      "author": "VadimVF2312 (getaway-black-monday-nx)",
+      "switch_release": "No releases yet, 25 Dec 2026, Early, Build it yourself; source and build kit only, runs on Switch at low frame rates (measured 8 to 22 fps)",
+      "description": "A static recompilation of London Studio’s open-world London crime game for PS2, built to a Switch NRO from your own copy with the included kit. It runs on a real Switch at low frame rates (the author’s measurements run from 8 to 22 fps), so it is an early build, not a finished port. Repo starred.",
+      "source_links": [
+        "https://github.com/VadimVF2312/getaway-black-monday-nx"
+      ],
+      "ports": [
+        {
+          "repo": "VadimVF2312/getaway-black-monday-nx",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/VadimVF2312/getaway-black-monday-nx",
+          "host": "github",
+          "author": "VadimVF2312",
+          "released": "2026-12-25",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-getaway-black-monday.webp"
+    },
+    {
       "id": "port-the-godfather",
       "title": "The Godfather",
       "group": "The 2026 explosion, static recompilations",
@@ -28819,11 +28966,11 @@
       "stars": 7,
       "added": "2026-12-17",
       "first_release": "2026-12-17",
-      "latest_release": "2026-12-17",
-      "updated": "2026-12-17",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-25",
       "original": "Xbox 360, 2014",
       "author": "BanhMi93P (evil_within-nx)",
-      "switch_release": "v1.0.0, 17 Dec 2026, full release; the release zip ships evil_within-nx.nro",
+      "switch_release": "v1.1.0, 25 Dec 2026, full release; the release ships evil_within-nx-v1.1.0.zip",
       "description": "Static recompilation of the Xbox 360 TU5 version via ReXGlue and deko3d. The v1.0.0 release package ships evil_within-nx.nro with a precompiled shader cache; you supply your own USA Xbox 360 copy plus TU5. The README reports 25 to 30 fps or better at stock clocks in most areas. A completable full playthrough is not yet verified, so it carries no playable flag.",
       "source_links": [
         "https://github.com/BanhMi93P/evil_within-nx"
@@ -28831,13 +28978,13 @@
       "ports": [
         {
           "repo": "BanhMi93P/evil_within-nx",
-          "version": "v1.0.0",
+          "version": "v1.1.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/evil_within-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-17",
+          "released": "2026-12-25",
           "asset_hint": "evil_within-nx.nro"
         }
       ],
@@ -32148,7 +32295,7 @@
       "updated": "2026-12-09",
       "original": "PS2",
       "author": null,
-      "switch_release": "SafeHouse v0.4.189, 3 Dec 2026",
+      "switch_release": "SafeHouse v0.5.469, 24 Dec 2026",
       "description": "The Switch port began as NaGaa95's ProjectCane (v0.5.0); that repo is gone and the project has moved into SafeHouse.",
       "source_links": [
         "https://github.com/FridiNaTor1/SafeHouse",
@@ -32157,13 +32304,13 @@
       "ports": [
         {
           "repo": "FridiNaTor1/SafeHouse",
-          "version": "v0.4.189",
+          "version": "v0.5.469",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/FridiNaTor1/SafeHouse",
           "host": "github",
           "author": "FridiNaTor1",
-          "released": "2026-12-03",
+          "released": "2026-12-24",
           "asset_hint": null
         },
         {
@@ -34152,11 +34299,11 @@
       "stars": 4,
       "added": "2026-12-18",
       "first_release": "2026-12-18",
-      "latest_release": "2026-12-19",
-      "updated": "2026-12-19",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-25",
       "original": "Xbox 360, 2011",
       "author": "BanhMi93P (spacemarine-nx)",
-      "switch_release": "v1.0.1, 19 Dec 2026; the release ships spacemarine-nx-v1.0.1.zip with spacemarine-nx.nro",
+      "switch_release": "v1.0.2, 25 Dec 2026; the release ships spacemarine-nx-v1.0.2.zip with spacemarine-nx.nro",
       "description": "Static recompilation of the Xbox 360 version (TU4) for Switch, via ReXGlue and deko3d. The v1.0.1 release (19 Dec 2026) ships spacemarine-nx-v1.0.1.zip. Your own Xbox 360 copy and its TU4 update are required, no game files are included. Found by the porter watch.",
       "source_links": [
         "https://github.com/BanhMi93P/spacemarine-nx"
@@ -34164,13 +34311,13 @@
       "ports": [
         {
           "repo": "BanhMi93P/spacemarine-nx",
-          "version": "v1.0.1",
+          "version": "v1.0.2",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/spacemarine-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-19",
+          "released": "2026-12-25",
           "asset_hint": "spacemarine-nx.nro"
         }
       ],
@@ -34841,18 +34988,19 @@
       "genre": "RPG",
       "genre2": "Action",
       "multiplayer": null,
-      "stars": 20,
+      "stars": 28,
       "added": "2026-12-03",
       "first_release": "2026-12-03",
-      "latest_release": "2026-12-07",
-      "updated": "2026-12-07",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-25",
       "original": "PS3, 2009",
       "author": "plv890 (dsouls-nx)",
       "switch_release": "v0.2 pre-release, 7 Dec 2026, release ships DSouls-NX-0.2.nro + .zip",
       "description": "Static recompilation (ps3recomp). Reaches the title screen, menus, character creation and real-time gameplay on hardware per its README (tested on one console with a European PS3 disc dump, BLES00932). Targets 30 FPS with uneven frame pacing and known audio crackle; full-game completion unverified. Your own PS3 disc dump required.",
       "source_links": [
         "https://github.com/plv890/dsouls-nx",
-        "https://github.com/hazevauks/DemonSoulsNX"
+        "https://github.com/hazevauks/DemonSoulsNX",
+        "https://github.com/liartes/demons-souls-nx"
       ],
       "ports": [
         {
@@ -34875,6 +35023,17 @@
           "host": "github",
           "author": "hazevauks",
           "released": null,
+          "asset_hint": null
+        },
+        {
+          "repo": "liartes/demons-souls-nx",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": false,
+          "url": "https://github.com/liartes/demons-souls-nx",
+          "host": "github",
+          "author": "liartes",
+          "released": "2026-12-24",
           "asset_hint": null
         }
       ],
@@ -35852,22 +36011,22 @@
       "title": "FIFA Street (2012)",
       "group": "The 2026 explosion, static recompilations",
       "console": "xbox360",
-      "status": "early",
-      "status_label": "Early",
+      "status": "released",
+      "status_label": "Released",
       "status_note": null,
       "method": "Static recompilation · deko3d",
       "playable": false,
       "genre": "Sports",
       "genre2": null,
       "multiplayer": "local",
-      "stars": 6,
+      "stars": 8,
       "added": "2026-12-08",
       "first_release": "2026-12-07",
-      "latest_release": "2026-12-07",
-      "updated": "2026-12-07",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-25",
       "original": "Xbox 360, 2012",
       "author": "JohnJames29 (Street12-NX)",
-      "switch_release": "v0.91.0 pre-release, 7 Dec 2026, web installer; local multiplayer up to 4",
+      "switch_release": "v1.0.0, 25 Dec 2026, Playable, Installer; the release ships the installer source and the port source, and the installer builds the package from your own Xbox 360 copy; local multiplayer up to 4",
       "description": "Static recompilation (deko3d). Performance tested on a Switch OLED; targets 30 FPS at 720p. Needs your own Xbox 360 files.",
       "source_links": [
         "https://github.com/JohnJames29/Street12-NX"
@@ -35875,17 +36034,17 @@
       "ports": [
         {
           "repo": "JohnJames29/Street12-NX",
-          "version": "v0.91.0",
-          "label": "Early",
+          "version": "v1.0.0",
+          "label": "Released",
           "is_main": true,
           "url": "https://github.com/JohnJames29/Street12-NX",
           "host": "github",
           "author": "JohnJames29",
-          "released": "2026-12-07",
+          "released": "2026-12-25",
           "asset_hint": null
         }
       ],
-      "status_full": "Early",
+      "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fifa-street-2012.webp"
     },
     {
@@ -35904,11 +36063,11 @@
       "stars": 1,
       "added": "2026-12-08",
       "first_release": "2026-11-27",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
       "original": "GameCube, 2001",
       "author": "digdat0 (RogueLeaderNX)",
-      "switch_release": "v1.0.0, 23 Dec 2026, release ships RogueLeader-NX.nro + shader cache",
+      "switch_release": "v1.0.1, 24 Dec 2026, release ships RogueLeader-NX.nro",
       "description": "Static recompilation (“Red Two”). The v1.0.0 release notes report all levels running at mostly 60 FPS at 720p. Needs your own GSWE64 ISO/RVZ (USA, revision 0). The source repository was deleted in December and has since been restored; v1.0.0 is its first release back, and an optional HD texture pack is linked from the release notes. Repo starred.",
       "source_links": [
         "https://github.com/digdat0/RogueLeaderNX"
@@ -35916,13 +36075,13 @@
       "ports": [
         {
           "repo": "digdat0/RogueLeaderNX",
-          "version": "v1.0.0",
+          "version": "v1.0.1",
           "label": "Playable",
           "is_main": true,
           "url": "https://github.com/digdat0/RogueLeaderNX",
           "host": "github",
           "author": "digdat0",
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "asset_hint": "RogueLeader-NX.nro"
         }
       ],
@@ -36479,9 +36638,9 @@
       "title": "Fuzion Frenzy",
       "group": "The 2026 explosion, static recompilations",
       "console": "xbox",
-      "status": "wip",
-      "status_label": "WIP",
-      "status_note": "source-build",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
       "method": "Static recompilation",
       "playable": false,
       "genre": "Action",
@@ -36490,11 +36649,11 @@
       "stars": 2,
       "added": "2026-12-10",
       "first_release": "2026-12-10",
-      "latest_release": "2026-12-11",
-      "updated": "2026-12-11",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-25",
       "original": "Xbox, 2001",
       "author": "brendongl (fuzionfrenzy-nx)",
-      "switch_release": "v0.1.4, 11 Dec 2026, one-click builder for Windows and Linux builds the NRO and a 790 MB .cci disc image from your own Xbox disc; no ready NRO ships",
+      "switch_release": "v0.1.5, 25 Dec 2026, Early, Build it yourself; the release ships updated one-click builder kits for Windows and Linux that build the NRO and a 790 MB .cci disc image from your own Xbox disc; no ready NRO ships",
       "description": "Static recompilation of the Xbox party game (x86 to C++, deko3d renderer), built on the fuzionfrenzy-recomp work. The author tested it on a real Switch (handheld): intro, menus and character select work and game-picked minigames run with music and effects; the README lists a full sweep of every minigame, docked mode, four real controllers, a full tournament and saving as not tested yet. v0.1.1 fixed the white/chrome arenas properly. v0.1.2 adds the one-click builder and turns the console's own top clocks on by default, bringing most minigames to 55–60 FPS. v0.1.3 reads CCI compressed disc images on the Switch, so the install is the NRO plus one 790 MB .cci file the builder makes from your own disc; a plain .iso still works. v0.1.4 fixes the Sumo arena rim and lets the NRO run from any SD folder. Needs your own Fuzion Frenzy (USA) Xbox disc, no game files are included.",
       "source_links": [
         "https://github.com/brendongl/fuzionfrenzy-nx"
@@ -36502,17 +36661,17 @@
       "ports": [
         {
           "repo": "brendongl/fuzionfrenzy-nx",
-          "version": "v0.1.4",
-          "label": "WIP",
+          "version": "v0.1.5",
+          "label": "Early",
           "is_main": true,
           "url": "https://github.com/brendongl/fuzionfrenzy-nx",
           "host": "github",
           "author": "brendongl",
-          "released": "2026-12-11",
+          "released": "2026-12-25",
           "asset_hint": null
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fuzion-frenzy.webp"
     },
     {
@@ -37905,6 +38064,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-banjo-kazooie.webp"
     },
     {
+      "id": "port-beetle-adventure-racing",
+      "title": "Beetle Adventure Racing",
+      "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
+      "console": "n64",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "N64Recomp",
+      "playable": true,
+      "genre": "Racing",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-25",
+      "first_release": "2026-12-24",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-24",
+      "original": "N64, 1999",
+      "author": "solidTensionExperiment (Adventure-Run-NX)",
+      "switch_release": "v1.2.0, 24 Dec 2026, Playable, Installer; release ships AdventureRunNX-Installer.nro and BeetleAdventureRacing.nro",
+      "description": "The N64 racer rebuilt with N64Recomp and drawn by GLideN64 on OpenGL: races, replays and the intro in 16:9, at up to 1280x960 and 30, 45 or 60 fps, with gyro steering, four-player support and save states. Its README calls v1.2.0 fully playable. The installer NRO asks where your own USA cartridge dump is, copies the game and the ROM into place, builds the shaders and puts an icon on the HOME menu. Repo starred.",
+      "source_links": [
+        "https://github.com/solidTensionExperiment/Adventure-Run-NX"
+      ],
+      "ports": [
+        {
+          "repo": "solidTensionExperiment/Adventure-Run-NX",
+          "version": "v1.2.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/solidTensionExperiment/Adventure-Run-NX",
+          "host": "github",
+          "author": "solidTensionExperiment",
+          "released": "2026-12-24",
+          "asset_hint": "AdventureRunNX-Installer.nro"
+        }
+      ],
+      "status_full": "Released",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beetle-adventure-racing.webp"
+    },
+    {
       "id": "port-pokemon-stadium",
       "title": "Pokémon Stadium",
       "group": "N64 / GameCube / Wii / handheld recomps & 2026 PC wave",
@@ -38845,14 +39045,14 @@
       "genre": "RPG",
       "genre2": null,
       "multiplayer": null,
-      "stars": 495,
+      "stars": 496,
       "added": null,
       "first_release": "2026-08-08",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-25",
       "original": "GBC",
       "author": null,
-      "switch_release": "v0.8.81, 23 Dec 2026",
+      "switch_release": "v0.8.82, 25 Dec 2026",
       "description": null,
       "source_links": [
         "https://github.com/UNDERdecoded/Gen2Recomped"
@@ -38860,13 +39060,13 @@
       "ports": [
         {
           "repo": "UNDERdecoded/Gen2Recomped",
-          "version": "v0.8.81",
+          "version": "v0.8.82",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/UNDERdecoded/Gen2Recomped",
           "host": "github",
           "author": "UNDERdecoded",
-          "released": "2026-12-23",
+          "released": "2026-12-25",
           "asset_hint": null
         }
       ],
