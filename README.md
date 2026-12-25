@@ -21,13 +21,18 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-25**, 4 new ports, catalogue now 977 games ([full day](findings/2026-12-25.md))
+**2026-12-25**, 9 new ports, catalogue now 982 games ([full day](findings/2026-12-25.md))
 
 - **Beetle Adventure Racing** (N64), v1.2.0, Playable, Installer
 - **Test Drive Unlimited 2** (Xbox 360), v1.0.0, Playable
 - **The Getaway: Black Monday** (PS2), Early, Build it yourself
 - **Call of Cthulhu: Dark Corners of the Earth** (Xbox), Early, Build it yourself
-- Updates: FIFA Street (2012) v1.0.0 (Early to Playable, Installer) - Fuzion Frenzy v0.1.5 (WIP to Early) - The Evil Within v1.1.0 - Warhammer 40,000: Space Marine v1.0.2 - Megabonk v1.0.4 - Star Wars Rogue Squadron II: Rogue Leader v1.0.1 - Pokemon (Gen 2) v0.8.82 - Demon's Souls additional port liartes v0.1.0 - The LEGO Movie Videogame additional port brick-movie-nx - Pro Evolution Soccer 6 additional port PES6-NX - Sly Cooper SafeHouse v0.5.469 - Super Mario 3D Land additional port v0.4.2
+- **Spider-Man: Web of Shadows** (Xbox 360), v0.1.28, Early, Build it yourself
+- **The Getaway** (PS2), Early, Build it yourself
+- **Castlevania: Lords of Shadow 2** (Xbox 360), Early, Installer
+- **Harry Potter and the Philosopher's Stone** (PC), v1.0.2, Playable
+- **Cars: Fast as Lightning** (Android), WIP, Build it yourself
+- Updates: The Sims 3 v2.0 (Early to Playable) - Max Payne 3 main-port flip to MPayne3-nx v0.1.0 (Early, Installer) - Need for Speed: Carbon v2.0.0 - FIFA Street (2012) v1.0.0 (Early to Playable, Installer) - Fuzion Frenzy v0.1.5 (WIP to Early) - F-Zero GX v0.1.0 - The Evil Within v1.1.0 - Warhammer 40,000: Space Marine v1.0.2 - Megabonk v1.0.4 - Tekken 6 v2.1.0 - Mario Kart DS v1.0.4 - Sleeping Dogs v1.0.7 - DmC: Devil May Cry v1.0.2 - Call of Duty: Modern Warfare 3 v1.0.2 - Touhou 16 added inside the Touhou series card - Gran Turismo 4, Grand Theft Auto V and LEGO Batman 3 additional ports - plus 15 more version updates in the findings
 
 **2026-12-24**, 23 new ports, catalogue now 973 games ([full day](findings/2026-12-24.md))
 
@@ -258,6 +263,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-977-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-982-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
