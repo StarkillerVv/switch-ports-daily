@@ -2,13 +2,13 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-25",
-    "generated_at": "2026-12-26T04:08:14+00:00",
-    "page_sha256": "522ed6e614a542de7c1190f40f57fecb573a5f6ff570889ae79f75cf461b9387",
+    "generated": "2026-12-26",
+    "generated_at": "2026-12-26T11:00:25+00:00",
+    "page_sha256": "da64e0d98e294751670282461d288373b8e750688c8f4981c206fe93b5097a96",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 982,
+      "games": 989,
       "mods_and_tools": 79
     }
   },
@@ -297,28 +297,28 @@
       "genre": "RPG",
       "genre2": "Strategy",
       "multiplayer": null,
-      "stars": 3,
+      "stars": 4,
       "added": "2026-12-24",
       "first_release": "2026-12-21",
-      "latest_release": "2026-12-25",
-      "updated": "2026-12-25",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "GameCube, 2005",
-      "author": "seaman-271 (fepor-nx)",
-      "switch_release": "Early, Build it yourself; v1.3.0 tag, 25 Dec 2026, no assets by design, build the NRO from your own USA copy",
-      "description": "The Switch side of the fepor-recomp project: a recompilation of the GameCube original with a deko3d renderer. Releases carry no assets by design, since a built NRO contains the game’s code; you build it yourself from your own USA copy (GFEE01). The author played from the prologue into chapter 2 on a real Switch, mostly at 60 FPS at stock clocks; a full-game completion is not claimed. Repo starred.",
+      "author": "seaman-271 (PathofRadiance-NX)",
+      "switch_release": "Early, Build it yourself; v1.4.0 tag, 26 Dec 2026, no assets by design, build the NRO from your own USA copy",
+      "description": "The Switch side of the fepor-recomp project (repo renamed from fepor-nx to PathofRadiance-NX on 26 Dec 2026): a recompilation of the GameCube original with a deko3d renderer. Releases carry no assets by design, since a built NRO contains the game’s code; you build it yourself from your own USA copy (GFEE01). The author played from the prologue into chapter 2 on a real Switch, mostly at 60 FPS at stock clocks; a full-game completion is not claimed. Repo starred.",
       "source_links": [
-        "https://github.com/seaman-271/fepor-nx"
+        "https://github.com/seaman-271/PathofRadiance-NX"
       ],
       "ports": [
         {
-          "repo": "seaman-271/fepor-nx",
-          "version": "v1.3.0",
+          "repo": "seaman-271/PathofRadiance-NX",
+          "version": "v1.4.0",
           "label": "Early",
           "is_main": true,
-          "url": "https://github.com/seaman-271/fepor-nx",
+          "url": "https://github.com/seaman-271/PathofRadiance-NX",
           "host": "github",
           "author": "seaman-271",
-          "released": "2026-12-25",
+          "released": "2026-12-26",
           "asset_hint": null
         }
       ],
@@ -341,11 +341,11 @@
       "stars": 39,
       "added": "2026-12-24",
       "first_release": "2026-10-27",
-      "latest_release": "2026-12-24",
-      "updated": "2026-12-24",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Xbox 360, 2012",
       "author": "KazekiKitten (fh1-nx)",
-      "switch_release": "v1.0.0, 24 Dec 2026, full release shipping fh1-nx-v1.zip",
+      "switch_release": "v1.0.1, 26 Dec 2026, full release shipping fh1-nx-v1.0.1.zip",
       "description": "A static recompilation of the original Xbox 360 Forza Horizon for Switch (deko3d). It boots and plays: free roam and races run with sound, and the v1.0.0 release notes report 30 FPS with short dips in free roam and ordinary races. Your own copy of the 360 game is required; a companion web installer repo can build the package. Repo starred.",
       "source_links": [
         "https://github.com/KazekiKitten/fh1-nx",
@@ -354,13 +354,13 @@
       "ports": [
         {
           "repo": "KazekiKitten/fh1-nx",
-          "version": "v1.0.0",
+          "version": "v1.0.1",
           "label": "Playable",
           "is_main": true,
           "url": "https://github.com/KazekiKitten/fh1-nx",
           "host": "github",
           "author": "KazekiKitten",
-          "released": "2026-12-24",
+          "released": "2026-12-26",
           "asset_hint": null
         },
         {
@@ -3172,7 +3172,7 @@
       "added": "2026-12-05",
       "first_release": null,
       "latest_release": "2026-12-20",
-      "updated": "2026-12-20",
+      "updated": "2026-12-26",
       "original": "Nintendo DS, 2007",
       "author": "Eladerino (phantom-hourglass-recomp-nx)",
       "switch_release": "v0.2.0, 7 Dec 2026, release ships ph-recomp.nro",
@@ -3195,13 +3195,13 @@
         },
         {
           "repo": "Eladerino/phantom-tracks-nx",
-          "version": "v0.2.0",
+          "version": "v0.2.1",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/Eladerino/phantom-tracks-nx",
           "host": "github",
           "author": "Eladerino",
-          "released": "2026-12-20",
+          "released": "2026-12-26",
           "asset_hint": null
         }
       ],
@@ -3953,11 +3953,11 @@
       "stars": 5,
       "added": "2026-12-22",
       "first_release": "2026-12-21",
-      "latest_release": "2026-12-25",
-      "updated": "2026-12-25",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Wii, 2007",
       "author": "jrigdon1 (MP3nx)",
-      "switch_release": "v0.3-build44, 25 Dec 2026, Early; release ships Prime3NX-kit.zip, a builder kit, no prebuilt NRO; fixes the ship-save and map-screen crashes and the Morph Ball bomb charge bug",
+      "switch_release": "v0.4-build58, 26 Dec 2026, Early; release ships Prime3NX-kit.zip, a builder kit, no prebuilt NRO; fixes the ship-save and map-screen crashes and the Morph Ball bomb charge bug",
       "description": "A builder kit that turns your own Wii disc (USA RM3E01) into a Switch homebrew NRO: the game's PowerPC code is translated to C++ and compiled for Switch, with Aurora rendering on deko3d. No prebuilt binary and no game files are included. Found by the porter watch. Repo starred.",
       "source_links": [
         "https://github.com/jrigdon1/MP3nx"
@@ -3965,13 +3965,13 @@
       "ports": [
         {
           "repo": "jrigdon1/MP3nx",
-          "version": "v0.3-build44",
+          "version": "v0.4-build58",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/jrigdon1/MP3nx",
           "host": "github",
           "author": "jrigdon1",
-          "released": "2026-12-25",
+          "released": "2026-12-26",
           "asset_hint": null
         }
       ],
@@ -6019,11 +6019,11 @@
       "stars": 25,
       "added": "2026-11-15",
       "first_release": "2026-10-30",
-      "latest_release": "2026-11-30",
-      "updated": "2026-12-18",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Xbox",
       "author": "skeammer (jsrf-nx) · Eladerino (JSRF Encore)",
-      "switch_release": "jsrf-nx v0.1.0, 1 Nov 2026 · Unleashed v0.6.0 (prerelease), 18 Dec 2026",
+      "switch_release": "jsrf-nx v0.1.0, 1 Nov 2026 · Unleashed v0.7.0, 26 Dec 2026",
       "description": "Two separate static recomps. jsrf-nx: playable, ~60fps handheld on stock clocks.",
       "source_links": [
         "https://github.com/skeammer/jsrf-nx",
@@ -6419,7 +6419,7 @@
       "added": null,
       "first_release": "2026-07-04",
       "latest_release": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
       "original": "Xbox 360",
       "author": null,
       "switch_release": "MarathonRecomp-NX v1.0.3, 2 Oct 2026 (ChanseyIsTheBest); NaGaa95 build v1.0.2, 31 Jul 2026",
@@ -6454,13 +6454,13 @@
         },
         {
           "repo": "JatCool/sonic06-switch",
-          "version": "v1.1.0",
+          "version": "v1.1.1",
           "label": "Released",
           "is_main": false,
           "url": "https://github.com/JatCool/sonic06-switch",
           "host": "github",
           "author": "JatCool",
-          "released": "2026-12-23",
+          "released": "2026-12-26",
           "asset_hint": null
         }
       ],
@@ -6630,11 +6630,11 @@
       "stars": 127,
       "added": null,
       "first_release": "2026-11-12",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "GameCube",
       "author": "teclilla18 (sonic-riders-recomp · RidersRebuilt)",
-      "switch_release": "RidersRebuilt v0.15.7, 23 Dec 2026, release ships SonicRiders-Switch-Setup-v0.15.7.zip",
+      "switch_release": "RidersRebuilt v0.16.0, 26 Dec 2026, release ships SonicRiders-Switch-Setup-v0.16.0.zip",
       "description": null,
       "source_links": [
         "https://github.com/teclilla18/sonic-riders-recomp"
@@ -6642,13 +6642,13 @@
       "ports": [
         {
           "repo": "teclilla18/sonic-riders-recomp",
-          "version": "v0.15.7",
+          "version": "v0.16.0",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/teclilla18/sonic-riders-recomp",
           "host": "github",
           "author": "teclilla18",
-          "released": "2026-12-23",
+          "released": "2026-12-26",
           "asset_hint": null
         }
       ],
@@ -8513,6 +8513,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-rising-revengeance.webp"
+    },
+    {
+      "id": "port-metal-gear-solid-v-ground-zeroes",
+      "title": "Metal Gear Solid V: Ground Zeroes",
+      "group": "Konami",
+      "console": "xbox360",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-26",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-25",
+      "original": "Xbox 360, 2014",
+      "author": "davidwstt (mgsgz-recomp)",
+      "switch_release": "v0.2, 25 Dec 2026, Early, Installer; no GitHub releases, the browser installer builds the package from your own Xbox 360 ISO",
+      "description": "A static recompilation of the Xbox 360 Ground Zeroes with ReXGlue and the Renut renderer, a separate game from the same author catalogued Phantom Pain port. Measured on a real Switch in handheld mode in Camp Omega at 21 to 28 fps in play, with the opening cutscene at about 14 fps. Early alpha; your own Xbox 360 ISO (title ID 4B4E085C) is required. Repo starred.",
+      "source_links": [
+        "https://github.com/davidwstt/mgsgz-recomp"
+      ],
+      "ports": [
+        {
+          "repo": "davidwstt/mgsgz-recomp",
+          "version": "v0.2",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/davidwstt/mgsgz-recomp",
+          "host": "github",
+          "author": "davidwstt",
+          "released": "2026-12-25",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-solid-v-ground-zeroes.webp"
     },
     {
       "id": "port-metal-gear-solid-the-twin-snakes",
@@ -12851,11 +12892,11 @@
       "stars": 1,
       "added": "2026-12-21",
       "first_release": "2026-12-21",
-      "latest_release": "2026-12-25",
-      "updated": "2026-12-25",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "PC, 1999",
       "author": "Solari0225 (OpenNFS-HighStakes-Switch)",
-      "switch_release": "v1.1.0, 25 Dec 2026, Playable; the release ships a builder kit that builds your own NSP locally",
+      "switch_release": "v1.2.0, 26 Dec 2026, Playable; the release ships a builder kit that builds your own NSP locally",
       "description": "A Switch adaptation of OpenNFS (libnx plus switch-mesa) with a 17 event career mode. The v1.0.0 release ships no prebuilt NSP or NRO: its builder kit builds your personal NSP locally from your own PC copy (nfs4.iso) and your own prod.keys. The README claims 720p handheld and 1080p docked at 60 FPS; its capture gallery mixes real hardware and emulator shots, and no independent hardware report exists yet, so the completable flag is not set.",
       "source_links": [
         "https://github.com/Solari0225/OpenNFS-HighStakes-Switch"
@@ -12863,13 +12904,13 @@
       "ports": [
         {
           "repo": "Solari0225/OpenNFS-HighStakes-Switch",
-          "version": "v1.1.0",
+          "version": "v1.2.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/Solari0225/OpenNFS-HighStakes-Switch",
           "host": "github",
           "author": "Solari0225",
-          "released": "2026-12-25",
+          "released": "2026-12-26",
           "asset_hint": null
         }
       ],
@@ -21234,17 +21275,18 @@
       "genre": "Action",
       "genre2": "Open World",
       "multiplayer": null,
-      "stars": 10,
+      "stars": 12,
       "added": null,
       "first_release": "2026-10-06",
-      "latest_release": "2026-10-06",
-      "updated": "2026-10-06",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Android",
       "author": "boraeskicioglu (tasm2_nx)",
       "switch_release": "v1.0.0, 6 Oct 2026",
       "description": "Android loader port. The release ships tasm2_nx.nro.",
       "source_links": [
-        "https://github.com/boraeskicioglu/tasm2_nx"
+        "https://github.com/boraeskicioglu/tasm2_nx",
+        "https://github.com/daitama/re_tasm2-nx"
       ],
       "ports": [
         {
@@ -21257,6 +21299,17 @@
           "author": "boraeskicioglu",
           "released": "2026-10-06",
           "asset_hint": "tasm2_nx.nro"
+        },
+        {
+          "repo": "daitama/re_tasm2-nx",
+          "version": "v1.0.0",
+          "label": "Playable",
+          "is_main": false,
+          "url": "https://github.com/daitama/re_tasm2-nx",
+          "host": "github",
+          "author": "daitama",
+          "released": "2026-12-26",
+          "asset_hint": "re_tasm2-nx.nro"
         }
       ],
       "status_full": "Released",
@@ -27912,6 +27965,47 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ridge-racer-slipstream.webp"
     },
     {
+      "id": "port-bakugan-defenders-of-the-core",
+      "title": "Bakugan: Defenders of the Core",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": "Fighting",
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-26",
+      "first_release": "2026-12-26",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
+      "original": "Xbox 360, 2010",
+      "author": "notrealryan (bakugandotc-nx)",
+      "switch_release": "v0.1.0, 26 Dec 2026, Early; the release ships the prebuilt bakugan.nro, and the porter installer page builds the shader package from your own USA disc",
+      "description": "A static recompilation of the Xbox 360 game with ReXGlue and a native Vulkan renderer, a different Bakugan game from the catalogued Battle Brawlers. The story mode has been finished on a real console at stock clocks, at about 30 fps in battles in handheld mode, up to 720p handheld and 1080p docked. Loading screens can pause briefly, a first visit to a new place can stutter, and online play is not supported. Your own Xbox 360 USA disc is required. Repo starred.",
+      "source_links": [
+        "https://github.com/notrealryan/bakugandotc-nx"
+      ],
+      "ports": [
+        {
+          "repo": "notrealryan/bakugandotc-nx",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/notrealryan/bakugandotc-nx",
+          "host": "github",
+          "author": "notrealryan",
+          "released": "2026-12-26",
+          "asset_hint": "bakugan.nro"
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bakugan-defenders-of-the-core.webp"
+    },
+    {
       "id": "port-call-of-cthulhu-dark-corners-of-the-earth",
       "title": "Call of Cthulhu: Dark Corners of the Earth",
       "group": "The 2026 explosion, static recompilations",
@@ -27951,6 +28045,88 @@
       ],
       "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-cthulhu-dark-corners-of-the-earth.webp"
+    },
+    {
+      "id": "port-enslaved-odyssey-to-the-west",
+      "title": "Enslaved: Odyssey to the West",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": "Adventure",
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-26",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-26",
+      "original": "Xbox 360, 2010",
+      "author": "BlackDes1 (Enslaved-NX)",
+      "switch_release": "No GitHub releases yet, 26 Dec 2026, Early, Installer; the package is built from your own copy through the repo installer branch",
+      "description": "A static recompilation of Ninja Theory action adventure with ReXGlue and the reNut renderer on deko3d. The whole game code from title update 1 is included, plus the Pigsy Perfect 10 DLC: 30 fps in handheld mode measured on console in chapter 1 and in the DLC, with dynamic resolution. Chapters after the first and docked mode are not yet tested by the author. Your own copy of the game is required. Repo starred.",
+      "source_links": [
+        "https://github.com/BlackDes1/Enslaved-NX"
+      ],
+      "ports": [
+        {
+          "repo": "BlackDes1/Enslaved-NX",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/BlackDes1/Enslaved-NX",
+          "host": "github",
+          "author": "BlackDes1",
+          "released": "2026-12-26",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-enslaved-odyssey-to-the-west.webp"
+    },
+    {
+      "id": "port-fable-the-lost-chapters",
+      "title": "Fable: The Lost Chapters",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "RPG",
+      "genre2": "Action",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-26",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-25",
+      "original": "Xbox, 2005",
+      "author": "ip-xc (fable-nx)",
+      "switch_release": "No GitHub releases yet, 25 Dec 2026, Early, Build it yourself; the recompiled code is generated on your own PC from your own XBE",
+      "description": "The original Xbox Fable statically recompiled into a native ARM64 Switch NRO, with a runtime standing in for the Xbox kernel and Direct3D 8 drawn with deko3d. Boot, intro, title menu, save loading, Oakvale and the pause menu work, measured on a real Switch in handheld mode at a steady 30 fps with the 30 fps setting. Other regions, fights and the whole story are not tested yet. Repo starred.",
+      "source_links": [
+        "https://github.com/ip-xc/fable-nx"
+      ],
+      "ports": [
+        {
+          "repo": "ip-xc/fable-nx",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/ip-xc/fable-nx",
+          "host": "github",
+          "author": "ip-xc",
+          "released": "2026-12-25",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fable-the-lost-chapters.webp"
     },
     {
       "id": "port-halo-combat-evolved-opence",
@@ -28539,6 +28715,88 @@
       ],
       "status_full": "Early",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-flatout-2.webp"
+    },
+    {
+      "id": "port-ico",
+      "title": "Ico",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "ps2",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Adventure",
+      "genre2": "Puzzle",
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-26",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-25",
+      "original": "PS2, 2002",
+      "author": "thcolin (ico-nx)",
+      "switch_release": "No GitHub releases yet, 25 Dec 2026, Early, Build it yourself; you build the NRO from your own PS2 disc",
+      "description": "The game code translated from PS2 MIPS to C ahead of time and compiled for Switch, drawn with deko3d, with no CPU emulation. Per the README status table, the title, menus, opening forest and first castle steps play on console, 58 stages each open and run on console without a crash, and saves, sound, 16:9 and 60 Hz work; the whole game has not been played through yet. Repo starred.",
+      "source_links": [
+        "https://github.com/thcolin/ico-nx"
+      ],
+      "ports": [
+        {
+          "repo": "thcolin/ico-nx",
+          "version": null,
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/thcolin/ico-nx",
+          "host": "github",
+          "author": "thcolin",
+          "released": "2026-12-25",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ico.webp"
+    },
+    {
+      "id": "port-mafia-ii",
+      "title": "Mafia II",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": "Open World",
+      "multiplayer": null,
+      "stars": 2,
+      "added": "2026-12-26",
+      "first_release": "2026-12-26",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
+      "original": "Xbox 360, 2010",
+      "author": "recomp-nx (mf2_nx)",
+      "switch_release": "v0.1.0, 26 Dec 2026, Early; release ships mf2_nx.zip",
+      "description": "A static recompilation of the Xbox 360 Mafia II for Switch. Per its README it is tested to the beginning of chapter 3, with heavy stuttering after that from runtime shader compilation, performance described as bad, and a CPU overclock called obligatory. No game files are included; your own Xbox 360 copy is required. Repo starred.",
+      "source_links": [
+        "https://github.com/recomp-nx/mf2_nx"
+      ],
+      "ports": [
+        {
+          "repo": "recomp-nx/mf2_nx",
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/recomp-nx/mf2_nx",
+          "host": "github",
+          "author": "recomp-nx",
+          "released": "2026-12-26",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mafia-ii.webp"
     },
     {
       "id": "port-spider-man-web-of-shadows",
@@ -31509,11 +31767,11 @@
       "stars": 3,
       "added": "2026-12-16",
       "first_release": "2026-11-04",
-      "latest_release": "2026-12-22",
-      "updated": "2026-12-22",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Xbox 360, 2009",
       "author": "ipungsx (fear2X360-Port-Switch)",
-      "switch_release": "v0.13.10, 22 Dec 2026, Early; release ships fear2v0.13.10.zip",
+      "switch_release": "v0.14.1, 26 Dec 2026, Early; release ships fear2-nx.nro",
       "description": "Static recompilation of the Xbox 360 version (ReXGlue, native deko3d renderer), from the same author as the Wolfenstein: The New Order port added this morning. The NRO is built from your own copy; the repo contains no game data. First public build on 21 Dec 2026: v0.13.8 ships fear2.zip (v0.13.7, published the same day with no assets, is superseded). Label flip this run: WIP to Early.",
       "source_links": [
         "https://github.com/ipungsx/fear2X360-Port-Switch"
@@ -31521,14 +31779,14 @@
       "ports": [
         {
           "repo": "ipungsx/fear2X360-Port-Switch",
-          "version": "v0.13.10",
+          "version": "v0.14.1",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/ipungsx/fear2X360-Port-Switch",
           "host": "github",
           "author": "ipungsx",
-          "released": "2026-12-22",
-          "asset_hint": null
+          "released": "2026-12-26",
+          "asset_hint": "fear2-nx.nro"
         }
       ],
       "status_full": "Early",
@@ -31791,6 +32049,47 @@
       ],
       "status_full": "Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bejeweled-3.webp"
+    },
+    {
+      "id": "port-zombie-shooter",
+      "title": "Zombie Shooter",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "pc",
+      "status": "released",
+      "status_label": "Playable",
+      "status_note": null,
+      "method": "Native port",
+      "playable": true,
+      "genre": "Shooter",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-26",
+      "first_release": "2026-12-26",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
+      "original": "PC, 2007",
+      "author": "bonanno1234 (zombieshooter-nx)",
+      "switch_release": "v1.2.3, 26 Dec 2026, Playable; release ships the NRO and an installable NSP, native 720p",
+      "description": "A native Switch port of the Sigma Team top-down shooter, powered by OpenGromada and SDL3. The README documents the full campaign (levels 1 to 11), Survive and Gun Stand modes, RPG skill and weapon upgrades, right stick and touchscreen free aim, and stability fixes across all modes. You supply the data files from your own PC or Steam copy. Repo starred.",
+      "source_links": [
+        "https://github.com/bonanno1234/zombieshooter-nx"
+      ],
+      "ports": [
+        {
+          "repo": "bonanno1234/zombieshooter-nx",
+          "version": "v1.2.3",
+          "label": "Playable",
+          "is_main": true,
+          "url": "https://github.com/bonanno1234/zombieshooter-nx",
+          "host": "github",
+          "author": "bonanno1234",
+          "released": "2026-12-26",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Playable",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zombie-shooter.webp"
     },
     {
       "id": "port-zuma",
@@ -33942,11 +34241,11 @@
       "stars": 38,
       "added": "2026-11-19",
       "first_release": "2026-11-19",
-      "latest_release": "2026-12-02",
-      "updated": "2026-12-02",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Xbox 360, 2013",
       "author": "BanhMi93P (deadpool-nx)",
-      "switch_release": "v1.0.3, 2 Dec 2026, release ships deadpool-nx-v1.0.3.zip (deadpool.nro)",
+      "switch_release": "v1.0.4, 26 Dec 2026, release ships deadpool-nx-v1.0.4.zip (deadpool.nro)",
       "description": "Targets 30 FPS at stock clocks per its README (720p handheld / 1080p docked). Needs your own Xbox 360 disc files.",
       "source_links": [
         "https://github.com/BanhMi93P/deadpool-nx"
@@ -33954,13 +34253,13 @@
       "ports": [
         {
           "repo": "BanhMi93P/deadpool-nx",
-          "version": "v1.0.3",
+          "version": "v1.0.4",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/BanhMi93P/deadpool-nx",
           "host": "github",
           "author": "BanhMi93P",
-          "released": "2026-12-02",
+          "released": "2026-12-26",
           "asset_hint": "deadpool.nro"
         }
       ],
@@ -35830,11 +36129,11 @@
       "stars": 3,
       "added": "2026-12-13",
       "first_release": "2026-12-13",
-      "latest_release": "2026-12-21",
-      "updated": "2026-12-21",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Xbox 360, 2010",
       "author": "ramonDias07 (LP2-nx)",
-      "switch_release": "v1.0.2, 21 Dec 2026, Playable; first public release ships lp2-nx-v1.0.2.zip, plus a separate installer zip",
+      "switch_release": "v1.1.0, 26 Dec 2026, Playable; release ships lp2-nx-v1.1.0.zip and lp2-nx.nro, plus a separate installer zip",
       "description": "Xbox 360 static recompilation. Campaign chapter 1 has been played to the end on Switch; later parts are untested. Your own Xbox 360 copy is required. V1.0.2 (21 Dec 2026) is the first public release; a full playthrough has not been verified, so the completable flag is not set.",
       "source_links": [
         "https://github.com/ramonDias07/LP2-nx"
@@ -35842,14 +36141,14 @@
       "ports": [
         {
           "repo": "ramonDias07/LP2-nx",
-          "version": "v1.0.2",
+          "version": "v1.1.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/ramonDias07/LP2-nx",
           "host": "github",
           "author": "ramonDias07",
-          "released": "2026-12-21",
-          "asset_hint": null
+          "released": "2026-12-26",
+          "asset_hint": "lp2-nx.nro"
         }
       ],
       "status_full": "Released",
@@ -36304,11 +36603,11 @@
       "stars": 1,
       "added": "2026-12-08",
       "first_release": "2026-11-27",
-      "latest_release": "2026-12-24",
-      "updated": "2026-12-24",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "GameCube, 2001",
       "author": "digdat0 (RogueLeaderNX)",
-      "switch_release": "v1.0.1, 24 Dec 2026, release ships RogueLeader-NX.nro",
+      "switch_release": "v1.0.2, 26 Dec 2026, release ships RogueLeader-NX.nro",
       "description": "Static recompilation (“Red Two”). The v1.0.0 release notes report all levels running at mostly 60 FPS at 720p. Needs your own GSWE64 ISO/RVZ (USA, revision 0). The source repository was deleted in December and has since been restored; v1.0.0 is its first release back, and an optional HD texture pack is linked from the release notes. Repo starred.",
       "source_links": [
         "https://github.com/digdat0/RogueLeaderNX"
@@ -36316,13 +36615,13 @@
       "ports": [
         {
           "repo": "digdat0/RogueLeaderNX",
-          "version": "v1.0.1",
+          "version": "v1.0.2",
           "label": "Playable",
           "is_main": true,
           "url": "https://github.com/digdat0/RogueLeaderNX",
           "host": "github",
           "author": "digdat0",
-          "released": "2026-12-24",
+          "released": "2026-12-26",
           "asset_hint": "RogueLeader-NX.nro"
         }
       ],

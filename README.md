@@ -21,6 +21,17 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-26**, 7 new ports, catalogue now 989 games ([full day](findings/2026-12-26.md))
+
+- **Bakugan: Defenders of the Core** (Xbox 360), v0.1.0, Early
+- **Enslaved: Odyssey to the West** (Xbox 360), Early, Installer
+- **Fable: The Lost Chapters** (Xbox), Early, Build it yourself
+- **Ico** (PS2), Early, Build it yourself
+- **Mafia II** (Xbox 360), v0.1.0, Early
+- **Zombie Shooter** (PC), v1.2.3, Playable
+- **Metal Gear Solid V: Ground Zeroes** (Xbox 360), v0.2, Early, Installer
+- Updates: Fire Emblem: Path of Radiance v1.4.0 (port repo renamed to PathofRadiance-NX) - Deadpool v1.0.4 - Forza Horizon v1.0.1 - Star Wars Rogue Squadron II: Rogue Leader v1.0.2 - Lost Planet 2 v1.1.0 - Need for Speed: High Stakes v1.2.0 - F.E.A.R. 2: Project Origin v0.14.1 - Metroid Prime 3: Corruption v0.4-build58 - The Amazing Spider-Man 2 additional port re_tasm2-nx v1.0.0 - Jet Set Radio Future Encore v0.7.0 - Phantom Hourglass phantom-tracks v0.2.1 - Sonic Riders v0.16.0 - Sonic the Hedgehog (2006) v1.1.1
+
 **2026-12-25**, 9 new ports, catalogue now 982 games ([full day](findings/2026-12-25.md))
 
 - **Beetle Adventure Racing** (N64), v1.2.0, Playable, Installer
@@ -60,21 +71,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: 9Dragons v1.0.9 - Euphoria HD 2.1.0 - The Sims v1.3.5 - OutRunners v2.0.7 - The Amazing Spider-Man v1.1.0 and additional port kabba536 v0.1.0 (WIP to Early) - Super Mario 3D Land additional port sm3dl-switch v0.4.1 - Star Wars: Rogue Squadron additional port roguesquadronNX Switch-beta (Early) - Transformers: Dark of the Moon v1.0.1 (WIP to Playable) - Rise of the Tomb Raider first release (WIP to Early) - Heroes of Might and Magic II v1.1.18 - Kid Icarus: Uprising v0.4.3 - Twilight Princess v1.3.0 - Shank v1.0.4 and Shank 2 v1.0.3 - Splinter Cell: Chaos Theory v0.5.0 and Double Agent v0.5.1 - Far Cry 4 first prebuilt additional port v1.0 - Far Cry 3 v1.7 - Far Cry 4 main port first releases v0.1.1 - Stardew Valley v1.1.0 - Quake III Arena additional port v0.5.0 - God of War III OlympusPort note v0.1.10-alpha - Super Metroid greeny-ports note v1.1 - IsaacRecomp note v1.9.0 - True Crime: New York City GameCube additional port v0.1.1 - Forza Horizon fh1-switch additional port - plus 8 more additional ports and a dozen more version bumps in the full day notes
 
 **2026-12-23**, 13 new ports, catalogue now 950 games ([full day](findings/2026-12-23.md))
-
-- **Vu Kiem Offline** (Android), v1.36, Playable
-- **Megabonk** (PC), v1.0.1, Playable
-- **Fate Seeker** (PC), v1.0, Playable
-- **Mortal Kombat: Deception** (GameCube), Playable, Installer
-- **Six Guns** (Android), v0.1.4-preview, Early
-- **Mario vs. Luigi Online** (PC fan game), v1.0.0, Playable
-- **The Crew** (Xbox 360), WIP, Build it yourself
-- **True Crime: New York City** (Xbox), v1.0.5-switch.2, Early
-- **Prince of Persia: Warrior Within** (Xbox), Playable, Installer
-- **Sonic Riders: Zero Gravity** (Wii), 0.29.3, Early
-- **Hexen II** (PC), WIP, Build it yourself
-- **Class of '09: The Flip Side** (PC), WIP, Build it yourself
-- **Freekstyle** (PlayStation 2), v1.0.0, Playable, Installer
-- Updates: Euphoria HD v2.0.0 (WIP to Playable) - Pokemon Black and White v0.3.0 (WIP to Early) - The Sims v1.3.3 - Grand Theft Auto V gtav-nx v0.3.0 - Dead Island v1.0.1 - Ace Combat 6 1.2.2 - Need for Speed: Pro Street v1.2.0 - Call of Duty: Black Ops 1.2.0 - Stardew Valley SVPC-NX 1.0.2a and SAMPI-NX v1.0 - Test Drive Unlimited v0.2.2 - Sonic Riders v0.15.7 - Pokemon (Gen 2) v0.8.81 - Torchlight v1.0.7 - OutRunners v2.0.6 - Mario Strikers Charged v1.2.11 - 22 additional ports including Descent and Descent II (dxx-rebirth-switch), Dark Souls II (DS2_switch), Castlevania: Symphony of the Night (castlevania-nx) and Quake III Arena (quake3-switch) - Star Wars Rogue Squadron II: Rogue Leader v1.0.0 (Early to Playable, repo restored)
 
 **2026-12-22**, 8 new ports, catalogue now 937 games ([full day](findings/2026-12-22.md))
 
@@ -263,6 +259,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-982-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-989-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
