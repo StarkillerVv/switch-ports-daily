@@ -21,7 +21,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-26**, 7 new ports, catalogue now 989 games ([full day](findings/2026-12-26.md))
+**2026-12-26**, 18 new ports, catalogue now 1000 games ([full day](findings/2026-12-26.md))
 
 - **Bakugan: Defenders of the Core** (Xbox 360), v0.1.0, Early
 - **Enslaved: Odyssey to the West** (Xbox 360), Early, Installer
@@ -30,7 +30,18 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **Mafia II** (Xbox 360), v0.1.0, Early
 - **Zombie Shooter** (PC), v1.2.3, Playable
 - **Metal Gear Solid V: Ground Zeroes** (Xbox 360), v0.2, Early, Installer
-- Updates: Fire Emblem: Path of Radiance v1.4.0 (port repo renamed to PathofRadiance-NX) - Deadpool v1.0.4 - Forza Horizon v1.0.1 - Star Wars Rogue Squadron II: Rogue Leader v1.0.2 - Lost Planet 2 v1.1.0 - Need for Speed: High Stakes v1.2.0 - F.E.A.R. 2: Project Origin v0.14.1 - Metroid Prime 3: Corruption v0.4-build58 - The Amazing Spider-Man 2 additional port re_tasm2-nx v1.0.0 - Jet Set Radio Future Encore v0.7.0 - Phantom Hourglass phantom-tracks v0.2.1 - Sonic Riders v0.16.0 - Sonic the Hedgehog (2006) v1.1.1
+- **Family Guy: Back to the Multiverse** (Xbox 360), v0.1.0, Early
+- **The Last of Us Remastered** (PS4), v0.1.0, Early, Build it yourself
+- **Soul Sacrifice Delta** (PS Vita), v1.4.3, Playable, Build it yourself
+- **Fallout 4** (PC), WIP
+- **Spoiler Alert** (PC), v1.0, Playable
+- **Shinobi** (PS2), v0.0.4, Early
+- **Pro Evolution Soccer 2018** (Xbox 360), v0.98.0, Early, Installer
+- **Final Fantasy VII** (PC), nx-v0.2.0, Early, Installer
+- **New Super Mario Bros. DS** (DS), Early, Build it yourself
+- **Five Nights at Freddy's** (PC), WIP, Build it yourself
+- **Beach Head 2000** (PC), Early, Build it yourself
+- Updates: Fire Emblem: Path of Radiance v1.4.0 (port repo renamed to PathofRadiance-NX) - Deadpool v1.0.4 - Forza Horizon v1.0.1 - Star Wars Rogue Squadron II: Rogue Leader v1.0.2 - Lost Planet 2 v1.1.0 - Need for Speed: High Stakes v1.2.0 - F.E.A.R. 2: Project Origin v0.14.1 - Metroid Prime 3: Corruption v0.4-build58 - The Amazing Spider-Man 2 additional port re_tasm2-nx v1.0.0 - Jet Set Radio Future Encore v0.7.0 - Phantom Hourglass phantom-tracks v0.2.1 - Sonic Riders v0.16.0 - Sonic the Hedgehog (2006) v1.1.1 - Star Wars Rogue Squadron II: Rogue Leader v1.0.3 - Mario Party 4 v0.3.0 - Sonic Riders v0.16.1 - Return to Castle Wolfenstein additional port v1.3.0 - Heroes of Might and Magic II v1.1.19 - Injustice: Gods Among Us v0.0.6 - Call of Duty: Advanced Warfare v0.3.6 - TMNT: Turtles in Time Re-Shelled switch-v0.1.2 - Captain Claw reclaw-engine v0.4.1-alpha - Oblivion NoXblivion v1.4.1 - Prince of Persia: Warrior Within v2.0 - Mario Kart Wii KartPadNX 0.6.3 - Mario Kart 8 Deluxe mk8dx-8p-ctgp v0.1.7 (mods)
 
 **2026-12-25**, 9 new ports, catalogue now 982 games ([full day](findings/2026-12-25.md))
 
@@ -259,6 +270,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-989-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-1000-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
