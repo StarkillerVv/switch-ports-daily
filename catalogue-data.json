@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-26",
-    "generated_at": "2026-12-27T01:44:14+00:00",
-    "page_sha256": "3fec30d605f6141cfcf9dffce9e1a88b6f3b4f5f51aabde5c196cfbeb11a4ff4",
+    "generated_at": "2026-12-27T02:34:21+00:00",
+    "page_sha256": "ed59ac8864630b900087d46dc0eccf29effad79f379bddd1f58577a9ae07cc51",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -120,8 +120,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, beta where only part of the game has been played so far",
+      "hub_worthy": "worthy",
+      "hub_note": "Release 0.5.0 Beta (24 Dec 2026) builds the full Switch package in the web installer; README notes only part of the game has been played through so far.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-batman-arkham-origins.webp"
     },
     {
@@ -545,7 +545,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "repo could not be read, so only the card description supports it",
+      "hub_note": "Unassessed: the Flex1911/re3 repo returns 404 on GitHub, so no README, release or commit evidence could be checked.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-grand-theft-auto-vice-city.webp"
     },
     {
@@ -886,8 +886,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "both episodes are claimed running but there is no release or performance result yet",
+      "hub_worthy": "worthy",
+      "hub_note": "README states both TLAD and TBOGT are running natively on Switch hardware, with work focused on reaching GTA4NX v158 performance parity; no release is published in this repo yet.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-grand-theft-auto-episodes-from-liberty-city.webp"
     },
     {
@@ -1598,8 +1598,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "runs but performance figures conflict, about 10 fps per card and about 20 fps per README at stock clocks",
+      "hub_worthy": "worthy",
+      "hub_note": "Beta 2 (0.3.0 c330, 30 Nov 2026) ships MCLA-NX-c330.zip; README reports about 20 FPS at stock handheld clocks and decent play at the recommended overclock.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-midnight-club-los-angeles.webp"
     },
     {
@@ -1739,8 +1739,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "experimental port, shader output and performance still need Switch testing and later levels are untested",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early port: README gives full hardware test steps into World 1-1, v0.1.1 adds stereo sound, and commits on 2026-12-26 record vanilla working with widescreen and Mario vs. Luigi fixes.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-new-super-mario-bros-ds.webp"
     },
     {
@@ -2256,8 +2256,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "no main repo and the card facts conflict, an earlier WIP build and a later v1.0.2 with no play evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable: Remastered Plus Switch v1.0.2 ships smwr.nro with a fix for the crash after beating the game, and wide-snes-NX 0.1.0 states it is playable with Switch screenshots.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-world.webp"
     },
     {
@@ -2507,8 +2507,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "reverse engineering project listed as WIP with no releases and no completable build verified",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable via Greeny Ports: its releases ship sm-greeny.zip as a ready-to-play build, extract to sdmc:/switch/sm/ with your own sm.smc ROM.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-metroid.webp"
     },
     {
@@ -2660,8 +2660,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "a Switch build exists but repo gives no Switch play or performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable on Switch: the 0.9.9.1 release (2025-11-15) ships a dedicated Switch zip and the README gives Switch install steps; development is still active (commits to 2026-10-22).",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-kart-64-spaghettikart.webp"
     },
     {
@@ -2801,8 +2801,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch homebrew build ships in releases but Switch performance and gameplay acceptance are not verified in the repo",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: v0.0.8.8.3 release ships a Switch homebrew package with the full Original and Star Fox EX campaigns, widescreen and 60 FPS presentation options.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-fox-snes-starfox-enhanced.webp"
     },
     {
@@ -3366,7 +3366,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "card reports 60 fps hardware play through Mercay Island but the latest Switch releases state they are untested on hardware",
+      "hub_note": "Unassessed: the current Switch releases v0.2.0 and v0.2.1 state in their own notes that they have not been tested on Switch hardware, so the repo carries no hardware play record for the current build.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-phantom-hourglass.webp"
     },
     {
@@ -3973,8 +3973,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "early beta that boots and plays matches but the author warns of bugs and performance quirks and recommends overclocking",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early beta: v0.2.5-beta ships melee-nx.nro with shader loading, stability and performance work on top of 0.2.0's controller support; CPU overclock is recommended for best performance.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-smash-bros-melee.webp"
     },
     {
@@ -4543,7 +4543,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "project is in bring up, Switch releases carry no notes and verification focuses on individual levels",
+      "hub_note": "Unassessed: Switch NROs ship in releases up to 0.0.5.1, but the README and BRINGUP record call it bring-up and verify only boot, launcher and Lakeside Limbo on Mac and Windows, with no Switch hardware play record.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-donkey-kong-country-3.webp"
     },
     {
@@ -4813,7 +4813,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "playable 60 fps claim covers PC and Android, Switch build evidence is unclear",
+      "hub_note": "Unassessed: the repo's Playable 60 FPS badge and its releases cover the Windows, Linux, macOS and Android launchers, with no Switch release and no Switch hardware record in the repo.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kirby-mass-attack.webp"
     },
     {
@@ -5052,7 +5052,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "README says gameplay and level sharing work but there is no public release build to run",
+      "hub_note": "No release exists on the repo and the README never states the wrapper was run on hardware, so playability is unproven from the repo alone.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-127.webp"
     },
     {
@@ -5321,8 +5321,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, repo README is thin and experimental while releases fix freeze and crash bugs",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: tested on a stock Switch OLED at a steady 60 FPS during most gameplay, with v0.1.2 releases fixing in-play freezes and crashes found during real sessions.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-animal-crossing-city-folk.webp"
     },
     {
@@ -5451,7 +5451,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "README covers building only, with no releases and no documented play state",
+      "hub_note": "Source-build only with no release and no hardware or playability statement in the README, only build and SD install steps.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-time-to-triumph.webp"
     },
     {
@@ -5493,8 +5493,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "gameplay reached on Switch Lite but one snapshot calls itself not a playable release and full playthrough is unvalidated",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable on real hardware: release v0.0.4 ships a ready NRO, and the README logs 59.94 fps over the final 90 seconds of gameplay on a stock Switch Lite with smooth gameplay confirmed.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shinobi.webp"
     },
     {
@@ -5590,8 +5590,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch is a source build only with no Switch specific playability evidence in the repo",
+      "hub_worthy": "worthy",
+      "hub_note": "Complete decompilation (latest release v1.1.1) with a documented devkitPro Switch build in the README; the game itself is finished and fully playable.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-mania-decomp.webp"
     },
     {
@@ -6480,8 +6480,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "playable with CPU boost but only the first stage has been played and later levels are untested",
+      "hub_worthy": "worthy",
+      "hub_note": "Boots and plays menus, movies and the first stage on Switch, reaching 55-60 fps with CPU boost per the README; release sheroes-nx-0.5.0 ships a Switch zip.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-heroes.webp"
     },
     {
@@ -6962,8 +6962,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "beta runs at about 41 percent of Wii speed and the author says it is not yet playable at full speed",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Not playable in practice yet: the README beta status puts races at about 41 to 44 percent of Wii speed (about 25 FPS) and states it is not yet playable at full speed, with stable 30 FPS still a goal.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-riders-zero-gravity.webp"
     },
     {
@@ -8203,7 +8203,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "repo no longer resolves on GitHub and the card documents build steps without a play state",
+      "hub_note": "Unassessed: the repo returns 404 from the GitHub API for its README, releases and commits, so no current evidence could be verified from the port's own repo.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-virtua-fighter-4-final-tuned.webp"
     },
     {
@@ -8288,8 +8288,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch build and handheld screenshot exist but no Switch performance or play status is stated",
+      "hub_worthy": "worthy",
+      "hub_note": "Release 0.9 (2026-12-01) ships OutRun2006-Switch-0.9.zip, optimised for 1080p 60 Hz with reported bugs fixed.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-outrun-2006-coast-2-coast.webp"
     },
     {
@@ -8558,8 +8558,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "earlier builds played a few hours at about 40 fps, but the current Switch build has not been run on a console and crashes are possible",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v0.324.d06639a (25 Dec 2026) ships a Switch zip; README locks the default mode to an even 30 FPS, with a few hours of single-player tested and all DLC loading.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-harmony-of-despair.webp"
     },
     {
@@ -8601,8 +8601,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "pre-release with very limited testing, no performance or playthrough evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early port: v1.0.0-switch-RC1 ships LodRecomp.nro with full install and controls in the README; the release notes say everything should be working, with limited testing and some breakage possible.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-legacy-of-darkness.webp"
     },
     {
@@ -8883,8 +8883,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "only a title screen shot and technical notes, no play or performance claim",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: ReBirthNX v0.6.1 ships as a native Switch NRO, and the README shows title, stage and boss gameplay screenshots running on a Switch captioned at 60 fps.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gradius-rebirth.webp"
     },
     {
@@ -8993,8 +8993,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "plays at 21 to 28 fps in game and about 14 fps in the opening cutscene",
+      "hub_worthy": "worthy",
+      "hub_note": "README v0.2 installer build measured on a real Switch in handheld Camp Omega at 21 to 28 FPS in play, early alpha with a slow opening cutscene.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-solid-v-ground-zeroes.webp"
     },
     {
@@ -9208,8 +9208,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "offline Exhibition flow is complete but screenshots are from Ryujinx and native performance still needs broader hardware validation",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early wrapper: v0.1.98 (24 Aug 2026) completes the offline Exhibition flow with 95 teams, commentary and full Joy-Con routes for menus, set plays and penalties.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pes-2021.webp"
     },
     {
@@ -9513,8 +9513,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "runs on a Switch but users report a crash every time a door opens",
+      "hub_worthy": "worthy",
+      "hub_note": "v0.1 release ships sh4-nx.nro; README states it runs on a Switch in widescreen, and cutarev's build adds a launcher release v0.01.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-silent-hill-4.webp"
     },
     {
@@ -9740,8 +9740,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "wrapper releases ship a full package but repo states no FPS guarantee and no play evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Erikssen04 v1.0.2 release notes 60 fps in-match at stock clocks with full saves, audio and video; Ibnuard's FEX build also ships a full SD package at v0.4.2.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pro-evolution-soccer-2013.webp"
     },
     {
@@ -9784,7 +9784,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "no releases yet and the README documents architecture only with no play status",
+      "hub_note": "Evidence is thin: the README covers only architecture and build-from-source steps, with no run, performance or hardware status, no releases, and only three scaffold commits on 16 Dec 2026.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pro-evolution-soccer-2017.webp"
     },
     {
@@ -9826,8 +9826,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, native speed is claimed but no gameplay test on Switch is documented",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early port: release 0.1.1 (18 Oct 2026) ships assassinscreed_nx.nro and adds the intro movie playing with sound, on top of the running 0.1.0 game build.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-assassins-creed-altairs-chronicles-hd.webp"
     },
     {
@@ -9912,8 +9912,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "install and gameplay notes only, no boot, play or performance evidence for the Switch build",
+      "hub_worthy": "worthy",
+      "hub_note": "v0.1.0 release ships REDRIVER2-switch-v0.1.0.zip with full install and gameplay notes for the reverse-engineered game.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-driver-2.webp"
     },
     {
@@ -9955,8 +9955,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "playable on a real console but slow at 12.6 FPS average in handheld, so play quality is a boundary call",
+      "hub_worthy": "worthy",
+      "hub_note": "README status is 'playable, slow, work in progress': seen on a real console booting, entering the career and driving free roam and missions, latest session 27.8 FPS average over 29 minutes (24 Dec 2026).",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-crew.webp"
     },
     {
@@ -10691,8 +10691,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "loads verified on Switch OLED but save loading fails on Switch V2 and build is source only",
+      "hub_worthy": "worthy",
+      "hub_note": "README status table lists graphics, audio, input, saves and two-player co-op as verified on Switch hardware; source release v0.1.1 (12 Dec 2026) fixes a save-loading race confirmed on Switch OLED.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rayman-origins.webp"
     },
     {
@@ -10973,8 +10973,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "builds and imports bind but the first hardware run has not happened yet",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable via the iqbalriz port: splintercell_nx 0.1.0 (22 Dec 2026) runs libschp.so natively at up to 60 FPS with sound, saves and intro movies; the main mzy1996 build itself is still untested on hardware per its README.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-conviction.webp"
     },
     {
@@ -11580,8 +11580,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch build is experimental and this fork shows no clear Switch play evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "README's Switch section states it is playable (sign-in, world, battles, menus, sound) at about 50 to 60 fps, with a Switch v0.2 builder release.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-xi.webp"
     },
     {
@@ -11807,8 +11807,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "repo claims playable 3D gameplay while the card reports graphics not wired up",
+      "hub_worthy": "worthy",
+      "hub_note": "README reports full 3D gameplay on hardware at about 25.5 to 26 FPS stock docked and 30 FPS overclocked, with zero crashes in a 4-minute heavy-combat run; project closed indefinitely and audio is currently silent.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-just-cause-2.webp"
     },
     {
@@ -11936,8 +11936,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch build is still beta with varying device coverage and no Switch play claim",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: v3.0.0 (2026-12-15) ships ReKHCoM-v3.0.0-switch-beta.nro and the README lists the Switch build as a supported beta platform in active development.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kingdom-hearts-chain-of-memories.webp"
     },
     {
@@ -11979,8 +11979,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "reached a main quest on a Switch Lite but crashes and frame drops remain and stable 30 fps is not demonstrated",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early loader: README reports hardware testing on a Switch Lite reaching the first playable 3D area with touch controls, and v0.6.2 (25 Dec 2026) adds runtime and crash fixes.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nier-reincarnation.webp"
     },
     {
@@ -12194,8 +12194,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "releases only give install steps, with no play or performance claim, and issues report startup and password crashes",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Switch build: v0.2.0-nx (2019-10-23) ships doom64ex_nx_v020.zip, was rebuilt with the then-latest libnx for firmware 9.0 support, and includes step-by-step play instructions; no breakage on current firmware is reported in the repo.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom-64-doom64ex.webp"
     },
     {
@@ -12249,8 +12249,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "the only Switch release calls itself more of a proof of concept than an actual playable port and warns of out of memory crashes in applet mode",
+      "hub_worthy": "not-worthy",
+      "hub_note": "The only Switch release (fgsfdsfgs v0.1.0, 2018) calls itself 'more of a PoC than an actual playable port' in its own release notes.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom-3.webp"
     },
     {
@@ -12347,8 +12347,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch releases exist, but Switch specific performance and playthrough evidence is thin, most play claims describe the upstream rebuild",
+      "hub_worthy": "worthy",
+      "hub_note": "Switch release v0.2.0 (2026-12-18) ships dxview.nro; the reimplementation reproduces every mission, the three endings, skills and saves.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-deus-ex.webp"
     },
     {
@@ -12524,8 +12524,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "mature port but open issues report it no longer launches on newer firmware",
+      "hub_worthy": "worthy",
+      "hub_note": "SixSilica's fork is actively released (v0.6.0, 2026-12-27) with gyro aiming and crash fixes; fgsfdsfgs's ioq3 Switch port dates to 2019.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quake-iii-arena.webp"
     },
     {
@@ -13130,7 +13130,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "boundary call, program runs on PC and the Switch NRO builds but a confirming console run is still needed",
+      "hub_note": "Evidence is thin for the Switch build: the README verifies the translated program running and campaign play on PC and says the Switch NRO builds, but the newest changes still need a confirming run on a real console and there is no release.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-2.webp"
     },
     {
@@ -13184,8 +13184,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, Switch build is called a test build still in development with bugs expected",
+      "hub_worthy": "worthy",
+      "hub_note": "Release switch-R1 (2026-12-18) ships cod4sp.nro and cod4mp.nro with PC cross-play; the KisakCOD-nx fork reports every campaign map loads and several play-tested on hardware.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-4-modern-warfare.webp"
     },
     {
@@ -13545,8 +13545,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "author says everything should be working but testing is light and framerate can halve in one mode",
+      "hub_worthy": "worthy",
+      "hub_note": "v1.0.1-nx prerelease ships nfs2se.nro; release notes say everything should be working apart from a framerate quirk in non-interlaced graphics mode.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-2-special-edition.webp"
     },
     {
@@ -13588,8 +13588,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "author says everything should be working but not a whole ton of testing has been done",
+      "hub_worthy": "worthy",
+      "hub_note": "The same v1.0.1-nx prerelease ships nfs3hp.nro alongside the NFS II build, with release notes saying everything should be working.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-3-hot-pursuit.webp"
     },
     {
@@ -13925,8 +13925,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "races run and target 30 fps but frame rate is still being tuned and busy races drop below 30 at stock clocks",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early loader: v0.4.0 (15 Dec 2026) adds deko3d graphics, in-game settings, achievements and save states, and the release notes report the port has passed 2,000 downloads.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-most-wanted-2012.webp"
     },
     {
@@ -14013,7 +14013,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "no release, and Switch reports conflict between running great at 60 fps handheld and crashing when leaving a dungeon",
+      "hub_note": "Unassessed: Chronicle has no releases and its README and Switch doc cover only building and installing the NRO, with no claim that the Switch build boots or plays on hardware.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dark-cloud.webp"
     },
     {
@@ -14056,7 +14056,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "engine is a preview that is not hardware tested per the repo, while the card reports demo grade play that bugs out after chapter 1",
+      "hub_note": "Unassessed: packager v0.1.2 ships engine 0.9.1 preview, but the README states it is not hardware-tested, so Switch playability rests on no repo evidence.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dark-cloud-2.webp"
     },
     {
@@ -14270,8 +14270,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, a playable vertical slice only and not the full game yet",
+      "hub_worthy": "not-worthy",
+      "hub_note": "README calls it a playable 3D test demo and vertical slice only: wave scheduling, damage, sound and saves are not implemented, and the release was removed (commit 2026-12-26).",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beach-head-2000.webp"
     },
     {
@@ -14368,7 +14368,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "boundary call, listed as work in progress with no completable build verified",
+      "hub_note": "The linked jfblood-switch repo's README is still the NBlood-Amiga text, with no releases and no statement that the Switch build runs, so the evidence is genuinely thin.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-blood.webp"
     },
     {
@@ -14410,8 +14410,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "complete mechanics are documented but no release or hardware play test is shown",
+      "hub_worthy": "worthy",
+      "hub_note": "README documents the complete game (5 main nights, camera system, animatronic AI, power and save systems) with screenshots; source-build with devkitPro.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-five-nights-at-freddys.webp"
     },
     {
@@ -14594,8 +14594,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "source is not yet compiled and hardware boot is still pending",
+      "hub_worthy": "not-worthy",
+      "hub_note": "The README status table marks source compilation and real-hardware boot as still to do and states it has never been compiled; no releases.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-garrys-mod.webp"
     },
     {
@@ -15264,7 +15264,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "repo no longer resolves on GitHub and the card carries no playability evidence",
+      "hub_note": "The linked repo Exvat/CorsixTH now returns 404 on GitHub and no other repo evidence survives, so nothing can be verified.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-theme-hospital.webp"
     },
     {
@@ -15435,8 +15435,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "the runs well statement covers Mac, Linux and Windows, with no Switch specific play evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Five Switch releases up to v0.8.2-r5 (2020-12-22) ship systemshock zips, with release notes fixing in-game sound and audio-log crashes.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-system-shock.webp"
     },
     {
@@ -15631,8 +15631,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, releases ship but one notes a campaign loading bug and playability is not clearly stated",
+      "hub_worthy": "worthy",
+      "hub_note": "Thorhax's v2026-nx release ships AvP_Gold.nro with modern twin-stick controls and engine fixes, on top of the original 2019 Switch releases.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-alien-vs-predator-gold.webp"
     },
     {
@@ -15772,8 +15772,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch release ships but the repo gives no Switch play or performance statement",
+      "hub_worthy": "worthy",
+      "hub_note": "headshot2017's v0.1.1b release ships the Milestone 1 port, and theheroGAC's 1.00 release ships a self-contained supertux2.nro for Milestone 2.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-supertux.webp"
     },
     {
@@ -16242,8 +16242,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "the Switch release only says the port works with the latest game version, with no performance or play detail",
+      "hub_worthy": "worthy",
+      "hub_note": "usineur's release 406 ships Eldritch.nro, and the GameBrew page for the rohit-n build notes the game is playable despite weak dungeon performance.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-eldritch.webp"
     },
     {
@@ -16369,8 +16369,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "no main repo, no source links and no description in the card, so there is no evidence to judge",
+      "hub_worthy": "worthy",
+      "hub_note": "GameBrew documents release 0.8.0.85-v1 (2021-02-06) with NRO and NSP assets; its notes say the game is playable out of the box with Joy-Con controls.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-ur-quan-masters-star-control-ii.webp"
     },
     {
@@ -16958,7 +16958,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "source only with no releases and no documented Switch play state",
+      "hub_note": "No releases and the README only documents building whitealbum-nx.nro; recent commits show the Switch port still being worked through, with no hardware run claimed.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-white-album.webp"
     },
     {
@@ -18450,8 +18450,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "card evidence is thin with no play or performance detail",
+      "hub_worthy": "worthy",
+      "hub_note": "Release 0.9 (2018-05-31) ships wiiero.zip with full two-player controls and screenshots; only the sound is noted broken.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-liero.webp"
     },
     {
@@ -18806,8 +18806,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "native port with releases, but no documented hardware play session or performance, and sound is disabled",
+      "hub_worthy": "worthy",
+      "hub_note": "v0.1.1 release ships CDDAforSwitch-v0.1.1.zip; it is a save-reliability patch on the working native port, with full controls and install docs.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cataclysm-dark-days-ahead.webp"
     },
     {
@@ -18936,7 +18936,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "evidence is thin, only build instructions and no releases or play reports",
+      "hub_note": "2018 source tree with a Switch Makefile but no releases and a README that only covers building; no playability evidence was ever published.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-legend-of-sword-and-fairy.webp"
     },
     {
@@ -19064,8 +19064,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "repo is the upstream modern port with no Switch specific play or performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "GameBrew documents the Switch build with a download, based on jorio's complete modern source port; the repo gained its Switch port commit on 2025-10-25.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mighty-mike-power-pete.webp"
     },
     {
@@ -19279,8 +19279,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "playable to the city screen at about 15 fps with save bugs still open, and the repo has no README",
+      "hub_worthy": "worthy",
+      "hub_note": "Repo docs log repeated real-hardware rounds: playable to the city screen at about 15 FPS, with save bugs still open (last commit 2026-12-06).",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pharaoh-cleopatra.webp"
     },
     {
@@ -19322,8 +19322,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "README gives no Switch play, performance or release evidence",
+      "hub_worthy": "not-worthy",
+      "hub_note": "The repo's last commit (2019-01-29) is titled 'builds, displays gibberish then crashes'; no release ever followed.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-forsaken.webp"
     },
     {
@@ -19366,7 +19366,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "no README and no releases, only a one line repo description",
+      "hub_note": "No README and no releases; the 2018 commits mention audio support and crash fixes but nothing states the Switch build actually plays.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hydra-castle-labyrinth.webp"
     },
     {
@@ -19451,8 +19451,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch release zip ships but neither README nor release notes give Switch play evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v0.2-switch (2022-01-10) ships PlumbersDontWearTies-switch-v0.2.zip as the initial Switch release of the complete SDL2 implementation.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-plumbers-dont-wear-ties.webp"
     },
     {
@@ -19752,8 +19752,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "tested on HOS 19.0.1 per README, but open issues report crashes after the intro video and after the load screen on newer firmware",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v1 ships the Switch download; the README states it was tested on HOS 19.0.1 with Atmosphere 1.9.0.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-class-of-09-arceler0.webp"
     },
     {
@@ -19979,8 +19979,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "release ships a Switch build but repo gives no Switch play or performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "v0.8.7-nx release ships openomf.nro and a pre-packaged zip with full install and control documentation.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-one-must-fall-2097.webp"
     },
     {
@@ -20108,8 +20108,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "levels load but load times near a minute and no play well evidence is given",
+      "hub_worthy": "worthy",
+      "hub_note": "v0.1.0 release ships the Godot-NX runtime SD package; the README confirms levels load and play, with first loads taking close to a minute.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mega-man-w.webp"
     },
     {
@@ -20422,8 +20422,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "release gives controls and gameplay instructions but no statement that the build runs well",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v0.0.1 (2019-08-26) ships the xrick Switch build with full gameplay instructions, plus a GameBrew-hosted download.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rick-dangerous.webp"
     },
     {
@@ -20466,8 +20466,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch build exists from 2018 but the repo gives no Switch play or performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Complete 100-floor game with a Switch Makefile in the repo since 2018 and the Switch NRO download hosted on GameBrew.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-methane-brothers.webp"
     },
     {
@@ -21240,8 +21240,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boots via android32 loader, performance and playability not documented, one issue reports touchscreen trouble in the tutorial",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early loader: v0.1.0 ships the prebuilt cars_nx.nro on the android32 runtime, and the README documents full gamepad and touch controls plus an update path from the earlier launcher version.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cars-fast-as-lightning.webp"
     },
     {
@@ -24666,8 +24666,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "labelled a buggy beta with no explicit playability or performance statement",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable but rough: the beta-v1 release (19 Nov 2026) runs Android SoulCalibur v1.0.15 natively on Switch hardware via the android32 runtime, and its own notes flag it as a buggy beta.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-soulcalibur.webp"
     },
     {
@@ -25226,7 +25226,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "experimental port, the release note says the prior version was too buggy and the README gives no play or performance evidence",
+      "hub_note": "Unassessed: the only release note says v1.0.0 was too buggy and was skipped, and the README mixes in Earn to Die 2 build steps, so the repo gives no clear claim that the shipped v1.0.3 NRO actually plays.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-earn-to-die.webp"
     },
     {
@@ -26281,8 +26281,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "wrapper builds but it has not been run on hardware or an emulator, boot path unverified",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early wrapper: v0.9.0 (29 Nov 2026) release notes describe Pivvot running on Switch with menu-exit saving working; only docked mode is flagged untested.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pivvot.webp"
     },
     {
@@ -26821,8 +26821,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch release is a build guide only and no Switch play state is documented",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Switch README says it reaches gameplay on console at only 8-14 fps in handheld, with the mission-load crash fix and renderer speedup built but not yet verified on console.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-true-crime-streets-of-la.webp"
     },
     {
@@ -26877,7 +26877,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "Switch preview NRO ships and the game runs, but release notes report only about 10 to 15 fps in the city",
+      "hub_note": "Evidence is thin for Switch play: README-SWITCH calls it early bring-up that boots on a console and reaches the title menu only, and the v1.0.5-switch.2 release is a preview NRO with no documented in-game Switch test.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-true-crime-new-york-city.webp"
     },
     {
@@ -26919,8 +26919,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "console boot is still waiting for a real Switch, only PC host checks have run",
+      "hub_worthy": "not-worthy",
+      "hub_note": "The repo's own docs/status.md marks the boot stage 'Waiting for a console: not yet on hardware'; only PC host checks have passed and there is no release.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hexen-ii.webp"
     },
     {
@@ -28398,8 +28398,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boots to the menu and into a run but long hardware sessions and saves are untested",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early loader: v0.1.1 (13 Aug 2026) carries a Verified section for the supported Android build booting through the menu, plus gameplay screenshots in the README and native touch and OpenAL audio support.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-slay-the-spire.webp"
     },
     {
@@ -28828,8 +28828,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "gameplay, saving and audio work but testing was in Ryujinx and hardware testing is still recommended",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early loader: the v0.1.0 release notes (16 Aug 2026) state it boots the compatible ARM64 Android release with graphics and save support, with touchscreen, Joy-Con cursor and pinch zoom mapped.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-townsmen.webp"
     },
     {
@@ -29541,7 +29541,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "boundary call, Switch build boots but speed, picture and sound are not yet verified on the console",
+      "hub_note": "Evidence is thin for Switch play: the README status table says only that it launches on a console, with speed, picture and the latest audio fixes not yet verified there, and there are no releases.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-cthulhu-dark-corners-of-the-earth.webp"
     },
     {
@@ -29626,8 +29626,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boot, title, save loading and Oakvale work at a steady 30 fps, but fights and the whole story are untested and only the first minutes were played",
+      "hub_worthy": "worthy",
+      "hub_note": "README status table confirms boot, intro, title menu, save loading, Oakvale and pause menu on a real Switch in handheld mode at a steady 30 fps with the 30 fps setting; v0.1 released 2026-12-26.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fable-the-lost-chapters.webp"
     },
     {
@@ -30054,8 +30054,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "documentation only with no releases, and a black or missing scene investigation is still unresolved",
+      "hub_worthy": "worthy",
+      "hub_note": "The rashevskyv port states the single player game is playable on Switch at a stable 30 fps, tested on a console, and v0.58.0 (2026-12-25) ships a Switch build; multiplayer does not work.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-conker-live-and-reloaded.webp"
     },
     {
@@ -30410,8 +30410,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "tested only to chapter 3 with bad performance, heavy stutter and obligatory overclock",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v0.1.0 (26 Dec 2026) ships mf2_nx.zip; README says it is tested to the beginning of chapter 3, with heavy shader-compilation stutter after that and a CPU overclock called obligatory.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mafia-ii.webp"
     },
     {
@@ -30625,8 +30625,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "only boot, intro and a street cutscene are verified on console at 10 to 15 fps, controlled gameplay checked only on PC",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Not playable on console yet: the README verifies only boot, intro and a street cutscene at 10 to 15 fps on Switch, with the start of the first mission tested only on PC.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-getaway.webp"
     },
     {
@@ -30668,8 +30668,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "runs on Switch below full speed and the measured scenes are openings, controlled gameplay evidence is mainly from the PC build",
+      "hub_worthy": "worthy",
+      "hub_note": "Runs in gameplay on Switch: README build gpu-15 measures the night driving scene at 43 to 61 fps on console, and gpu-15.1 (2026-12-26) fixes the stop at the start of the first mission.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-getaway-black-monday.webp"
     },
     {
@@ -31049,7 +31049,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "repository is deleted so the stated v0.4.0 build cannot be verified",
+      "hub_note": "Evidence is thin because the repository is deleted: the GitHub API returns 404 for the repo, README, releases and commits, so the stated v0.4.0 build cannot be verified.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-starcraft-ghost.webp"
     },
     {
@@ -31667,8 +31667,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "only the prologue and the start of Boston played on a real console, with crashes and slow moments expected",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: the README calls it playable, not smooth, at 20 to 30 FPS in handheld at stock clocks, and the v0.1.0 release notes it runs on Switch 1 from the start of the game to the beginning of Boston.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-last-of-us-remastered.webp"
     },
     {
@@ -31887,8 +31887,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "a startup black screen was fixed and shaders were expanded from enemy rendering tests, but no playable or performance claim is made",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v0.1.0 (3 Dec 2026) is the first public Switch build, with hardware testing credited in the README, the startup black screen fixed and a shader library expanded from enemy rendering tests.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dungeon-defenders.webp"
     },
     {
@@ -32261,8 +32261,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "latest Switch 1 build was not run on a console by the author and earlier builds dip to 20 fps",
+      "hub_worthy": "worthy",
+      "hub_note": "Final release v0.3.0 (10 Dec 2026) ships masseffect-nx.nro; the README notes the last builds tested on a Switch 1 are in v0.2.1, and the project is now closed with no further fixes.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect.webp"
     },
     {
@@ -32476,8 +32476,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, card facts show a shipped build but no playability evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v0.2.3 ships bakugan.nro; in the author's GBAtemp release post the game logic runs at 30 FPS and runs smoothly at 1.25x resolution on Switch.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bakugan-battle-brawlers.webp"
     },
     {
@@ -32996,8 +32996,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "career world runs in slow motion and users report black screen hangs on launch on newer firmware",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v1.0 (6 Oct 2026) ships skate3.nro; README performance table gives about 50 to 60 FPS on custom maps and 25 to 34 FPS in the career world, which runs in slow motion.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-skate-3.webp"
     },
     {
@@ -33708,8 +33708,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "build phases are marked done but no release or gameplay result is documented",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable source build: the README marks all build phases done, including the deko3d renderer, input and audio and NSP packaging, and documents running GH Classic on console via title takeover.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-guitar-hero-ii.webp"
     },
     {
@@ -35233,8 +35233,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boots and plays into the park hub but only at about 10 to 17 fps, and a full race is not verified end to end",
+      "hub_worthy": "worthy",
+      "hub_note": "Boots and plays on real hardware per the README: legal screen, intro, menus and park hub run in release v0.1.3, albeit slowly at about 10 fps in the hub and with a full race not yet verified.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crash-tag-team-racing.webp"
     },
     {
@@ -35688,8 +35688,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, playable in opening levels but heavy combat drops to about 16 FPS and no full playthrough was tested",
+      "hub_worthy": "worthy",
+      "hub_note": "README state is 'Playable, with known issues', hardware-tested on a Switch Lite: boots, menus, cutscenes and opening levels play at 35 to 50 FPS in lighter scenes and about 16 to 17 FPS in heavy combat; source build only, no prebuilt release.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-captain-america-super-soldier.webp"
     },
     {
@@ -35971,8 +35971,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, features are listed but no Switch play test or performance evidence is given",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable source-build: the README's plug-and-play flow builds a native Switch NRO from your own USA ROM, with widescreen, twin-stick controls, save states and rewind all in place.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-arcus-odyssey-aodx-recompiled.webp"
     },
     {
@@ -36836,8 +36836,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, package reached the opening in an emulator and physical Switch verification is pending",
+      "hub_worthy": "worthy",
+      "hub_note": "Release v0.1.2 (27 Nov 2026) fixes the browser installer, which builds the package from your own European disc; v0.1.0 runs native 720p with a 30 FPS cap at stock clocks.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-afro-samurai.webp"
     },
     {
@@ -37627,8 +37627,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "reaches gameplay with sessions up to an hour on one console, but frame pacing is uneven, heavy scenes slow down and audio crackles",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: Public Preview 0.2 states the build reaches the title screen, menus, character creation and real-time gameplay on a Nintendo Switch, tested on one console with a BLES00932 dump, targeting 30 FPS.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-demons-souls.webp"
     },
     {
@@ -37799,8 +37799,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "menu and gameplay run with sound but the author states it is not playable end to end yet",
+      "hub_worthy": "worthy",
+      "hub_note": "README (pre-alpha, no release yet) reports the game opens on Switch with menu and gameplay with sound, though it cannot yet be played end to end; last commit 13 Dec 2026.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-darkness.webp"
     },
     {
@@ -38015,7 +38015,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "boundary call, newer build is playable only in an emulator so far and Switch hardware is untested, earlier card notes were poor",
+      "hub_note": "Evidence is thin for Switch hardware: the README status table (25 Dec 2026) reports the game playable only in the Eden emulator on PC (tutorial and a race), explicitly not yet tested on a Switch, with no release.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cars-2.webp"
     },
     {
@@ -38101,7 +38101,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "only documented as booting to the title screen, no gameplay evidence",
+      "hub_note": "Unassessed: the v0.2-switch release ships a real Switch NRO, but its notes document only silent boot through the logos to the title screen plus menus and Photo Mode, with no gameplay play record.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-senran-kagura-estival-versus.webp"
     },
     {
@@ -38186,8 +38186,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "engine runs the levels with one controllable viking but enemies, items and HUD are pending and there is no public build",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Not playable yet: its own status document says the engine runs the 47 SNES levels with only one controllable viking, with enemies, items, HUD and tile collision still pending, and there is no public build.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-lost-vikings-2.webp"
     },
     {
@@ -38510,8 +38510,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, runs into the first mission at 25 to 30 FPS but little beyond it has been tried",
+      "hub_worthy": "worthy",
+      "hub_note": "README states the Switch build runs into the first mission with sound at 25 to 30 fps handheld; source-build only, videos silent and no online multiplayer.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-brutal-legend.webp"
     },
     {
@@ -39481,7 +39481,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "repo evidence could not be read and the card gives no performance or play claim",
+      "hub_note": "Evidence is thin: the linked repo page is dead, returning HTTP 404 from both the GitHub API and the web page on 26 Dec 2026, so no README, release or commit evidence can be checked.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-pirates-of-the-caribbean.webp"
     },
     {
@@ -39566,8 +39566,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "gameplay runs at 25 to 33 fps but the game crashes after about 4.5 minutes of play",
+      "hub_worthy": "not-worthy",
+      "hub_note": "README states the port is no longer worked on as of 12 Dec 2026 and its top blocker is a crash after about 4.5 minutes of play from a game heap out-of-memory, with the last build never run on a console.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-the-hobbit.webp"
     },
     {
@@ -39867,8 +39867,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "60 fps is stated as a goal, source only, physical dock untested and no Switch play report",
+      "hub_worthy": "worthy",
+      "hub_note": "README describes a playable locally built NRO with mission starts, in-mission settings and saves, targeting 60 fps at 720p handheld with frame drops in busy combat; actively committed through 2026-12-24, though source-only with no releases.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crimson-skies-high-road-to-revenge.webp"
     },
     {
@@ -39965,8 +39965,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boots through title, menu and prologue on real hardware but only at 2 to 3 FPS",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Release v2026-12-24-switch ran the full flow on a real Switch at only 2 to 3 FPS, and the 25 Dec 2026 README update reports the in-game 3D world still renders pure black on the native renderer path.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rise-of-the-tomb-raider.webp"
     },
     {
@@ -40009,7 +40009,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "README claims menu and scene fps but the card reports no hardware testing yet",
+      "hub_note": "Evidence is thin: the README claims menus at 40 to 60 FPS and 3D scenes at 20 to 30 FPS, but there is no release, no stated hardware run, and no commits since 5 Nov 2026 to confirm those figures on a Switch.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-halo-reach.webp"
     },
     {
@@ -40052,7 +40052,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "boundary call, README confirms boot and the intro running to the title screen but not gameplay",
+      "hub_note": "Evidence is thin on gameplay: release v0.2.0 ships the NRO and installer, and the README Estado section confirms full boot, the intro with sound and reaching the title screen on a handheld Switch at 30 FPS output, but no level gameplay run is documented.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-battleblock-theater.webp"
     },
     {
@@ -40137,8 +40137,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "the prologue plays through without crashing, but busy areas run at 14 to 21 fps and the builds are pre alpha for early testers only",
+      "hub_worthy": "worthy",
+      "hub_note": "Prerelease v0.0.3 (27 Nov 2026) ships Fable2_switch; README says the prologue plays through to the end without crashing, at 30 FPS in menus and light areas and 14 to 21 FPS in busy areas at stock clocks.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fable-ii.webp"
     },
     {
@@ -40536,8 +40536,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "release notes cover fixes and optimisation but give no clear play or fps claim",
+      "hub_worthy": "worthy",
+      "hub_note": "Preview release v0.3.0 (10 Dec 2026) ships a ready Switch package and forwarder; its notes describe fixes verified in an in-game location and a texture flash observed in normal play on Switch.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mercenaries-2-world-in-flames.webp"
     },
     {
@@ -40936,8 +40936,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "full game features are listed but there are no releases and no hardware test statement in its own repo",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable WIP, source-build only by design: the README describes the full game including GB Tower and Transfer Pak, with Switch GPU rendering and detailed Switch play instructions; the only noted issue is short shader-compile pauses on first run.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-stadium-2.webp"
     },
     {
@@ -40979,8 +40979,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "port exists for Switch with known small gaps but no releases and no hardware test statement",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable WIP, source-build only by design: the README gives a Switch build-and-play route and full features (in-game menu, GB Tower, Transfer Pak, English text); known issues are minor only (GB Tower sound gaps, an occasional black frame, loading times).",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-stadium-japan.webp"
     },
     {
@@ -41022,8 +41022,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch specific play and performance evidence is thin",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: v0.4.3 (2026-12-24) ships UprisingNX-v0.4.3-switch.zip and uprising_nx.nro, a self-bootstrapping recomp that compiles your own decrypted ROM on the console.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kid-icarus-uprising.webp"
     },
     {
@@ -41077,8 +41077,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "campaign playable claim covers the PC platforms, Switch release lists features with no Switch play evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable on Switch: Project Dam v0.1.0 (2026-11-11) ships a release archive with the NRO, rendering at 1080p docked and 720p handheld with a zone-change stutter fix in the changelog; the surviving repo is archived, so this is the latest verifiable Switch build.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-goldeneye-007.webp"
     },
     {
@@ -41512,8 +41512,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "loader is tested for local co-op but no gameplay performance evidence is given",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early loader: v0.3.4 (16 Dec 2026) ships megamangg_nx.nro, and the README marks local 2-player co-op as tested and working on hardware.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mega-man-regeared-up.webp"
     },
     {
@@ -41817,8 +41817,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch build ships in releases but repo gives no Switch specific play or performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: v0.4.20 (2026-12-21) ships a dedicated gen1recomp-0.4.20-switch.zip among its platform builds, with near-daily releases still landing.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-gen-1.webp"
     },
     {
@@ -41860,8 +41860,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch build ships but games are listed as alpha and pre alpha with gaps and no Switch specific evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable Early: v0.8.82 (2026-12-25) ships Gen2Recomped-0.8.82-switch.zip, and the README stage table marks its Alpha and Pre-alpha games playable.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-gen-2.webp"
     },
     {
@@ -42032,8 +42032,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "no README content and no releases to judge playability from",
+      "hub_worthy": "not-worthy",
+      "hub_note": "The fh2-nx repo is empty on GitHub (commits return HTTP 409) with no README, code or build, so nothing runnable exists.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fear-hunger-2-termina.webp"
     },
     {
@@ -42075,8 +42075,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "Switch is only a build target, the author states it is not finished and there are no ready builds",
+      "hub_worthy": "not-worthy",
+      "hub_note": "The author states the Switch port is not finished and there are no ready builds yet; the repo has no releases.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-stalker-shadow-of-chernobyl.webp"
     },
     {
@@ -42216,8 +42216,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boots claim rests on install instructions only, no play or performance statement in repo",
+      "hub_worthy": "worthy",
+      "hub_note": "The 'crafti' release (2026-10-21) ships mc.nro; the README confirms offline play and LAN work with 1.12.2 data.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minecraft-java-1-12-2.webp"
     },
     {
@@ -42570,8 +42570,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "nightly Switch build ships but hub repo gives no Switch play or performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Nightly releases ship nzportable-switch.zip (latest 2026-12-24) for the long-running, feature-complete CoD Zombies demake.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nazi-zombies-portable.webp"
     },
     {
@@ -42785,8 +42785,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "status doc verifies boot on real hardware and the guest entry point reached, but gameplay is not proven yet",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Boot only, no game yet: docs/STATUS.md verifies a real-hardware boot reaching the guest entry point and drawView on the host after decoder fixes, with no gameplay proven and no releases.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zombie-infection.webp"
     },
     {
@@ -42884,7 +42884,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "runs on hardware through the opening movie, main menu and level select, with no level gameplay stated",
+      "hub_note": "Unassessed: the README status table confirms the Switch build runs on hardware through the opening movie, main menu and level select only, with no in-level gameplay record.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-lord-of-the-rings-the-two-towers.webp"
     },
     {
@@ -43025,7 +43025,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "build and package are complete but the first hardware test is still pending, no console has run it",
+      "hub_note": "Unassessed: emerald-nx v0.5.0 ships a Switch build, but its README status table lists the first hardware boot and the first hardware test as still pending, so no Switch play is verified.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-emerald.webp"
     },
     {
@@ -43068,7 +43068,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "main story is playable but the Switch build is tested in emulators only, hardware verification pending",
+      "hub_note": "Unassessed for Switch: eidos v0.3.0 ships a Switch build and calls the main story playable on other platforms, but its README says the Switch and Vita builds are tested in emulators only, with hardware verification still unchecked.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-black-and-white.webp"
     },
     {
@@ -43240,7 +43240,7 @@
       ],
       "status_full": "Early",
       "hub_worthy": "unassessed",
-      "hub_note": "NRO boots and runs in an emulator but title screen, gameplay, input and saves are not confirmed on real hardware",
+      "hub_note": "Unassessed: the v0.1.0 prerelease README states the NRO boots and runs in Ryujinx, but the title screen, gameplay, input and saving are not yet confirmed on real hardware.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tetris-dx.webp"
     },
     {
@@ -43294,8 +43294,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, Switch release is a beta with issues expected and no Switch performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable on real hardware: the beta-v1 release ships BMHero_nx.nro with widescreen rendering, and the companion port's status table confirms it starts and plays on a console at 60 fps in handheld (Horizon 23.0.1), with full-game coverage still untested.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bomberman-hero.webp"
     },
     {
@@ -43338,7 +43338,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "detailed runtime features listed, but no release and no hardware play evidence",
+      "hub_note": "No release yet and, despite a detailed feature list, the README never states the runtime was tested on a Switch, so hardware playability is unproven.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-class-of-09-the-flip-side.webp"
     },
     {
@@ -43693,8 +43693,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "full client runs on hardware but performance is stated to be unstable with stutters",
+      "hub_worthy": "worthy",
+      "hub_note": "v0.1.0 release ships Luanti-NX-v0.1.0.zip; the README says every build was tested on real hardware (Switch Lite) and the full client runs with singleplayer worlds.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-luanti.webp"
     },
     {
@@ -43736,8 +43736,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "only prerelease test builds, audio untested and no playability statement",
+      "hub_worthy": "worthy",
+      "hub_note": "Prereleases ship scpcb.nro builds for both the vanilla game (v0.1.0) and the Ultimate Edition Reborn port (v0.2.0), with active fix commits in Oct 2026.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-scp-containment-breach.webp"
     },
     {
@@ -44135,8 +44135,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "boots and runs on a real Switch but at low frame rates and the author is still optimising it to run well",
+      "hub_worthy": "worthy",
+      "hub_note": "README states the game already boots and runs on a real Switch at about 21 fps; source-build of the NRO and PCK from your own copy.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-battle-advanced.webp"
     },
     {
@@ -44221,8 +44221,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "formal release ships NSP and NRO but verification is cross-compile and package checks, hardware feel still pending retest",
+      "hub_worthy": "worthy",
+      "hub_note": "Formal v0.1.8 release (2026-10-19) ships NSP and NRO packages that passed regression checks and package verification, with full touch and controller support documented.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-warcraft-iii.webp"
     },
     {
@@ -44460,8 +44460,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, matches run on the developer build but the installer build is unverified and no full match was tested",
+      "hub_worthy": "worthy",
+      "hub_note": "README Beta 1 (25 Dec 2026) reports menus, walk-outs and matches running on a real Switch at stock clocks, averaging 54.3 FPS in matches on a Switch OLED in handheld mode.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-2010-fifa-world-cup-south-africa.webp"
     },
     {
@@ -44558,8 +44558,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "built NRO is committed in the repo but there is no test or performance evidence",
+      "hub_worthy": "worthy",
+      "hub_note": "A built oni_nx.nro is committed in the main repo with SD install instructions, and Konoko-NX calls itself a playable alpha tested on a physical Switch OLED.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-oni.webp"
     },
     {
@@ -44644,8 +44644,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "experimental client tested during development only, compatibility not established and no release yet",
+      "hub_worthy": "worthy",
+      "hub_note": "README v0.5.2 states the client was built and tested during development on a modded original Switch, with singleplayer and multiplayer; source-build only.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minecraft-beta-1-7-3-oxide.webp"
     },
     {
@@ -44688,7 +44688,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "Switch build boots but console behaviour still awaits hardware validation and there is no release",
+      "hub_note": "Unassessed for Switch playability: evidence is thin because the README only claims playability on PC, while the Switch build is shown booting headless under the Eden emulator with the RT64/NXVK path and all console behaviour still pending hardware validation, and there is no release.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-s-c-a-r-s.webp"
     },
     {
@@ -44730,8 +44730,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "software acceptance done but hardware testing still pending, no releases",
+      "hub_worthy": "worthy",
+      "hub_note": "The README's check table records Switch hardware runs of the campaign, text quests, arcade and planetary battles on test builds, with the 0.1.2-beta build in dist/switch.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-space-rangers-hd-a-war-apart.webp"
     },
     {
@@ -44773,8 +44773,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "engine compiles and links to an NRO but nothing has run on console yet per the author",
+      "hub_worthy": "not-worthy",
+      "hub_note": "The engine links to omk.nro under devkitA64, but the author's own docs record that nothing has run on console yet; no release.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-omikron-the-nomad-soul.webp"
     },
     {
@@ -44957,8 +44957,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "public beta with Switch save sync confirmed but new Switch hardware coverage and performance checks are pending",
+      "hub_worthy": "worthy",
+      "hub_note": "v0.3.0-beta.4 release ships pokerogue-nx.nro with online and offline modes; Switch online save sync is confirmed in the README.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokerogue.webp"
     },
     {
@@ -45172,8 +45172,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "GBAtemp thread shows a build running on video but there is no public download yet",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Nothing runnable yet: the GBAtemp thread shows video of an early build on the author's Switch but states there is no release date or public download yet.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-warriors.webp"
     },
     {
@@ -45357,8 +45357,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "runs on real Switch near 29 fps median but combat drops into the teens and low 20s",
+      "hub_worthy": "worthy",
+      "hub_note": "README states it runs on a real Switch, with the catalogue-recorded median of about 29.4 FPS on the fidelity profile; heavy hubs and big fights can drop into the high teens or low 20s, and the NRO is built from your own TU2 copy.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-2.webp"
     },
     {
@@ -45400,8 +45400,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "missions play on hardware but there is no download or supported install path yet",
+      "hub_worthy": "worthy",
+      "hub_note": "README status reports Switch builds running on hardware, targeting 30 FPS with a demanding Earth prologue spot and a big fight running above that most of the time in December 2026 handheld measurements; build-it-yourself, no download yet.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-3.webp"
     },
     {
@@ -45573,7 +45573,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "boundary call, gameplay works in an emulator only and real Switch hardware is untested",
+      "hub_note": "Unassessed: the README status table lists song playback and gameplay as working in the Eden emulator and real Switch hardware as untested, across prereleases up to v0.3.0.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beat-saber.webp"
     },
     {
@@ -45616,7 +45616,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "Switch build is untested on hardware and the fps figures come from another handheld",
+      "hub_note": "The Switch README states the port is untested on hardware; only the upstream PortMaster build was tested, on an RG40XX H, so Switch playability is unproven.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mafia-the-city-of-lost-heaven.webp"
     },
     {
@@ -45702,7 +45702,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "Switch build is proven in an emulator only, real hardware play is not stated",
+      "hub_note": "Unassessed: v0.1.0 ships a Switch build, but the README status covers only the recomp route and build method, and its docs prove the Switch build in an emulator, with no hardware play stated.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-lord-of-the-rings-the-return-of-the-king.webp"
     },
     {
@@ -45787,8 +45787,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "boot, menus and story mode work but testing so far is only in the Eden emulator, not on real hardware",
+      "hub_worthy": "worthy",
+      "hub_note": "README status table marks boot, menus, story mode, level changes and saving as working at 56-60 fps in Eden (Training and Boston tested), with v0.1 released 2026-12-26; not yet measured on real hardware.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tony-hawks-underground-2.webp"
     },
     {
@@ -46014,8 +46014,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "boundary call, playable only in an emulator so far and real Switch is untested",
+      "hub_worthy": "not-worthy",
+      "hub_note": "Not playable on Switch yet: the repo has no releases at all, and its README status table says playable only in the Eden emulator with real Switch hardware still untested (last commit 20 Nov 2026).",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-backstab-hd.webp"
     },
     {
@@ -46199,7 +46199,7 @@
       ],
       "status_full": "WIP",
       "hub_worthy": "unassessed",
-      "hub_note": "CI artifact builds only and failing per card, no releases and no hardware report",
+      "hub_note": "Unassessed: there are no releases and no hardware report; the README offers only GitHub Actions artifact builds, and all repo commits date from a single day, 2026-11-29.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minercraft-switch.webp"
     },
     {
@@ -46241,8 +46241,8 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
-      "hub_note": "no Switch build published and no play evidence yet",
+      "hub_worthy": "not-worthy",
+      "hub_note": "No NRO is published and the Switch target is only validated in a Ryujinx emulator harness, with Android the primary target; nothing runnable on a real Switch.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-i-am-fish.webp"
     },
     {
@@ -46382,7 +46382,7 @@
         }
       ],
       "status_full": "Unverified",
-      "hub_worthy": "unassessed",
+      "hub_worthy": "not-worthy",
       "hub_note": null,
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-blood-omen-2.webp"
     }
