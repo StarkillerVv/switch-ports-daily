@@ -21,6 +21,16 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-27**, 6 new ports so far, catalogue now 1006 games ([full day](findings/2026-12-27.md))
+
+- **RollerCoaster Tycoon** (Xbox), v0.7.0, Early, Build it yourself
+- **WWE SmackDown vs. Raw 2007** (Xbox 360), v1.0.0, Playable, Installer
+- **Mario Party** (Nintendo 64), WIP, Build it yourself
+- **Kirby Air Ride** (GameCube), v0.1.2, Early, Build it yourself
+- **Star Wars Rogue Squadron III: Rebel Strike** (GameCube), WIP, Build it yourself
+- **Brazilian Drug Dealer 3** (PC), WIP, Build it yourself
+- Updates: Pro Evolution Soccer 2018 v0.98.1 - Prototype 1.3.0 - Max Payne 3 v0.2.0 - Quake III Arena additional port v0.6.0 - Sonic Riders v0.16.4 - Fallout 3 v1.0.5 - Wii Sports v1.5.0 (WIP to Playable) - Wii Sports Resort v1.5.0 (WIP to Playable) - Angry Birds Go! v1.1 (WIP to Playable) - Dungeon Defenders additional port v0.5.270
+
 **2026-12-26**, 18 new ports, catalogue now 1000 games ([full day](findings/2026-12-26.md))
 
 - **Bakugan: Defenders of the Core** (Xbox 360), v0.1.0, Early
@@ -57,29 +67,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: The Sims 3 v2.0 (Early to Playable) - Max Payne 3 main-port flip to MPayne3-nx v0.1.0 (Early, Installer) - Need for Speed: Carbon v2.0.0 - FIFA Street (2012) v1.0.0 (Early to Playable, Installer) - Fuzion Frenzy v0.1.5 (WIP to Early) - F-Zero GX v0.1.0 - The Evil Within v1.1.0 - Warhammer 40,000: Space Marine v1.0.2 - Megabonk v1.0.4 - Tekken 6 v2.1.0 - Mario Kart DS v1.0.4 - Sleeping Dogs v1.0.7 - DmC: Devil May Cry v1.0.2 - Call of Duty: Modern Warfare 3 v1.0.2 - Touhou 16 added inside the Touhou series card - Gran Turismo 4, Grand Theft Auto V and LEGO Batman 3 additional ports - plus 15 more version updates in the findings
 
 **2026-12-24**, 23 new ports, catalogue now 973 games ([full day](findings/2026-12-24.md))
-
-- **Beach Head 2002** (PC), v1.0, Playable
-- **Dynomite! Deluxe** (PC), v1.0, Playable
-- **Far Cry 3: Blood Dragon** (Xbox 360), v0.1, Early
-- **Batman: Arkham Origins** (Xbox 360), 0.5.0 Beta, Early, Installer
-- **Command & Conquer: Red Alert 3** (Xbox 360), v1.0.1, Playable
-- **Forza Horizon** (Xbox 360), v1.0.0, Playable
-- **The LEGO Movie Videogame** (Xbox 360), v0.1.0, Early
-- **Magi Nation** (Game Boy Color), v1.0.0, Playable
-- **Castlevania 64** (Nintendo 64), test release, Early
-- **NCAA Football 14** (Xbox 360), v0.1.0, Early
-- **Wolfenstein RPG** (Mobile), 1.0, Playable
-- **Doom II RPG** (Mobile), 1.0, Playable
-- **JellyCar** (PC), v1.1, Playable, a 2020 port every earlier sweep missed
-- **James Bond 007: Everything or Nothing**, **From Russia with Love** and **Nightfire** (Xbox), Early, Build it yourself
-- **Fire Emblem: Path of Radiance** (GameCube), v1.1.6, Early, Build it yourself
-- **MELTY BLOOD Actress Again Current Code** (PC), Early, Build it yourself
-- **Virtua Fighter** (Arcade), Playable, Build it yourself
-- **Forza Horizon 2** (Xbox 360), WIP, Build it yourself
-- **Tom Clancy's Splinter Cell** (GameCube), v0.1.0, Early, Build it yourself
-- **True Crime: Streets of LA** (Xbox), WIP, Build it yourself
-- **Yu-Gi-Oh! The Falsebound Kingdom** (GameCube), Early, Build it yourself
-- Updates: 9Dragons v1.0.9 - Euphoria HD 2.1.0 - The Sims v1.3.5 - OutRunners v2.0.7 - The Amazing Spider-Man v1.1.0 and additional port kabba536 v0.1.0 (WIP to Early) - Super Mario 3D Land additional port sm3dl-switch v0.4.1 - Star Wars: Rogue Squadron additional port roguesquadronNX Switch-beta (Early) - Transformers: Dark of the Moon v1.0.1 (WIP to Playable) - Rise of the Tomb Raider first release (WIP to Early) - Heroes of Might and Magic II v1.1.18 - Kid Icarus: Uprising v0.4.3 - Twilight Princess v1.3.0 - Shank v1.0.4 and Shank 2 v1.0.3 - Splinter Cell: Chaos Theory v0.5.0 and Double Agent v0.5.1 - Far Cry 4 first prebuilt additional port v1.0 - Far Cry 3 v1.7 - Far Cry 4 main port first releases v0.1.1 - Stardew Valley v1.1.0 - Quake III Arena additional port v0.5.0 - God of War III OlympusPort note v0.1.10-alpha - Super Metroid greeny-ports note v1.1 - IsaacRecomp note v1.9.0 - True Crime: New York City GameCube additional port v0.1.1 - Forza Horizon fh1-switch additional port - plus 8 more additional ports and a dozen more version bumps in the full day notes
 
 **2026-12-23**, 13 new ports, catalogue now 950 games ([full day](findings/2026-12-23.md))
 

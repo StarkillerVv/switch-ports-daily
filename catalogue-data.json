@@ -2,13 +2,13 @@
   "about": {
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
-    "generated": "2026-12-26",
-    "generated_at": "2026-12-27T04:16:30+00:00",
-    "page_sha256": "5943afbf6e9d63fdf8901f5a7b54985ea6f9b0f756cfbf70a2c8a2e05f08b158",
+    "generated": "2026-12-27",
+    "generated_at": "2026-12-27T11:05:09+00:00",
+    "page_sha256": "f6bd81f6f5f047e1545a7714de52b82007736b5b8d5dd90a45ec3e1cf20804e9",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 1000,
+      "games": 1006,
       "mods_and_tools": 79
     }
   },
@@ -1365,11 +1365,11 @@
       "stars": 35,
       "added": null,
       "first_release": "2026-10-29",
-      "latest_release": "2026-12-25",
-      "updated": "2026-12-25",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
       "original": "PS3/Xbox 360, 2012, Xbox 360 version",
       "author": "maafeu (MPayne3-nx)",
-      "switch_release": "v0.1.0, 25 Dec 2026, Early, Installer; the companion installer builds the package from your own Xbox 360 discs",
+      "switch_release": "v0.2.0, 27 Dec 2026, Early, Installer; the companion installer builds the package from your own Xbox 360 discs",
       "description": "Static recompilation of the Xbox 360 game (both discs) with ReXGlue and the reNut renderer on deko3d, by the author of the catalogued Max Payne 1 and 2 ports. Per its README the whole story is present (20 levels across two discs, saves and disc change working), with checkpoint frame rates measured on a first-model Switch mostly at the 30 fps target; nobody has played it start to end yet. It becomes the main port this run: the former main, VasilkovND/mp3-nx, is WIP with no public build, while this port is Early with a public release and hardware measurements. Repo starred.",
       "source_links": [
         "https://github.com/maafeu/MPayne3-nx",
@@ -1378,13 +1378,13 @@
       "ports": [
         {
           "repo": "maafeu/MPayne3-nx",
-          "version": "v0.1.0",
+          "version": "v0.2.0",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/maafeu/MPayne3-nx",
           "host": "github",
           "author": "maafeu",
-          "released": "2026-12-25",
+          "released": "2026-12-27",
           "asset_hint": null
         },
         {
@@ -1656,6 +1656,92 @@
       "hub_worthy": "worthy",
       "hub_note": "Full release v1.2.0, Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-manhunt.webp"
+    },
+    {
+      "id": "port-kirby-air-ride",
+      "title": "Kirby Air Ride",
+      "group": "Nintendo, first-party ports",
+      "console": "gamecube",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Racing",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-27",
+      "first_release": "2026-12-26",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
+      "original": "GameCube, 2003",
+      "author": "dimadibil1337-a11y (KirbyAirRide-NX)",
+      "switch_release": "v0.1.2, 26 Dec 2026, Early, Build it yourself; the release ships a build kit that builds the NRO from your own USA disc dump",
+      "description": "A native Switch port based on the Dragoon static recompilation project: PowerPC code converted locally to C and compiled for ARM64, with OpenGL and SDL3, by the author of the catalogued Shinobi port. Per the README, launch and smooth gameplay were observed on a physical Switch Lite; frame-rate measurements, full-game compatibility and local multiplayer are not yet comprehensively tested. Your own USA GameCube disc dump is required. Repo starred.",
+      "source_links": [
+        "https://github.com/dimadibil1337-a11y/KirbyAirRide-NX"
+      ],
+      "ports": [
+        {
+          "repo": "dimadibil1337-a11y/KirbyAirRide-NX",
+          "version": "v0.1.2",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/dimadibil1337-a11y/KirbyAirRide-NX",
+          "host": "github",
+          "author": "dimadibil1337-a11y",
+          "released": "2026-12-26",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "hub_worthy": "worthy",
+      "hub_note": "Smooth gameplay observed on a real Switch Lite, full game not yet tested",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kirby-air-ride.webp"
+    },
+    {
+      "id": "port-mario-party",
+      "title": "Mario Party",
+      "group": "Nintendo, first-party ports",
+      "console": "n64",
+      "status": "wip",
+      "status_label": "WIP",
+      "status_note": null,
+      "method": "Recompilation",
+      "playable": false,
+      "genre": "Puzzle",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-27",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-27",
+      "original": "Nintendo 64, 1998",
+      "author": "Yirr777 (StarRoll-NX)",
+      "switch_release": "No releases yet, 27 Dec 2026, WIP, Build it yourself; you build the NRO from your own Mario Party (USA) ROM",
+      "description": "A native Switch port of the N64 original, built from the Mario Party recompilation with devkitPro and drawn by RT64 on the NVK Vulkan driver, by the author of the catalogued Mario Party 4 port. Per the README it boots straight into the game and was play-tested on real hardware, at native 720p handheld and 1080p docked, with optional 60 fps interpolation and up to four players. There is no public build yet; you compile it yourself. Repo starred.",
+      "source_links": [
+        "https://github.com/Yirr777/StarRoll-NX"
+      ],
+      "ports": [
+        {
+          "repo": "Yirr777/StarRoll-NX",
+          "version": null,
+          "label": "WIP",
+          "is_main": true,
+          "url": "https://github.com/Yirr777/StarRoll-NX",
+          "host": "github",
+          "author": "Yirr777",
+          "released": "2026-12-27",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "WIP",
+      "hub_worthy": "unassessed",
+      "hub_note": "Play-tested on real hardware per README, no public build yet",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-party.webp"
     },
     {
       "id": "port-ncaa-football-14",
@@ -5330,8 +5416,8 @@
       "title": "Wii Sports",
       "group": "Nintendo, first-party ports",
       "console": "wii",
-      "status": "wip",
-      "status_label": "WIP",
+      "status": "released",
+      "status_label": "Playable",
       "status_note": null,
       "method": "Static recompilation",
       "playable": false,
@@ -5340,12 +5426,12 @@
       "multiplayer": null,
       "stars": 17,
       "added": "2026-12-14",
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-19",
+      "first_release": "2026-12-26",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Wii, 2006",
       "author": "youlaX (sports-collection-nx)",
-      "switch_release": "No release yet; a web installer builds wiisports.nro from your own disc",
+      "switch_release": "First release v1.5.0, 26 Dec 2026, Playable, Installer; the release ships wiisports-launcher.nro, and the web installer builds the game from your own disc",
       "description": "Static recompilation; the web installer builds the launcher and the game NRO in the browser from your own American SP2E01 disc image, the combined disc that also carries Wii Sports Resort (separate card). The README says the game runs, with slowdowns at stock clocks, Mii avatar corruption, and golf motion controls unfinished.",
       "source_links": [
         "https://github.com/youlaX/sports-collection-nx"
@@ -5353,17 +5439,17 @@
       "ports": [
         {
           "repo": "youlaX/sports-collection-nx",
-          "version": null,
-          "label": "WIP",
+          "version": "v1.5.0",
+          "label": "Playable",
           "is_main": true,
           "url": "https://github.com/youlaX/sports-collection-nx",
           "host": "github",
           "author": "youlaX",
-          "released": null,
-          "asset_hint": "wiisports.nro"
+          "released": "2026-12-26",
+          "asset_hint": "wiisports-launcher.nro"
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Playable",
       "hub_worthy": "worthy",
       "hub_note": "README says the tested sports run at full speed without noticeable stutters on a real Switch at stock clocks",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wii-sports.webp"
@@ -5373,8 +5459,8 @@
       "title": "Wii Sports Resort",
       "group": "Nintendo, first-party ports",
       "console": "wii",
-      "status": "wip",
-      "status_label": "WIP",
+      "status": "released",
+      "status_label": "Playable",
       "status_note": null,
       "method": "Static recompilation",
       "playable": false,
@@ -5383,12 +5469,12 @@
       "multiplayer": null,
       "stars": 17,
       "added": "2026-12-14",
-      "first_release": null,
-      "latest_release": null,
-      "updated": "2026-12-19",
+      "first_release": "2026-12-26",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Wii, 2009",
       "author": "youlaX (sports-collection-nx)",
-      "switch_release": "No release yet; a web installer builds wiisportsresort.nro from your own disc",
+      "switch_release": "First release v1.5.0, 26 Dec 2026, Playable, Installer; the release ships wiisports-launcher.nro, and the web installer builds the game from your own disc",
       "description": "Static recompilation sharing the Wii Sports card's project and web installer, which builds both games from your own American SP2E01 disc image. The README says the game runs, with slowdowns at stock clocks, Mii avatar corruption, and memory growth over long sessions.",
       "source_links": [
         "https://github.com/youlaX/sports-collection-nx"
@@ -5396,17 +5482,17 @@
       "ports": [
         {
           "repo": "youlaX/sports-collection-nx",
-          "version": null,
-          "label": "WIP",
+          "version": "v1.5.0",
+          "label": "Playable",
           "is_main": true,
           "url": "https://github.com/youlaX/sports-collection-nx",
           "host": "github",
           "author": "youlaX",
-          "released": null,
-          "asset_hint": "wiisportsresort.nro"
+          "released": "2026-12-26",
+          "asset_hint": "wiisports-launcher.nro"
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Playable",
       "hub_worthy": "worthy",
       "hub_note": "README tested sports list covers Resort sports such as swordplay and basketball at full speed on real hardware",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wii-sports-resort.webp"
@@ -6982,11 +7068,11 @@
       "stars": 131,
       "added": null,
       "first_release": "2026-11-12",
-      "latest_release": "2026-12-26",
-      "updated": "2026-12-26",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
       "original": "GameCube",
       "author": "teclilla18 (sonic-riders-recomp · RidersRebuilt)",
-      "switch_release": "RidersRebuilt v0.16.3, 26 Dec 2026, release ships SonicRiders-Switch-Setup-v0.16.3.zip",
+      "switch_release": "RidersRebuilt v0.16.4, 27 Dec 2026, release ships SonicRiders-Switch-Setup-v0.16.4.zip",
       "description": null,
       "source_links": [
         "https://github.com/teclilla18/sonic-riders-recomp"
@@ -6994,13 +7080,13 @@
       "ports": [
         {
           "repo": "teclilla18/sonic-riders-recomp",
-          "version": "v0.16.3",
+          "version": "v0.16.4",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/teclilla18/sonic-riders-recomp",
           "host": "github",
           "author": "teclilla18",
-          "released": "2026-12-26",
+          "released": "2026-12-27",
           "asset_hint": null
         }
       ],
@@ -9228,11 +9314,11 @@
       "stars": 2,
       "added": "2026-12-26",
       "first_release": "2026-12-26",
-      "latest_release": "2026-12-26",
-      "updated": "2026-12-26",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
       "original": "Xbox 360, 2017",
       "author": "JohnJames29 (PES18-NX)",
-      "switch_release": "v0.98.0 prerelease, 26 Dec 2026, Early, Installer; the browser installer builds the package from your own copy",
+      "switch_release": "v0.98.1, 27 Dec 2026, Early, Installer; the browser installer builds the package from your own copy",
       "description": "An unofficial native Switch port of the Xbox 360 game by static recompilation, with a browser installer. Local multiplayer for up to eight players, mod support, 1080p docked and 720p handheld at stock clocks; a docked test match on a Switch OLED averaged 59.9 fps in play, with occasional lost frames and short pauses, which is why the author has not called it v1.0.0 yet. Your own copy of the game is required. Repo starred.",
       "source_links": [
         "https://github.com/JohnJames29/PES18-NX"
@@ -9240,13 +9326,13 @@
       "ports": [
         {
           "repo": "JohnJames29/PES18-NX",
-          "version": "v0.98.0",
+          "version": "v0.98.1",
           "label": "Early",
           "is_main": true,
           "url": "https://github.com/JohnJames29/PES18-NX",
           "host": "github",
           "author": "JohnJames29",
-          "released": "2026-12-26",
+          "released": "2026-12-27",
           "asset_hint": null
         }
       ],
@@ -12489,8 +12575,8 @@
       "stars": 24,
       "added": null,
       "first_release": "2018-09-20",
-      "latest_release": "2026-12-24",
-      "updated": "2026-12-25",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
       "original": "PC, 1999",
       "author": "fgsfdsfgs / danifunker",
       "switch_release": "v0.3.0-nx, 18 Sep 2019",
@@ -12513,13 +12599,13 @@
         },
         {
           "repo": "SixSilica/quake3-switch",
-          "version": "v0.5.1",
+          "version": "v0.6.0",
           "label": "Early",
           "is_main": false,
           "url": "https://github.com/SixSilica/quake3-switch",
           "host": "github",
           "author": "SixSilica",
-          "released": "2026-12-25",
+          "released": "2026-12-27",
           "asset_hint": "ioquake3nx.nro"
         }
       ],
@@ -14273,6 +14359,49 @@
       "hub_worthy": "not-worthy",
       "hub_note": "README calls it a playable 3D test demo and vertical slice only: wave scheduling, damage, sound and saves are not implemented, and the release was removed (commit 2026-12-26).",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beach-head-2000.webp"
+    },
+    {
+      "id": "port-brazilian-drug-dealer-3",
+      "title": "Brazilian Drug Dealer 3",
+      "group": "PC game source ports, classic era",
+      "console": "pc",
+      "status": "wip",
+      "status_label": "WIP",
+      "status_note": null,
+      "method": "Native port",
+      "playable": false,
+      "genre": "Shooter",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-27",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-27",
+      "original": "PC, 2025",
+      "author": "Bizzerowasnotavailable (bdd3-nx)",
+      "switch_release": "No releases yet, 27 Dec 2026, WIP, Build it yourself; the documented build produces bdd3-nx.nro",
+      "description": "A Switch reimplementation of the PC shooter, built with libnx. Per the repo, about 99 percent of the game is reimplemented and working in the Eden emulator; it has not yet been run on real Switch hardware, and there is no public build, so you compile it yourself from source. Repo starred.",
+      "source_links": [
+        "https://github.com/Bizzerowasnotavailable/bdd3-nx"
+      ],
+      "ports": [
+        {
+          "repo": "Bizzerowasnotavailable/bdd3-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": true,
+          "url": "https://github.com/Bizzerowasnotavailable/bdd3-nx",
+          "host": "github",
+          "author": "Bizzerowasnotavailable",
+          "released": "2026-12-27",
+          "asset_hint": "bdd3-nx.nro"
+        }
+      ],
+      "status_full": "WIP",
+      "hub_worthy": "unassessed",
+      "hub_note": "About 99 percent reimplemented, tested in the Eden emulator only, not yet on real hardware",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-brazilian-drug-dealer-3.webp"
     },
     {
       "id": "port-duke-nukem-3d",
@@ -29365,23 +29494,23 @@
       "title": "Angry Birds Go!",
       "group": "The 2026 explosion, Android-loader ports",
       "console": "android",
-      "status": "wip",
-      "status_label": "WIP",
+      "status": "released",
+      "status_label": "Playable",
       "status_note": null,
       "method": "Static recompilation",
-      "playable": false,
+      "playable": true,
       "genre": "Racing",
       "genre2": null,
       "multiplayer": null,
       "stars": 5,
       "added": "2026-12-15",
       "first_release": "2026-12-15",
-      "latest_release": null,
-      "updated": "2026-12-15",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
       "original": "Android, 2013",
       "author": "WarriorCrystal (ABGoNX)",
-      "switch_release": "No release yet, work in progress",
-      "description": "The Android version's 32-bit ARM engine library (libABK.so, from your own APK of Angry Birds Go! v1.8.7) is statically recompiled to portable C and run on a small fake-Android layer built on SDL2. The Switch target is a homebrew NRO or installable NSP, built from your own APK; the repo contains no game files. No public build yet.",
+      "switch_release": "Release v1.1, 27 Dec 2026, Playable, Build it yourself; the releases ship no assets, you build the NRO from your own APK",
+      "description": "The Android version's 32-bit ARM engine library (libABK.so, from your own APK of Angry Birds Go! v1.8.7) is statically recompiled to portable C and run on a small fake-Android layer built on SDL2. The Switch target is a homebrew NRO or installable NSP, built from your own APK; the repo contains no game files. The v1.1 tag shipped on 27 Dec 2026 with no assets, so you still build it yourself.",
       "source_links": [
         "https://github.com/WarriorCrystal/ABGoNX",
         "https://github.com/mariikkkk/abgo_nx"
@@ -29389,13 +29518,13 @@
       "ports": [
         {
           "repo": "WarriorCrystal/ABGoNX",
-          "version": null,
-          "label": "WIP",
+          "version": "v1.1",
+          "label": "Playable",
           "is_main": true,
           "url": "https://github.com/WarriorCrystal/ABGoNX",
           "host": "github",
           "author": "WarriorCrystal",
-          "released": null,
+          "released": "2026-12-27",
           "asset_hint": null
         },
         {
@@ -29410,7 +29539,7 @@
           "asset_hint": "abgo_nx.nro"
         }
       ],
-      "status_full": "WIP",
+      "status_full": "Playable",
       "hub_worthy": "worthy",
       "hub_note": "boots and plays, fully playable and completable, Switch runs at 60 FPS",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-go.webp"
@@ -30415,6 +30544,49 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mafia-ii.webp"
     },
     {
+      "id": "port-rollercoaster-tycoon",
+      "title": "RollerCoaster Tycoon",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Simulation",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-27",
+      "first_release": "2026-12-27",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
+      "original": "Xbox, 2003",
+      "author": "victorgrodriguesm7 (rct1-sw)",
+      "switch_release": "v0.7.0, 27 Dec 2026, Early, Build it yourself; the release is source only, you build the NRO or NSP from your own Xbox disc",
+      "description": "A static recompilation of the original Xbox game with xboxrecomp. The repo carries the Switch build scripts and a Switch README documenting the build with devkitA64, libnx and switch-sdl2, and the release notes report verification on real Switch hardware with gameplay screenshots and no oracle divergences. Your own Xbox disc is required. A different game from RollerCoaster Tycoon 2, which is also in the catalogue. Repo starred.",
+      "source_links": [
+        "https://github.com/victorgrodriguesm7/rct1-sw"
+      ],
+      "ports": [
+        {
+          "repo": "victorgrodriguesm7/rct1-sw",
+          "version": "v0.7.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://github.com/victorgrodriguesm7/rct1-sw",
+          "host": "github",
+          "author": "victorgrodriguesm7",
+          "released": "2026-12-27",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Early",
+      "hub_worthy": "unassessed",
+      "hub_note": "Verified on real Switch hardware with gameplay screenshots, no frame rate or completable claim yet",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rollercoaster-tycoon.webp"
+    },
+    {
       "id": "port-soul-sacrifice-delta",
       "title": "Soul Sacrifice Delta",
       "group": "The 2026 explosion, static recompilations",
@@ -30542,6 +30714,49 @@
       "hub_worthy": "worthy",
       "hub_note": "Full release v1.0, Playable",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spoiler-alert.webp"
+    },
+    {
+      "id": "port-star-wars-rogue-squadron-iii-rebel-strike",
+      "title": "Star Wars Rogue Squadron III: Rebel Strike",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "gamecube",
+      "status": "wip",
+      "status_label": "WIP",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Action",
+      "genre2": "Shooter",
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-27",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-26",
+      "original": "GameCube, 2003",
+      "author": "thcolin (rebelstrike-nx)",
+      "switch_release": "No releases yet, 26 Dec 2026, WIP, Build it yourself; you build it from your own American GameCube disc with Docker",
+      "description": "A native Switch port by static recompilation, PowerPC code translated to C++ ahead of time with a deko3d renderer, by the author of the catalogued Ico port. Per the README status table, the title, menus and movies work, the opening missions plus six more missions run on the console, and saves create and load; the console measurements were taken in handheld with an overclocked CPU, with scenes at 40 to 60 fps and known slow sections. There is no public build yet. Repo starred.",
+      "source_links": [
+        "https://github.com/thcolin/rebelstrike-nx"
+      ],
+      "ports": [
+        {
+          "repo": "thcolin/rebelstrike-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": true,
+          "url": "https://github.com/thcolin/rebelstrike-nx",
+          "host": "github",
+          "author": "thcolin",
+          "released": "2026-12-26",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "WIP",
+      "hub_worthy": "unassessed",
+      "hub_note": "Missions run on console, measured only with an overclocked CPU, stock clock performance unproven",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-wars-rogue-squadron-iii-rebel-strike.webp"
     },
     {
       "id": "port-test-drive-unlimited-2",
@@ -31565,11 +31780,11 @@
       "stars": 28,
       "added": "2026-12-07",
       "first_release": "2026-12-07",
-      "latest_release": "2026-12-23",
-      "updated": "2026-12-23",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Xbox 360, 2008",
       "author": "YottaImoto (F3NX)",
-      "switch_release": "v1.0.4, 15 Dec 2026",
+      "switch_release": "v1.0.5, 26 Dec 2026",
       "description": "Static recompilation of the Xbox 360 release with ReXGlue and the Renut deko3d renderer. Its README status table rates gameplay an unqualified “Playable”: the Capital Wasteland, Megaton, VATS and saves/loads all work, and all five DLC load, about 30 fps at around stock clocks, with some interiors nearer 20 fps. Needs your own Xbox 360 copy.",
       "source_links": [
         "https://github.com/YottaImoto/F3NX",
@@ -31580,13 +31795,13 @@
       "ports": [
         {
           "repo": "YottaImoto/F3NX",
-          "version": "v1.0.4",
+          "version": "v1.0.5",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/YottaImoto/F3NX",
           "host": "github",
           "author": "YottaImoto",
-          "released": "2026-12-15",
+          "released": "2026-12-26",
           "asset_hint": null
         },
         {
@@ -31625,7 +31840,7 @@
       ],
       "status_full": "Released",
       "hub_worthy": "worthy",
-      "hub_note": "Full release v1.0.4, Released",
+      "hub_note": "Full release v1.0.5, Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fallout-3.webp"
     },
     {
@@ -31670,6 +31885,49 @@
       "hub_worthy": "worthy",
       "hub_note": "Playable Early: the README calls it playable, not smooth, at 20 to 30 FPS in handheld at stock clocks, and the v0.1.2 release notes it runs on Switch 1 from the start of the game to the beginning of Boston.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-last-of-us-remastered.webp"
+    },
+    {
+      "id": "port-wwe-smackdown-vs-raw-2007",
+      "title": "WWE SmackDown vs. Raw 2007",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox360",
+      "status": "released",
+      "status_label": "Playable",
+      "status_note": null,
+      "method": "Static recompilation",
+      "playable": false,
+      "genre": "Sports",
+      "genre2": "Fighting",
+      "multiplayer": null,
+      "stars": 0,
+      "added": "2026-12-27",
+      "first_release": "2026-12-27",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
+      "original": "Xbox 360, 2006",
+      "author": "seaman-271 (SvR2007-NX)",
+      "switch_release": "v1.0.0, 27 Dec 2026, Playable, Installer; the browser installer builds the NRO from your own disc image",
+      "description": "A static recompilation of the Xbox 360 game, game code translated to C++ and compiled for Switch with a deko3d renderer. Per the README, single matches, entrances and a six-man Armageddon Hell in a Cell match were played on a real Switch at stock clocks, at 60 fps in menus and matches and 30 fps in entrances, 720p handheld and 1080p docked; season mode, create modes and multiplayer are not yet tried much. Your own Xbox 360 copy is required. Repo starred.",
+      "source_links": [
+        "https://github.com/seaman-271/SvR2007-NX"
+      ],
+      "ports": [
+        {
+          "repo": "seaman-271/SvR2007-NX",
+          "version": "v1.0.0",
+          "label": "Playable",
+          "is_main": true,
+          "url": "https://github.com/seaman-271/SvR2007-NX",
+          "host": "github",
+          "author": "seaman-271",
+          "released": "2026-12-27",
+          "asset_hint": null
+        }
+      ],
+      "status_full": "Playable",
+      "hub_worthy": "worthy",
+      "hub_note": "Full release v1.0.0, matches played on a real Switch at 60 fps",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-smackdown-vs-raw-2007.webp"
     },
     {
       "id": "port-x-men-origins-wolverine-uncaged-edition",
@@ -31864,14 +32122,15 @@
       "stars": 2,
       "added": "2026-12-09",
       "first_release": "2026-12-03",
-      "latest_release": "2026-12-03",
-      "updated": "2026-12-04",
+      "latest_release": "2026-12-27",
+      "updated": "2026-12-27",
       "original": "Xbox 360, 2011",
       "author": "Zumoly (dungeon-defenders-nx)",
       "switch_release": "v0.1.0, 3 Dec 2026, release ships a Switch build zip",
       "description": "Static recompilation (ReXGlue, deko3d renderer). Needs your own Xbox 360 copy.",
       "source_links": [
-        "https://github.com/Zumoly/dungeon-defenders-nx"
+        "https://github.com/Zumoly/dungeon-defenders-nx",
+        "https://github.com/bgabrielescobar/dungeon-defenders-recomp"
       ],
       "ports": [
         {
@@ -31883,6 +32142,17 @@
           "host": "github",
           "author": "Zumoly",
           "released": "2026-12-03",
+          "asset_hint": null
+        },
+        {
+          "repo": "bgabrielescobar/dungeon-defenders-recomp",
+          "version": "v0.5.270",
+          "label": "Early",
+          "is_main": false,
+          "url": "https://github.com/bgabrielescobar/dungeon-defenders-recomp",
+          "host": "github",
+          "author": "bgabrielescobar",
+          "released": "2026-12-27",
           "asset_hint": null
         }
       ],
@@ -31907,11 +32177,11 @@
       "stars": 54,
       "added": "2026-12-09",
       "first_release": "2026-12-09",
-      "latest_release": "2026-12-11",
-      "updated": "2026-12-12",
+      "latest_release": "2026-12-26",
+      "updated": "2026-12-26",
       "original": "Xbox 360, 2009",
       "author": "lemasterxar5 (blacklight_reswitch)",
-      "switch_release": "1.2.1, 11 Dec 2026, release ships renut.nro + deko3d shaders",
+      "switch_release": "1.3.0, 26 Dec 2026, release ships renut.nro + deko3d shaders",
       "description": "Static recompilation of the Xbox 360 game. Needs your own Xbox 360 copy.",
       "source_links": [
         "https://github.com/lemasterxar5/blacklight_reswitch",
@@ -31920,13 +32190,13 @@
       "ports": [
         {
           "repo": "lemasterxar5/blacklight_reswitch",
-          "version": "v1.2.1",
+          "version": "v1.3.0",
           "label": "Released",
           "is_main": true,
           "url": "https://github.com/lemasterxar5/blacklight_reswitch",
           "host": "github",
           "author": "lemasterxar5",
-          "released": "2026-12-11",
+          "released": "2026-12-26",
           "asset_hint": "renut.nro"
         },
         {
@@ -31943,7 +32213,7 @@
       ],
       "status_full": "Released",
       "hub_worthy": "worthy",
-      "hub_note": "Full release v1.2.1, Released",
+      "hub_note": "Full release 1.3.0, Released",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prototype.webp"
     },
     {
