@@ -17,9 +17,9 @@ GitHub repos referenced by catalogue cards that no longer answer, with the date 
 - heyjoeway/Cave-Story-Engine-2 2026-12-13
 - derzhivkurse/lego-batman2-nx 2026-12-13
 - derzhivkurse/lego-pirates-nx 2026-12-13
-- robzilla10001/Project_G.E.C.K 2026-12-18
 - mzy1996/nova2_nx 2026-12-18
 - jvsulista/Bully-NX 2026-12-22
 - jvsulista/Cosmic-NX 2026-12-22
 - jvsulista/Vilgax-NX 2026-12-22
 - toniisound/vf4-nx 2026-12-22
+- Kirbuzzz/SDT_NX 2026-12-27
