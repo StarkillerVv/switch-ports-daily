@@ -3,7 +3,7 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-27",
-    "generated_at": "2026-12-27T13:00:15+00:00",
+    "generated_at": "2026-12-27T14:07:24+00:00",
     "page_sha256": "4691077e6bec6635b916485d319a1d41a351a4c1a35c38d9031dba105bcd6e9f",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
@@ -5286,8 +5286,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-animal-crossing-pocket-camp.webp",
       "format": null,
       "version": "1.0.3",
-      "files_status": "app",
-      "files_route_note": "Free on APKMirror; high reliability, exact version 7.1.3 pinned by the port README."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-metroid-prime-origins",
@@ -7933,7 +7933,7 @@
       "format": null,
       "version": "v1.2.0",
       "files_status": "app",
-      "files_route_note": "Delisted from Play but archived on APKMirror; free, medium-high reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item jet_set_radio_hd.0 carries Jet-Set-Radio-v1-07.apk plus the OBB."
     },
     {
       "id": "port-sonic-sega-all-stars-racing",
@@ -8281,8 +8281,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-jump.webp",
       "format": null,
       "version": "v1.0.1",
-      "files_status": "app",
-      "files_route_note": "Delisted but APKMirror-archived; free, medium-high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-sonic-jump-fever",
@@ -8330,7 +8330,7 @@
       "format": null,
       "version": null,
       "files_status": "app",
-      "files_route_note": "Delisted and server-era, but the APK is APKMirror-archived; exact version 1.6.1 pinned, medium reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item sonic-jump-fever-1-6-1 carries the stock v1.6.1 APK, the exact version the port pins."
     },
     {
       "id": "port-sonic-runners-adventure",
@@ -8378,7 +8378,7 @@
       "format": null,
       "version": "v0.1.46",
       "files_status": "app",
-      "files_route_note": "Delisted paid Gameloft title; APKMirror archive is the best public route, exact 1.0.4a build pinned, medium reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item com-gameloft-android-anmp-gloftichm1 carries the stock Gameloft APK."
     },
     {
       "id": "port-sonic-advance-2",
@@ -9834,8 +9834,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-symphony-of-the-night.webp",
       "format": null,
       "version": "v1.0.4",
-      "files_status": "app",
-      "files_route_note": "Paid but still sold; APKMirror carries v1.0.6, exact version pinned by the port, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-castlevania-the-adventure-rebirth",
@@ -12585,8 +12585,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-chrono-trigger.webp",
       "format": null,
       "version": "v1.1.3",
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror carries v2.1.5, exact version pinned, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-deus-ex-go",
@@ -12634,7 +12634,7 @@
       "format": null,
       "version": "v1.0.2",
       "files_status": "app",
-      "files_route_note": "Delisted Square Enix GO title but APKMirror-archived (also an archive.org item named deus-ex-go); free, medium-high reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item Deus-Ex-GO_2.1.87803_ApkHouse.com carries the stock 2.1.87803 APK."
     },
     {
       "id": "port-final-fantasy-dimensions",
@@ -12681,8 +12681,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-dimensions.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror listing confirmed, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-final-fantasy-dimensions-ii",
@@ -12729,8 +12729,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-dimensions-ii.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Paid; APKMirror listing confirmed, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-final-fantasy-iii-3d-remake",
@@ -12777,8 +12777,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-iii-3d-remake.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror listing confirmed, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-final-fantasy-iv-3d-remake",
@@ -12838,8 +12838,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-iv-3d-remake.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; exact version 2.0.6 pinned by the port, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-final-fantasy-iv-the-after-years",
@@ -12886,8 +12886,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-iv-the-after-years.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; exact version 1.0.13 pinned, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-final-fantasy-vii",
@@ -13140,7 +13140,7 @@
       "format": null,
       "version": "v1.0.1",
       "files_status": "app",
-      "files_route_note": "Delisted but APKMirror-archived; free, medium-high reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item HitmanGO carries the stock Hitman_GO.apk."
     },
     {
       "id": "port-illusion-of-gaia",
@@ -13619,8 +13619,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-valkyrie-profile-lenneth.webp",
       "format": null,
       "version": "v1.0.0",
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror listing confirmed, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-doom-64-doom64ex",
@@ -15023,7 +15023,7 @@
       "format": null,
       "version": "v0.1.0",
       "files_status": "app",
-      "files_route_note": "Delisted; APKMirror archive exists but the port hash-pins one exact build, medium reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item CallOfDutyStrikeTeamV1.0.40 carries the stock v1.0.40 APK, the exact version the port was made and tested with (1.0.40, versionCode 15)."
     },
     {
       "id": "port-call-of-duty-advanced-warfare",
@@ -15589,8 +15589,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-most-wanted-2012.webp",
       "format": null,
       "version": "v0.4.0",
-      "files_status": "app",
-      "files_route_note": "Delisted; exact version 1.3.128 pinned by the port, APKMirror archives it, medium-high reliability, pending owner boundary call (unassessed)."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-need-for-speed-pro-street",
@@ -23836,8 +23836,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-chaos-rings-iii.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Paid, delisted in the West but APKMirror-archived; medium-high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-adventures-of-mana",
@@ -23885,7 +23885,7 @@
       "format": null,
       "version": null,
       "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror listing confirmed, high reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item Adventures_of_Mana_1_0_2_android_2_3 carries the stock v1.0.2 APK plus its cache."
     },
     {
       "id": "port-professor-layton-curious-village-hd",
@@ -23932,8 +23932,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-professor-layton-curious-village-hd.webp",
       "format": null,
       "version": "v1.0.6",
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror listing confirmed, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-professor-layton-pandoras-box-hd",
@@ -23980,8 +23980,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-professor-layton-pandoras-box-hd.webp",
       "format": null,
       "version": "v1.0.4",
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror listing confirmed, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-professor-layton-lost-future-hd",
@@ -24028,8 +24028,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-professor-layton-lost-future-hd.webp",
       "format": null,
       "version": "v1.0.5",
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; APKMirror listing confirmed, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-layton-brothers-mystery-room",
@@ -24076,8 +24076,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-layton-brothers-mystery-room.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Free-to-start Level-5 title; APKMirror listing confirmed, medium-high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-lego-star-wars-the-complete-saga-android",
@@ -24246,8 +24246,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-batman-beyond-gotham.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Paid, delisted from Play; APKMirror is the known archive (search endpoint was Cloudflare-blocked this run, repo checked instead), medium reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-lego-ninjago-shadow-of-ronin",
@@ -24294,8 +24294,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-ninjago-shadow-of-ronin.webp",
       "format": null,
       "version": "v1.0.3",
-      "files_status": "app",
-      "files_route_note": "Paid, delisted; APKMirror is the known archive (search endpoint was Cloudflare-blocked this run, repo checked instead), medium reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-papers-please",
@@ -24355,8 +24355,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-papers-please.webp",
       "format": null,
       "version": "v1.0.1",
-      "files_status": "app",
-      "files_route_note": "Paid, still sold; exact build 1.4.15.128 pinned by the port and carried by APKMirror, high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-geometry-dash",
@@ -24417,7 +24417,7 @@
       "format": null,
       "version": null,
       "files_status": "app",
-      "files_route_note": "Paid, still sold and actively archived on APKMirror; high reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item geometry-dash-apk-game carries stock APKs v1.811, v1.90, v2.011 and v2.100."
     },
     {
       "id": "port-subway-surfers",
@@ -24800,8 +24800,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fruit-ninja-classic-plus.webp",
       "format": null,
       "version": null,
-      "files_status": "app",
-      "files_route_note": "Exact version 1.0.2 pinned by the port; APKMirror listing confirmed, medium-high reliability."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-plants-vs-zombies-2",
@@ -25067,7 +25067,7 @@
       "format": null,
       "version": "v0.29",
       "files_status": "app",
-      "files_route_note": "Delisted; APKMirror archive carries APK+OBB, free, medium-high reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item geometry_wars_3._dimensions_1.3.0 carries the 1.3.0 build 101 APK plus its data."
     },
     {
       "id": "port-the-amazing-spider-man",
@@ -25285,7 +25285,7 @@
       "format": null,
       "version": null,
       "files_status": "app",
-      "files_route_note": "Delisted; APKMirror-archived, exact versionCode 116 pinned, medium reliability."
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); archive.org item the-dark-knight-rises-1.1.6-5play.ru carries the v1.1.6 APK; the port pins versionCode 116, the 1.1.6 build."
     },
     {
       "id": "port-modern-combat-3",
@@ -26300,8 +26300,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dan-the-man.webp",
       "format": null,
       "version": "v0.2.0",
-      "files_status": "app",
-      "files_route_note": "Version-pinned by the port README (1.2.1 only); APKMirror lists halfbrick-studios/dan-the-man with full history."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-angry-birds-classic",
@@ -27843,8 +27843,8 @@
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-simpsons-tapped-out.webp",
       "format": null,
       "version": "v0.1.0",
-      "files_status": "app",
-      "files_route_note": "Version note: tsto-nx was tested on game version 4.70.6; APKMirror keeps the full history of this now-shut-down free game."
+      "files_status": "own",
+      "files_route_note": "APKMirror unavailable (proven 2026-12-27); cross-source route pending"
     },
     {
       "id": "port-zombieville-usa",
