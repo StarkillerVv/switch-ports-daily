@@ -21,7 +21,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-28**, 9 new ports, catalogue now 1025 games ([full day](findings/2026-12-28.md))
+**2026-12-28**, 18 new ports, catalogue now 1034 games ([full day](findings/2026-12-28.md))
 
 - **Oddworld: Abe's Oddysee** (PS1), Early
 - **Oddworld: Abe's Exoddus** (PS1), Early
@@ -33,6 +33,18 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **K-Race 2001** (Arcade), 1.0, Playable
 - **Magic Journey** (Arcade), 1.0, Playable
 - Updates: Transformers: Revenge of the Fallen v1.0.0 (WIP to Playable) - Animal Crossing: New Leaf v0.1 (WIP to Early, Installer) - Driver 2 additional port REDriver2NX v1.0.0 - The Last of Us Remastered additional port tlou-recomp - Gran Turismo 4 additional port v0.4.1-switch-r1 - Jet Set Radio Future Encore v0.7.2 - GTA: San Andreas CarlNX v.0.9.0 - Prince of Persia: Warrior Within v2.1 - OutRunners v2.0.8 - Phantom Hourglass switch-v0.2.2 - Call of Duty: Black Ops II Requiem 0.5.2 - Fable: The Lost Chapters v0.3 - Max Payne 3 v0.2.1
+
+Evening run, 9 more new ports:
+- **Sonic Nexus** (PC fangame), v1.1, Playable
+- **3D Ultra Cool Pool** (PC), v1.0.5, Playable
+- **Fable Anniversary** (Xbox 360), WIP, Build it yourself
+- **The Lost Vikings** (PC), WIP, Build it yourself
+- **Kirigiri Sou** (PC), v1.0.0, Playable, Installer
+- **Ratchet and Clank Future: Tools of Destruction** (PS3), WIP, Build it yourself
+- **Pokémon Pinball: Ruby and Sapphire** (Game Boy Advance), v2.0.3, Playable
+- **inFAMOUS 2** (PS3), WIP, Build it yourself
+- **Jak X: Combat Racing** (PS2), v1.0.1-JakX, Playable
+- Updates: Zelda: Majora's Mask additional port YoshiCrystal9 v4.0.0 - Gran Turismo 4 additional port WIP - Super Smash Bros. Melee additional port WIP - Metal Gear Solid V: Ground Zeroes additional port WIP - Megabonk additional port v0.1.0 (Early, Installer) - God of War II additional port WIP - StepMania additional port WIP - Test Drive Unlimited main port README now documents full playability - FIFA Street 2 v0.2.0 (label corrected to Early) - FIFA Street v0.2.0 - Need for Speed: Pro Street Release5 (v1.3.0) - New Super Mario Bros. DS VB0.5.0 - Pokémon (Gen 1) v0.4.21 - Pokémon (Gen 2) v0.8.85 - Sonic Riders v0.16.5 - Sonic 3D Blast v1.0.4 - SegaSonic cheviman port v2.0.0 - Jak II v1.2.1 - Jak 3 v1.2.1 - Forza Horizon 2 nx-v0.1.1 prerelease - Def Jam: Fight for NY additional port v1.0.1 - Stardew Valley SAMPI-NX v1.1 - Angry Birds (7 games) v1.3.9 - Ounce2NX v0.1.8
 
 **2026-12-27**, 16 new ports, catalogue now 1016 games ([full day](findings/2026-12-27.md))
 
