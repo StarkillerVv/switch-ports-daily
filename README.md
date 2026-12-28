@@ -21,6 +21,19 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-28**, 9 new ports, catalogue now 1025 games ([full day](findings/2026-12-28.md))
+
+- **Oddworld: Abe's Oddysee** (PS1), Early
+- **Oddworld: Abe's Exoddus** (PS1), Early
+- **Triplane Turmoil** (PC), v1.0.11, Playable
+- **Gangstar Rio: City of Saints** (Android), WIP, Build it yourself
+- **Spider-Man** (Dreamcast), 1.0.0, Playable
+- **Drill Dozer** (Game Boy Advance), 1.0.0, Playable
+- **Dragon Age: Origins** (Xbox 360), WIP, Build it yourself
+- **K-Race 2001** (Arcade), 1.0, Playable
+- **Magic Journey** (Arcade), 1.0, Playable
+- Updates: Transformers: Revenge of the Fallen v1.0.0 (WIP to Playable) - Animal Crossing: New Leaf v0.1 (WIP to Early, Installer) - Driver 2 additional port REDriver2NX v1.0.0 - The Last of Us Remastered additional port tlou-recomp - Gran Turismo 4 additional port v0.4.1-switch-r1 - Jet Set Radio Future Encore v0.7.2 - GTA: San Andreas CarlNX v.0.9.0 - Prince of Persia: Warrior Within v2.1 - OutRunners v2.0.8 - Phantom Hourglass switch-v0.2.2 - Call of Duty: Black Ops II Requiem 0.5.2 - Fable: The Lost Chapters v0.3 - Max Payne 3 v0.2.1
+
 **2026-12-27**, 16 new ports, catalogue now 1016 games ([full day](findings/2026-12-27.md))
 
 - **RollerCoaster Tycoon** (Xbox), v0.8.0, Early, Build it yourself
@@ -64,17 +77,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - Updates: Fire Emblem: Path of Radiance v1.4.0 (port repo renamed to PathofRadiance-NX) - Deadpool v1.0.4 - Forza Horizon v1.0.1 - Star Wars Rogue Squadron II: Rogue Leader v1.0.2 - Lost Planet 2 v1.1.0 - Need for Speed: High Stakes v1.2.0 - F.E.A.R. 2: Project Origin v0.14.1 - Metroid Prime 3: Corruption v0.4-build58 - The Amazing Spider-Man 2 additional port re_tasm2-nx v1.0.0 - Jet Set Radio Future Encore v0.7.0 - Phantom Hourglass phantom-tracks v0.2.1 - Sonic Riders v0.16.0 - Sonic the Hedgehog (2006) v1.1.1 - Star Wars Rogue Squadron II: Rogue Leader v1.0.3 - Mario Party 4 v0.3.0 - Sonic Riders v0.16.1 - Return to Castle Wolfenstein additional port v1.3.0 - Heroes of Might and Magic II v1.1.19 - Injustice: Gods Among Us v0.0.6 - Call of Duty: Advanced Warfare v0.3.6 - TMNT: Turtles in Time Re-Shelled switch-v0.1.2 - Captain Claw reclaw-engine v0.4.1-alpha - Oblivion NoXblivion v1.4.1 - Prince of Persia: Warrior Within v2.0 - Mario Kart Wii KartPadNX 0.6.3 - Mario Kart 8 Deluxe mk8dx-8p-ctgp v0.1.7 (mods)
 
 **2026-12-25**, 9 new ports, catalogue now 982 games ([full day](findings/2026-12-25.md))
-
-- **Beetle Adventure Racing** (N64), v1.2.0, Playable, Installer
-- **Test Drive Unlimited 2** (Xbox 360), v1.0.0, Playable
-- **The Getaway: Black Monday** (PS2), Early, Build it yourself
-- **Call of Cthulhu: Dark Corners of the Earth** (Xbox), Early, Build it yourself
-- **Spider-Man: Web of Shadows** (Xbox 360), v0.1.28, Early, Build it yourself
-- **The Getaway** (PS2), Early, Build it yourself
-- **Castlevania: Lords of Shadow 2** (Xbox 360), Early, Installer
-- **Harry Potter and the Philosopher's Stone** (PC), v1.0.2, Playable
-- **Cars: Fast as Lightning** (Android), WIP, Build it yourself
-- Updates: The Sims 3 v2.0 (Early to Playable) - Max Payne 3 main-port flip to MPayne3-nx v0.1.0 (Early, Installer) - Need for Speed: Carbon v2.0.0 - FIFA Street (2012) v1.0.0 (Early to Playable, Installer) - Fuzion Frenzy v0.1.5 (WIP to Early) - F-Zero GX v0.1.0 - The Evil Within v1.1.0 - Warhammer 40,000: Space Marine v1.0.2 - Megabonk v1.0.4 - Tekken 6 v2.1.0 - Mario Kart DS v1.0.4 - Sleeping Dogs v1.0.7 - DmC: Devil May Cry v1.0.2 - Call of Duty: Modern Warfare 3 v1.0.2 - Touhou 16 added inside the Touhou series card - Gran Turismo 4, Grand Theft Auto V and LEGO Batman 3 additional ports - plus 15 more version updates in the findings
 
 **2026-12-24**, 23 new ports, catalogue now 973 games ([full day](findings/2026-12-24.md))
 
