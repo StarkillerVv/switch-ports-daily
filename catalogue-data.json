@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-28",
-    "generated_at": "2026-12-28T19:56:01+00:00",
-    "page_sha256": "b55e688c3f16e1f2bfd620e34fa36f088d29948df9cb2307d6c84bea7b7c66b9",
+    "generated_at": "2026-12-28T20:00:21+00:00",
+    "page_sha256": "8492d4b5521d3df589d9b847871e092ca1534e57289fc4274281d56137498805",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -9352,7 +9352,7 @@
       "original": "Arcade (Sega Naomi 2), 2004",
       "author": "toniisound (vf4-nx)",
       "switch_release": "Source-build only, no release yet; you build the NRO from your own MAME vf4tuned set",
-      "description": "Switch port (deko3d NRO) of the VF4-Final-Tuned-Rev-B-Recomp native recompilation of Sega AM2's arcade fighter. The README documents full Switch build steps, controls, a settings file and dynamic-resolution/FPS options. The author labels it work in progress. The repository has since been deleted; Switch Ports Daily keeps a private preservation copy.",
+      "description": "Switch port (deko3d NRO) of the VF4-Final-Tuned-Rev-B-Recomp native recompilation of Sega AM2's arcade fighter. The README documents full Switch build steps, controls, a settings file and dynamic-resolution/FPS options. The author labels it work in progress.",
       "source_links": [
         "https://github.com/toniisound/vf4-nx"
       ],
@@ -43286,7 +43286,7 @@
       "original": "Xbox 360, 2009",
       "author": "jvsulista (Vilgax-NX)",
       "switch_release": "No release yet, source only, repo created 14 Dec 2026",
-      "description": "Experimental ReXGlue recompilation, version 0.07 in source. There are no releases and no linked NRO has been produced yet; the author states it is not playable. Your own Xbox 360 copy is required. The repository has since been deleted; Switch Ports Daily keeps a private preservation copy.",
+      "description": "Experimental ReXGlue recompilation, version 0.07 in source. There are no releases and no linked NRO has been produced yet; the author states it is not playable. Your own Xbox 360 copy is required.",
       "source_links": [
         "https://github.com/jvsulista/Vilgax-NX"
       ],
@@ -43334,7 +43334,7 @@
       "original": "Xbox 360, 2010",
       "author": "jvsulista (Cosmic-NX)",
       "switch_release": "No release yet, source only, repo created 14 Dec 2026",
-      "description": "Static recompilation project, source version 0.10; the author states plainly it is not playable yet. Same author as the Vilgax Attacks port. Your own Xbox 360 copy is required. The repository has since been deleted; Switch Ports Daily keeps a private preservation copy.",
+      "description": "Static recompilation project, source version 0.10; the author states plainly it is not playable yet. Same author as the Vilgax Attacks port. Your own Xbox 360 copy is required.",
       "source_links": [
         "https://github.com/jvsulista/Cosmic-NX"
       ],
