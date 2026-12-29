@@ -21,7 +21,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-29**, 15 new ports so far, catalogue now 1049 games ([full day](findings/2026-12-29.md))
+**2026-12-29**, 30 new ports, catalogue now 1066 games ([full day](findings/2026-12-29.md))
 
 - **Dink Smallwood** (PC), v0.3.2, Early
 - **Scrapland** (Xbox), WIP, Build it yourself
@@ -39,6 +39,24 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **One Night at Flumpty's 3** (Android), WIP, Build it yourself
 - **Temple Run: Oz** (Android), WIP, Build it yourself
 - Updates: Metroid Prime: Trilogy v1.0.1 (Early to Playable) - Gangstar Rio: City of Saints v0.1.0 (WIP to Early) - Mario Party v0.1.0 (WIP to Early) - Metroid Prime 3: Corruption v0.5-build60 - Pokemon (Gen 2) v0.8.89 - Harry Potter and the Chamber of Secrets additional port hp2-nx v1.0.0 - Dragon Age: Origins additional port falk - Deadpool additional port panalexeu - GTA: San Andreas CarlNX v0.9.1 - 2014 FIFA World Cup Brazil v1.0.2 - Sonic Riders v0.16.6 - Prince of Persia: Warrior Within v2.2 - Beautiful Katamari v1.0.4 - Lost Planet 2 v1.2.1 - WWE SmackDown vs. Raw 2007 1.1.1 - Mortal Kombat: Deadly Alliance additional port v0.5 - Quake III Arena additional port v0.10.0
+
+Evening run, 15 more new ports:
+- **Harvest Moon 64** (Nintendo 64), WIP, Build it yourself
+- **Tony Hawk's Underground** (GameCube), v1.0.0, Playable
+- **Mario Party 2** (Nintendo 64), WIP, Build it yourself
+- **Mario Party 3** (Nintendo 64), WIP, Build it yourself
+- **Ford Racing 3** (PC), v0.3.0, Early
+- **Mad Max** (PlayStation 4), WIP, Build it yourself
+- **Super Mario 64 DS** (Nintendo DS), v0.8.0, Early
+- **Fight Night Round 3** (Xbox), v0.1.0, Early
+- **Metal Arms: Glitch in the System** (GameCube), WIP, Build it yourself
+- **Metal Slug** (Neo Geo), WIP, Build it yourself
+- **Metal Slug 2** (Neo Geo), WIP, Build it yourself
+- **Metal Slug X** (Neo Geo), WIP, Build it yourself
+- **Metal Slug 3** (Neo Geo), WIP, Build it yourself
+- **Metal Slug 4** (Neo Geo), WIP, Build it yourself
+- **Metal Slug 5** (Neo Geo), WIP, Build it yourself
+- Updates: Crazy Taxi 2 v1.0.0 (Early to Playable) - RollerCoaster Tycoon v0.8.1 - Jak and Daxter: The Precursor Legacy v1.3.0 - Jak II v1.3.0 - Jak 3 v1.3.0 - Jak X: Combat Racing v1.3.0 - Forza Horizon 2 nx-v0.1.2 prerelease - Final Fantasy VII nx-v0.2.2 - Fable: The Lost Chapters v0.4.1 - Gran Turismo 4 additional port v0.4.1-switch-r5 - Conker: Live & Reloaded additional port v0.58.1 - Need for Speed: Most Wanted (2005) v2.0.4 - El Chavo Kart 0.0.6 - Jet Set Radio Future additional port v0.7.3 - Animal Crossing: New Leaf v0.4.0 - Sonic Riders v0.16.7 - Harry Potter and the Chamber of Secrets additional port v1.0.3 - Watch Dogs additional port v1.0.0 (first release, Playable) - Sonic Unleashed additional port givethesourceplox v0.0.1 - Ninja Gaiden Black additional port aniikiki v1.03 - Fallout 4 additional port Vasin228 - Midnight Club 3: DUB Edition Remix additional port EN07Z v1.0.0 - Conker: Live & Reloaded additional port ip-xc v0.1 - Mario Party 1, 2 and 3 additional port StarRollTrilogy-NX
 
 **2026-12-28**, 18 new ports, catalogue now 1034 games ([full day](findings/2026-12-28.md))
 
@@ -300,6 +318,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-1051-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-1066-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.

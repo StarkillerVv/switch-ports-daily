@@ -23,3 +23,4 @@ GitHub repos referenced by catalogue cards that no longer answer, with the date 
 - jvsulista/Vilgax-NX 2026-12-22
 - toniisound/vf4-nx 2026-12-22
 - Kirbuzzz/SDT_NX 2026-12-27
+- givethesourceplox/UnleashedRecomp-NX 2026-12-29
