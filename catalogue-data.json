@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-29",
-    "generated_at": "2026-12-29T16:27:16+00:00",
-    "page_sha256": "708f40229a7ca6beffe6da66a59b0b0f96da37aeff847d2495ba5448e6211688",
+    "generated_at": "2026-12-29T18:30:30+00:00",
+    "page_sha256": "b04ce78a9f41170d72cf495ec6305094e752a58120aac9de8d0d992b5455a492",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 1049,
+      "games": 1051,
       "mods_and_tools": 83
     }
   },
@@ -34758,7 +34758,7 @@
       "genre": "Shooter",
       "genre2": null,
       "multiplayer": null,
-      "stars": 28,
+      "stars": 25,
       "added": null,
       "first_release": "2026-10-23",
       "latest_release": "2026-11-13",
@@ -34769,8 +34769,7 @@
       "description": null,
       "source_links": [
         "https://github.com/gerisson1996/BLACK-NX-PORT",
-        "https://github.com/falk/black-nx",
-        "https://github.com/JairBarco/ngb-switch"
+        "https://github.com/falk/black-nx"
       ],
       "ports": [
         {
@@ -34796,18 +34795,6 @@
           "released": null,
           "asset_hint": null,
           "format": null
-        },
-        {
-          "repo": "JairBarco/ngb-switch",
-          "version": null,
-          "label": "WIP",
-          "is_main": false,
-          "url": "https://github.com/JairBarco/ngb-switch",
-          "host": "github",
-          "author": "JairBarco",
-          "released": null,
-          "asset_hint": null,
-          "format": "build"
         }
       ],
       "status_full": "Early",
@@ -34818,6 +34805,54 @@
       "version": "v0.2.6",
       "files_status": "app",
       "files_route_note": "Downloadable record already exists (minerva: Redump / Black (USA).zip)."
+    },
+    {
+      "id": "port-ninja-gaiden-black",
+      "title": "Ninja Gaiden Black",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "xbox",
+      "status": "wip",
+      "status_label": "WIP",
+      "status_note": null,
+      "method": "Native port",
+      "playable": false,
+      "genre": "Action",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 3,
+      "added": "2026-12-29",
+      "first_release": null,
+      "latest_release": null,
+      "updated": "2026-12-29",
+      "original": "Xbox, 2005",
+      "author": "0x424a (ngb-nx)",
+      "switch_release": "no releases yet, WIP, source only",
+      "description": "An unofficial native port of Team Ninja's Ninja Gaiden Black (Xbox, 2005): the game's code is translated ahead of time from your own disc and built as a Switch program, with its own renderer, sound, saves, controls and a settings menu. It boots from your own disc files to the opening movie, title and menus and plays into Chapter 2; a browser installer checks your disc image and prepares the SD card. Still a release candidate in active development, no releases yet, and no finished build is distributed because it would contain game code, so you build it yourself. Filed under Black until catalogue issue 25 moved it to its own card. Repo starred.",
+      "source_links": [
+        "https://github.com/0x424a/ngb-nx"
+      ],
+      "ports": [
+        {
+          "repo": "0x424a/ngb-nx",
+          "version": null,
+          "label": "WIP",
+          "is_main": true,
+          "url": "https://github.com/0x424a/ngb-nx",
+          "host": "github",
+          "author": "0x424a",
+          "released": null,
+          "asset_hint": null,
+          "format": "build"
+        }
+      ],
+      "status_full": "WIP",
+      "hub_worthy": "unassessed",
+      "hub_note": "Boots from your own disc files to the opening movie, title and menus and plays into Chapter 2 per its README; release candidate in active development, no GitHub releases yet",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ninja-gaiden-black.webp",
+      "format": "build",
+      "version": null,
+      "files_status": null,
+      "files_route_note": null
     },
     {
       "id": "port-burnout-revenge",
@@ -43002,6 +43037,54 @@
       "version": "v0.1.6",
       "files_status": "app",
       "files_route_note": "Downloadable record already exists (minerva: Redump / Shin Megami Tensei - Persona (USA).zip)."
+    },
+    {
+      "id": "port-persona-3-reload",
+      "title": "Persona 3 Reload",
+      "group": "The 2026 explosion, static recompilations",
+      "console": "switch",
+      "status": "released",
+      "status_label": "Playable",
+      "status_note": null,
+      "method": "Ounce2NX runtime",
+      "playable": false,
+      "genre": "RPG",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 11,
+      "added": "2026-12-29",
+      "first_release": "2026-12-28",
+      "latest_release": "2026-12-28",
+      "updated": "2026-12-28",
+      "original": "Switch 2, 2025",
+      "author": "kirukayu (p3r)",
+      "switch_release": "v7.31.0, 28 Dec 2026, Playable; the release ships 0x1A-P3R.zip, a Windows builder that makes the NSP from your own Switch 2 dump",
+      "description": "Persona 3 Reload on the first Switch, from your own dump of the Switch 2 version (1.0.3, update 262144; DLC in the dump is used). The Windows builder takes your .nup dump or an exefs and romfs folder and produces an NSP you install with DBI; no game files are included and no prod.keys are needed. It runs at 30 fps at stock clocks with dynamic resolution (704 to 1268 wide, scaled to 1280x720), and frame generation to a stable 60 is included as a beta, off by default. PC saves can be imported. The runtime is forked from Ounce2NX by traumzip. The author has not played it start to finish yet; a short hitch when a shader first appears and small visual bugs with frame generation on are known. Added from catalogue issue 24. Repo starred.",
+      "source_links": [
+        "https://github.com/kirukayu/p3r"
+      ],
+      "ports": [
+        {
+          "repo": "kirukayu/p3r",
+          "version": "v7.31.0",
+          "label": "Playable",
+          "is_main": true,
+          "url": "https://github.com/kirukayu/p3r",
+          "host": "github",
+          "author": "kirukayu",
+          "released": "2026-12-28",
+          "asset_hint": null,
+          "format": "installer"
+        }
+      ],
+      "status_full": "Playable",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable at 30 fps at stock clocks per the author release post; frame generation to a stable 60 is a beta and off by default",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-persona-3-reload.webp",
+      "format": "installer",
+      "version": "v7.31.0",
+      "files_status": null,
+      "files_route_note": null
     },
     {
       "id": "port-wangan-midnight-maximum-tune-3dx-plus",
