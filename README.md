@@ -21,6 +21,25 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-29**, 15 new ports so far, catalogue now 1049 games ([full day](findings/2026-12-29.md))
+
+- **Dink Smallwood** (PC), v0.3.2, Early
+- **Scrapland** (Xbox), WIP, Build it yourself
+- **Odamex** (PC), v0.9.2, Early
+- **Jump 'n' Bump** (PC), 1.02, Playable
+- **The Eye Of Typhoon** (Neo Geo), beta, Early
+- **meritous** (PC), 1.0, Playable
+- **Alien Shooter 2: Reloaded** (PC), v1.0.0, Playable
+- **Mario Teaches Typing** (PC), v4.4.5, Playable
+- **Paper Mario: Color Splash** (Wii U), v1.0.0, Playable, Installer
+- **Prince of Persia: The Two Thrones** (Xbox), v1.0, Playable, Installer
+- **Real Racing 3** (Android), v0.27.2, Early
+- **One Night at Flumpty's** (Android), WIP, Build it yourself
+- **One Night at Flumpty's 2** (Android), WIP, Build it yourself
+- **One Night at Flumpty's 3** (Android), WIP, Build it yourself
+- **Temple Run: Oz** (Android), WIP, Build it yourself
+- Updates: Metroid Prime: Trilogy v1.0.1 (Early to Playable) - Gangstar Rio: City of Saints v0.1.0 (WIP to Early) - Mario Party v0.1.0 (WIP to Early) - Metroid Prime 3: Corruption v0.5-build60 - Pokemon (Gen 2) v0.8.89 - Harry Potter and the Chamber of Secrets additional port hp2-nx v1.0.0 - Dragon Age: Origins additional port falk - Deadpool additional port panalexeu - GTA: San Andreas CarlNX v0.9.1 - 2014 FIFA World Cup Brazil v1.0.2 - Sonic Riders v0.16.6 - Prince of Persia: Warrior Within v2.2 - Beautiful Katamari v1.0.4 - Lost Planet 2 v1.2.1 - WWE SmackDown vs. Raw 2007 1.1.1 - Mortal Kombat: Deadly Alliance additional port v0.5 - Quake III Arena additional port v0.10.0
+
 **2026-12-28**, 18 new ports, catalogue now 1034 games ([full day](findings/2026-12-28.md))
 
 - **Oddworld: Abe's Oddysee** (PS1), Early
@@ -281,6 +300,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-1034-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-1049-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
