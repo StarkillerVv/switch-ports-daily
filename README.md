@@ -21,7 +21,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-29**, 30 new ports, catalogue now 1066 games ([full day](findings/2026-12-29.md))
+**2026-12-29**, 32 new ports, catalogue now 1066 games ([full day](findings/2026-12-29.md))
 
 - **Dink Smallwood** (PC), v0.3.2, Early
 - **Scrapland** (Xbox), WIP, Build it yourself
@@ -38,6 +38,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 - **One Night at Flumpty's 2** (Android), WIP, Build it yourself
 - **One Night at Flumpty's 3** (Android), WIP, Build it yourself
 - **Temple Run: Oz** (Android), WIP, Build it yourself
+- **Persona 3 Reload** (PC), v7.31.0, Playable, Installer (added from catalogue issue 24)
+- **Ninja Gaiden Black** (Xbox), WIP, Build it yourself (moved to its own card from catalogue issue 25; additional port aniikiki v1.03 added in the evening run)
 - Updates: Metroid Prime: Trilogy v1.0.1 (Early to Playable) - Gangstar Rio: City of Saints v0.1.0 (WIP to Early) - Mario Party v0.1.0 (WIP to Early) - Metroid Prime 3: Corruption v0.5-build60 - Pokemon (Gen 2) v0.8.89 - Harry Potter and the Chamber of Secrets additional port hp2-nx v1.0.0 - Dragon Age: Origins additional port falk - Deadpool additional port panalexeu - GTA: San Andreas CarlNX v0.9.1 - 2014 FIFA World Cup Brazil v1.0.2 - Sonic Riders v0.16.6 - Prince of Persia: Warrior Within v2.2 - Beautiful Katamari v1.0.4 - Lost Planet 2 v1.2.1 - WWE SmackDown vs. Raw 2007 1.1.1 - Mortal Kombat: Deadly Alliance additional port v0.5 - Quake III Arena additional port v0.10.0
 
 Evening run, 15 more new ports:
