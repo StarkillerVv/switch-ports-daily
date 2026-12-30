@@ -15,3 +15,14 @@ Rules that apply on top:
 - Mods and tools use the same system, with Released in place of Playable.
 - Star counts on a card are the sum of all its port repos.
 - Counting is one per game. Extra ports live inside the game's card, they are not separate entries.
+
+# Port IDs
+
+Every port in the catalogue carries a permanent ID, the pid: p00001, p00002, and so on, assigned by Switch Ports Daily when the port is first recorded. The pid never changes and is never reused. It survives main-port flips, repo renames and transfers, and version updates, so tools that build on the catalogue, PortHubNX above all, can anchor their own records to a port forever.
+
+- The pid sits on the card as a data-pid attribute on the port's own section, appears as ports[].pid in catalogue-data.json, and is registered in port-ids.json at the repo root, the audit record of every assignment.
+- The data export is the minting authority. A port with no pid gets the next number from the registry's high-water mark during the export run, and the export writes it back onto the page in the same run. Scans and audits never assign, change or reuse a pid by hand.
+- When a repo is renamed or transferred, the port keeps its pid. The registry record is updated to the new repo on the next export.
+- When a port leaves the catalogue, its pid is retired. The registry keeps the entry and the number is never issued again.
+
+Mods and tools carry the same idea with their own sequence and an m prefix: m00001, m00002, and so on, field mid in the export, data-mid attribute on the entry's card, registered in the mods section of the same port-ids.json. The rules are identical: assigned once, never changed, never reused.
