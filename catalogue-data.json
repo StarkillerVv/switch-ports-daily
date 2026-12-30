@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-30",
-    "generated_at": "2026-12-30T18:09:10+00:00",
-    "page_sha256": "615ccc708cb83af742cf59da0431d5e44bff47205054482a6e1a65f625116c16",
+    "generated_at": "2026-12-30T18:19:47+00:00",
+    "page_sha256": "3a515046afe597f162482a56c6d5cf28928fe736ca65352a0deb425d45d1fcb9",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -70,7 +70,7 @@
       "format": "How the reader gets this port: installer, build, or null for a plain prebuilt download. Read from the port own format badge on the card; the main port value also matches the game record format field."
     },
     "mods": {
-      "pid": "Permanent unique identifier of this mod or tool entry, from the m90001 series of the same pid space as the ports, assigned by Switch Ports Daily when the entry is first recorded, for example m90042. It never changes and is never reused, even if the entry is renamed or later removed. The full registry is port-ids.json in this repository.",
+      "pid": "Permanent unique identifier of this mod or tool entry, from the m00001 series of the same pid space as the ports (the m kind letter separates the two spaces), assigned by Switch Ports Daily when the entry is first recorded, for example m00042. It never changes and is never reused, even if the entry is renamed or later removed. The full registry is port-ids.json in this repository.",
       "name": "The name of the mod or tool.",
       "group": "The Mods and Tools group the entry sits in, usually the game it belongs to or Multi-game tools.",
       "game": "The game or games the mod or tool is for.",
@@ -57175,7 +57175,7 @@
   ],
   "mods": [
     {
-      "pid": "m90001",
+      "pid": "m00001",
       "name": "RecompNX",
       "group": "Multi-game tools",
       "game": "Switch ports (multi-game)",
@@ -57194,7 +57194,7 @@
       ]
     },
     {
-      "pid": "m90002",
+      "pid": "m00002",
       "name": "JKSV",
       "group": "Multi-game tools",
       "game": "Any Switch game (multi-game)",
@@ -57213,7 +57213,7 @@
       ]
     },
     {
-      "pid": "m90003",
+      "pid": "m00003",
       "name": "Checkpoint",
       "group": "Multi-game tools",
       "game": "Any Switch game (multi-game)",
@@ -57232,7 +57232,7 @@
       ]
     },
     {
-      "pid": "m90004",
+      "pid": "m00004",
       "name": "EdiZon-SE",
       "group": "Multi-game tools",
       "game": "Any Switch game (multi-game)",
@@ -57251,7 +57251,7 @@
       ]
     },
     {
-      "pid": "m90005",
+      "pid": "m00005",
       "name": "DBI",
       "group": "Multi-game tools",
       "game": "Any Switch game (multi-game)",
@@ -57270,7 +57270,7 @@
       ]
     },
     {
-      "pid": "m90006",
+      "pid": "m00006",
       "name": "USB-Botbase + Switch Botbase MCP",
       "group": "Multi-game tools",
       "game": "Any Switch game (multi-game)",
@@ -57290,7 +57290,7 @@
       ]
     },
     {
-      "pid": "m90007",
+      "pid": "m00007",
       "name": "Ounce2NX",
       "group": "Multi-game tools",
       "game": "Switch 2 games on Switch 1 (multi-game)",
@@ -57309,7 +57309,7 @@
       ]
     },
     {
-      "pid": "m90008",
+      "pid": "m00008",
       "name": "3ds-nx",
       "group": "Multi-game tools",
       "game": "Nintendo 3DS games on Switch 1 (multi-game)",
@@ -57328,7 +57328,7 @@
       ]
     },
     {
-      "pid": "m90009",
+      "pid": "m00009",
       "name": "nds-nx",
       "group": "Multi-game tools",
       "game": "Nintendo DS games on Switch 1 (multi-game)",
@@ -57347,7 +57347,7 @@
       ]
     },
     {
-      "pid": "m90010",
+      "pid": "m00010",
       "name": "T5-NX-Mods",
       "group": "Call of Duty: Black Ops (OpenBLOPS-NX)",
       "game": "Call of Duty: Black Ops (OpenBLOPS-NX)",
@@ -57369,7 +57369,7 @@
       ]
     },
     {
-      "pid": "m90011",
+      "pid": "m00011",
       "name": "MEGATARD Menu",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57389,7 +57389,7 @@
       ]
     },
     {
-      "pid": "m90012",
+      "pid": "m00012",
       "name": "ScriptHookV-NX",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57408,7 +57408,7 @@
       ]
     },
     {
-      "pid": "m90013",
+      "pid": "m00013",
       "name": "HotCoffee-NX",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57427,7 +57427,7 @@
       ]
     },
     {
-      "pid": "m90014",
+      "pid": "m00014",
       "name": "Simple-Zombie-NX",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57446,7 +57446,7 @@
       ]
     },
     {
-      "pid": "m90015",
+      "pid": "m00015",
       "name": "GTA5-Switch-Toolbox",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57465,7 +57465,7 @@
       ]
     },
     {
-      "pid": "m90016",
+      "pid": "m00016",
       "name": "Classic ragemenu",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57484,7 +57484,7 @@
       ]
     },
     {
-      "pid": "m90017",
+      "pid": "m00017",
       "name": "SwitchMenu",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57503,7 +57503,7 @@
       ]
     },
     {
-      "pid": "m90018",
+      "pid": "m00018",
       "name": "Simple Trainer",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57520,7 +57520,7 @@
       "source_links": []
     },
     {
-      "pid": "m90019",
+      "pid": "m00019",
       "name": "OpenAllInteriorsNX",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57539,7 +57539,7 @@
       ]
     },
     {
-      "pid": "m90020",
+      "pid": "m00020",
       "name": "Self Radio V NX",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57558,7 +57558,7 @@
       ]
     },
     {
-      "pid": "m90021",
+      "pid": "m00021",
       "name": "RPF Radio Editor",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57577,7 +57577,7 @@
       ]
     },
     {
-      "pid": "m90022",
+      "pid": "m00022",
       "name": "GTA5Switch GameConfig Updater",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57596,7 +57596,7 @@
       ]
     },
     {
-      "pid": "m90023",
+      "pid": "m00023",
       "name": "LSPDNX",
       "group": "Grand Theft Auto V (gta5nx)",
       "game": "Grand Theft Auto V (Switch port)",
@@ -57615,7 +57615,7 @@
       ]
     },
     {
-      "pid": "m90024",
+      "pid": "m00024",
       "name": "Grand Theft Auto III - The Definitive Edition - Graphics / Options Mod",
       "group": "Grand Theft Auto III: The Definitive Edition",
       "game": "Grand Theft Auto III: The Definitive Edition (official Switch release)",
@@ -57634,7 +57634,7 @@
       ]
     },
     {
-      "pid": "m90025",
+      "pid": "m00025",
       "name": "Grand Theft Auto Vice City - The Definitive Edition Graphics and Options Mod",
       "group": "Grand Theft Auto: Vice City: The Definitive Edition",
       "game": "Grand Theft Auto: Vice City: The Definitive Edition (official Switch release)",
@@ -57653,7 +57653,7 @@
       ]
     },
     {
-      "pid": "m90026",
+      "pid": "m00026",
       "name": "Grand Theft Auto San Andreas - The Definitive Edition - Graphics and Options Mod",
       "group": "Grand Theft Auto: San Andreas: The Definitive Edition",
       "game": "Grand Theft Auto: San Andreas: The Definitive Edition (official Switch release)",
@@ -57672,7 +57672,7 @@
       ]
     },
     {
-      "pid": "m90027",
+      "pid": "m00027",
       "name": "HewDraw Remix (HDR)",
       "group": "Super Smash Bros. Ultimate",
       "game": "Super Smash Bros. Ultimate",
@@ -57691,7 +57691,7 @@
       ]
     },
     {
-      "pid": "m90028",
+      "pid": "m00028",
       "name": "ARCropolis",
       "group": "Super Smash Bros. Ultimate",
       "game": "Super Smash Bros. Ultimate",
@@ -57710,7 +57710,7 @@
       ]
     },
     {
-      "pid": "m90029",
+      "pid": "m00029",
       "name": "CTGP Deluxe",
       "group": "Mario Kart 8 Deluxe",
       "game": "Mario Kart 8 Deluxe",
@@ -57729,7 +57729,7 @@
       ]
     },
     {
-      "pid": "m90030",
+      "pid": "m00030",
       "name": "mk8dx-8p",
       "group": "Mario Kart 8 Deluxe",
       "game": "Mario Kart 8 Deluxe",
@@ -57748,7 +57748,7 @@
       ]
     },
     {
-      "pid": "m90031",
+      "pid": "m00031",
       "name": "mk8dx-8p (TomasUribe)",
       "group": "Mario Kart 8 Deluxe",
       "game": "Mario Kart 8 Deluxe",
@@ -57767,7 +57767,7 @@
       ]
     },
     {
-      "pid": "m90032",
+      "pid": "m00032",
       "name": "mk8dx-8p-ctgp",
       "group": "Mario Kart 8 Deluxe",
       "game": "Mario Kart 8 Deluxe",
@@ -57786,7 +57786,7 @@
       ]
     },
     {
-      "pid": "m90033",
+      "pid": "m00033",
       "name": "Luminescent Platinum",
       "group": "Pokemon Brilliant Diamond and Shining Pearl",
       "game": "Pokemon Brilliant Diamond and Shining Pearl",
@@ -57805,7 +57805,7 @@
       ]
     },
     {
-      "pid": "m90034",
+      "pid": "m00034",
       "name": "Super Mario Odyssey Online",
       "group": "Super Mario Odyssey",
       "game": "Super Mario Odyssey",
@@ -57824,7 +57824,7 @@
       ]
     },
     {
-      "pid": "m90035",
+      "pid": "m00035",
       "name": "RUNE",
       "group": "The Legend of Zelda: Breath of the Wild",
       "game": "The Legend of Zelda: Breath of the Wild",
@@ -57843,7 +57843,7 @@
       ]
     },
     {
-      "pid": "m90036",
+      "pid": "m00036",
       "name": "Switch 4:3 Mod",
       "group": "The Legend of Zelda: Breath of the Wild",
       "game": "The Legend of Zelda: Breath of the Wild",
@@ -57862,7 +57862,7 @@
       ]
     },
     {
-      "pid": "m90037",
+      "pid": "m00037",
       "name": "Pokeswitch",
       "group": "Pokemon series (Switch)",
       "game": "Pokemon Sword and Shield, Brilliant Diamond and Shining Pearl, Legends: Arceus, Scarlet and Violet, Legends: Z-A",
@@ -57881,7 +57881,7 @@
       ]
     },
     {
-      "pid": "m90038",
+      "pid": "m00038",
       "name": "Legends Z-A Debug Menu",
       "group": "Pokemon series (Switch)",
       "game": "Pokemon Legends: Z-A",
@@ -57900,7 +57900,7 @@
       ]
     },
     {
-      "pid": "m90039",
+      "pid": "m00039",
       "name": "pkHouse",
       "group": "Pokemon series (Switch)",
       "game": "Pokemon series (Switch)",
@@ -57919,7 +57919,7 @@
       ]
     },
     {
-      "pid": "m90040",
+      "pid": "m00040",
       "name": "TKMM-NX",
       "group": "The Legend of Zelda: Tears of the Kingdom",
       "game": "The Legend of Zelda: Tears of the Kingdom",
@@ -57938,7 +57938,7 @@
       ]
     },
     {
-      "pid": "m90041",
+      "pid": "m00041",
       "name": "ToTK Save Editor",
       "group": "The Legend of Zelda: Tears of the Kingdom",
       "game": "The Legend of Zelda: Tears of the Kingdom",
@@ -57957,7 +57957,7 @@
       ]
     },
     {
-      "pid": "m90042",
+      "pid": "m00042",
       "name": "Zonai Fieldworks",
       "group": "The Legend of Zelda: Tears of the Kingdom",
       "game": "The Legend of Zelda: Tears of the Kingdom",
@@ -57976,7 +57976,7 @@
       ]
     },
     {
-      "pid": "m90043",
+      "pid": "m00043",
       "name": "Master Cycle Zero",
       "group": "The Legend of Zelda: Tears of the Kingdom",
       "game": "The Legend of Zelda: Tears of the Kingdom",
@@ -57995,7 +57995,7 @@
       ]
     },
     {
-      "pid": "m90044",
+      "pid": "m00044",
       "name": "Zelda TotK Ukrainian Translation",
       "group": "The Legend of Zelda: Tears of the Kingdom",
       "game": "The Legend of Zelda: Tears of the Kingdom",
@@ -58014,7 +58014,7 @@
       ]
     },
     {
-      "pid": "m90045",
+      "pid": "m00045",
       "name": "ACNH 60 FPS + SpeedFix",
       "group": "Animal Crossing: New Horizons",
       "game": "Animal Crossing: New Horizons",
@@ -58033,7 +58033,7 @@
       ]
     },
     {
-      "pid": "m90046",
+      "pid": "m00046",
       "name": "ACNH Power Pockets",
       "group": "Animal Crossing: New Horizons",
       "game": "Animal Crossing: New Horizons",
@@ -58052,7 +58052,7 @@
       ]
     },
     {
-      "pid": "m90047",
+      "pid": "m00047",
       "name": "Isaac Switch Mod Runtime",
       "group": "The Binding of Isaac: Repentance",
       "game": "The Binding of Isaac: Repentance",
@@ -58071,7 +58071,7 @@
       ]
     },
     {
-      "pid": "m90048",
+      "pid": "m00048",
       "name": "Isaac Switch Mods",
       "group": "The Binding of Isaac: Repentance",
       "game": "The Binding of Isaac: Repentance",
@@ -58090,7 +58090,7 @@
       ]
     },
     {
-      "pid": "m90049",
+      "pid": "m00049",
       "name": "Pokemon Compass",
       "group": "Pokemon Scarlet and Violet",
       "game": "Pokemon Scarlet and Violet",
@@ -58109,7 +58109,7 @@
       ]
     },
     {
-      "pid": "m90050",
+      "pid": "m00050",
       "name": "Xenoblade 3 Re-translation Patch (UNBURGER)",
       "group": "Xenoblade Chronicles 3",
       "game": "Xenoblade Chronicles 3",
@@ -58128,7 +58128,7 @@
       ]
     },
     {
-      "pid": "m90051",
+      "pid": "m00051",
       "name": "Look Outside Spanish Translation",
       "group": "Look Outside",
       "game": "Look Outside",
@@ -58147,7 +58147,7 @@
       ]
     },
     {
-      "pid": "m90052",
+      "pid": "m00052",
       "name": "Deltarune French Translation Patch",
       "group": "Deltarune",
       "game": "Deltarune",
@@ -58166,7 +58166,7 @@
       ]
     },
     {
-      "pid": "m90053",
+      "pid": "m00053",
       "name": "Cobalt",
       "group": "Fire Emblem Engage",
       "game": "Fire Emblem Engage",
@@ -58185,7 +58185,7 @@
       ]
     },
     {
-      "pid": "m90054",
+      "pid": "m00054",
       "name": "Persona 5 Royal CBT (p5rcbt)",
       "group": "Persona 5 Royal",
       "game": "Persona 5 Royal",
@@ -58204,7 +58204,7 @@
       ]
     },
     {
-      "pid": "m90055",
+      "pid": "m00055",
       "name": "Undertale French Translation Patch",
       "group": "Undertale",
       "game": "Undertale",
@@ -58223,7 +58223,7 @@
       ]
     },
     {
-      "pid": "m90056",
+      "pid": "m00056",
       "name": "CrossCode French Translation Patch",
       "group": "CrossCode",
       "game": "CrossCode",
@@ -58242,7 +58242,7 @@
       ]
     },
     {
-      "pid": "m90057",
+      "pid": "m00057",
       "name": "MP1R Rando Code Edits",
       "group": "Metroid Prime Remastered",
       "game": "Metroid Prime Remastered",
@@ -58261,7 +58261,7 @@
       ]
     },
     {
-      "pid": "m90058",
+      "pid": "m00058",
       "name": "KingdomUnlocked",
       "group": "MySims Kingdom",
       "game": "MySims Kingdom",
@@ -58280,7 +58280,7 @@
       ]
     },
     {
-      "pid": "m90059",
+      "pid": "m00059",
       "name": "OoT Reloaded",
       "group": "Zelda: Ocarina of Time, Ship of Harkinian",
       "game": "Zelda: Ocarina of Time, Ship of Harkinian",
@@ -58299,7 +58299,7 @@
       ]
     },
     {
-      "pid": "m90060",
+      "pid": "m00060",
       "name": "BetterBedrock NX",
       "group": "Minecraft (Bedrock Edition)",
       "game": "Minecraft (Bedrock Edition, official Switch release)",
@@ -58318,7 +58318,7 @@
       ]
     },
     {
-      "pid": "m90061",
+      "pid": "m00061",
       "name": "Xenoblade 2 Retranslation Patch (UNBURGER)",
       "group": "Xenoblade Chronicles 2",
       "game": "Xenoblade Chronicles 2",
@@ -58337,7 +58337,7 @@
       ]
     },
     {
-      "pid": "m90062",
+      "pid": "m00062",
       "name": "60fps on Mariko",
       "group": "Pikmin 4",
       "game": "Pikmin 4 (official Switch release)",
@@ -58356,7 +58356,7 @@
       ]
     },
     {
-      "pid": "m90063",
+      "pid": "m00063",
       "name": "Switch 4:3 Mod",
       "group": "Super Mario Bros. Wonder",
       "game": "Super Mario Bros. Wonder",
@@ -58375,7 +58375,7 @@
       ]
     },
     {
-      "pid": "m90064",
+      "pid": "m00064",
       "name": "Flexlion Mod Menu",
       "group": "Splatoon 3",
       "game": "Splatoon 3",
@@ -58394,7 +58394,7 @@
       ]
     },
     {
-      "pid": "m90065",
+      "pid": "m00065",
       "name": "HKDebugMenu",
       "group": "Hollow Knight",
       "game": "Hollow Knight",
@@ -58413,7 +58413,7 @@
       ]
     },
     {
-      "pid": "m90066",
+      "pid": "m00066",
       "name": "MM-Reloaded",
       "group": "Zelda: Majora's Mask, 2 Ship 2 Harkinian",
       "game": "Zelda: Majora's Mask, 2 Ship 2 Harkinian",
@@ -58432,7 +58432,7 @@
       ]
     },
     {
-      "pid": "m90067",
+      "pid": "m00067",
       "name": "Stardew Valley Switch Mod",
       "group": "Stardew Valley",
       "game": "Stardew Valley",
@@ -58451,7 +58451,7 @@
       ]
     },
     {
-      "pid": "m90068",
+      "pid": "m00068",
       "name": "Silent Virtues RDR Mod Menu",
       "group": "Red Dead Redemption",
       "game": "Red Dead Redemption",
@@ -58470,7 +58470,7 @@
       ]
     },
     {
-      "pid": "m90069",
+      "pid": "m00069",
       "name": "Miitopia But Harder",
       "group": "Miitopia",
       "game": "Miitopia",
@@ -58489,7 +58489,7 @@
       ]
     },
     {
-      "pid": "m90070",
+      "pid": "m00070",
       "name": "Jackbox Online Patch",
       "group": "Jackbox Party Packs",
       "game": "Jackbox Party Packs",
@@ -58508,7 +58508,7 @@
       ]
     },
     {
-      "pid": "m90071",
+      "pid": "m00071",
       "name": "SRPE Graphics Menu Unlocker",
       "group": "Slime Rancher: Plortable Edition",
       "game": "Slime Rancher: Plortable Edition",
@@ -58527,7 +58527,7 @@
       ]
     },
     {
-      "pid": "m90072",
+      "pid": "m00072",
       "name": "Bringus Menu",
       "group": "Portal",
       "game": "Portal",
@@ -58546,7 +58546,7 @@
       ]
     },
     {
-      "pid": "m90073",
+      "pid": "m00073",
       "name": "Bringus Menu",
       "group": "Portal 2",
       "game": "Portal 2",
@@ -58565,7 +58565,7 @@
       ]
     },
     {
-      "pid": "m90074",
+      "pid": "m00074",
       "name": "Final Fantasy Resonance PT-BR Translation",
       "group": "Final Fantasy Resonance",
       "game": "Final Fantasy Resonance",
@@ -58584,7 +58584,7 @@
       ]
     },
     {
-      "pid": "m90075",
+      "pid": "m00075",
       "name": "FF Resonance Switch Mods",
       "group": "Final Fantasy Resonance",
       "game": "Final Fantasy Resonance",
@@ -58603,7 +58603,7 @@
       ]
     },
     {
-      "pid": "m90076",
+      "pid": "m00076",
       "name": "Infinifusion",
       "group": "Shin Megami Tensei V: Vengeance",
       "game": "Shin Megami Tensei V: Vengeance",
@@ -58622,7 +58622,7 @@
       ]
     },
     {
-      "pid": "m90077",
+      "pid": "m00077",
       "name": "7th Heaven NX",
       "group": "Final Fantasy VII",
       "game": "Final Fantasy VII",
@@ -58641,7 +58641,7 @@
       ]
     },
     {
-      "pid": "m90078",
+      "pid": "m00078",
       "name": "Let's Sing 2026 QoL Mod",
       "group": "Let's Sing 2026",
       "game": "Let's Sing 2026",
@@ -58660,7 +58660,7 @@
       ]
     },
     {
-      "pid": "m90079",
+      "pid": "m00079",
       "name": "TWEWY Final Remix Controller Mod",
       "group": "The World Ends with You: Final Remix",
       "game": "The World Ends with You: Final Remix",
@@ -58679,7 +58679,7 @@
       ]
     },
     {
-      "pid": "m90080",
+      "pid": "m00080",
       "name": "Hidden in Plain Sight: 8 Players",
       "group": "Hidden in Plain Sight",
       "game": "Hidden in Plain Sight",
@@ -58698,7 +58698,7 @@
       ]
     },
     {
-      "pid": "m90081",
+      "pid": "m00081",
       "name": "ELSA - Modloader",
       "group": "Nintendo Switch Sports",
       "game": "Nintendo Switch Sports",
@@ -58717,7 +58717,7 @@
       ]
     },
     {
-      "pid": "m90082",
+      "pid": "m00082",
       "name": "Switch 4:3 Mod",
       "group": "Pokemon Sword and Shield",
       "game": "Pokemon Sword and Shield",
@@ -58736,7 +58736,7 @@
       ]
     },
     {
-      "pid": "m90083",
+      "pid": "m00083",
       "name": "MikuMikuSwitchPlugin",
       "group": "Hatsune Miku: Project DIVA Mega Mix",
       "game": "Hatsune Miku: Project DIVA Mega Mix",
@@ -58755,7 +58755,7 @@
       ]
     },
     {
-      "pid": "m90084",
+      "pid": "m00084",
       "name": "8 Player Overhaul!",
       "group": "Super Mario 3D World + Bowser's Fury",
       "game": "Super Mario 3D World + Bowser's Fury",
@@ -58774,7 +58774,7 @@
       ]
     },
     {
-      "pid": "m90085",
+      "pid": "m00085",
       "name": "Tokimeki Memorial: Forever with You Emotional English Translation",
       "group": "Tokimeki Memorial: Forever with You Emotional",
       "game": "Tokimeki Memorial: Forever with You Emotional",
