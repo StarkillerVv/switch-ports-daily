@@ -18583,6 +18583,38 @@
    "art_diff": null,
    "note": "Added 2026-12-30 with the new card. SGDB styles this grid alternate, but the art is the official Amano key art with the Final Fantasy VI Advance logo, banner-free; visually verified against the GBA box art (grid 248195, a box scan with banner and ratings, rejected).",
    "cover_file": "assets/covers/port-final-fantasy-vi-advance.webp"
+  },
+  {
+   "game_id": "port-conkers-bad-fur-day-pt-br",
+   "title": "Conker's Bad Fur Day PT-BR",
+   "rung": "original-600",
+   "source": "steamgriddb",
+   "sgdb_game_id": 36366,
+   "matched_name": "Conker's Bad Fur Day",
+   "steam_appid": null,
+   "grid_id": 63775,
+   "style": "alternate",
+   "score": 0,
+   "grid_url": "https://cdn2.steamgriddb.com/grid/9c994526d37b56cd609f904822ffbe53.png",
+   "art_diff": null,
+   "note": "Added 2026-12-30 with the variant card. The throne key art with the full logo, matching the N64 box art composition, banner-free; visually verified.",
+   "cover_file": "assets/covers/port-conkers-bad-fur-day-pt-br.webp"
+  },
+  {
+   "game_id": "port-mass-effect-cinnamon",
+   "title": "Mass Effect Cinnamon",
+   "rung": "original-600",
+   "source": "catalogue (same original art as the Mass Effect card)",
+   "sgdb_game_id": 1558,
+   "matched_name": "Mass Effect",
+   "steam_appid": null,
+   "grid_id": 624135,
+   "style": "no_logo",
+   "score": 0,
+   "grid_url": "https://cdn2.steamgriddb.com/grid/775164521378f5398a53c0b6e4c4c6c7.png",
+   "art_diff": null,
+   "note": "Added 2026-12-30 with the variant card. Same game, same original art as the Mass Effect card; the cover file is a copy of that card's verified cover.",
+   "cover_file": "assets/covers/port-mass-effect-cinnamon.webp"
   }
  ]
 }

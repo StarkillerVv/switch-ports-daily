@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-30",
-    "generated_at": "2026-12-30T14:56:23+00:00",
-    "page_sha256": "e087c5b920f382cbb5f983db6d23d2ffb226dfd8767b87450fc14a00d43032a8",
+    "generated_at": "2026-12-30T15:05:28+00:00",
+    "page_sha256": "8ceee40316eb2281409c5da5834bac8ddb6e998f9901cccaaa4acd681e22cf0d",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 1078,
+      "games": 1080,
       "mods_and_tools": 85
     }
   },
@@ -14797,6 +14797,54 @@
       "version": "v0.3.0",
       "files_status": "app",
       "files_route_note": "Downloadable record already exists (minerva: Redump / Mass Effect (USA, Europe) (En,Es,Pl) (Rev 1).zip)."
+    },
+    {
+      "id": "port-mass-effect-cinnamon",
+      "title": "Mass Effect Cinnamon",
+      "group": "Microsoft / Xbox Game Studios",
+      "console": "xbox360",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Static recompilation · ReXGlue",
+      "playable": false,
+      "genre": "RPG",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 10,
+      "added": "2026-12-30",
+      "first_release": "2026-10-25",
+      "latest_release": "2026-10-25",
+      "updated": "2026-12-30",
+      "original": "Xbox 360, 2007",
+      "author": "jvankooo (masseffect-cinnamon)",
+      "switch_release": "v1.0.0, 25 Oct 2026, Released, Installer",
+      "description": "Mass Effect Cinnamon, an optimized build of NebadasSwifty's masseffect-nx, the Xbox 360 Mass Effect static recompilation, tuned by jvankooo for 30 fps at stock clocks. It ships masseffect-nx.nro and an NSP forwarder, with its own web installer. The underlying port is the same one listed on the Mass Effect card; Cinnamon is its tuned variant, listed on its own card. Repo starred.",
+      "source_links": [
+        "https://github.com/jvankooo/masseffect-cinnamon"
+      ],
+      "ports": [
+        {
+          "repo": "jvankooo/masseffect-cinnamon",
+          "version": "v1.0.0",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/jvankooo/masseffect-cinnamon",
+          "host": "github",
+          "author": "jvankooo",
+          "released": "2026-10-25",
+          "asset_hint": "masseffect-nx.nro",
+          "format": "installer"
+        }
+      ],
+      "status_full": "Released",
+      "hub_worthy": "unassessed",
+      "hub_note": "Added 30 Dec 2026 under the owner's variant ruling; a tuned build of the main Mass Effect port, no independent hardware report yet",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-cinnamon.webp",
+      "format": "installer",
+      "version": "v1.0.0",
+      "files_status": null,
+      "files_route_note": null
     },
     {
       "id": "port-poker-smash",
@@ -46436,6 +46484,54 @@
       "version": null,
       "files_status": "app",
       "files_route_note": "Downloadable record already exists (minerva: No-Intro / Conker's Bad Fur Day (USA).zip)."
+    },
+    {
+      "id": "port-conkers-bad-fur-day-pt-br",
+      "title": "Conker's Bad Fur Day PT-BR",
+      "group": "Other publishers",
+      "console": "n64",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "Recompilation",
+      "playable": false,
+      "genre": "Platformer",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": 1,
+      "added": "2026-12-30",
+      "first_release": "2026-12-24",
+      "latest_release": "2026-12-24",
+      "updated": "2026-12-30",
+      "original": "N64, 2001",
+      "author": "Cybenetico (ConkerRecomp-Dream64-PTBR-Switch)",
+      "switch_release": "v1.0.1-ptbr, 24 Dec 2026, Released",
+      "description": "The Dream64 Brazilian Portuguese uncensored edition of Conker's Bad Fur Day, adapted to run on Switch through ConkerRecomp. The NRO targets the exact Dream64 PT-BR Uncensored v1.0.1 ROM, which you supply yourself. The porter confirms the game boots on a real Switch with the text in Brazilian Portuguese. Known issues from the README: widescreen crops the edges in 16:9, and the HD texture pack may need re-enabling in the Mods options after installing the NRO. Ships as ConkerRecomp_Dream64_PTBR.nro. Repo starred.",
+      "source_links": [
+        "https://github.com/Cybenetico/ConkerRecomp-Dream64-PTBR-Switch"
+      ],
+      "ports": [
+        {
+          "repo": "Cybenetico/ConkerRecomp-Dream64-PTBR-Switch",
+          "version": "v1.0.1-ptbr",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://github.com/Cybenetico/ConkerRecomp-Dream64-PTBR-Switch",
+          "host": "github",
+          "author": "Cybenetico",
+          "released": "2026-12-24",
+          "asset_hint": "ConkerRecomp_Dream64_PTBR.nro",
+          "format": null
+        }
+      ],
+      "status_full": "Released",
+      "hub_worthy": "unassessed",
+      "hub_note": "Added 30 Dec 2026 under the owner's variant ruling; the porter's own functional test only, no independent hardware report yet",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-conkers-bad-fur-day-pt-br.webp",
+      "format": null,
+      "version": "v1.0.1-ptbr",
+      "files_status": null,
+      "files_route_note": null
     },
     {
       "id": "port-cosmology-of-kyoto",
