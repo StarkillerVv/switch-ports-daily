@@ -18567,6 +18567,22 @@
    "note": "Cover is the port repo game icon; no SteamGridDB entry for this fan game",
    "cover_file": "assets/covers/port-dragon-ball-z-mugen-edition-2007.webp",
    "cover_size": "300x450"
+  },
+  {
+   "game_id": "port-final-fantasy-vi-advance",
+   "title": "Final Fantasy VI Advance",
+   "rung": "original-600",
+   "source": "steamgriddb",
+   "sgdb_game_id": 35232,
+   "matched_name": "Final Fantasy VI Advance",
+   "steam_appid": null,
+   "grid_id": 59794,
+   "style": "alternate",
+   "score": 0,
+   "grid_url": "https://cdn2.steamgriddb.com/grid/2c45dac604567323aecb4f87467551f3.png",
+   "art_diff": null,
+   "note": "Added 2026-12-30 with the new card. SGDB styles this grid alternate, but the art is the official Amano key art with the Final Fantasy VI Advance logo, banner-free; visually verified against the GBA box art (grid 248195, a box scan with banner and ratings, rejected).",
+   "cover_file": "assets/covers/port-final-fantasy-vi-advance.webp"
   }
  ]
 }
