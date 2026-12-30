@@ -17,6 +17,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 **Archive:** every project in this catalogue is preserved by [switch-ports-daily](https://github.com/switch-ports-daily), the archive account, which keeps a private mirror of each port so nothing is lost when a repo disappears.
 
+**Port IDs:** every port in the catalogue carries a permanent ID, its pid (p00001, p00002, and so on), and every mod or tool entry carries one too (m00001, m00002, and so on). An ID is assigned once, when the port is first listed, and it never changes and is never reused: it survives renames, new versions and a change of main port, so tools that build on this catalogue can point at a port forever. The full registry is [port-ids.json](port-ids.json), and the machine-readable export, [catalogue-data.json](catalogue-data.json), carries the pid of every port and mod.
+
 
 
 ## What's new
@@ -316,6 +318,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-1066-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-1080-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
