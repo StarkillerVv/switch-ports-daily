@@ -20,3 +20,4 @@ Procedure files for the morning port scan (moved out of the job body on 2026-12-
 
 Byte-exact backups of job bodies from before any migration live in instructions/job-backups/, one file per job, named with the date and the job id.
 - preservnx-regen.md: the PortHubNX recipe and feed regeneration, run by both port scans once per run right after the data export step (step 8c)
+- preservnx-enrich.md: the recipe enrichment work, per-port evidence gathered by both port scans (new ports at add time, plus a rotating slice of ports with no placement rule) and handed to the PortHubNX intake as one JSON batch per run
