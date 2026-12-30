@@ -9,3 +9,13 @@ These files are the working instructions the catalogue jobs follow: the twice-da
 - audit-evening.md: catalogue audit, daily 23:00 (job switch-ports-audit-evening)
 
 All times America/Toronto.
+
+Procedure files for the morning port scan (moved out of the job body on 2026-12-30; the body carries a short pointer to each, and the run reads the file at run time and follows it exactly):
+
+- cover-selection.md: the cover selection procedure (SteamGridDB ladder, manifest) for the 05:00 scan
+- scan-search-steps.md: steps 1 to 2i (master sources, pull requests, issues, wishlist, GitHub scrub, sweep, porter watch, code and date search, release watch, GitLab and Codeberg, sibling check, no dropped finds)
+- scan-card-steps.md: steps 4 and 4b, the status label definitions and the label evolution rule
+- scan-publishing-steps.md: steps 5 to 8c (no-change report, GTA IV and GTA V report, findings, releases, CATALOGUE.md, page, RSS, data export)
+- scan-gbatemp-thread.md: step 10, the GBAtemp thread step
+
+Byte-exact backups of job bodies from before any migration live in instructions/job-backups/, one file per job, named with the date and the job id.
