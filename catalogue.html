@@ -246,31 +246,34 @@
         z-index: 40;
         display: inline-flex;
         align-items: center;
-        gap: 7px;
-        font: inherit;
-        font-size: 14px;
-        font-weight: 700;
-        line-height: 1;
-        color: var(--bg);
-        background: var(--ink);
-        border: 1px solid var(--ink);
-        border-radius: 999px;
-        padding: 12px 18px 12px 15px;
-        min-height: 2.75rem;
-        box-shadow: 0 6px 20px rgba(0,0,0,.28), 0 2px 6px rgba(0,0,0,.22);
+        justify-content: center;
+        width: 56px;
+        height: 56px;
+        padding: 0;
+        color: #fff;
+        background: var(--accent);
+        border: none;
+        border-radius: 50%;
+        box-shadow: 0 8px 24px rgba(0,0,0,.32), 0 2px 8px rgba(0,0,0,.24);
         cursor: pointer;
         opacity: 1;
         transform: translateY(0);
-        transition: opacity .18s ease, transform .18s ease;
+        transition: opacity .18s ease, transform .18s ease, box-shadow .18s ease;
+        -webkit-tap-highlight-color: transparent;
       }
+      .filters-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(0,0,0,.36), 0 3px 10px rgba(0,0,0,.26); }
+      .filters-fab:active { transform: scale(.94); }
       .filters-fab svg { flex: none; }
       .filters-fab .fab-badge {
+        position: absolute;
+        top: -5px;
+        right: -5px;
         font-family: "IBM Plex Mono", monospace;
         font-size: 11px;
         font-weight: 600;
         line-height: 1;
-        background: var(--accent);
-        color: #fff;
+        background: var(--ink);
+        color: var(--bg);
         border-radius: 999px;
         padding: 3px 7px;
         max-width: 110px;
@@ -17109,8 +17112,7 @@
     </div>
 
     <button type="button" id="filtersFab" class="filters-fab fab-hidden" aria-label="Back to search and filters">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5z"/></svg>
-      <span data-i18n="fabFilters">Filters</span>
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
       <span class="fab-badge" id="fabBadge" hidden></span>
     </button>
 
