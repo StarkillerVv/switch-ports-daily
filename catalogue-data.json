@@ -3,8 +3,8 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-30",
-    "generated_at": "2026-12-30T13:21:35+00:00",
-    "page_sha256": "4919e26ec3903da6e9b370fdede4d47437ed54a2773fb3a361010c5c85857ebc",
+    "generated_at": "2026-12-30T13:32:13+00:00",
+    "page_sha256": "911dc8009eb4dd4b0a94749a8176b678b3d2e81ec440535bf97504be02c4d6fc",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
@@ -24847,8 +24847,8 @@
         }
       ],
       "status_full": "Playable",
-      "hub_worthy": "unassessed",
-      "hub_note": "GameBrew calls the v1.1 release stable and good enough for a release; no completion report, so the verdict stays unassessed",
+      "hub_worthy": "worthy",
+      "hub_note": "Full release v1.1; GameBrew calls it stable and good enough for a release",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-nexus.webp",
       "format": null,
       "version": "v1.1",
@@ -29533,8 +29533,8 @@
         }
       ],
       "status_full": "Early",
-      "hub_worthy": "unassessed",
-      "hub_note": "Unassessed: no tagged release, main evidence is a committed built NRO and the additional port is a playable alpha",
+      "hub_worthy": "worthy",
+      "hub_note": "A built oni_nx.nro is committed in the main repo with SD install instructions, and the additional port Konoko-NX is a playable alpha tested on a physical Switch OLED",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-oni.webp",
       "format": "build",
       "version": null,
@@ -32883,7 +32883,7 @@
         }
       ],
       "status_full": "WIP",
-      "hub_worthy": "unassessed",
+      "hub_worthy": "not-worthy",
       "hub_note": "No public build; the README status table says boot, intro video and menus work on real hardware and early Wasteland gameplay is playable in tested early areas, later areas still need shader collection",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mad-max.webp",
       "format": "build",
@@ -43306,7 +43306,7 @@
         }
       ],
       "status_full": "Playable",
-      "hub_worthy": "unassessed",
+      "hub_worthy": "worthy",
       "hub_note": "v1.0.5 ships a prebuilt NRO with screenshots from hardware, fullscreen 720p handheld and 1080p docked; no completion or performance report yet",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-3d-ultra-cool-pool.webp",
       "format": null,
