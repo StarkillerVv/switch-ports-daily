@@ -25,4 +25,4 @@ Every port in the catalogue carries a permanent ID, the pid: p00001, p00002, and
 - When a repo is renamed or transferred, the port keeps its pid. The registry record is updated to the new repo on the next export.
 - When a port leaves the catalogue, its pid is retired. The registry keeps the entry and the number is never issued again.
 
-Mods and tools carry the same idea with their own sequence and an m prefix: m00001, m00002, and so on, field mid in the export, data-mid attribute on the entry's card, registered in the mods section of the same port-ids.json. The rules are identical: assigned once, never changed, never reused.
+Mods and tools share the same pid field, in their own series: m90001, m90002, and so on (the 9000 series), as a data-pid attribute on the entry's card and mods[].pid in the export, registered in the mods section of the same port-ids.json. The rules are identical: assigned once, never changed, never reused. CATALOGUE.md game rows carry the main port's pid. The daily audits check every pid against the registry and flag any missing, duplicated or changed pid at the top of their report; audits never renumber a pid themselves.
