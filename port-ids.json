@@ -1,5 +1,5 @@
 {
- "next": 1377,
+ "next": 1398,
  "ports": {
   "p00001": {
    "card": "port-the-amazing-spider-man",
@@ -9644,6 +9644,153 @@
    "url": "https://github.com/felipesuarez-dev/BloodOmen2NX",
    "last_seen": "2026-12-30",
    "author": "felipesuarez-dev"
+  },
+  "p01377": {
+   "card": "port-call-of-duty-2",
+   "repo": "thcolin/cod2-nx",
+   "url": "https://github.com/thcolin/cod2-nx",
+   "author": "thcolin",
+   "last_seen": "2026-12-30"
+  },
+  "p01378": {
+   "card": "port-tony-hawks-pro-skater-4",
+   "repo": "Horraizer/th4_switch",
+   "url": "https://github.com/Horraizer/th4_switch",
+   "author": "Horraizer",
+   "last_seen": "2026-12-30"
+  },
+  "p01379": {
+   "card": "port-dragon-age-ii",
+   "repo": "Chazq2023/DAO2-NX",
+   "url": "https://github.com/Chazq2023/DAO2-NX",
+   "author": "Chazq2023",
+   "last_seen": "2026-12-30"
+  },
+  "p01380": {
+   "card": "port-fifa-16",
+   "repo": "Spawnn-7/FIFA-16-nx",
+   "url": "https://github.com/Spawnn-7/FIFA-16-nx",
+   "author": "Spawnn-7",
+   "last_seen": "2026-12-30"
+  },
+  "p01381": {
+   "card": "port-ncaa-football-14",
+   "repo": "digdat0/nxcaa2014",
+   "url": "https://github.com/digdat0/nxcaa2014",
+   "author": "digdat0",
+   "last_seen": "2026-12-30"
+  },
+  "p01382": {
+   "card": "port-need-for-speed-high-stakes",
+   "repo": "NeverStock/nfs4-recomp",
+   "url": "https://github.com/NeverStock/nfs4-recomp",
+   "author": "NeverStock",
+   "last_seen": "2026-12-30"
+  },
+  "p01383": {
+   "card": "port-need-for-speed-most-wanted-2005",
+   "repo": "ip-xc/razor-nx",
+   "url": "https://github.com/ip-xc/razor-nx",
+   "author": "ip-xc",
+   "last_seen": "2026-12-30"
+  },
+  "p01384": {
+   "card": "port-need-for-speed-underground",
+   "repo": "Horraizer/nfsu_switch",
+   "url": "https://github.com/Horraizer/nfsu_switch",
+   "author": "Horraizer",
+   "last_seen": "2026-12-30"
+  },
+  "p01385": {
+   "card": "port-the-sims-2",
+   "repo": "samuelcaldas/sims2-switch-recomp",
+   "url": "https://github.com/samuelcaldas/sims2-switch-recomp",
+   "author": "samuelcaldas",
+   "last_seen": "2026-12-30"
+  },
+  "p01386": {
+   "card": "port-spore",
+   "repo": "jackunodev/spore-nx",
+   "url": "https://github.com/jackunodev/spore-nx",
+   "author": "jackunodev",
+   "last_seen": "2026-12-30"
+  },
+  "p01387": {
+   "card": "port-four-swords-adventures-reunited",
+   "repo": "ArnoldDeRuiter/Four-Swords-Adventures-Reunited",
+   "url": "https://github.com/ArnoldDeRuiter/Four-Swords-Adventures-Reunited",
+   "author": "ArnoldDeRuiter",
+   "last_seen": "2026-12-30"
+  },
+  "p01388": {
+   "card": "port-gta-iv",
+   "repo": "penettrator/gta4-nx",
+   "url": "https://github.com/penettrator/gta4-nx",
+   "author": "penettrator",
+   "last_seen": "2026-12-30"
+  },
+  "p01389": {
+   "card": "port-sonic-free-riders",
+   "repo": "boraeskicioglu/sonic-free-riders-nx",
+   "url": "https://github.com/boraeskicioglu/sonic-free-riders-nx",
+   "author": "boraeskicioglu",
+   "last_seen": "2026-12-30"
+  },
+  "p01390": {
+   "card": "port-uncharted-golden-abyss",
+   "repo": "guivillar/uncharted-golden-abyss-nx",
+   "url": "https://github.com/guivillar/uncharted-golden-abyss-nx",
+   "author": "guivillar",
+   "last_seen": "2026-12-30"
+  },
+  "p01391": {
+   "card": "port-battlestations-midway",
+   "repo": "Wivi2013/midway-nx",
+   "url": "https://github.com/Wivi2013/midway-nx",
+   "author": "Wivi2013",
+   "last_seen": "2026-12-30"
+  },
+  "p01392": {
+   "card": "port-assassins-creed",
+   "repo": "themperr0r/ac1-nx",
+   "url": "https://github.com/themperr0r/ac1-nx",
+   "author": "themperr0r",
+   "last_seen": "2026-12-30"
+  },
+  "p01393": {
+   "card": "port-rayman-3-hd",
+   "repo": "MysteriousAeon/rayman3-hd-recompiled",
+   "url": "https://github.com/MysteriousAeon/rayman3-hd-recompiled",
+   "author": "MysteriousAeon",
+   "last_seen": "2026-12-30"
+  },
+  "p01394": {
+   "card": "port-watch-dogs",
+   "repo": "makaka393/watchdogs-nx",
+   "url": "https://github.com/makaka393/watchdogs-nx",
+   "author": "makaka393",
+   "last_seen": "2026-12-30"
+  },
+  "p01395": {
+   "card": "port-watch-dogs-2",
+   "repo": "VadimVF2312/watch-dogs-2-nx",
+   "url": "https://github.com/VadimVF2312/watch-dogs-2-nx",
+   "author": "VadimVF2312",
+   "last_seen": "2026-12-30"
+  },
+  "p01396": {
+   "card": "port-undress-tournament",
+   "repo": "dxmxlxtxxn/undress-tournament-switch",
+   "url": "https://github.com/dxmxlxtxxn/undress-tournament-switch",
+   "author": "dxmxlxtxxn",
+   "last_seen": "2026-12-30"
+  },
+  "p01397": {
+   "card": "port-hyper-front",
+   "repo": "BanhMi93P/hyper-front-nx",
+   "url": "https://github.com/BanhMi93P/hyper-front-nx",
+   "author": "BanhMi93P",
+   "last_seen": "2026-12-30"
   }
  },
  "mods": {
