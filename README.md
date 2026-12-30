@@ -21,6 +21,21 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
+**2026-12-30**, 11 new ports so far, catalogue now 1077 games ([full day](findings/2026-12-30.md))
+
+- **Naughty Bear: Gold Edition** (Xbox 360), v1.0.0, Playable, Installer
+- **J-Stars Victory Vs+** (PlayStation 4), 1.0-beta, Early, Build it yourself
+- **Gunstar Heroes** (Genesis), ws-beta, Early
+- **Uncharted: Drake's Fortune** (PlayStation 4), WIP, Installer
+- **BOOOOOOOOOOBS** (PC), WIP, Build it yourself
+- **Dual Family** (PC), WIP, Build it yourself
+- **Nunholy** (PC), WIP, Build it yourself
+- **New Super Mario Bros. 2** (Nintendo 3DS), v0.1.0, Early
+- **Geometry Wars: Retro Evolved 2** (Xbox 360), switch-1.0.0, Playable
+- **Dragon Ball Z M.U.G.E.N Edition 2007** (PC), v1.5.2c, Playable
+- **Full Metal Daemon: Muramasa** (PC), WIP, Build it yourself
+- Updates: Grand Theft Auto V gtav-nx v0.4.0 (still WIP, no NRO) - Monster Hunter 4 Ultimate v0.2.0 (WIP to Early, Installer) - Lost Planet 2 v1.2.2 - Sly Cooper and the Thievius Raccoonus v0.5.517 - Mario Party v0.1.3 - Mario Party 4 v0.5.0 - Pokemon (Gen 2) v0.8.96 - Final Fantasy VII nx-v0.3.0 - The Last of Us Remastered v0.1.3 - Max Payne 3 v0.2.2 - Castlevania: Harmony of Despair v0.353 - TMNT: Turtles in Time Re-Shelled switch-v0.1.3 - Heroes of Might and Magic IV v0.5.8 - Star Fox Enhanced v0.0.9 - Chrono Trigger additional port millennial-fair v0.6.0 - Futurama additional port Futurama-NX V1.0.0 - Dragon Age: Origins additional port DAO-NX - Captain Claw additional port reclaw-engine v0.4.1-alpha - GTA: San Andreas additional port CarlNX v1.0.0-rc1
+
 **2026-12-29**, 32 new ports, catalogue now 1066 games ([full day](findings/2026-12-29.md))
 
 - **Dink Smallwood** (PC), v0.3.2, Early
@@ -86,25 +101,6 @@ Evening run, 9 more new ports:
 - Updates: Zelda: Majora's Mask additional port YoshiCrystal9 v4.0.0 - Gran Turismo 4 additional port WIP - Super Smash Bros. Melee additional port WIP - Metal Gear Solid V: Ground Zeroes additional port WIP - Megabonk additional port v0.1.0 (Early, Installer) - God of War II additional port WIP - StepMania additional port WIP - Test Drive Unlimited main port README now documents full playability - FIFA Street 2 v0.2.0 (label corrected to Early) - FIFA Street v0.2.0 - Need for Speed: Pro Street Release5 (v1.3.0) - New Super Mario Bros. DS VB0.5.0 - Pokémon (Gen 1) v0.4.21 - Pokémon (Gen 2) v0.8.85 - Sonic Riders v0.16.5 - Sonic 3D Blast v1.0.4 - SegaSonic cheviman port v2.0.0 - Jak II v1.2.1 - Jak 3 v1.2.1 - Forza Horizon 2 nx-v0.1.1 prerelease - Def Jam: Fight for NY additional port v1.0.1 - Stardew Valley SAMPI-NX v1.1 - Angry Birds (7 games) v1.3.9 - Ounce2NX v0.1.8
 
 **2026-12-27**, 16 new ports, catalogue now 1016 games ([full day](findings/2026-12-27.md))
-
-- **RollerCoaster Tycoon** (Xbox), v0.8.0, Early, Build it yourself
-- **WWE SmackDown vs. Raw 2007** (Xbox 360), v1.1.0, Playable, Installer
-- **Mario Party** (Nintendo 64), WIP, Build it yourself
-- **Kirby Air Ride** (GameCube), v0.1.2, Early, Build it yourself
-- **Star Wars Rogue Squadron III: Rebel Strike** (GameCube), WIP, Build it yourself
-- **Brazilian Drug Dealer 3** (PC), v1.1.0, Playable
-- **Invizimals: The Lost Kingdom** (PS3), v1.0.1, Playable, Build it yourself
-- **Juiced 2: Hot Import Nights** (Xbox 360), v1.0.0, Playable
-- **2014 FIFA World Cup Brazil** (Xbox 360), v1.0.0, Playable
-- **Splatterhouse** (Xbox 360), Early, Installer
-- **Onimusha 3: Demon Siege** (PS2), Early, Installer
-- **Altered Beast** (PS2), Early, Installer
-- **Metroid Prime: Trilogy** (Wii), v0.2, Early, Installer
-- **Animal Crossing: New Leaf** (Nintendo 3DS), WIP, Build it yourself
-- **DJMax Portable 3** (PSP), WIP, Build it yourself
-- **PokéPark 2: Wonders Beyond** (Wii), WIP, Build it yourself
-- Updates: Pro Evolution Soccer 2018 v0.98.1 - Prototype 1.3.0 - Max Payne 3 v0.2.0 - Quake III Arena additional port v0.9.0 - Sonic Riders v0.16.4 - Fallout 3 v1.0.5 - Wii Sports v1.5.0 (WIP to Playable) - Wii Sports Resort v1.5.0 (WIP to Playable) - Angry Birds Go! v1.1 (WIP to Playable) - Dungeon Defenders additional port v0.5.270 - GTA IV additional port liberty-auto-4-deko3d - Castlevania: Lords of Shadow 2 v1.01 (Early to Released) - Def Jam: Fight for NY additional port v1.0.0 (WIP to Released) - Need for Speed: Pro Street Release4 (v1.2.1) - Lost Planet 2 v1.2.0 - Jak X: Combat Racing v1.0.1 - Mafia II v0.2.0 - Need for Speed: Most Wanted (2012) v0.2.5 - Metroid Prime 3: Corruption v0.4.1-build59 - Pokémon (Gen 2) v0.8.83 - F-Zero GX v0.1.1 - Spider-Man: Web of Shadows v0.1.29 - GTA: San Andreas CarlNX v0.8.1 BETA - Angry Birds (7 games) v1.3.8
-
 **2026-12-26**, 18 new ports, catalogue now 1000 games ([full day](findings/2026-12-26.md))
 
 - **Bakugan: Defenders of the Core** (Xbox 360), v0.1.0, Early
