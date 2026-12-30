@@ -17109,7 +17109,7 @@
       </div>
     </div>
 
-    <button type="button" id="filtersFab" class="filters-fab fab-hidden" aria-label="Back to search and filters">
+    <button type="button" id="filtersFab" class="filters-fab fab-hidden" aria-label="Back to top">
       <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
       <span class="fab-badge" id="fabBadge" hidden></span>
     </button>
@@ -17195,7 +17195,7 @@
           expandAll: "Expand all", collapseAll: "Collapse all",
           showMore: "Show more", showLess: "Show less",
           noResults: "No port matches that search. Try a shorter name, or check Cancelled / none.",
-          fabFilters: "Filters", filtersBtn: "Filters", clearFilters: "Clear all filters", fabAria: "Back to search and filters",
+          fabFilters: "Filters", filtersBtn: "Filters", clearFilters: "Clear all filters", fabAria: "Back to top",
           countTpl: "Showing {v} of {t} catalogue entries", countFilter: " for this filter",
           foundTpl: "{n} found",
           sec01h: "Rockstar & open-world",
@@ -19655,10 +19655,7 @@
         if (fab && filterbar) {
           fab.addEventListener('click', function () {
             var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            filterbar.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-            window.setTimeout(function () {
-              try { q.focus({ preventScroll: true }); } catch (e) { q.focus(); }
-            }, reduce ? 60 : 550);
+            window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
           });
           if ('IntersectionObserver' in window) {
             var fabObserver = new IntersectionObserver(function (entries) {
