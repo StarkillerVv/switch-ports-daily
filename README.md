@@ -6,6 +6,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 **Web page:**
 [starkillervv.github.io/switch-ports-daily/catalogue.html](https://starkillervv.github.io/switch-ports-daily/catalogue.html)
 
+**Daily updates:** the daily port update post is on GBAtemp, in the [Switch Ports Daily thread](https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/), posted every day. New ports and version updates land there first.
+
 **Browse the catalogue:** 
 [CATALOGUE.md](CATALOGUE.md)
 
@@ -14,8 +16,6 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 **On your Switch:** [RecompNX](https://github.com/CodyG0228/RecompNX) by CodyG0228 is a homebrew launcher that runs on the console itself. It browses Switch recompilations, decompilations and native ports, installs the latest release of each from GitHub in one click, and launches them. Handy way to grab a lot of the ports listed here.
 
 **Discussion:** the [Ultimate Switch Port Thread](https://gbatemp.net/threads/ultimate-switch-port-thread.683071/) on GBAtemp, by ChanseyIsTheBest, is the discussion home of the SwitchPorts list and a good place to talk ports.
-
-**Daily updates:** the daily port update post is on GBAtemp, in the [Switch Ports Daily thread](https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/), posted every day. New ports and version updates land there first.
 
 **Archive:** every project in this catalogue is preserved by [switch-ports-daily](https://github.com/switch-ports-daily), the archive account, which keeps a private mirror of each port so nothing is lost when a repo disappears.
 
