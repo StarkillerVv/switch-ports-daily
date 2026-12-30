@@ -25,6 +25,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 Site and catalogue features only. Port updates are not posted here; the daily port update post is on GBAtemp.
 
+**2026-12-30**: Installable web app: the catalogue can now be installed as an app on Android (Chrome menu, Install app) and added to the home screen on iPhone, with the new Switch Ports Daily logo as its icon. It opens full screen, without the browser bars.
+
 **2026-12-30** — Back to top arrow: the floating button on the catalogue page is now a round up arrow that takes you straight back to the search and filters. Asked for by readers on GBAtemp, and a lot handier on a phone than scrolling all the way back up.
 
 **2026-12-30** — Permanent port IDs: every port and mod in the catalogue now carries a pid that never changes (ports p00001 and up, mods m00001 and up), registered in port-ids.json and carried in the data export, so tools can point at a port forever.
