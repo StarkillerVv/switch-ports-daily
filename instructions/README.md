@@ -19,3 +19,4 @@ Procedure files for the morning port scan (moved out of the job body on 2026-12-
 - scan-gbatemp-thread.md: step 10, the GBAtemp thread step
 
 Byte-exact backups of job bodies from before any migration live in instructions/job-backups/, one file per job, named with the date and the job id.
+- preservnx-regen.md: the PortHubNX recipe and feed regeneration, run by both port scans once per run right after the data export step (step 8c)
