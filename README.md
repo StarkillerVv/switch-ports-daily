@@ -21,7 +21,7 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 ## What's new
 
-**2026-12-30**, 11 new ports so far, catalogue now 1077 games ([full day](findings/2026-12-30.md))
+**2026-12-30**, 11 new ports so far, catalogue now 1080 games ([full day](findings/2026-12-30.md))
 
 - **Naughty Bear: Gold Edition** (Xbox 360), v1.0.0, Playable, Installer
 - **J-Stars Victory Vs+** (PlayStation 4), 1.0-beta, Early, Build it yourself
