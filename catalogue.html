@@ -1480,9 +1480,9 @@
         <div class="stats">
           <div class="stat"><b id="statTotal"></b><span class="stat-full" data-i18n="statGames">games in this catalogue</span><span class="stat-short" data-i18n="statGamesShort" aria-hidden="true">games</span></div>
           <span class="stat-dot" aria-hidden="true"></span>
-          <div class="stat"><b id="statPlayable"></b><span class="stat-full" data-i18n="statPlayableGames">playable games</span><span class="stat-short" data-i18n="statPlayableShort" aria-hidden="true">playable</span></div>
+          <div class="stat"><b id="statPorts"></b><span class="stat-full" data-i18n="statPorts">ports</span><span class="stat-short" data-i18n="statPortsShort" aria-hidden="true">ports</span></div>
           <span class="stat-dot" aria-hidden="true"></span>
-          <div class="stat"><b id="statWip"></b><span class="stat-full" data-i18n="statInDev">in development</span><span class="stat-short" data-i18n="statInDevShort" aria-hidden="true">in dev</span></div>
+          <div class="stat"><b id="statMods"></b><span class="stat-full" data-i18n="statMods">mods and tools</span><span class="stat-short" data-i18n="statModsShort" aria-hidden="true">mods</span></div>
           <span class="stat-dot" aria-hidden="true"></span>
           <div class="stat"><b id="statRecent"></b><span class="stat-full" data-i18n="statRecent">added in the last 7 days</span><span class="stat-short" data-i18n="statRecentShort" aria-hidden="true">last 7 days</span></div>
         </div>
@@ -17167,7 +17167,7 @@
           statGames: "games in this catalogue", statPlayableGames: "released games",
           statInDev: "in development", statRecent: "added in the last 7 days",
           statGamesShort: "games", statPlayableShort: "released",
-          statInDevShort: "in dev", statRecentShort: "last 7 days",
+          statInDevShort: "in dev", statRecentShort: "last 7 days", statPorts: "ports", statMods: "mods and tools", statPortsShort: "ports", statModsShort: "mods",
           keyHeading: "How to read the statuses.",
           keyPlayable: "Full release (v1.0 or higher, not a pre-release), played by people. Only full releases count as playable.",
           keyEarly: "Public build, unfinished (0.x or pre-release), playable in part, rarely completable. Does not count as playable.",
@@ -17284,7 +17284,7 @@
           statGames: "jeux dans ce catalogue", statPlayableGames: "jeux publiés",
           statInDev: "en développement", statRecent: "ajoutés ces 7 derniers jours",
           statGamesShort: "jeux", statPlayableShort: "publiés",
-          statInDevShort: "en dév.", statRecentShort: "7 derniers j.",
+          statInDevShort: "en dév.", statRecentShort: "7 derniers j.", statPorts: "ports", statMods: "mods et outils", statPortsShort: "ports", statModsShort: "mods",
           keyHeading: "Comment lire les statuts.",
           keyPlayable: "Version finale (v1.0 ou supérieure, pas une préversion), testée par des joueurs. Seules les versions finales comptent comme jouables.",
           keyEarly: "Version publique, inachevée (0.x ou préversion), jouable en partie, rarement terminable. Ne compte pas comme jouable.",
@@ -18908,7 +18908,7 @@
         // card data is the same for everyone. The anchor moves on its
         // own when the daily scans add newer cards.
         (function () {
-          var released = 0, wip = 0, recent = 0;
+          var recent = 0;
           var parseAdded = function (a) {
             if (!a) return null;
             var p = a.split('-');
@@ -18921,18 +18921,18 @@
             if (d0 && (!latest || d0 > latest)) latest = d0;
           });
           items.forEach(function (c) {
-            if (c.getAttribute('data-status') === 'released') released++;
-            if (c.getAttribute('data-status') === 'wip') wip++;
             var d = parseAdded(c.getAttribute('data-added'));
             if (d && latest) {
               var diff = Math.round((latest - d) / 86400000);
               if (diff >= 0 && diff < 7) recent++;
             }
           });
+          var ports = document.querySelectorAll('[data-pid^="p"]').length;
+          var mods = document.querySelectorAll('[data-pid^="m"]').length;
           var setStat = function (id, n) { var el = document.getElementById(id); if (el) el.textContent = n; };
           setStat('statTotal', items.length);
-          setStat('statPlayable', released);
-          setStat('statWip', wip);
+          setStat('statPorts', ports);
+          setStat('statMods', mods);
           setStat('statRecent', recent);
         })();
         var sections = Array.prototype.slice.call(document.querySelectorAll('section'));
