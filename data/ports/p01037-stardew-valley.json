@@ -50,5 +50,8 @@
       "recompnx_catalog_cpp_default_pattern",
       "port_readme_install_section"
     ]
-  }
+  },
+  "mods": [
+    "m00067"
+  ]
 }

@@ -33,5 +33,8 @@
     "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "runs at up to 60 fps on Switch 1 and releases are checked on console"
-  }
+  },
+  "mods": [
+    "m00077"
+  ]
 }
