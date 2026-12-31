@@ -9,7 +9,7 @@
   "description": "Static recompilation of the Xbox 360 game to native Switch code with deko3d. Per its README, it plays on a real console: menus, story missions, fights, swinging, saves, sound and rumble, at a median 29.9 fps at the 30 fps cap in a 17 minute handheld session. It has not been played from start to finish yet. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spider-man-web-of-shadows.webp",
   "added": "2026-12-25",
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/Zumoly/smwos-nx"
   ],
@@ -18,16 +18,16 @@
   "method": "Static recompilation",
   "switch_release": "v0.1.29, 27 Dec 2026, Early, Build it yourself; the release ships no files, you build the NRO from your own Xbox 360 disc",
   "first_release": "2026-12-25",
-  "latest_release": "2026-12-27",
-  "stars": 6,
+  "latest_release": "2026-12-31",
+  "stars": 7,
   "port": {
     "pid": "p00050",
     "repo": "Zumoly/smwos-nx",
     "url": "https://github.com/Zumoly/smwos-nx",
     "host": "github",
     "author": "Zumoly",
-    "version": "v0.1.29",
-    "released": "2026-12-27",
+    "version": "v0.1.30",
+    "released": "2026-12-31",
     "is_main": true,
     "format": "build"
   },

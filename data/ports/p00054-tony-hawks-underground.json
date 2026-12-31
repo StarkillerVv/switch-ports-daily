@@ -8,9 +8,10 @@
   "description": "A static recompilation of the GameCube original for Switch. The 1.0.0 release ships a ready thug-nx.nro; per the release notes it should be ready to play, with a CPU boost to 1785 MHz suggested because performance at stock clocks is not perfect. Per the README, menus, free skate, saving, two players and Create-a-Park run, and an earlier build ran on a real Switch in handheld at 60 fps about 96 percent of the time; the author has not played the whole story, so later parts may have bugs. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tony-hawks-underground.webp",
   "added": "2026-12-29",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "source_links": [
-    "https://github.com/seaman-271/THUG-NX"
+    "https://github.com/seaman-271/THUG-NX",
+    "https://github.com/erpkar2k/thug1nx"
   ],
   "author": "seaman-271 (THUG-NX)",
   "status_full": "Playable",
@@ -32,7 +33,8 @@
   },
   "files": {
     "files_status": "own",
-    "hub_note": "Full release 1.0.0 ships thug-nx.nro; menus, free skate, saving, 2 players and Create-a-Park run per the README, an earlier build ran 60 fps about 96 percent of the time in handheld, but the full story is not played through and the latest build is only PC and emulator tested"
+    "hub_worthy": "worthy",
+    "hub_note": "Additional port thug1nx v1.0 plays story mode at about 58 fps on a real Switch handheld with saving working per its README; main port ships thug-nx.nro"
   },
   "placement": {
     "target_folder": "sdmc:/switch/thug-nx",

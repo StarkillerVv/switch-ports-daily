@@ -25,22 +25,5 @@
     "host": "github",
     "author": "Boss-Shifu",
     "format": "build"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/jeiloReachNX",
-    "nro_name": "jeiloReachNX.nro",
-    "required_files": [
-      "deko3d_glsl.bin",
-      "deko3d_shaders.bin"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/Boss-Shifu/jeiloReachNX (README, SD card layout section (Coloca los archivos en sdmc:/switch/jeiloReachNX/))",
-      "scan_enrichment"
-    ]
   }
 }

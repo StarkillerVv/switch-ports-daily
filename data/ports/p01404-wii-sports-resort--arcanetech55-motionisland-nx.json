@@ -28,16 +28,5 @@
     "version": "v3.0.1",
     "released": "2026-12-30",
     "format": "build"
-  },
-  "placement": {
-    "nro_name": "wiisportsresort.nro",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/ArcaneTech55/MotionIsland-NX (README, Install section)",
-      "scan_enrichment"
-    ]
   }
 }

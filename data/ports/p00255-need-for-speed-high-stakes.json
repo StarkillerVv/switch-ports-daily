@@ -8,7 +8,7 @@
   "description": "A Switch adaptation of OpenNFS (libnx plus switch-mesa) with a 17 event career mode. The v1.0.0 release ships no prebuilt NSP or NRO: its builder kit builds your personal NSP locally from your own PC copy (nfs4.iso) and your own prod.keys. The README claims 720p handheld and 1080p docked at 60 FPS; its capture gallery mixes real hardware and emulator shots, and no independent hardware report exists yet, so the completable flag is not set.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-high-stakes.webp",
   "added": "2026-12-21",
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/Solari0225/OpenNFS-HighStakes-Switch",
     "https://github.com/NeverStock/nfs4-recomp"

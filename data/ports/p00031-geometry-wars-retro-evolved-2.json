@@ -6,23 +6,6 @@
   "original": "Xbox 360, 2008",
   "genre": "Shooter",
   "genre2": "Action",
-  "placement": {
-    "target_folder": "sdmc:/switch/geow2",
-    "nro_name": "geow2.nro",
-    "required_files": [
-      "data",
-      "env.txt"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/Theonesabove/geow2-switch (README, Installing section)",
-      "scan_enrichment"
-    ]
-  },
   "playable": true,
   "description": "A native Switch build of the XBLA twin-stick shooter, forked from techknight/geow2. Per the README all six modes, the front end and local multiplayer up to 4 players play exactly as the console version, at 60 fps, 720p handheld and 1080p docked. The zip holds the prebuilt NRO; a bundled PC tool extracts the data folder from your own XBLA copy. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-geometry-wars-retro-evolved-2.webp",
@@ -51,5 +34,22 @@
     "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release switch-1.0.0 ships a prebuilt NRO package; all six modes, the front end and local multiplayer up to 4 players play as the console version at 60 fps per the README"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/geow2",
+    "nro_name": "geow2.nro",
+    "required_files": [
+      "data",
+      "env.txt"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Theonesabove/geow2-switch (README, Installing section)",
+      "scan_enrichment"
+    ]
   }
 }

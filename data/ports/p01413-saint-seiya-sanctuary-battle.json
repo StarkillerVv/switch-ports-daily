@@ -1,0 +1,34 @@
+{
+  "id": "port-saint-seiya-sanctuary-battle",
+  "title": "Saint Seiya: Sanctuary Battle",
+  "group": "Bandai Namco",
+  "console": "ps3",
+  "original": "PlayStation 3, 2011",
+  "genre": "Fighting",
+  "genre2": "Action",
+  "description": "A static recompilation of the PS3 fighting game (BLUS31004) targeting PC and Switch. The README targets 30 fps on Switch and reports story scenes at 18 to 26 fps in its own testing notes, but with no release and the final link untested this stays WIP until a build ships. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-saint-seiya-sanctuary-battle.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://github.com/jcdark/Saint-Seiya-PS3Recomp-BLUS31004"
+  ],
+  "author": "jcdark (Saint-Seiya-PS3Recomp-BLUS31004)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "WIP, Build it yourself; no releases yet, the repo carries a full Switch build section (devkitPro, deko3d) and its runtime sources compile clean, but the author says linking the final NRO from this repo alone has not been tested",
+  "stars": 0,
+  "port": {
+    "pid": "p01413",
+    "repo": "jcdark/Saint-Seiya-PS3Recomp-BLUS31004",
+    "url": "https://github.com/jcdark/Saint-Seiya-PS3Recomp-BLUS31004",
+    "host": "github",
+    "author": "jcdark",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "unknown",
+    "hub_note": "Build it yourself only, no release; the README says linking the final NRO from this repo alone is untested"
+  }
+}

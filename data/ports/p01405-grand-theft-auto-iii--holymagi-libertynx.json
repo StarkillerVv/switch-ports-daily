@@ -6,27 +6,6 @@
   "original": "PS2/PC, 2001, Android version used",
   "genre": "Open World",
   "genre2": "Action",
-  "placement": {
-    "target_folder": "sdmc:/switch/LibertyNX",
-    "nro_name": "LibertyNX.nro",
-    "required_files": [
-      "anim",
-      "audio",
-      "data",
-      "models",
-      "text",
-      "txd"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/Holymagi/LibertyNX (README, Installation section)",
-      "scan_enrichment"
-    ]
-  },
   "playable": true,
   "description": "Playable. An Android-version loader: it loads the Android game's libGame.so and runs it through Mesa/GLES. The headline release, 1.0.4 (16 Oct 2026), is a full release shipping gta3.nro; 60 FPS is possible with the 30 FPS cap turned off in its settings. Needs the Android game files.",
   "updated": "2026-12-31",

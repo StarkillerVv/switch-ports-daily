@@ -8,7 +8,7 @@
   "multiplayer": "local",
   "description": "Static recompilation to build yourself (nsmbw-switch, by schuler-ph; fork of WitherBlitz's multiplayer NSMB Wii recompilation), v0.4.2, 3 Dec 2026, still source-only with no prebuilt .nro; build it yourself from your own USA SMNE01 rev 1 disc. Local co-op up to 4 players, 59–60 FPS docked with CPU at 1785 MHz per its release notes.",
   "added": "2026-11-15",
-  "updated": "2026-12-03",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/schuler-ph/nsmbw-switch",
     "https://github.com/leleletus/nsmbw-switch-port",

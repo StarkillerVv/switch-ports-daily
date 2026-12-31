@@ -8,7 +8,7 @@
   "genre2": "RPG",
   "description": "Android loader port, part of the Nov 2026 RPG wave.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-symphony-of-the-night.webp",
-  "updated": "2026-12-25",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/NaGaa95/sotn_nx",
     "https://github.com/rashevskyv/sotn-decomp",

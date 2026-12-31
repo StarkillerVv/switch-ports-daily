@@ -5,7 +5,7 @@
   "console": "xbox xbox360",
   "original": "Xbox / Xbox 360",
   "genre": "Racing",
-  "updated": "2026-10-15",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/antoxa2584x/nfsu1-sw",
     "https://github.com/Horraizer/nfsu_switch"
@@ -22,8 +22,7 @@
     "url": "https://github.com/Horraizer/nfsu_switch",
     "host": "github",
     "author": "Horraizer",
-    "version": "v0.2",
-    "released": "2026-12-07",
+    "released": "2026-12-31",
     "asset_hint": "NFSU_switch.nro"
   }
 }

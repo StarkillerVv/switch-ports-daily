@@ -1,0 +1,32 @@
+{
+  "id": "port-tony-hawks-underground",
+  "title": "Tony Hawk's Underground",
+  "group": "Activision",
+  "console": "gamecube",
+  "original": "GameCube, 2003",
+  "genre": "Sports",
+  "description": "A static recompilation of the GameCube original for Switch. The 1.0.0 release ships a ready thug-nx.nro; per the release notes it should be ready to play, with a CPU boost to 1785 MHz suggested because performance at stock clocks is not perfect. Per the README, menus, free skate, saving, two players and Create-a-Park run, and an earlier build ran on a real Switch in handheld at 60 fps about 96 percent of the time; the author has not played the whole story, so later parts may have bugs. Repo starred.",
+  "added": "2026-12-29",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://github.com/seaman-271/THUG-NX",
+    "https://github.com/erpkar2k/thug1nx"
+  ],
+  "author": "seaman-271 (THUG-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 29 Dec 2026, Playable; the release ships thug-nx.nro, your own US GameCube ISO or RVZ goes beside it in /switch/thug-nx",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 1,
+  "port": {
+    "pid": "p01412",
+    "repo": "erpkar2k/thug1nx",
+    "url": "https://github.com/erpkar2k/thug1nx",
+    "host": "github",
+    "author": "erpkar2k",
+    "version": "v1.0",
+    "released": "2026-12-31",
+    "format": "build"
+  }
+}

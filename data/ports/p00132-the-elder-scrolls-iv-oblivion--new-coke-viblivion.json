@@ -8,7 +8,7 @@
   "genre2": "Open World",
   "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). The installer builds the port on your PC from your own original single-disc Xbox 360 copy (title ID 425307D1).",
   "added": "2026-12-03",
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/nxoblivion/NXOblivion",
     "https://github.com/jorgespfear/NoXblivion",

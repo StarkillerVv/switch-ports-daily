@@ -1,0 +1,38 @@
+{
+  "id": "port-environmental-station-alpha",
+  "title": "Environmental Station Alpha",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2015",
+  "genre": "Platformer",
+  "description": "A Switch port of the Hempuli Oy metroidvania, first released the day it was listed. Per the README it was played on real hardware docked and handheld for 3 to 4 hours with saves working and no major problems; a full completion run is not confirmed yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-environmental-station-alpha.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://github.com/760194962/EnvironmentalStationAlpha-NX"
+  ],
+  "author": "760194962 (EnvironmentalStationAlpha-NX)",
+  "status_full": "Playable",
+  "method": "Source port",
+  "switch_release": "1.C3, 31 Dec 2026, Playable; the release ships esa-nx.nro, your own Steam copy is required",
+  "first_release": "2026-12-31",
+  "latest_release": "2026-12-31",
+  "stars": 0,
+  "port": {
+    "pid": "p01414",
+    "repo": "760194962/EnvironmentalStationAlpha-NX",
+    "url": "https://github.com/760194962/EnvironmentalStationAlpha-NX",
+    "host": "github",
+    "author": "760194962",
+    "version": "1.C3",
+    "released": "2026-12-31",
+    "is_main": true,
+    "asset_hint": "esa-nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.C3, Playable; the README reports real hardware play docked and handheld with saves working"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "port-lost-life",
+  "title": "Lost Life",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "Flash, 2019",
+  "genre": "Visual Novel",
+  "genre2": "Simulation",
+  "description": "A native C++23 Switch runtime for the Flash and Adobe AIR game, running at 1280x720 handheld and 1920x1080 docked per the release notes. The release contains only the open source engine; no game files are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lost-life.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://gitlab.com/adou-nx/LostLife-NX"
+  ],
+  "author": "adou-nx (LostLife-NX)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.1.0, 31 Dec 2026, Early; the GitLab release ships LostLife-NX-v0.1.0-nro.zip with LostLife.nro inside, your own Lost Life v1.52 files are required",
+  "first_release": "2026-12-31",
+  "latest_release": "2026-12-31",
+  "port": {
+    "pid": "p01415",
+    "url": "https://gitlab.com/adou-nx/LostLife-NX",
+    "host": "gitlab",
+    "author": "adou-nx",
+    "version": "v0.1.0",
+    "released": "2026-12-31",
+    "is_main": true,
+    "asset_hint": "LostLife.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "Early v0.1.0 release ships an NRO; the release notes detail the engine but give no playability evidence"
+  }
+}

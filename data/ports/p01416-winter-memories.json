@@ -1,0 +1,35 @@
+{
+  "id": "port-winter-memories",
+  "title": "Winter Memories",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2023",
+  "genre": "Simulation",
+  "genre2": "RPG",
+  "description": "A native C++23 Switch port engine for the RPG Maker MV game, built on libnx, deko3d and QuickJS-ng. The first release is an open source preview carrying only the engine binary; the game data comes from your own copy. An adult game, listed for completeness.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-winter-memories.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://gitlab.com/adou-nx/WinterMemories-NX"
+  ],
+  "author": "adou-nx (WinterMemories-NX)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.1.0, 31 Dec 2026, Early; the GitLab release ships WinterMemories-NX-v0.1.0-nro.zip, installed at sdmc:/switch/WinterMemories/, your own Steam copy and its official patch are required",
+  "first_release": "2026-12-31",
+  "latest_release": "2026-12-31",
+  "port": {
+    "pid": "p01416",
+    "url": "https://gitlab.com/adou-nx/WinterMemories-NX",
+    "host": "gitlab",
+    "author": "adou-nx",
+    "version": "v0.1.0",
+    "released": "2026-12-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "Early v0.1.0 release ships an NRO; no playability evidence in the release notes yet"
+  }
+}

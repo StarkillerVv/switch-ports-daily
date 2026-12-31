@@ -8,7 +8,7 @@
   "description": "Static recompilation (GT4Recomp fork, deko3d renderer in progress). The current main port is GT4-revisited: switch-v1.1 (11 Dec 2026) ships gt4r-switch-1.1.zip and gt4r.nro, and the Spec II build updated to switch-specii-v1.2 on 13 Dec 2026, shipping gt4specii-switch-1.2.zip and gt4specii.nro. An earlier build ran races at 11-15 FPS. Own game files required.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gran-turismo-4.webp",
   "added": "2026-12-08",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/MicleaChristian/GT4-revisited",
     "https://github.com/MicleaChristian/gt4-switch-native-port",
@@ -21,7 +21,7 @@
   "switch_release": "switch-v1.1, 11 Dec 2026, release ships gt4r-switch-1.1.zip and gt4r.nro",
   "first_release": "2026-12-10",
   "latest_release": "2026-12-13",
-  "stars": 57,
+  "stars": 59,
   "port": {
     "pid": "p00701",
     "repo": "MicleaChristian/GT4-revisited",

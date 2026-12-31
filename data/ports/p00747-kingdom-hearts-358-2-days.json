@@ -9,7 +9,7 @@
   "description": "Switch host of the khdays-port project. Tested on real hardware: GPU rendering in HD with FSR, about 30 FPS in the field, and saves and touch input work. Needs your own DS copy.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kingdom-hearts-358-2-days.webp",
   "added": "2026-12-08",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/fildicio/kh358-nx"
   ],
@@ -19,7 +19,7 @@
   "method": "Native port · khdays-port",
   "switch_release": "switch-v0.3.1-beta prerelease, 24 Dec 2026, no assets; khdays.nro built via the included Docker script",
   "first_release": "2026-12-08",
-  "latest_release": "2026-12-24",
+  "latest_release": "2026-12-31",
   "stars": 6,
   "port": {
     "pid": "p00747",
@@ -27,7 +27,7 @@
     "url": "https://github.com/fildicio/kh358-nx",
     "host": "github",
     "author": "fildicio",
-    "released": "2026-12-24",
+    "released": "2026-12-31",
     "is_main": true,
     "asset_hint": "khdays.nro",
     "format": "build"

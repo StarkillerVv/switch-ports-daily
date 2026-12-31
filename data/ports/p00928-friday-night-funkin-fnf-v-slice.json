@@ -27,14 +27,14 @@
     "url": "https://github.com/leleletus/Funkin",
     "host": "github",
     "author": "leleletus",
-    "version": "v1.3.2",
+    "version": "v1.3.4",
     "released": "2026-12-31",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.3.2, Released"
+    "hub_note": "Full release v1.3.4, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/Friday-Night-Funkin",

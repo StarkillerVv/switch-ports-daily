@@ -2,8 +2,8 @@
   "format": "porthubnx-port-files-index",
   "generated": "2026-12-31",
   "counts": {
-    "games": 1099,
-    "port_files": 1411
+    "games": 1103,
+    "port_files": 1416
   },
   "games": [
     {
@@ -254,7 +254,8 @@
     {
       "id": "port-tony-hawks-underground",
       "files": [
-        "p00054-tony-hawks-underground.json"
+        "p00054-tony-hawks-underground.json",
+        "p01412-tony-hawks-underground--erpkar2k-thug1nx.json"
       ]
     },
     {
@@ -493,6 +494,12 @@
       "id": "port-ridge-racer-slipstream",
       "files": [
         "p00101-ridge-racer-slipstream.json"
+      ]
+    },
+    {
+      "id": "port-saint-seiya-sanctuary-battle",
+      "files": [
+        "p01413-saint-seiya-sanctuary-battle.json"
       ]
     },
     {
@@ -4455,6 +4462,12 @@
       ]
     },
     {
+      "id": "port-environmental-station-alpha",
+      "files": [
+        "p01414-environmental-station-alpha.json"
+      ]
+    },
+    {
       "id": "port-euryales-gambit",
       "files": [
         "p01408-euryales-gambit.json"
@@ -4729,6 +4742,12 @@
       "files": [
         "p00964-liero.json",
         "p00965-liero--keeganatorr-wiiero-switch.json"
+      ]
+    },
+    {
+      "id": "port-lost-life",
+      "files": [
+        "p01415-lost-life.json"
       ]
     },
     {
@@ -5332,6 +5351,12 @@
       "id": "port-webfishing-demo",
       "files": [
         "p01076-webfishing-demo.json"
+      ]
+    },
+    {
+      "id": "port-winter-memories",
+      "files": [
+        "p01416-winter-memories.json"
       ]
     },
     {
@@ -7808,12 +7833,33 @@
     "port-dragon-ball-z-mugen-edition-2008",
     "port-secret-of-mana",
     "port-euryales-gambit",
-    "port-steins-gate"
+    "port-steins-gate",
+    "port-family-guy-back-to-the-multiverse",
+    "port-geometry-wars-retro-evolved-2",
+    "port-guitar-hero-ii",
+    "port-hexen-ii",
+    "port-tony-hawks-pro-skater-4",
+    "port-tony-hawks-underground",
+    "port-true-crime-streets-of-la",
+    "port-rollercoaster-tycoon",
+    "port-dragon-ball-z-mugen-edition-2007",
+    "port-j-stars-victory-vs-plus",
+    "port-super-robot-wars-64",
+    "port-call-of-cthulhu-dark-corners-of-the-earth",
+    "port-fallout-4",
+    "port-mega-man-w",
+    "port-star-wars-rogue-squadron-iii-rebel-strike",
+    "port-temple-run-oz",
+    "port-2014-fifa-world-cup-brazil",
+    "port-burnout-3-takedown",
+    "port-dragon-age-ii",
+    "port-dragon-age-origins",
+    "port-fifa-16"
   ],
   "catalogue_about": {
     "generated": "2026-12-31",
-    "generated_at": "2026-12-31T16:07:20+00:00",
-    "page_sha256": "352d337b10b2c2d5449181910f856c1b737bf38d21c67b982295eb0153a7bd44",
+    "generated_at": "2026-12-31T23:15:15+00:00",
+    "page_sha256": "ce5b7cb99397b0e493272354eaf67afbdb65b7df4150ffb687fed3e6730c28aa",
     "schema_version": 1
   }
 }

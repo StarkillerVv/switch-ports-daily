@@ -9,7 +9,7 @@
   "description": "Static recompilation of MercurySteam's Dracula sequel with ReXGlue and the Renut renderer on deko3d. Measured on a real Switch in handheld at stock clocks: the opening fights average 29.9 fps at the 30 fps cap, and the Sciences District averages 36.8 fps uncapped. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-lords-of-shadow-2.webp",
   "added": "2026-12-25",
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/jetstrike94/clos2-nx"
   ],
@@ -18,7 +18,7 @@
   "method": "Static recompilation",
   "switch_release": "v1.01, 27 Dec 2026, Released, Installer; the author's web installer builds the package from your own Xbox 360 disc, about 5.5 GB on the SD card (first release 25 Dec 2026)",
   "first_release": "2026-12-25",
-  "latest_release": "2026-12-25",
+  "latest_release": "2026-12-31",
   "stars": 4,
   "port": {
     "pid": "p00299",
@@ -26,8 +26,8 @@
     "url": "https://github.com/jetstrike94/clos2-nx",
     "host": "github",
     "author": "jetstrike94",
-    "version": "v1.01",
-    "released": "2026-12-27",
+    "version": "v1.1",
+    "released": "2026-12-31",
     "is_main": true,
     "format": "installer"
   },
