@@ -26,6 +26,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No releases; experimental, hardware play sessions are logged but slow and crash prone"
   }
 }

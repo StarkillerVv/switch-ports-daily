@@ -31,6 +31,7 @@
     "asset_hint": "MarioTypingNX.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v4.4.5 ships the Switch zip; a complete native reimplementation, all 3 original worlds recreated, at native 1280x720"
   }

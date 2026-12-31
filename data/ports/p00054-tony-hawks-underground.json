@@ -31,6 +31,7 @@
     "asset_hint": "thug-nx.nro"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Full release 1.0.0 ships thug-nx.nro; menus, free skate, saving, 2 players and Create-a-Park run per the README, an earlier build ran 60 fps about 96 percent of the time in handheld, but the full story is not played through and the latest build is only PC and emulator tested"
   }
 }

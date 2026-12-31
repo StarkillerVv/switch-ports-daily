@@ -24,6 +24,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Beta Switch build distributed through itch.io as an NRO for the /switch folder; a full fighting reimplementation with move lists for 12 characters, no Switch performance report yet"
   }
 }

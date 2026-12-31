@@ -32,6 +32,7 @@
     "asset_hint": "coolpool_nx.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "v1.0.5 ships a prebuilt NRO with screenshots from hardware, fullscreen 720p handheld and 1080p docked; no completion or performance report yet"
   }

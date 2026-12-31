@@ -26,6 +26,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No releases; the README claims a native NRO port from the reader own Steam copy, no build evidence yet"
   }
 }

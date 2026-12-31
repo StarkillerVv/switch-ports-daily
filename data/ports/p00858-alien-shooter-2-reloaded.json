@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.0; the release notes claim 59 to 60 fps in menus and 40 to 47 fps in active gameplay on hardware, twin stick controls and touchscreen"
   }

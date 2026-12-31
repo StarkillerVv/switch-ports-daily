@@ -30,6 +30,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Prerelease ws-beta ships gunstarsNX-switch.zip; the README reports boot, menu and gameplay on a real console at 60 fps with scalers, own ROM required"
   }
 }

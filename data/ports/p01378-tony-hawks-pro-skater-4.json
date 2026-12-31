@@ -31,6 +31,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Source only v0.5, no NRO in the releases; the developer reports the game running on real Switch hardware with original career goals working at about 60 fps with a CPU overclock, no independent testing yet"
   }
 }

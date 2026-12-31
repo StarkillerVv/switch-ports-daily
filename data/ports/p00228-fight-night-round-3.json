@@ -31,6 +31,7 @@
     "asset_hint": "fnr3.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Early v0.1.0 ships fnr3.nro; whole fights, menus and saves work on a real Switch per the README, aiming at 60 fps in fights at stock clocks, career and two players untested"
   }

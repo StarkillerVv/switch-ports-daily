@@ -32,6 +32,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.11 ships a Switch zip; the README says the whole game should be playable with Switch controls adapted, roster text input is not functional"
   }

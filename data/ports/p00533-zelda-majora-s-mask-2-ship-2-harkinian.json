@@ -49,8 +49,5 @@
       "recompnx_installable_true",
       "recompnx_romfs_catalog.json"
     ]
-  },
- "mods": [
-  "m00066"
- ]
+  }
 }

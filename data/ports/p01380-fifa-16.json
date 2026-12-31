@@ -31,6 +31,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Beta v0.2.0: playable 11v11 Kick-Off in handheld with no graphical glitches per the notes, but an overclock is recommended and docked, multiplayer and Career are untested"
   }
 }

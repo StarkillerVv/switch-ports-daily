@@ -27,6 +27,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No releases; build.sh with renpy-switch produces the Switch build from the reader own Steam copy, the README documents Switch specific fixes, no performance or completable claim"
   }
 }

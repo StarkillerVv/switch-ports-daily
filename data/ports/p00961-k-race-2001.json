@@ -31,6 +31,7 @@
     "asset_hint": "K-Race_2001_English_NX.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Release ships a prebuilt Switch NRO (Switch v1.1.2 in the repo release table); no playability report yet"
   }
 }

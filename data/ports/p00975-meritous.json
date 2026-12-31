@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Full release 1.0 ships Meritous_v1.0.zip; a full 3000 room dungeon per GameBrew, but it crashes the homebrew launcher on exit and an emulator note reports about 20 fps, conflicting evidence"
   }
 }

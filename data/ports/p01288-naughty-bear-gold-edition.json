@@ -34,6 +34,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.0, completable per the author; runs mostly 25 to 30 fps at standard clocks with dips in busy places per the README"
   }

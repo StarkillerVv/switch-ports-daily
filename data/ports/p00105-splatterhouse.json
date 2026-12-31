@@ -30,6 +30,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Web installer builds the game from your own disc; the author documents an up to 60 fps cap with big fights falling well below it and one known cutscene glitch from an earlier test build"
   }
 }

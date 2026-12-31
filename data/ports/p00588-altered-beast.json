@@ -29,6 +29,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Web installer builds the game from your own European disc; the author documents 30 fps at 60 Hz as on the PS2; no deeper playability report yet"
   }
 }

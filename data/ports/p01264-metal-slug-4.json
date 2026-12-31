@@ -29,6 +29,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No public build; the GunRun Switch bundle benchmarks the early part of this game at 60 fps on a real Switch Lite per its README, early parts only, no completion documented"
   }
 }

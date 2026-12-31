@@ -31,6 +31,7 @@
     "asset_hint": "SM64DS_NX.nro"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Early v0.8.0 ships SM64DS_NX.nro; native Switch play with widescreen, Adventure for up to 4 players on one Switch and VS mode per the README, no completion or hardware performance report"
   }
 }

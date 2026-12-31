@@ -28,6 +28,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No public build; menu and early Orbit gameplay tested on a Switch Lite in a separate build at about 30 fps, the standard build NRO is not tested on hardware yet"
   }
 }

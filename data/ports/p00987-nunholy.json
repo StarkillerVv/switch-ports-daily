@@ -27,6 +27,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No releases; native NRO via nx-unity from the reader own Steam copy, menu and tutorial gameplay screenshots from the Switch port in the README, no completable or performance claim"
   }
 }

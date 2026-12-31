@@ -32,6 +32,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.1; the README reports a fairly stable 30 fps at 720p handheld and docked, all 29 levels load and draw and battles were tried in every arena; not yet played start to finish"
   }

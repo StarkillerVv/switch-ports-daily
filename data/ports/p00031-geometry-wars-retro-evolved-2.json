@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release switch-1.0.0 ships a prebuilt NRO package; all six modes, the front end and local multiplayer up to 4 players play as the console version at 60 fps per the README"
   }

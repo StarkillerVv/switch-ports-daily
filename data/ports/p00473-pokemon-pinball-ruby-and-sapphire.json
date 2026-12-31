@@ -31,6 +31,7 @@
     "asset_hint": "new-pokepinball-import.nro"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Full v2.0.3 release ships a Switch NRO; the README presents a finished 3D rebuild of both tables, with no Switch performance claim"
   }
 }

@@ -32,6 +32,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "First release v0.1.0 ships only a forwarder; there is no da2.nro to download, the game is built from the reader own Xbox 360 copy, early work in progress"
   }
 }

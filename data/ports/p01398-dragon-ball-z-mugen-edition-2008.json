@@ -31,7 +31,27 @@
     "is_main": true
   },
   "files": {
+    "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.4.6, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/DBME2008-NX",
+    "nro_name": "DBME2008-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "required_files": [
+      "chars",
+      "data",
+      "font",
+      "sound",
+      "stages"
+    ],
+    "confidence": "high",
+    "notes": [
+      "Install layout stated in the port author's README (Requirements & Installation): the five original game data folders are copied into sdmc:/switch/DBME2008-NX/ beside DBME2008-NX.nro, and the game launches via Homebrew Menu in full RAM (title override) mode."
+    ],
+    "evidence_sources": [
+      "port_readme_install_section"
+    ]
   }
 }

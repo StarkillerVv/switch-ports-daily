@@ -29,6 +29,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "not-worthy",
     "hub_note": "No public build; the README status table says boot, intro video and menus work on real hardware and early Wasteland gameplay is playable in tested early areas, later areas still need shader collection"
   }

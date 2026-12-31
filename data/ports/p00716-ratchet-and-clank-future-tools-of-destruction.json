@@ -28,6 +28,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Menus run at about 48 to 60 FPS but 3D gameplay is at 6 to 15 FPS per the README, and the project is paused while the author Switch is in repair"
   }
 }

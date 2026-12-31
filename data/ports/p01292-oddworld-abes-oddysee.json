@@ -26,6 +26,7 @@
     "asset_hint": "relive.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Public NRO build; the author tested Oddysee for the first 30 minutes without issues, no completion report yet"
   }
 }

@@ -31,6 +31,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Prerelease source only; the README reports the early areas playable at about 30 FPS overclocked, and BUILDING.md says a complete build from this repo is not verified end to end yet"
   }
 }

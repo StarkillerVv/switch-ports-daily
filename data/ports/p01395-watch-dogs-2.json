@@ -27,6 +27,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "not-worthy",
     "hub_note": "The author states it is a research prototype, not playable, the 3D world renders black"
   }

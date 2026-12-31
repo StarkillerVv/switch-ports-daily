@@ -23,6 +23,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "not-worthy",
     "hub_note": "Announcement only; no repository, release or Switch build has surfaced"
   }

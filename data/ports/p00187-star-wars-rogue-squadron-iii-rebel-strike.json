@@ -29,6 +29,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Missions run on console, measured only with an overclocked CPU, stock clock performance unproven"
   }
 }

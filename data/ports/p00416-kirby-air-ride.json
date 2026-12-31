@@ -31,6 +31,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Smooth gameplay observed on a real Switch Lite, full game not yet tested"
   }

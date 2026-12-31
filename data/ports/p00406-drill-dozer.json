@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Playable at full release 1.0.0: measured fluid 60 fps over 18 minutes of play on a docked Switch at 1080p"
   }

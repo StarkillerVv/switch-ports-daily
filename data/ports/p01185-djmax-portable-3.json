@@ -27,6 +27,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Static recompilation boots, plays and passes the author tests under Ryujinx at 60 fps; real hardware untested, and the author warns the Switch port code was AI written and not human audited"
   }
 }

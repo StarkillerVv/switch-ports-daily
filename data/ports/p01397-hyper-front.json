@@ -32,6 +32,7 @@
     "asset_hint": "Hyper-Front-nx.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0 ships the NRO; the README says playable end to end on real hardware"
   }

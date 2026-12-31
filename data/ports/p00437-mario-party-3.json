@@ -29,6 +29,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "No public build; buildable Switch source, play-tested on real hardware by a person per the README, no Switch completion report"
   }
 }

@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.5.6 ships the Switch release zip; the README badges the port Playable and claims native ARM64 at 60 fps with Switch hardware screenshots"
   }

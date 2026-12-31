@@ -30,6 +30,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_note": "First public releases v0.1.0 and v0.1.1 ship a prebuilt StarRoll2-switch.zip and a forwarder NSP; the README reports play-testing on real hardware, menus, boards and minigames, no Switch completion report"
   }
 }

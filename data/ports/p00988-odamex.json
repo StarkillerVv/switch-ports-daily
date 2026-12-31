@@ -30,6 +30,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Switch build v0.9.2 is distributed through GameBrew and the HB App Store; a full client and server Doom port with known desync and quit issues, no longer updated per GameBrew"
   }
 }

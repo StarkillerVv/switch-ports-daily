@@ -30,6 +30,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.0, Playable"
   }

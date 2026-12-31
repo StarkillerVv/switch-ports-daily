@@ -28,6 +28,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "not-worthy",
     "hub_note": "Nothing is playable yet per its own README; pre-alpha at milestone M2, no public build"
   }

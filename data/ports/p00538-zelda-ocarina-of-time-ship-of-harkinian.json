@@ -51,8 +51,5 @@
       "recompnx_required_file",
       "recompnx_romfs_catalog.json"
     ]
-  },
- "mods": [
-  "m00059"
- ]
+  }
 }

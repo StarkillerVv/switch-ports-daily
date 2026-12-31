@@ -33,6 +33,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Alpha prereleases with no assets; the README milestone reports 15 to 20 minutes of continuous hardware gameplay at 19.7 fps, early alpha"
   }
 }

@@ -27,6 +27,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "WIP Android loader bundle; the README says nothing runs yet, no release and no playability evidence"
   }
 }

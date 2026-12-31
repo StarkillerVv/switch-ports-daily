@@ -33,6 +33,7 @@
     "asset_hint": "jumpnbump.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release 1.02 ships jumpnbump_1.02_switch.zip with the NRO; the complete multiplayer game, up to 4 players, no AI"
   }

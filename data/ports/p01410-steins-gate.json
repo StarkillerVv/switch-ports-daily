@@ -30,7 +30,20 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.6.1, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sg-pc",
+    "nro_name": "sg-pc.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "Install steps stated in the port author's README (Install): the release's /sg-pc folder is copied into /switch, everything inside the owner's Steam folder STEINS;GATE is copied into /switch/sg-pc/game, and the release's NSP is installed; updates replace sg-pc.nro only."
+    ],
+    "evidence_sources": [
+      "port_readme_install_section"
+    ]
   }
 }

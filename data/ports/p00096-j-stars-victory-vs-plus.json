@@ -31,6 +31,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Prerelease 1.0-beta, no assets; fights run 25 to 30 fps at 720p handheld with dips to about 20 fps in heavy scenes per the README, tested on one console, not played start to finish"
   }
 }

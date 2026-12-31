@@ -33,6 +33,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.0; the README and release claim a locked 30 fps handheld at stock clocks across tested maps and 6 card battles, native deko3d rendering, audio, rumble and saves"
   }

@@ -29,6 +29,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Source archive only, no release and no playability report yet"
   }
 }

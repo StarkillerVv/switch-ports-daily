@@ -32,6 +32,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Source only v0.13.0, no prebuilt NRO; the prologue played on a real Mariko at 30 fps with menus, videos, sound and saves working, measured with a heavy overclock, the rest of the campaign untested"
   }
 }

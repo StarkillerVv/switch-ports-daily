@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Early v0.3.2 ships a prebuilt NRO; the README documents the complete 1997 campaign at a stable 60 or 30 fps with no reported booting problems"
   }

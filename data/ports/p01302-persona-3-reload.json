@@ -31,6 +31,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Playable at 30 fps at stock clocks per the author release post; frame generation to a stable 60 is a beta and off by default"
   }

@@ -29,6 +29,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "No GitHub releases; the web installer repo documents a first playable version that boots and plays on a real Switch with sound at 540p handheld, alpha, known issues listed"
   }
 }

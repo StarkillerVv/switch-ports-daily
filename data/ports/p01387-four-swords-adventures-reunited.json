@@ -31,6 +31,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Full release port-v4.0.0, but the Switch version was tested only in Ryujinx (menus, story, into a level), never on a real console, speed unknown"
   }
 }

@@ -28,6 +28,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Experimental fork with its own Switch branch; console tests run at about 7.85 base FPS per the project notes, no releases yet"
   }
 }

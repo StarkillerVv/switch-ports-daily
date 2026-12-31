@@ -28,6 +28,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "No releases; full Switch build instructions for an NRO with devkitPro and deko3d, earlier milestones ran on original Switch hardware but the latest build is verified on host and emulator only, experimental"
   }
 }

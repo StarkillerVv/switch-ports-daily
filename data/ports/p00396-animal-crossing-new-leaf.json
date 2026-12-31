@@ -31,6 +31,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "First release v0.1 ships a single FallenLeaf.zip installer asset, no direct NRO; the author reports testing on a real Switch docked and handheld and calls v0.1 a first version that may have errors"
   }
 }

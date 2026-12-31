@@ -31,6 +31,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Verified on real Switch hardware with gameplay screenshots, no frame rate or completable claim yet"
   }
 }

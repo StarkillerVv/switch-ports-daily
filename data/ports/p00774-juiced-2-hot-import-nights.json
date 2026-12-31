@@ -31,6 +31,7 @@
     "asset_hint": "juiced2-nx.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.0 ships a prebuilt NRO; locked 30 fps by default at 720p handheld and 1080p docked per the README; no playthrough report yet"
   }

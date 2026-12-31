@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Early v0.88.0 ships an NSP and NRO; the README works table marks car select through multi series races, controller, touch and gyro, music and SFX and a full lap with lap counter as working, with real hardware frame rate work"
   }

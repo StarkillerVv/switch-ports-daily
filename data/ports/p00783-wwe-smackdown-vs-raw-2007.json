@@ -32,6 +32,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Full release 1.1.1, matches played on a real Switch at 60 fps"
   }

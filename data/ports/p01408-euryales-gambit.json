@@ -27,6 +27,22 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Build it yourself only, no release; a player report says it runs well on a real console with saving and loading working, the whole game has not been checked"
+  },
+  "placement": {
+    "target_folder": "sdmc:/renpy",
+    "nro_name": "EuryalesGambit.nro",
+    "game_file_format": "single_named_file",
+    "required_files": [
+      "euryale.zip"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Layout stated in the port author's README (build output table): the user-built package is copied to the SD card root, placing the game archive at sdmc:/renpy/euryale.zip beside renpy/renpy_loader.nro, with the launcher at sdmc:/switch/EuryalesGambit.nro. There is no release; the package is built from the owner's Steam copy by the repo's build.sh, so the layout is README-evidenced but not release-verified."
+    ],
+    "evidence_sources": [
+      "port_readme_install_section"
+    ]
   }
 }

@@ -29,6 +29,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No releases and no playability report; the README warns its listed features do not all have the same level of finish"
   }
 }

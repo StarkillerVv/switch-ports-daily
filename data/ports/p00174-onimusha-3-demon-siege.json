@@ -30,6 +30,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Web installer builds the game from your own US disc; the author documents play at 60 fps in most places at stock clocks, with one named fight estimated near 50 fps"
   }

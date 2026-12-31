@@ -32,6 +32,7 @@
     "asset_hint": "gangstarrio_nx.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Experimental so loader; menu, gameplay, sound, camera, braking and radio worked on the author console, no completion or performance claim"
   }
 }

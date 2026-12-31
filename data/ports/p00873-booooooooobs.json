@@ -27,6 +27,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "No releases; build.sh builds an NRO from the reader own Steam copy, a README screenshot shows the game board running in the Switch port, no performance or completable claim"
   }
 }

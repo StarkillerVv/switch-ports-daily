@@ -27,6 +27,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "not-worthy",
     "hub_note": "Pre-development and infrastructure only per its own README: no game code, no NRO, no playable build and no device validation yet"
   }

@@ -32,6 +32,7 @@
     "format": "installer"
   },
   "files": {
+    "files_status": "own",
     "hub_note": "Full v1.0.0 release; the patcher builds a complete Switch player from the reader own PC copy, no performance or completion claim stated"
   }
 }

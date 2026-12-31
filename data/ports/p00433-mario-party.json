@@ -31,6 +31,7 @@
     "is_main": true
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Full release v0.1.5, Early"
   }
 }

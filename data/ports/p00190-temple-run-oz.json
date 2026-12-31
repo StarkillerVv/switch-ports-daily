@@ -27,6 +27,7 @@
     "format": "build"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "WIP Android loader; the README says the first builds are for testing on hardware and the game is not playable yet"
   }
 }

@@ -32,6 +32,7 @@
     "asset_hint": "ngb-startup.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Per its README it targets 720p at 60 fps in most scenes with overclock; the v1.03 notes say that version was not yet verified on real hardware and not all realtime cutscenes were replay-checked"
   }

@@ -31,6 +31,7 @@
     "asset_hint": "fr3_switch.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_note": "Early v0.3.0 ships a prebuilt NRO; the README claims a native deko3d renderer at 60 fps and true 16:9 widescreen, author claims only, no independent hardware report"
   }
 }

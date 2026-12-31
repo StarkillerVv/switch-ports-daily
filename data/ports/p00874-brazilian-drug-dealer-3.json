@@ -30,6 +30,7 @@
     "asset_hint": "bdd3-nx.nro"
   },
   "files": {
+    "files_status": "unknown",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.1.0, Playable, release ships a prebuilt bdd3-nx.nro"
   }

@@ -31,6 +31,7 @@
     "asset_hint": "brazuca-nx.nro"
   },
   "files": {
+    "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.2 ships a prebuilt NRO; the v1.0.2 notes fix SD card freezes during a match while recording a replay"
   }
