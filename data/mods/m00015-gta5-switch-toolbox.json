@@ -7,9 +7,7 @@
  "game_card": "port-gta-v",
  "ports": [
   "p00555",
-  "p00556",
-  "p00557",
-  "p00558"
+  "p00556"
  ],
  "author": "niceboat0",
  "needs": "A hacked Switch with the GTA V Switch port installed.",

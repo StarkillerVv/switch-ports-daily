@@ -16,7 +16,11 @@ A mod that works with a catalogued port is linked from both sides, by pid:
 - The mod file carries `game_card` (the game's card id) and `ports`, the pids of the ports it works with.
 - Each linked port's file in `data/ports/` carries a `mods` list with the m-pids of the mods that work with it. The list sits at the end of the port file and is omitted when a port has no mods.
 
-Linking is at game level: the mod is matched to a game by its `game` field (a trailing parenthetical is ignored when matching, so "Grand Theft Auto V (Switch port)" matches the Grand Theft Auto V card), and it links to every port on that game's card. A link can be narrowed to specific ports later by editing both sides together; the two sides must always agree.
+Linking starts at game level: the mod is matched to a game by its `game` field (a trailing parenthetical is ignored when matching, so "Grand Theft Auto V (Switch port)" matches the Grand Theft Auto V card), and it links to every port on that game's card. A link can be narrowed to specific ports later by editing both sides together; the two sides must always agree.
+
+Base-version rule (owner's ruling, 2026-12-31): a mod links only to ports whose base version it actually targets. When a game's ports are built from different base versions, the blanket card-level link is wrong: narrow the link to the ports the mod's own project evidence (its repo, its stated requirements, the title or build it installs into) shows it targets, and edit both sides together. For Grand Theft Auto V: the catalogued mods are PC-version mods, built for GTA5NX (the PC-source port, title 0100b00b51230000, build 2699), and the Xbox 360 based ports (gtav-nx and its derivatives) take none of them, unless a specific mod is proven from its own project evidence to target the 360 build. A mod whose target cannot be established from its own project evidence is flagged for the owner, never silently linked or unlinked.
+
+Known data defect (flagged 2026-12-31, not yet fixed): the four GTA V port files (p00555 to p00558) carry near-identical copied main-port text (author string, description, merged source_links), so a port file alone does not identify that port's own base version. Before linking a mod to any of them, establish the port's identity and base from its own repository and the catalogue card/export, not from the copied description.
 
 Two kinds of mod link to no port:
 

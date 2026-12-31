@@ -6,10 +6,7 @@
  "game": "Grand Theft Auto V (Switch port)",
  "game_card": "port-gta-v",
  "ports": [
-  "p00555",
-  "p00556",
-  "p00557",
-  "p00558"
+  "p00556"
  ],
  "author": "StarkillerVv",
  "needs": "The GTA5NX port.",
