@@ -9,7 +9,7 @@
   "description": "A Final Fantasy XI client for Switch, a fork of rubymatrix's xi-on-anything. It plays on private LandSandBoat servers with your own Final Fantasy XI install, and nothing from Square Enix is included. The Switch version is build-it-yourself with the PC builder; the public Switch releases so far are prereleases carrying only the settings app.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-xi.webp",
   "added": "2026-12-11",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/hasanzainul10/xi-on-3dswitch"
   ],

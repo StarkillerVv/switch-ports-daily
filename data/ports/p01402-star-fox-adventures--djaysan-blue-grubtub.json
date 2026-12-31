@@ -18,7 +18,7 @@
   "switch_release": "v1.0.9, 17 Dec 2026, release ships SFA-NX.nro plus a shader pack",
   "first_release": "2026-11-22",
   "latest_release": "2026-12-31",
-  "stars": 16,
+  "stars": 17,
   "port": {
     "pid": "p01402",
     "repo": "djaysan/blue-grubtub",

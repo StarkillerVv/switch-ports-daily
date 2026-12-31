@@ -19,7 +19,7 @@
   "switch_release": "v1.0.0, 25 Dec 2026, Playable, Installer; the release ships the installer source and the port source, and the installer builds the package from your own Xbox 360 copy; local multiplayer up to 4",
   "first_release": "2026-12-07",
   "latest_release": "2026-12-25",
-  "stars": 12,
+  "stars": 13,
   "port": {
     "pid": "p00226",
     "repo": "JohnJames29/Street12-NX",

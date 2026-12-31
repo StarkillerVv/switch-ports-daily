@@ -20,7 +20,7 @@
   "switch_release": "v0.20.26-beta.5, 22 Dec 2026, Early; the release ships Colony-NX-Installer.exe, a Windows installer that builds a personal package (RimWorld.nsp plus switch/RimWorld-NX/RimWorld.nro) from your own copy",
   "first_release": "2026-12-19",
   "latest_release": "2026-12-31",
-  "stars": 12,
+  "stars": 15,
   "port": {
     "pid": "p01018",
     "repo": "Lazzarov/Colony-NX",

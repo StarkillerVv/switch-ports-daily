@@ -19,7 +19,7 @@
   "switch_release": "v1.4.6, 31 Dec 2026, Playable; the release ships DBME2008-NX_v1.4.6_Switch_Release.zip",
   "first_release": "2026-12-31",
   "latest_release": "2026-12-31",
-  "stars": 0,
+  "stars": 1,
   "port": {
     "pid": "p01398",
     "repo": "Bonanno1234/DBME2008-NX",

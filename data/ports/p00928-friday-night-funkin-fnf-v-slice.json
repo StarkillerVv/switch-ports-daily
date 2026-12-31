@@ -8,7 +8,7 @@
   "description": "via HB App Store",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-friday-night-funkin-fnf-v-slice.webp",
   "added": "2026-11-16",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/leleletus/Funkin",
     "https://hb-app.store/switch/FNFVSliceNX"
@@ -17,9 +17,9 @@
   "status_full": "Released",
   "status_note": "playable",
   "method": "Unofficial source port",
-  "switch_release": "v1.2.0, 10 Dec 2026",
+  "switch_release": "v1.3.2, 31 Dec 2026",
   "first_release": "2026-10-20",
-  "latest_release": "2026-12-10",
+  "latest_release": "2026-12-31",
   "stars": 5,
   "port": {
     "pid": "p00928",
@@ -27,14 +27,14 @@
     "url": "https://github.com/leleletus/Funkin",
     "host": "github",
     "author": "leleletus",
-    "version": "v1.2.0",
-    "released": "2026-12-10",
+    "version": "v1.3.2",
+    "released": "2026-12-31",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.2.0, Released"
+    "hub_note": "Full release v1.3.2, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/Friday-Night-Funkin",

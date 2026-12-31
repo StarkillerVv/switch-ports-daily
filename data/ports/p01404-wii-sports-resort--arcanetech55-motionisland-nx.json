@@ -18,7 +18,7 @@
   "switch_release": "First release v1.5.0, 26 Dec 2026, Playable, Installer; the release ships wiisports-launcher.nro, and the web installer builds the game from your own disc",
   "first_release": "2026-12-26",
   "latest_release": "2026-12-30",
-  "stars": 27,
+  "stars": 28,
   "port": {
     "pid": "p01404",
     "repo": "ArcaneTech55/MotionIsland-NX",

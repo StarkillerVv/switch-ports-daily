@@ -26,7 +26,8 @@
     "url": "https://github.com/syhily/euphoria-switch",
     "host": "github",
     "author": "syhily",
-    "released": "2026-12-08",
+    "version": "v2.1.0",
+    "released": "2026-12-24",
     "is_main": true
   },
   "files": {

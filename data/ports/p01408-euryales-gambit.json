@@ -16,7 +16,7 @@
   "status_full": "WIP",
   "method": "Ren'Py port",
   "switch_release": "WIP, Build it yourself; no release, the repo build script builds the NRO from your own Steam copy with the Ren'Py Switch loader",
-  "stars": 0,
+  "stars": 1,
   "port": {
     "pid": "p01408",
     "repo": "dxmxlxtxxn/euryales-gambit-switch",

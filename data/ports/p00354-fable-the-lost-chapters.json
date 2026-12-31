@@ -19,7 +19,7 @@
   "switch_release": "v0.4.2, 29 Dec 2026, Early, Build it yourself; the releases ship source zips only; the recompiled code is generated on your own PC from your own XBE",
   "first_release": "2026-12-24",
   "latest_release": "2026-12-30",
-  "stars": 12,
+  "stars": 13,
   "port": {
     "pid": "p00354",
     "repo": "ip-xc/fable-nx",

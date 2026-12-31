@@ -20,7 +20,7 @@
   "switch_release": "v0.1.2-alpha, 30 Dec 2026, Early, Build it yourself; the prereleases ship no assets, you build from your own Xbox 360 copy",
   "first_release": "2026-12-25",
   "latest_release": "2026-12-31",
-  "stars": 2,
+  "stars": 6,
   "port": {
     "pid": "p01392",
     "repo": "themperr0r/ac1-nx",

@@ -8,7 +8,7 @@
   "description": "Native port from the F-Zero GX decompilation (libnx, deko3d). Per its README it now runs on a retail Switch from your own disc at 60 FPS at EFB scale 1 on stock clocks. Its first full release, v0.1.0 (25 Dec 2026), ships Switch build zips for the USA and PAL versions; v0.1.1 followed on 27 Dec 2026.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-f-zero-gx.webp",
   "added": "2026-11-30",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "source_links": [
     "https://github.com/Thaolia/FZeroGX-nx"
   ],

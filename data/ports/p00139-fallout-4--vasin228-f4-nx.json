@@ -8,7 +8,7 @@
   "genre2": "Open World",
   "description": "A native port of Fallout 4 PC 1.10.163 to Switch 1, AArch64 and libnx with Direct3D 11 translated to Vulkan through Mesa NVK, recompiled from community-decompiled C++ source, with game data read from the SD card. The README states plainly that the game does not boot yet and that no NSP will be published until it reaches the main menu and the start of gameplay. In the latest hardware test on a real Switch 1 on 26 Dec 2026, all 24,636 static constructors ran, WinMain was entered and the init chain was reached. Repo starred.",
   "added": "2026-12-26",
-  "updated": "2026-12-26",
+  "updated": "2026-12-30",
   "source_links": [
     "https://github.com/jose-guilherme93/diamondnx",
     "https://github.com/Vasin228/f4-nx"

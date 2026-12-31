@@ -8,7 +8,7 @@
   "description": "V0.1.10-alpha (prerelease), 24 Dec 2026, the PS4 Remastered version statically recompiled for Switch; the releases carry no assets by design, the repo's builder generates the package locally from your own PS4 dump (CUSA01623); its README status says playable, most of the game at 30 FPS.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-god-of-war-iii.webp",
   "added": "2026-12-10",
-  "updated": "2026-12-30",
+  "updated": "2026-12-24",
   "source_links": [
     "https://github.com/KaueSantosOFC/OlympusPort",
     "https://github.com/tbittech/gow3-nx"

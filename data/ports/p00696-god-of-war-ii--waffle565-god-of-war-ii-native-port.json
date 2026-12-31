@@ -20,7 +20,7 @@
   "switch_release": "1.4, 23 Nov 2026, release ships gow-nx.zip",
   "first_release": "2026-11-17",
   "latest_release": "2026-11-23",
-  "stars": 100,
+  "stars": 103,
   "port": {
     "pid": "p00696",
     "repo": "Waffle565/God-Of-War-II-Native-Port",

@@ -14,13 +14,15 @@
   "author": "alexyt2021es (Tenkaichi4-NX)",
   "status_full": "Released",
   "method": "Port",
-  "switch_release": "B14 Rev2, GitLab release",
+  "switch_release": "1.3, 30 Nov 2026, GitLab release",
   "first_release": "2026-11-20",
   "port": {
     "pid": "p00090",
     "url": "https://gitlab.com/alexyt2021es/Tenkaichi4-NX",
     "host": "gitlab",
     "author": "alexyt2021es",
+    "version": "1.3",
+    "released": "2026-11-30",
     "is_main": true
   },
   "files": {

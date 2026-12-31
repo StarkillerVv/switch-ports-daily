@@ -33,7 +33,7 @@
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.0, Released"
+    "hub_note": "Full release 1.0.1, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/rehatched-nx",
