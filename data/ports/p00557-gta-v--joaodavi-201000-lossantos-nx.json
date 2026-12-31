@@ -28,9 +28,5 @@
     "host": "github",
     "author": "JoaoDavi-201000",
     "format": "build"
-  },
-  "mods": [
-    "m00017",
-    "m00018"
-  ]
+  }
 }

@@ -28,9 +28,5 @@
     "host": "github",
     "author": "imnotsharingmyname",
     "format": "build"
-  },
-  "mods": [
-    "m00017",
-    "m00018"
-  ]
+  }
 }
