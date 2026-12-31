@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch Ports Daily - White Icon</title>
+<link rel="manifest" href="manifest-white.webmanifest">
+<meta name="theme-color" content="#08080a">
+<link rel="apple-touch-icon" href="icons/icon-white-180.png">
+<style>
+  body { background:#08080a; color:#f5f5f5; font-family: system-ui, sans-serif; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; margin:0; text-align:center; }
+  img { width:180px; height:180px; }
+  a { color:#ffa25e; }
+</style>
+<script>
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
+  setTimeout(function () { location.replace('catalogue.html'); }, 1500);
+</script>
+</head>
+<body>
+<img src="icons/icon-white-512.png" alt="Switch Ports Daily">
+<p>Opening the catalogue...<br><a href="catalogue.html">Tap here if it does not open</a></p>
+<p>To install the white icon version: open this page in Chrome, then use the menu and choose "Install app".</p>
+</body>
+</html>
