@@ -1,0 +1,19 @@
+{
+ "pid": "m00076",
+ "id": "mod-infinifusion",
+ "name": "Infinifusion",
+ "group": "Shin Megami Tensei V: Vengeance",
+ "game": "Shin Megami Tensei V: Vengeance",
+ "author": "mugenrei",
+ "needs": "Shin Megami Tensei V: Vengeance 1.0.3 on Switch 1 with Atmosphere.",
+ "status": "Released",
+ "version": "2026.0453",
+ "release": "2026.0453, 27 Dec 2026",
+ "added": "2026-12-20",
+ "checked": "2026-12-30",
+ "description": "Mod loader for Shin Megami Tensei V: Vengeance: loads JSON mods that change stats, skills, fusions, names, cameras and demon sizes, and Lua mods that script reactions to the game, so mods no longer fight over the same game tables.",
+ "source_link": "https://github.com/mugenrei/infinifusion",
+ "source_links": [
+  "https://github.com/mugenrei/infinifusion"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "pid": "m00012",
+ "id": "mod-scripthookv-nx",
+ "name": "ScriptHookV-NX",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Geekmaxxer",
+ "needs": "The GTA V Switch port, title 0100b00b51230000.",
+ "version": "v1.4.1 Preview",
+ "release": "v1.4.1 Preview, 25 Oct 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Mod framework and runtime that lets native NRO plugin mods run in GTA V on Switch.",
+ "source_link": "https://github.com/Geekmaxxer/ScriptHookV-NX/releases",
+ "source_links": [
+  "https://github.com/Geekmaxxer/ScriptHookV-NX/releases"
+ ]
+}

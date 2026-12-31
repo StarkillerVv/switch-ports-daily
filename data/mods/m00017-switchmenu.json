@@ -1,0 +1,24 @@
+{
+ "pid": "m00017",
+ "id": "mod-switchmenu",
+ "name": "SwitchMenu",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Unknown",
+ "needs": "The GTA V Switch port.",
+ "status": "Released",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "A mod menu for the GTA V Switch port, seen in community gameplay videos and builds. Distributed through Discord, no standalone release found yet.",
+ "source_link": "https://discord.gg/AFJJbt8Hrz",
+ "source_links": [
+  "https://discord.gg/AFJJbt8Hrz"
+ ]
+}

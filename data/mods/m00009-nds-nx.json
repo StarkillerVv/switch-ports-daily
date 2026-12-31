@@ -1,0 +1,20 @@
+{
+ "pid": "m00009",
+ "id": "mod-nds-nx",
+ "name": "nds-nx",
+ "group": "Multi-game tools",
+ "game": "Nintendo DS games on Switch 1 (multi-game)",
+ "scope": "multi-game",
+ "author": "toxicUnicorn",
+ "needs": "Your own dumped DS games and a hacked Switch 1",
+ "status": "Released",
+ "version": "v1.0.4",
+ "release": "v1.0.4, Dec 27, 2026",
+ "added": "2026-12-22",
+ "checked": "2026-12-30",
+ "description": "Static recompilation tool that turns your own Nintendo DS game dumps into native Switch NROs (ARM to C++ to AArch64, deko3d via the ndskit runtime), the DS analogue of 3ds-nx above. The v1.0.4 release (Dec 27, 2026) ships a Windows installer, nds-nx-1.0.4-setup.exe, that builds the NRO from your own dump.",
+ "source_link": "https://github.com/toxicUnicorn/nds-nx",
+ "source_links": [
+  "https://github.com/toxicUnicorn/nds-nx"
+ ]
+}

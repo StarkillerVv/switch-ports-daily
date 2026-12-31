@@ -1,0 +1,20 @@
+{
+ "pid": "m00004",
+ "id": "mod-edizon-se",
+ "name": "EdiZon-SE",
+ "group": "Multi-game tools",
+ "game": "Any Switch game (multi-game)",
+ "scope": "multi-game",
+ "author": "tomvita",
+ "needs": "A hacked Switch",
+ "status": "Released",
+ "version": "3.8.37a",
+ "release": "3.8.37a",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Save editor and memory trainer, the maintained fork of WerWolv's EdiZon. Edits saves, applies cheats and searches memory values live in game, with bookmark and pointer chain search.",
+ "source_link": "https://github.com/tomvita/EdiZon-SE",
+ "source_links": [
+  "https://github.com/tomvita/EdiZon-SE"
+ ]
+}

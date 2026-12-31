@@ -1,0 +1,19 @@
+{
+ "pid": "m00041",
+ "id": "mod-totk-save-editor",
+ "name": "ToTK Save Editor",
+ "group": "The Legend of Zelda: Tears of the Kingdom",
+ "game": "The Legend of Zelda: Tears of the Kingdom",
+ "author": "electrotamp",
+ "needs": "A hacked Switch with Tears of the Kingdom.",
+ "status": "Released",
+ "version": "v1.1.0",
+ "release": "v1.1.0, 26 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Native Switch homebrew save editor for Tears of the Kingdom: edit player stats, pouch capacity, inventory items and horses, and import Autobuild blueprints.",
+ "source_link": "https://github.com/electrotamp/ToTK-Save-Editor-App",
+ "source_links": [
+  "https://github.com/electrotamp/ToTK-Save-Editor-App"
+ ]
+}

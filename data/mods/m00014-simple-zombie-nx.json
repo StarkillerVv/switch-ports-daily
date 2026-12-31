@@ -1,0 +1,26 @@
+{
+ "pid": "m00014",
+ "id": "mod-simple-zombie-nx",
+ "name": "Simple-Zombie-NX",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Je11yb0ne",
+ "needs": "The GTA V Switch port. Its two .nsc files are added into script_rel.rpf with an RPF editor.",
+ "status": "Early",
+ "version": "v0.45-preview",
+ "release": "v0.45-preview, 24 Sep 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Zombie apocalypse survival mod for the GTA V Switch port in SanScript: infection system, zombie variants, camps, recruitable survivors, looting and vehicle repair.",
+ "source_link": "https://github.com/Je11yb0ne/Simple-Zombie-NX",
+ "source_links": [
+  "https://github.com/Je11yb0ne/Simple-Zombie-NX"
+ ]
+}

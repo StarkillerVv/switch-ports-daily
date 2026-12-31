@@ -1,0 +1,19 @@
+{
+ "pid": "m00057",
+ "id": "mod-mp1r-rando-code-edits",
+ "name": "MP1R Rando Code Edits",
+ "group": "Metroid Prime Remastered",
+ "game": "Metroid Prime Remastered",
+ "author": "CraftyBoss",
+ "needs": "Metroid Prime Remastered on Switch.",
+ "status": "Early",
+ "version": "dev build",
+ "release": "dev build, 1 Oct 2024",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Randomizer code edits module for Metroid Prime Remastered.",
+ "source_link": "https://github.com/CraftyBoss/MP1R-Rando-CodeEdits",
+ "source_links": [
+  "https://github.com/CraftyBoss/MP1R-Rando-CodeEdits"
+ ]
+}

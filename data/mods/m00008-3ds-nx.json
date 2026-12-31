@@ -1,0 +1,20 @@
+{
+ "pid": "m00008",
+ "id": "mod-3ds-nx",
+ "name": "3ds-nx",
+ "group": "Multi-game tools",
+ "game": "Nintendo 3DS games on Switch 1 (multi-game)",
+ "scope": "multi-game",
+ "author": "Olmectron",
+ "needs": "Your own dumped 3DS games and a hacked Switch 1",
+ "status": "Early",
+ "version": "v0.7.3",
+ "release": "v0.7.3, Dec 11, 2026",
+ "added": "2026-12-15",
+ "checked": "2026-12-30",
+ "description": "Static recompilation tool that turns your own dumped 3DS game into a native Switch 1 NRO (deko3d or OpenGL renderer), with support for updates, DLC, mods, texture packs, amiibo and local multiplayer. The latest stable release is v0.7.3 (Dec 11, 2026); a v0.8.3 prerelease followed on Dec 13, 2026.",
+ "source_link": "https://github.com/Olmectron/3ds-nx",
+ "source_links": [
+  "https://github.com/Olmectron/3ds-nx"
+ ]
+}

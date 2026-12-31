@@ -1,0 +1,19 @@
+{
+ "pid": "m00047",
+ "id": "mod-isaac-switch-mod-runtime",
+ "name": "Isaac Switch Mod Runtime",
+ "group": "The Binding of Isaac: Repentance",
+ "game": "The Binding of Isaac: Repentance",
+ "author": "granule256",
+ "needs": "The Binding of Isaac: Repentance on Switch (the NX version).",
+ "status": "Released",
+ "version": "v2.1.2",
+ "release": "v2.1.2, 23 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Compatibility layer that runs PC Lua mods for The Binding of Isaac: Repentance on Switch, with a mod menu, APIs, resource loading and compatibility fixes.",
+ "source_link": "https://github.com/granule256/isaac-mod-runtime",
+ "source_links": [
+  "https://github.com/granule256/isaac-mod-runtime"
+ ]
+}

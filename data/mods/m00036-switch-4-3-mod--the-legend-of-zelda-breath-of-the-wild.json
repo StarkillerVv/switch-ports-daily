@@ -1,0 +1,19 @@
+{
+ "pid": "m00036",
+ "id": "mod-switch-4-3-mod--the-legend-of-zelda-breath-of-the-wild",
+ "name": "Switch 4:3 Mod",
+ "group": "The Legend of Zelda: Breath of the Wild",
+ "game": "The Legend of Zelda: Breath of the Wild",
+ "author": "PyroDonkey",
+ "needs": "Breath of the Wild 1.6.0 or 1.9.0 on Switch 1.",
+ "status": "Released",
+ "version": "v1.1.0",
+ "release": "v1.1.0, 11 Dec 2026",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Native 4:3 aspect ratio mod for Breath of the Wild.",
+ "source_link": "https://github.com/PyroDonkey/switch-4x3-mods",
+ "source_links": [
+  "https://github.com/PyroDonkey/switch-4x3-mods"
+ ]
+}

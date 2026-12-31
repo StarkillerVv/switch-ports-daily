@@ -1,0 +1,26 @@
+{
+ "pid": "m00019",
+ "id": "mod-openallinteriorsnx",
+ "name": "OpenAllInteriorsNX",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "StarkillerVv",
+ "needs": "The GTA5NX port.",
+ "status": "Early",
+ "version": "shvnx-slice1",
+ "release": "shvnx-slice1, 13 Dec 2026",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Opens all interiors in GTA V on Switch.",
+ "source_link": "https://github.com/StarkillerVv/OpenAllInteriorsNX",
+ "source_links": [
+  "https://github.com/StarkillerVv/OpenAllInteriorsNX"
+ ]
+}

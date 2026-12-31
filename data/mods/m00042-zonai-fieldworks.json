@@ -1,0 +1,19 @@
+{
+ "pid": "m00042",
+ "id": "mod-zonai-fieldworks",
+ "name": "Zonai Fieldworks",
+ "group": "The Legend of Zelda: Tears of the Kingdom",
+ "game": "The Legend of Zelda: Tears of the Kingdom",
+ "author": "HanSoloBlaster",
+ "needs": "Tears of the Kingdom on Switch 1, installed through TKMM or Atmosphere.",
+ "status": "Early",
+ "version": "v0.9.20",
+ "release": "v0.9.20, 16 Dec 2026",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Eight gameplay mods combined into a single code slot, so they can all run together.",
+ "source_link": "https://gamebanana.com/mods/739060",
+ "source_links": [
+  "https://gamebanana.com/mods/739060"
+ ]
+}

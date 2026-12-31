@@ -1,0 +1,27 @@
+{
+ "pid": "m00010",
+ "id": "mod-t5-nx-mods",
+ "name": "T5-NX-Mods",
+ "group": "Call of Duty: Black Ops (OpenBLOPS-NX)",
+ "game": "Call of Duty: Black Ops (OpenBLOPS-NX)",
+ "game_card": "port-call-of-duty-black-ops",
+ "ports": [
+  "p00013",
+  "p00014"
+ ],
+ "author": "Geekmaxxer",
+ "needs": "The OpenBLOPS-NX Switch port of Call of Duty: Black Ops.",
+ "status": "Released",
+ "version": "v1.1.0 and zms-v1.1",
+ "release": "v1.1.0 and zms-v1.1, 26 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "QoL engine mods and animated textures for Black Ops on Switch, plus a Solo Zombies match save and load system (ZMS) shipped as an NRO.\n\nOn the compressed-nsp branch, Bap also ships the packer tools that build a compressed NSP install of the port, plus a mods pack with ZMSaver, Animated Camos v3.1 and 13 custom maps and mods. Source and packer: github.com/Geekmaxxer/T5-NX-Mods/tree/compressed-nsp. The NSP is the port executable only, you still need your own game files. Game NSPs (Switch 1 and 2, about 10.4 GiB): Google Drive. Mods Pack (about 11.0 GiB): Google Drive.",
+ "source_link": "https://github.com/Geekmaxxer/T5-NX-Mods",
+ "source_links": [
+  "https://github.com/Geekmaxxer/T5-NX-Mods/tree/compressed-nsp",
+  "https://drive.google.com/file/d/1QUfT7Z8APb5lTn40VYWNNW6LoSZDDslw/view?usp=sharing",
+  "https://drive.google.com/file/d/1KSBx9xrqPsoTOI-Lopg5uOZxK24I13Fr/view?usp=sharing",
+  "https://github.com/Geekmaxxer/T5-NX-Mods"
+ ]
+}

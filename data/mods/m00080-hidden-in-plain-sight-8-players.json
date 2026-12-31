@@ -1,0 +1,19 @@
+{
+ "pid": "m00080",
+ "id": "mod-hidden-in-plain-sight-8-players",
+ "name": "Hidden in Plain Sight: 8 Players",
+ "group": "Hidden in Plain Sight",
+ "game": "Hidden in Plain Sight",
+ "author": "brendongl",
+ "needs": "Hidden in Plain Sight for Switch with update v1.0.1 installed, with Atmosphere.",
+ "status": "Early",
+ "version": "v0.1.0",
+ "release": "v0.1.0, 25 Dec 2026",
+ "added": "2026-12-25",
+ "checked": "2026-12-30",
+ "description": "Unofficial patch that raises local play in the Switch version from 4 to 8 controllers in all seven modes, with join, score and results layouts rebuilt for eight players.",
+ "source_link": "https://github.com/brendongl/hidden-in-plain-sight-8-players",
+ "source_links": [
+  "https://github.com/brendongl/hidden-in-plain-sight-8-players"
+ ]
+}

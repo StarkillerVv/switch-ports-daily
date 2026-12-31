@@ -1,0 +1,19 @@
+{
+ "pid": "m00071",
+ "id": "mod-srpe-graphics-menu-unlocker",
+ "name": "SRPE Graphics Menu Unlocker",
+ "group": "Slime Rancher: Plortable Edition",
+ "game": "Slime Rancher: Plortable Edition",
+ "author": "Aspirata",
+ "needs": "Slime Rancher: Plortable Edition on Switch (update v393216) and Atmosphere CFW",
+ "status": "Early",
+ "version": "R1",
+ "release": "R1, Dec 13, 2026",
+ "added": "2026-12-14",
+ "checked": "2026-12-30",
+ "description": "IPS patch that unlocks the hidden graphics settings menu, with separate Handheld and Docked profiles and a finer render scale slider.",
+ "source_link": "https://gbatemp.net/threads/slime-rancher-plortable-edition-graphics-menu-unlocker.687533/",
+ "source_links": [
+  "https://gbatemp.net/threads/slime-rancher-plortable-edition-graphics-menu-unlocker.687533/"
+ ]
+}

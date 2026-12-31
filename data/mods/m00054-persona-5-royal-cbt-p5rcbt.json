@@ -1,0 +1,19 @@
+{
+ "pid": "m00054",
+ "id": "mod-persona-5-royal-cbt-p5rcbt",
+ "name": "Persona 5 Royal CBT (p5rcbt)",
+ "group": "Persona 5 Royal",
+ "game": "Persona 5 Royal",
+ "author": "Raytwo",
+ "needs": "Persona 5 Royal on Switch.",
+ "status": "Early",
+ "version": "v0.1.0",
+ "release": "v0.1.0, 5 Sep 2025",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Mod support and file replacement for Persona 5 Royal on Switch.",
+ "source_link": "https://github.com/Raytwo/p5rcbt",
+ "source_links": [
+  "https://github.com/Raytwo/p5rcbt"
+ ]
+}

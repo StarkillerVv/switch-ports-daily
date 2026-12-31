@@ -1,0 +1,17 @@
+{
+ "pid": "m00051",
+ "id": "mod-look-outside-spanish-translation",
+ "name": "Look Outside Spanish Translation",
+ "group": "Look Outside",
+ "game": "Look Outside",
+ "author": "rayzegarra",
+ "needs": "Look Outside base version on Switch (title 01004C80299B6000), installed through Atmosphere romfs.",
+ "status": "Early",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Spanish translation patch for the Switch version of Look Outside, adapted from the community PC translation, translating menus, items, weapons and dialogue.",
+ "source_link": "https://gbatemp.net/threads/look-outside-traduccion-al-espanol-switch.686668/",
+ "source_links": [
+  "https://gbatemp.net/threads/look-outside-traduccion-al-espanol-switch.686668/"
+ ]
+}

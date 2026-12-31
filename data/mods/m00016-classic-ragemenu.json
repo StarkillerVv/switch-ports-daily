@@ -1,0 +1,24 @@
+{
+ "pid": "m00016",
+ "id": "mod-classic-ragemenu",
+ "name": "Classic ragemenu",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "maritoguionyo",
+ "needs": "The GTA V Switch port. Installed into the ragemenu script slot, easiest through the Toolbox.",
+ "status": "Early",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "The classic ragemenu mod menu (.nsc) for the GTA V Switch port, opened with L + D-pad Down. Distributed bundled inside the Toolbox releases, with no standalone repo.",
+ "source_link": "https://github.com/niceboat0/GTA5-Switch-Toolbox",
+ "source_links": [
+  "https://github.com/niceboat0/GTA5-Switch-Toolbox"
+ ]
+}

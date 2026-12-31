@@ -1,0 +1,18 @@
+{
+ "pid": "m00029",
+ "id": "mod-ctgp-deluxe",
+ "name": "CTGP Deluxe",
+ "group": "Mario Kart 8 Deluxe",
+ "game": "Mario Kart 8 Deluxe",
+ "author": "CTGP Deluxe Team",
+ "needs": "Modded Switch, Mario Kart 8 Deluxe updated to 3.0.3, no other MK8D mods installed.",
+ "version": "1.1.1",
+ "release": "1.1.1, 23 Mar 2025",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Custom track pack adding 14 new cups and 56 custom tracks plus a remix soundtrack.",
+ "source_link": "https://www.ctgpdx.com/download",
+ "source_links": [
+  "https://www.ctgpdx.com/download"
+ ]
+}

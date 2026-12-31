@@ -1,0 +1,19 @@
+{
+ "pid": "m00048",
+ "id": "mod-isaac-switch-mods",
+ "name": "Isaac Switch Mods",
+ "group": "The Binding of Isaac: Repentance",
+ "game": "The Binding of Isaac: Repentance",
+ "author": "imivani",
+ "needs": "The Binding of Isaac: Repentance on Switch.",
+ "status": "Released",
+ "version": "v1.0.0",
+ "release": "v1.0.0, 19 Oct 2026",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Mod pack with a balance addon for Isaac on Switch.",
+ "source_link": "https://github.com/imivani/isaac-switch-mods",
+ "source_links": [
+  "https://github.com/imivani/isaac-switch-mods"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "pid": "m00037",
+ "id": "mod-pokeswitch",
+ "name": "Pokeswitch",
+ "group": "Pokemon series (Switch)",
+ "game": "Pokemon Sword and Shield, Brilliant Diamond and Shining Pearl, Legends: Arceus, Scarlet and Violet, Legends: Z-A",
+ "author": "absrdm",
+ "needs": "Modded Switch, launched through the Homebrew Launcher with title override.",
+ "version": "7.1.0",
+ "release": "7.1.0, 10 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Native Pokemon save editor on Switch, with editing, cloning, hyperboxes and PK file import and export.",
+ "source_link": "https://github.com/absrdm/Pokeswitch/releases",
+ "source_links": [
+  "https://github.com/absrdm/Pokeswitch/releases"
+ ]
+}

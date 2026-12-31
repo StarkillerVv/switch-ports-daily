@@ -1,0 +1,19 @@
+{
+ "pid": "m00072",
+ "id": "mod-bringus-menu--portal",
+ "name": "Bringus Menu",
+ "group": "Portal",
+ "game": "Portal",
+ "author": "Bringus Studios",
+ "needs": "Portal (Portal: Companion Collection) on Switch 1 with Atmosphere, and your own dumped game files.",
+ "status": "Early",
+ "version": "v0.1",
+ "release": "v0.1, 9 Jul 2022",
+ "added": "2026-12-17",
+ "checked": "2026-12-30",
+ "description": "Mod menu for Portal on Switch: a modded main menu with a final boss warp that unlocks all levels, three custom map slots, a hidden developer test map, an early portal gun, plus timescale and sv_cheats options.",
+ "source_link": "https://github.com/BringusStudios/portal1bringusmenu",
+ "source_links": [
+  "https://github.com/BringusStudios/portal1bringusmenu"
+ ]
+}

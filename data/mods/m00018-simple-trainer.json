@@ -1,0 +1,20 @@
+{
+ "pid": "m00018",
+ "id": "mod-simple-trainer",
+ "name": "Simple Trainer",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Unknown",
+ "needs": "The GTA V Switch port.",
+ "status": "WIP",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "A trainer menu for the GTA V Switch port, seen in community gameplay videos and builds. Seen in community builds of the port. No standalone release found yet, link to come."
+}

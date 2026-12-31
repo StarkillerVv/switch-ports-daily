@@ -1,0 +1,19 @@
+{
+ "pid": "m00049",
+ "id": "mod-pokemon-compass",
+ "name": "Pokemon Compass",
+ "group": "Pokemon Scarlet and Violet",
+ "game": "Pokemon Scarlet and Violet",
+ "author": "Aria Seri, Kas Seri",
+ "needs": "Pokemon Scarlet or Violet version 4.0.0 on a hacked Switch, firmware 20.0.1 to 20.3.0.",
+ "status": "Released",
+ "version": "2.1.1.1",
+ "release": "2.1.1.1, 10 Nov 2025",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Complete overhaul mod for Pokemon Scarlet and Violet: reworked trainers, raids and progression, no version exclusives, and every HOME Pokemon obtainable in game.",
+ "source_link": "https://www.nexusmods.com/pokemonscarletandviolet/mods/21/",
+ "source_links": [
+  "https://www.nexusmods.com/pokemonscarletandviolet/mods/21/"
+ ]
+}

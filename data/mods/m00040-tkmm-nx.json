@@ -1,0 +1,19 @@
+{
+ "pid": "m00040",
+ "id": "mod-tkmm-nx",
+ "name": "TKMM-NX",
+ "group": "The Legend of Zelda: Tears of the Kingdom",
+ "game": "The Legend of Zelda: Tears of the Kingdom",
+ "author": "TKMM-Team",
+ "needs": "A hacked Switch with Tears of the Kingdom. The Switch build of the TotK Mod Manager runs on the console itself through its own Linux environment.",
+ "status": "Released",
+ "version": "v2.2.4",
+ "release": "v2.2.4, 30 Nov 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "On-console version of the TotK Mod Manager: installs, merges and manages Tears of the Kingdom mods directly on the Switch.",
+ "source_link": "https://github.com/TKMM-Team/TKMM-NX",
+ "source_links": [
+  "https://github.com/TKMM-Team/TKMM-NX"
+ ]
+}

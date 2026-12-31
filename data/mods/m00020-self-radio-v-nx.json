@@ -1,0 +1,26 @@
+{
+ "pid": "m00020",
+ "id": "mod-self-radio-v-nx",
+ "name": "Self Radio V NX",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Geekmaxxer",
+ "needs": "The GTA5NX Switch port.",
+ "status": "Released",
+ "version": "v1.4",
+ "release": "v1.4",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "NSO mod that brings back the Self Radio station from the PC version of GTA V. Add your own music files (MP3, WAV, M4A, FLAC, AAC) and play them on the radio wheel, with track details shown on the wheel and shuffle, next and previous controls added to the audio settings.",
+ "source_link": "https://www.mediafire.com/folder/9yiqt8dps36zv/SelfRadioV-NX",
+ "source_links": [
+  "https://www.mediafire.com/folder/9yiqt8dps36zv/SelfRadioV-NX"
+ ]
+}

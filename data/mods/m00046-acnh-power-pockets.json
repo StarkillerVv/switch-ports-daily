@@ -1,0 +1,19 @@
+{
+ "pid": "m00046",
+ "id": "mod-acnh-power-pockets",
+ "name": "ACNH Power Pockets",
+ "group": "Animal Crossing: New Horizons",
+ "game": "Animal Crossing: New Horizons",
+ "author": "chatelp",
+ "needs": "Animal Crossing: New Horizons 3.0.x on a Switch with Atmosphere, launched by title override, back up the save first.",
+ "status": "Released",
+ "version": "1.6.0",
+ "release": "1.6.0, 22 Dec 2026",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "On-console pocket editor for Animal Crossing: New Horizons: edits pocket slots, Bells, Nook Miles and the house loan on the console itself, with catalogue list import over local Wi-Fi.",
+ "source_link": "https://github.com/chatelp/ACNH-Power-Pockets",
+ "source_links": [
+  "https://github.com/chatelp/ACNH-Power-Pockets"
+ ]
+}

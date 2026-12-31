@@ -1,0 +1,19 @@
+{
+ "pid": "m00005",
+ "id": "mod-dbi",
+ "name": "DBI",
+ "group": "Multi-game tools",
+ "game": "Any Switch game (multi-game)",
+ "scope": "multi-game",
+ "author": "rashevskyv (duckbill)",
+ "needs": "A hacked Switch",
+ "status": "Released",
+ "release": "912",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Title manager and installer. Installs homebrew and your own game backups over USB, network or SD, manages installed titles, and its MTP responder makes the Switch show up on a PC like a drive.",
+ "source_link": "https://github.com/rashevskyv/DBI",
+ "source_links": [
+  "https://github.com/rashevskyv/DBI"
+ ]
+}

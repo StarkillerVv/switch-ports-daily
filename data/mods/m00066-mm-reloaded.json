@@ -1,0 +1,27 @@
+{
+ "pid": "m00066",
+ "id": "mod-mm-reloaded",
+ "name": "MM-Reloaded",
+ "group": "Zelda: Majora's Mask, 2 Ship 2 Harkinian",
+ "game": "Zelda: Majora's Mask, 2 Ship 2 Harkinian",
+ "game_card": "port-zelda-majora-s-mask-2-ship-2-harkinian",
+ "ports": [
+  "p00533",
+  "p00534",
+  "p00535",
+  "p00536",
+  "p00537"
+ ],
+ "author": "GhostlyDark",
+ "needs": "2 Ship 2 Harkinian (Majora's Mask) on Switch 1.",
+ "status": "Released",
+ "version": "v11.0.2",
+ "release": "v11.0.2, 16 Feb 2026",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "UHD texture pack for Majora's Mask; the release's 2 Ship pack (v11.0.3) runs in the Switch port.",
+ "source_link": "https://github.com/GhostlyDark/MM-Reloaded",
+ "source_links": [
+  "https://github.com/GhostlyDark/MM-Reloaded"
+ ]
+}

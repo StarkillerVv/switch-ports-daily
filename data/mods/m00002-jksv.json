@@ -1,0 +1,20 @@
+{
+ "pid": "m00002",
+ "id": "mod-jksv",
+ "name": "JKSV",
+ "group": "Multi-game tools",
+ "game": "Any Switch game (multi-game)",
+ "scope": "multi-game",
+ "author": "J-D-K",
+ "needs": "A hacked Switch",
+ "status": "Released",
+ "version": "12/02/2025",
+ "release": "12/02/2025",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "The scene standard save manager. Backs up, restores and extracts save data for any game, per user profile, straight on the console. The first tool most people install next to their ports.",
+ "source_link": "https://github.com/J-D-K/JKSV",
+ "source_links": [
+  "https://github.com/J-D-K/JKSV"
+ ]
+}

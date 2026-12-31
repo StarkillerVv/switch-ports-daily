@@ -1,0 +1,19 @@
+{
+ "pid": "m00075",
+ "id": "mod-ff-resonance-switch-mods",
+ "name": "FF Resonance Switch Mods",
+ "group": "Final Fantasy Resonance",
+ "game": "Final Fantasy Resonance",
+ "author": "Unr3leas3d",
+ "needs": "Final Fantasy Resonance v1.0.1 on Switch 1 with Atmosphere.",
+ "status": "Released",
+ "version": "v1.0.0",
+ "release": "v1.0.0, 27 Dec 2026",
+ "added": "2026-12-28",
+ "checked": "2026-12-30",
+ "description": "60 FPS and native resolution patches for Final Fantasy Resonance on Switch, shipped as two LayeredFS style zips, one for the frame rate and one for the resolution.",
+ "source_link": "https://github.com/Unr3leas3d/ff-resonance-switch-mods",
+ "source_links": [
+  "https://github.com/Unr3leas3d/ff-resonance-switch-mods"
+ ]
+}

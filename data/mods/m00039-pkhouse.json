@@ -1,0 +1,19 @@
+{
+ "pid": "m00039",
+ "id": "mod-pkhouse",
+ "name": "pkHouse",
+ "group": "Pokemon series (Switch)",
+ "game": "Pokemon series (Switch)",
+ "author": "Insektaure",
+ "needs": "A Switch with Atmosphere and a supported Pokemon game (Lets Go, Sword and Shield, Brilliant Diamond and Shining Pearl, Legends Arceus, Scarlet and Violet, Legends Z-A).",
+ "status": "Released",
+ "version": "2.3.6",
+ "release": "2.3.6, 23 Dec 2026",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "A Pokemon bank and GTS tool for Switch: store, manage and trade Pokemon across the Switch Pokemon games from one homebrew app.",
+ "source_link": "https://github.com/Insektaure/pkHouse",
+ "source_links": [
+  "https://github.com/Insektaure/pkHouse"
+ ]
+}

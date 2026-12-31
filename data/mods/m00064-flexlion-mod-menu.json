@@ -1,0 +1,18 @@
+{
+ "pid": "m00064",
+ "id": "mod-flexlion-mod-menu",
+ "name": "Flexlion Mod Menu",
+ "group": "Splatoon 3",
+ "game": "Splatoon 3",
+ "author": "nvnprogram",
+ "needs": "Splatoon 3 (latest game version) on Switch 1 with Atmosphere.",
+ "status": "Early",
+ "release": "Unversioned, 19 Nov 2026",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Mod menu for Splatoon 3 with camera tools, visual effects, custom ink shaders and environment tweaks.",
+ "source_link": "https://gamebanana.com/wips/70362",
+ "source_links": [
+  "https://gamebanana.com/wips/70362"
+ ]
+}

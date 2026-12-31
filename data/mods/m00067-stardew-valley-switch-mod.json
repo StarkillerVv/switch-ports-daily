@@ -1,0 +1,24 @@
+{
+ "pid": "m00067",
+ "id": "mod-stardew-valley-switch-mod",
+ "name": "Stardew Valley Switch Mod",
+ "group": "Stardew Valley",
+ "game": "Stardew Valley",
+ "game_card": "port-stardew-valley",
+ "ports": [
+  "p01037",
+  "p01038"
+ ],
+ "author": "Banana418-D",
+ "needs": "Stardew Valley 1.6.15.13 on Switch 1.",
+ "status": "Released",
+ "version": "v1.13.1",
+ "release": "v1.13.1, 10 Dec 2026",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Native mod for Stardew Valley on Switch: automation, a tractor, map markers, a 48-slot backpack and extra HUD info.",
+ "source_link": "https://github.com/Banana418-D/stardew-switch-mod",
+ "source_links": [
+  "https://github.com/Banana418-D/stardew-switch-mod"
+ ]
+}

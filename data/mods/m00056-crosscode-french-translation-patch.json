@@ -1,0 +1,19 @@
+{
+ "pid": "m00056",
+ "id": "mod-crosscode-french-translation-patch",
+ "name": "CrossCode French Translation Patch",
+ "group": "CrossCode",
+ "game": "CrossCode",
+ "author": "THZoria",
+ "needs": "CrossCode on Switch.",
+ "status": "Released",
+ "version": "1.5.0",
+ "release": "1.5.0, 17 Jun 2026",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "French translation patch for CrossCode.",
+ "source_link": "https://github.com/THZoria/French-CC-Switch",
+ "source_links": [
+  "https://github.com/THZoria/French-CC-Switch"
+ ]
+}

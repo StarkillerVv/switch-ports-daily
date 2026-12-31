@@ -1,0 +1,19 @@
+{
+ "pid": "m00060",
+ "id": "mod-betterbedrock-nx",
+ "name": "BetterBedrock NX",
+ "group": "Minecraft (Bedrock Edition)",
+ "game": "Minecraft (Bedrock Edition, official Switch release)",
+ "author": "TomasUribe",
+ "needs": "Minecraft (Bedrock) for Switch and a Microsoft account, Atmosphere with emuMMC, Minecraft 1.26.44 exactly for Vibrant Visuals, overclock for Vibrant Visuals.",
+ "status": "Released",
+ "version": "v2.0.0",
+ "release": "v2.0.0, 6 Oct 2026",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Minecraft Bedrock toolkit for modded Switch: fixes Microsoft sign-in, lets the player join their own Bedrock or Geyser server, and unlocks Vibrant Visuals on Switch 1 with Fast, Balanced and Quality profiles.",
+ "source_link": "https://github.com/TomasUribe/betterbedrock-nx",
+ "source_links": [
+  "https://github.com/TomasUribe/betterbedrock-nx"
+ ]
+}

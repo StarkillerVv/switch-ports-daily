@@ -1,0 +1,19 @@
+{
+ "pid": "m00053",
+ "id": "mod-cobalt",
+ "name": "Cobalt",
+ "group": "Fire Emblem Engage",
+ "game": "Fire Emblem Engage",
+ "author": "Raytwo",
+ "needs": "Fire Emblem Engage on Switch.",
+ "status": "Released",
+ "version": "v1.31.0",
+ "release": "v1.31.0, 18 Aug 2026",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Mod framework and loader for Fire Emblem Engage.",
+ "source_link": "https://github.com/Raytwo/Cobalt",
+ "source_links": [
+  "https://github.com/Raytwo/Cobalt"
+ ]
+}

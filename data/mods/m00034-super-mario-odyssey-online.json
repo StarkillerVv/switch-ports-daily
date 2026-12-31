@@ -1,0 +1,18 @@
+{
+ "pid": "m00034",
+ "id": "mod-super-mario-odyssey-online",
+ "name": "Super Mario Odyssey Online",
+ "group": "Super Mario Odyssey",
+ "game": "Super Mario Odyssey",
+ "author": "CraftyBoss",
+ "needs": "Modded Switch, Super Mario Odyssey version 1.0.0.",
+ "version": "v1.4.0",
+ "release": "v1.4.0, 27 Sep 2023",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Online multiplayer mod for up to 10 players, with a Hide and Seek mode and shared Moon collection.",
+ "source_link": "https://github.com/CraftyBoss/SuperMarioOdysseyOnline/releases",
+ "source_links": [
+  "https://github.com/CraftyBoss/SuperMarioOdysseyOnline/releases"
+ ]
+}

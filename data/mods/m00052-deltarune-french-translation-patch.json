@@ -1,0 +1,19 @@
+{
+ "pid": "m00052",
+ "id": "mod-deltarune-french-translation-patch",
+ "name": "Deltarune French Translation Patch",
+ "group": "Deltarune",
+ "game": "Deltarune",
+ "author": "THZoria",
+ "needs": "Deltarune on a hacked Switch, installed as an Atmosphere LayeredFS mod.",
+ "status": "Released",
+ "version": "4.5",
+ "release": "4.5, 15 Jun 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "French translation patch for Deltarune on Nintendo Switch, delivered as a LayeredFS mod.",
+ "source_link": "https://github.com/THZoria/deltarune_fr_switch",
+ "source_links": [
+  "https://github.com/THZoria/deltarune_fr_switch"
+ ]
+}

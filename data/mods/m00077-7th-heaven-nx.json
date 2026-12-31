@@ -1,0 +1,23 @@
+{
+ "pid": "m00077",
+ "id": "mod-7th-heaven-nx",
+ "name": "7th Heaven NX",
+ "group": "Final Fantasy VII",
+ "game": "Final Fantasy VII",
+ "game_card": "port-final-fantasy-vii",
+ "ports": [
+  "p00738"
+ ],
+ "author": "ppkantorski",
+ "needs": "Final Fantasy VII for Switch with update 1.0.3_5 and your own game dump, a PC to run the tool, and Atmosphere on the Switch.",
+ "status": "Released",
+ "version": "v1.1.9",
+ "release": "v1.1.9, Dec 20, 2026",
+ "added": "2026-12-22",
+ "checked": "2026-12-30",
+ "description": "A PC tool that installs 7th Heaven and FFNx PC mods on Final Fantasy VII for Switch: it converts the mods into the formats the Switch version reads and builds an Atmosphere LayeredFS pack, with patches for 60 FPS, widescreen, HD shaders and more.",
+ "source_link": "https://github.com/ppkantorski/7th-Heaven-NX",
+ "source_links": [
+  "https://github.com/ppkantorski/7th-Heaven-NX"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "pid": "m00006",
+ "id": "mod-usb-botbase-switch-botbase-mcp",
+ "name": "USB-Botbase + Switch Botbase MCP",
+ "group": "Multi-game tools",
+ "game": "Any Switch game (multi-game)",
+ "scope": "multi-game",
+ "author": "fishguy6564 and makp0 (on olliz0r's sys-botbase)",
+ "needs": "A hacked Switch and a PC",
+ "status": "Early",
+ "version": "v0.2.0",
+ "release": "v0.2.0",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Lets a PC, or an AI assistant over MCP, drive a real Switch: button presses, screenshots, memory reads and SD file transfer over USB. Built for testing ports and mods without touching the console. The USB-Botbase sysmodule runs on the console, the switch-botbase-mcp server runs on the PC.",
+ "source_link": "https://github.com/fishguy6564/USB-Botbase",
+ "source_links": [
+  "https://github.com/fishguy6564/USB-Botbase",
+  "https://github.com/makp0/switch-botbase-mcp"
+ ]
+}

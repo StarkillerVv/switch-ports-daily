@@ -1,0 +1,18 @@
+{
+ "pid": "m00033",
+ "id": "mod-luminescent-platinum",
+ "name": "Luminescent Platinum",
+ "group": "Pokemon Brilliant Diamond and Shining Pearl",
+ "game": "Pokemon Brilliant Diamond and Shining Pearl",
+ "author": "Team Luminescent",
+ "needs": "Game version 1.3.0 only, modded Switch with Atmosphere.",
+ "version": "2.2F",
+ "release": "2.2F, 10 Jun 2025",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "ROM hack with an expanded storyline, rebalanced Pokemon, trainers and items, and over 500 Pokemon to catch.",
+ "source_link": "https://www.nexusmods.com/pokemonbdsp/mods/1/",
+ "source_links": [
+  "https://www.nexusmods.com/pokemonbdsp/mods/1/"
+ ]
+}

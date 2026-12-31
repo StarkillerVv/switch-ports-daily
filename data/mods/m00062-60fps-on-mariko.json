@@ -1,0 +1,17 @@
+{
+ "pid": "m00062",
+ "id": "mod-60fps-on-mariko",
+ "name": "60fps on Mariko",
+ "group": "Pikmin 4",
+ "game": "Pikmin 4 (official Switch release)",
+ "author": "clebbington",
+ "needs": "Pikmin 4 v1.1.1 on a modded Mariko Switch with overclock headroom.",
+ "status": "Early",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "An Atmosphere-ready .ips patch that raises the Pikmin 4 frame rate cap to 60 on real Mariko hardware.",
+ "source_link": "https://gamebanana.com/mods/753789",
+ "source_links": [
+  "https://gamebanana.com/mods/753789"
+ ]
+}

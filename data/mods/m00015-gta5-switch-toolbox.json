@@ -1,0 +1,26 @@
+{
+ "pid": "m00015",
+ "id": "mod-gta5-switch-toolbox",
+ "name": "GTA5-Switch-Toolbox",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "niceboat0",
+ "needs": "A hacked Switch with the GTA V Switch port installed.",
+ "status": "Released",
+ "version": "v7.3.0",
+ "release": "v7.3.0, 24 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Toolbox NRO for the GTA V Switch port: DLC manager, .nsc script mod installer, graphics presets, and one-click install of its builtin mods (MEGATARD, classic ragemenu, HotCoffee with or without the zombie mod).",
+ "source_link": "https://github.com/niceboat0/GTA5-Switch-Toolbox",
+ "source_links": [
+  "https://github.com/niceboat0/GTA5-Switch-Toolbox"
+ ]
+}

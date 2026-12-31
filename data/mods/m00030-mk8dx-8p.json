@@ -1,0 +1,19 @@
+{
+ "pid": "m00030",
+ "id": "mod-mk8dx-8p",
+ "name": "mk8dx-8p",
+ "group": "Mario Kart 8 Deluxe",
+ "game": "Mario Kart 8 Deluxe",
+ "author": "LorenzoMorelli",
+ "needs": "Mario Kart 8 Deluxe 4.0.1 on Switch 1 with Atmosphere (exlaunch module).",
+ "status": "Early",
+ "version": "v0.3.0",
+ "release": "v0.3.0, 10 Dec 2026",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Adds 5 to 8 player local split-screen to Mario Kart 8 Deluxe.",
+ "source_link": "https://github.com/LorenzoMorelli/mk8dx-8p",
+ "source_links": [
+  "https://github.com/LorenzoMorelli/mk8dx-8p"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "pid": "m00059",
+ "id": "mod-oot-reloaded",
+ "name": "OoT Reloaded",
+ "group": "Zelda: Ocarina of Time, Ship of Harkinian",
+ "game": "Zelda: Ocarina of Time, Ship of Harkinian",
+ "game_card": "port-zelda-ocarina-of-time-ship-of-harkinian",
+ "ports": [
+  "p00538",
+  "p00539"
+ ],
+ "author": "GhostlyDark",
+ "needs": "The Ship of Harkinian port.",
+ "status": "Released",
+ "version": "v11.0.0",
+ "release": "v11.0.0, 13 Apr 2025",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "UHD texture pack with a Ship of Harkinian O2R build that runs on Switch.",
+ "source_link": "https://github.com/GhostlyDark/OoT-Reloaded",
+ "source_links": [
+  "https://github.com/GhostlyDark/OoT-Reloaded"
+ ]
+}

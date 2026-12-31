@@ -1,0 +1,640 @@
+{
+ "format": "porthubnx-mod-files-index",
+ "generated": "2026-12-31",
+ "counts": {
+  "mods": 85,
+  "linked_to_ports": 18,
+  "multi_game": 9,
+  "official_game_only": 58
+ },
+ "mods": [
+  {
+   "pid": "m00001",
+   "file": "m00001-recompnx.json",
+   "name": "RecompNX",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00002",
+   "file": "m00002-jksv.json",
+   "name": "JKSV",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00003",
+   "file": "m00003-checkpoint.json",
+   "name": "Checkpoint",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00004",
+   "file": "m00004-edizon-se.json",
+   "name": "EdiZon-SE",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00005",
+   "file": "m00005-dbi.json",
+   "name": "DBI",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00006",
+   "file": "m00006-usb-botbase-switch-botbase-mcp.json",
+   "name": "USB-Botbase + Switch Botbase MCP",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00007",
+   "file": "m00007-ounce2nx.json",
+   "name": "Ounce2NX",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00008",
+   "file": "m00008-3ds-nx.json",
+   "name": "3ds-nx",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00009",
+   "file": "m00009-nds-nx.json",
+   "name": "nds-nx",
+   "group": "Multi-game tools"
+  },
+  {
+   "pid": "m00010",
+   "file": "m00010-t5-nx-mods.json",
+   "name": "T5-NX-Mods",
+   "group": "Call of Duty: Black Ops (OpenBLOPS-NX)",
+   "game_card": "port-call-of-duty-black-ops",
+   "ports": [
+    "p00013",
+    "p00014"
+   ]
+  },
+  {
+   "pid": "m00011",
+   "file": "m00011-megatard-menu.json",
+   "name": "MEGATARD Menu",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00012",
+   "file": "m00012-scripthookv-nx.json",
+   "name": "ScriptHookV-NX",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00013",
+   "file": "m00013-hotcoffee-nx.json",
+   "name": "HotCoffee-NX",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00014",
+   "file": "m00014-simple-zombie-nx.json",
+   "name": "Simple-Zombie-NX",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00015",
+   "file": "m00015-gta5-switch-toolbox.json",
+   "name": "GTA5-Switch-Toolbox",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00016",
+   "file": "m00016-classic-ragemenu.json",
+   "name": "Classic ragemenu",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00017",
+   "file": "m00017-switchmenu.json",
+   "name": "SwitchMenu",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00018",
+   "file": "m00018-simple-trainer.json",
+   "name": "Simple Trainer",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00019",
+   "file": "m00019-openallinteriorsnx.json",
+   "name": "OpenAllInteriorsNX",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00020",
+   "file": "m00020-self-radio-v-nx.json",
+   "name": "Self Radio V NX",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00021",
+   "file": "m00021-rpf-radio-editor.json",
+   "name": "RPF Radio Editor",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00022",
+   "file": "m00022-gta5switch-gameconfig-updater.json",
+   "name": "GTA5Switch GameConfig Updater",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00023",
+   "file": "m00023-lspdnx.json",
+   "name": "LSPDNX",
+   "group": "Grand Theft Auto V (gta5nx)",
+   "game_card": "port-gta-v",
+   "ports": [
+    "p00555",
+    "p00556",
+    "p00557",
+    "p00558"
+   ]
+  },
+  {
+   "pid": "m00024",
+   "file": "m00024-grand-theft-auto-iii-the-definitive-edition-graphics-options-mod.json",
+   "name": "Grand Theft Auto III - The Definitive Edition - Graphics / Options Mod",
+   "group": "Grand Theft Auto III: The Definitive Edition"
+  },
+  {
+   "pid": "m00025",
+   "file": "m00025-grand-theft-auto-vice-city-the-definitive-edition-graphics-and-options-mod.json",
+   "name": "Grand Theft Auto Vice City - The Definitive Edition Graphics and Options Mod",
+   "group": "Grand Theft Auto: Vice City: The Definitive Edition"
+  },
+  {
+   "pid": "m00026",
+   "file": "m00026-grand-theft-auto-san-andreas-the-definitive-edition-graphics-and-options-mod.json",
+   "name": "Grand Theft Auto San Andreas - The Definitive Edition - Graphics and Options Mod",
+   "group": "Grand Theft Auto: San Andreas: The Definitive Edition"
+  },
+  {
+   "pid": "m00027",
+   "file": "m00027-hewdraw-remix-hdr.json",
+   "name": "HewDraw Remix (HDR)",
+   "group": "Super Smash Bros. Ultimate"
+  },
+  {
+   "pid": "m00028",
+   "file": "m00028-arcropolis.json",
+   "name": "ARCropolis",
+   "group": "Super Smash Bros. Ultimate"
+  },
+  {
+   "pid": "m00029",
+   "file": "m00029-ctgp-deluxe.json",
+   "name": "CTGP Deluxe",
+   "group": "Mario Kart 8 Deluxe"
+  },
+  {
+   "pid": "m00030",
+   "file": "m00030-mk8dx-8p.json",
+   "name": "mk8dx-8p",
+   "group": "Mario Kart 8 Deluxe"
+  },
+  {
+   "pid": "m00031",
+   "file": "m00031-mk8dx-8p-tomasuribe.json",
+   "name": "mk8dx-8p (TomasUribe)",
+   "group": "Mario Kart 8 Deluxe"
+  },
+  {
+   "pid": "m00032",
+   "file": "m00032-mk8dx-8p-ctgp.json",
+   "name": "mk8dx-8p-ctgp",
+   "group": "Mario Kart 8 Deluxe"
+  },
+  {
+   "pid": "m00033",
+   "file": "m00033-luminescent-platinum.json",
+   "name": "Luminescent Platinum",
+   "group": "Pokemon Brilliant Diamond and Shining Pearl"
+  },
+  {
+   "pid": "m00034",
+   "file": "m00034-super-mario-odyssey-online.json",
+   "name": "Super Mario Odyssey Online",
+   "group": "Super Mario Odyssey"
+  },
+  {
+   "pid": "m00035",
+   "file": "m00035-rune.json",
+   "name": "RUNE",
+   "group": "The Legend of Zelda: Breath of the Wild"
+  },
+  {
+   "pid": "m00036",
+   "file": "m00036-switch-4-3-mod--the-legend-of-zelda-breath-of-the-wild.json",
+   "name": "Switch 4:3 Mod",
+   "group": "The Legend of Zelda: Breath of the Wild"
+  },
+  {
+   "pid": "m00037",
+   "file": "m00037-pokeswitch.json",
+   "name": "Pokeswitch",
+   "group": "Pokemon series (Switch)"
+  },
+  {
+   "pid": "m00038",
+   "file": "m00038-legends-z-a-debug-menu.json",
+   "name": "Legends Z-A Debug Menu",
+   "group": "Pokemon series (Switch)"
+  },
+  {
+   "pid": "m00039",
+   "file": "m00039-pkhouse.json",
+   "name": "pkHouse",
+   "group": "Pokemon series (Switch)"
+  },
+  {
+   "pid": "m00040",
+   "file": "m00040-tkmm-nx.json",
+   "name": "TKMM-NX",
+   "group": "The Legend of Zelda: Tears of the Kingdom"
+  },
+  {
+   "pid": "m00041",
+   "file": "m00041-totk-save-editor.json",
+   "name": "ToTK Save Editor",
+   "group": "The Legend of Zelda: Tears of the Kingdom"
+  },
+  {
+   "pid": "m00042",
+   "file": "m00042-zonai-fieldworks.json",
+   "name": "Zonai Fieldworks",
+   "group": "The Legend of Zelda: Tears of the Kingdom"
+  },
+  {
+   "pid": "m00043",
+   "file": "m00043-master-cycle-zero.json",
+   "name": "Master Cycle Zero",
+   "group": "The Legend of Zelda: Tears of the Kingdom"
+  },
+  {
+   "pid": "m00044",
+   "file": "m00044-zelda-totk-ukrainian-translation.json",
+   "name": "Zelda TotK Ukrainian Translation",
+   "group": "The Legend of Zelda: Tears of the Kingdom"
+  },
+  {
+   "pid": "m00045",
+   "file": "m00045-acnh-60-fps-speedfix.json",
+   "name": "ACNH 60 FPS + SpeedFix",
+   "group": "Animal Crossing: New Horizons"
+  },
+  {
+   "pid": "m00046",
+   "file": "m00046-acnh-power-pockets.json",
+   "name": "ACNH Power Pockets",
+   "group": "Animal Crossing: New Horizons"
+  },
+  {
+   "pid": "m00047",
+   "file": "m00047-isaac-switch-mod-runtime.json",
+   "name": "Isaac Switch Mod Runtime",
+   "group": "The Binding of Isaac: Repentance"
+  },
+  {
+   "pid": "m00048",
+   "file": "m00048-isaac-switch-mods.json",
+   "name": "Isaac Switch Mods",
+   "group": "The Binding of Isaac: Repentance"
+  },
+  {
+   "pid": "m00049",
+   "file": "m00049-pokemon-compass.json",
+   "name": "Pokemon Compass",
+   "group": "Pokemon Scarlet and Violet"
+  },
+  {
+   "pid": "m00050",
+   "file": "m00050-xenoblade-3-re-translation-patch-unburger.json",
+   "name": "Xenoblade 3 Re-translation Patch (UNBURGER)",
+   "group": "Xenoblade Chronicles 3"
+  },
+  {
+   "pid": "m00051",
+   "file": "m00051-look-outside-spanish-translation.json",
+   "name": "Look Outside Spanish Translation",
+   "group": "Look Outside"
+  },
+  {
+   "pid": "m00052",
+   "file": "m00052-deltarune-french-translation-patch.json",
+   "name": "Deltarune French Translation Patch",
+   "group": "Deltarune"
+  },
+  {
+   "pid": "m00053",
+   "file": "m00053-cobalt.json",
+   "name": "Cobalt",
+   "group": "Fire Emblem Engage"
+  },
+  {
+   "pid": "m00054",
+   "file": "m00054-persona-5-royal-cbt-p5rcbt.json",
+   "name": "Persona 5 Royal CBT (p5rcbt)",
+   "group": "Persona 5 Royal"
+  },
+  {
+   "pid": "m00055",
+   "file": "m00055-undertale-french-translation-patch.json",
+   "name": "Undertale French Translation Patch",
+   "group": "Undertale"
+  },
+  {
+   "pid": "m00056",
+   "file": "m00056-crosscode-french-translation-patch.json",
+   "name": "CrossCode French Translation Patch",
+   "group": "CrossCode"
+  },
+  {
+   "pid": "m00057",
+   "file": "m00057-mp1r-rando-code-edits.json",
+   "name": "MP1R Rando Code Edits",
+   "group": "Metroid Prime Remastered"
+  },
+  {
+   "pid": "m00058",
+   "file": "m00058-kingdomunlocked.json",
+   "name": "KingdomUnlocked",
+   "group": "MySims Kingdom"
+  },
+  {
+   "pid": "m00059",
+   "file": "m00059-oot-reloaded.json",
+   "name": "OoT Reloaded",
+   "group": "Zelda: Ocarina of Time, Ship of Harkinian",
+   "game_card": "port-zelda-ocarina-of-time-ship-of-harkinian",
+   "ports": [
+    "p00538",
+    "p00539"
+   ]
+  },
+  {
+   "pid": "m00060",
+   "file": "m00060-betterbedrock-nx.json",
+   "name": "BetterBedrock NX",
+   "group": "Minecraft (Bedrock Edition)"
+  },
+  {
+   "pid": "m00061",
+   "file": "m00061-xenoblade-2-retranslation-patch-unburger.json",
+   "name": "Xenoblade 2 Retranslation Patch (UNBURGER)",
+   "group": "Xenoblade Chronicles 2"
+  },
+  {
+   "pid": "m00062",
+   "file": "m00062-60fps-on-mariko.json",
+   "name": "60fps on Mariko",
+   "group": "Pikmin 4"
+  },
+  {
+   "pid": "m00063",
+   "file": "m00063-switch-4-3-mod--super-mario-bros-wonder.json",
+   "name": "Switch 4:3 Mod",
+   "group": "Super Mario Bros. Wonder"
+  },
+  {
+   "pid": "m00064",
+   "file": "m00064-flexlion-mod-menu.json",
+   "name": "Flexlion Mod Menu",
+   "group": "Splatoon 3"
+  },
+  {
+   "pid": "m00065",
+   "file": "m00065-hkdebugmenu.json",
+   "name": "HKDebugMenu",
+   "group": "Hollow Knight"
+  },
+  {
+   "pid": "m00066",
+   "file": "m00066-mm-reloaded.json",
+   "name": "MM-Reloaded",
+   "group": "Zelda: Majora's Mask, 2 Ship 2 Harkinian",
+   "game_card": "port-zelda-majora-s-mask-2-ship-2-harkinian",
+   "ports": [
+    "p00533",
+    "p00534",
+    "p00535",
+    "p00536",
+    "p00537"
+   ]
+  },
+  {
+   "pid": "m00067",
+   "file": "m00067-stardew-valley-switch-mod.json",
+   "name": "Stardew Valley Switch Mod",
+   "group": "Stardew Valley",
+   "game_card": "port-stardew-valley",
+   "ports": [
+    "p01037",
+    "p01038"
+   ]
+  },
+  {
+   "pid": "m00068",
+   "file": "m00068-silent-virtues-rdr-mod-menu.json",
+   "name": "Silent Virtues RDR Mod Menu",
+   "group": "Red Dead Redemption"
+  },
+  {
+   "pid": "m00069",
+   "file": "m00069-miitopia-but-harder.json",
+   "name": "Miitopia But Harder",
+   "group": "Miitopia"
+  },
+  {
+   "pid": "m00070",
+   "file": "m00070-jackbox-online-patch.json",
+   "name": "Jackbox Online Patch",
+   "group": "Jackbox Party Packs"
+  },
+  {
+   "pid": "m00071",
+   "file": "m00071-srpe-graphics-menu-unlocker.json",
+   "name": "SRPE Graphics Menu Unlocker",
+   "group": "Slime Rancher: Plortable Edition"
+  },
+  {
+   "pid": "m00072",
+   "file": "m00072-bringus-menu--portal.json",
+   "name": "Bringus Menu",
+   "group": "Portal"
+  },
+  {
+   "pid": "m00073",
+   "file": "m00073-bringus-menu--portal-2.json",
+   "name": "Bringus Menu",
+   "group": "Portal 2"
+  },
+  {
+   "pid": "m00074",
+   "file": "m00074-final-fantasy-resonance-pt-br-translation.json",
+   "name": "Final Fantasy Resonance PT-BR Translation",
+   "group": "Final Fantasy Resonance"
+  },
+  {
+   "pid": "m00075",
+   "file": "m00075-ff-resonance-switch-mods.json",
+   "name": "FF Resonance Switch Mods",
+   "group": "Final Fantasy Resonance"
+  },
+  {
+   "pid": "m00076",
+   "file": "m00076-infinifusion.json",
+   "name": "Infinifusion",
+   "group": "Shin Megami Tensei V: Vengeance"
+  },
+  {
+   "pid": "m00077",
+   "file": "m00077-7th-heaven-nx.json",
+   "name": "7th Heaven NX",
+   "group": "Final Fantasy VII",
+   "game_card": "port-final-fantasy-vii",
+   "ports": [
+    "p00738"
+   ]
+  },
+  {
+   "pid": "m00078",
+   "file": "m00078-let-s-sing-2026-qol-mod.json",
+   "name": "Let's Sing 2026 QoL Mod",
+   "group": "Let's Sing 2026"
+  },
+  {
+   "pid": "m00079",
+   "file": "m00079-twewy-final-remix-controller-mod.json",
+   "name": "TWEWY Final Remix Controller Mod",
+   "group": "The World Ends with You: Final Remix"
+  },
+  {
+   "pid": "m00080",
+   "file": "m00080-hidden-in-plain-sight-8-players.json",
+   "name": "Hidden in Plain Sight: 8 Players",
+   "group": "Hidden in Plain Sight"
+  },
+  {
+   "pid": "m00081",
+   "file": "m00081-elsa-modloader.json",
+   "name": "ELSA - Modloader",
+   "group": "Nintendo Switch Sports"
+  },
+  {
+   "pid": "m00082",
+   "file": "m00082-switch-4-3-mod--pokemon-sword-and-shield.json",
+   "name": "Switch 4:3 Mod",
+   "group": "Pokemon Sword and Shield"
+  },
+  {
+   "pid": "m00083",
+   "file": "m00083-mikumikuswitchplugin.json",
+   "name": "MikuMikuSwitchPlugin",
+   "group": "Hatsune Miku: Project DIVA Mega Mix"
+  },
+  {
+   "pid": "m00084",
+   "file": "m00084-8-player-overhaul.json",
+   "name": "8 Player Overhaul!",
+   "group": "Super Mario 3D World + Bowser's Fury"
+  },
+  {
+   "pid": "m00085",
+   "file": "m00085-tokimeki-memorial-forever-with-you-emotional-english-translation.json",
+   "name": "Tokimeki Memorial: Forever with You Emotional English Translation",
+   "group": "Tokimeki Memorial: Forever with You Emotional"
+  }
+ ]
+}

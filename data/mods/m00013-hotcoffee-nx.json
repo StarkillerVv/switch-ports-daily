@@ -1,0 +1,26 @@
+{
+ "pid": "m00013",
+ "id": "mod-hotcoffee-nx",
+ "name": "HotCoffee-NX",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Je11yb0ne",
+ "needs": "The GTA V Switch port. Its two .nsc scripts install into script_rel.rpf inside update2.rpf with an RPF editor.",
+ "status": "Released",
+ "version": "v1.0",
+ "release": "v1.0, 27 Sep 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "SanScript port of the Hot Coffee mod for the GTA V Switch port, with its own in-game menu.",
+ "source_link": "https://github.com/Je11yb0ne/HotCoffee-NX",
+ "source_links": [
+  "https://github.com/Je11yb0ne/HotCoffee-NX"
+ ]
+}

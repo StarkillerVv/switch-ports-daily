@@ -1,0 +1,19 @@
+{
+ "pid": "m00073",
+ "id": "mod-bringus-menu--portal-2",
+ "name": "Bringus Menu",
+ "group": "Portal 2",
+ "game": "Portal 2",
+ "author": "Bringus Studios",
+ "needs": "Portal 2 (Portal: Companion Collection) on Switch 1 with Atmosphere, and your own dumped game files.",
+ "status": "Early",
+ "version": "v0.3",
+ "release": "v0.3, 7 Jul 2022",
+ "added": "2026-12-17",
+ "checked": "2026-12-30",
+ "description": "Mod menu for Portal 2 on Switch: a modded main menu with hidden developer maps, sv_cheats and an FPS counter, a powerup mode with rockets, turret spawning, god mode and noclip for both players in co-op, and advanced audio and video settings.",
+ "source_link": "https://github.com/BringusStudios/portal2bringusmenu",
+ "source_links": [
+  "https://github.com/BringusStudios/portal2bringusmenu"
+ ]
+}

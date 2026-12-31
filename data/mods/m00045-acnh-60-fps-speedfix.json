@@ -1,0 +1,19 @@
+{
+ "pid": "m00045",
+ "id": "mod-acnh-60-fps-speedfix",
+ "name": "ACNH 60 FPS + SpeedFix",
+ "group": "Animal Crossing: New Horizons",
+ "game": "Animal Crossing: New Horizons",
+ "author": "tmouh",
+ "needs": "Animal Crossing: New Horizons on a hacked Switch, installed as a romfs mod.",
+ "status": "Released",
+ "version": "v1.4.6",
+ "release": "v1.4.6, 30 Nov 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "60 FPS mod for Animal Crossing: New Horizons with a speed fix so game logic runs at the correct pace at the higher frame rate, with 45 FPS and 120 FPS variants included.",
+ "source_link": "https://github.com/tmouh/acnh-60fps",
+ "source_links": [
+  "https://github.com/tmouh/acnh-60fps"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "pid": "m00084",
+ "id": "mod-8-player-overhaul",
+ "name": "8 Player Overhaul!",
+ "group": "Super Mario 3D World + Bowser's Fury",
+ "game": "Super Mario 3D World + Bowser's Fury",
+ "author": "IdleClimber",
+ "needs": "Super Mario 3D World + Bowser's Fury update 1.2.2 on Switch 1 with Atmosphere. Online and local wireless play are noted as unstable.",
+ "status": "Early",
+ "version": "v1.0B",
+ "release": "v1.0B, 28 Dec 2026",
+ "added": "2026-12-28",
+ "checked": "2026-12-30",
+ "description": "Expands 3D World and Bowser's Fury to 8 players, with extra playable characters (including Rosalina from the start and a work-in-progress Bowser Jr.), per-character abilities, the Bowser's Fury camera in 3D World stages and vice versa, a cutscene menu and a cheats menu. A public beta: the Bowser's Fury side is still alpha in places.",
+ "source_link": "https://gamebanana.com/mods/764885",
+ "source_links": [
+  "https://gamebanana.com/mods/764885"
+ ]
+}

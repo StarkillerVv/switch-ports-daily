@@ -1,0 +1,19 @@
+{
+ "pid": "m00050",
+ "id": "mod-xenoblade-3-re-translation-patch-unburger",
+ "name": "Xenoblade 3 Re-translation Patch (UNBURGER)",
+ "group": "Xenoblade Chronicles 3",
+ "game": "Xenoblade Chronicles 3",
+ "author": "UNBURGER team",
+ "needs": "Xenoblade Chronicles 3 version 3.0.0 with all DLC on a hacked Switch, Japanese voices recommended.",
+ "status": "Early",
+ "version": "0.5.0",
+ "release": "0.5.0, 5 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Complete re-translation of Xenoblade Chronicles 3 from the original Japanese script, covering the main story, the A New Future DLC, quests and NPC dialogue, with original names and terminology restored.",
+ "source_link": "https://gbatemp.net/threads/xenoblade-3-re-translation-patch.668705/",
+ "source_links": [
+  "https://gbatemp.net/threads/xenoblade-3-re-translation-patch.668705/"
+ ]
+}

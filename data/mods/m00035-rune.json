@@ -1,0 +1,18 @@
+{
+ "pid": "m00035",
+ "id": "mod-rune",
+ "name": "RUNE",
+ "group": "The Legend of Zelda: Breath of the Wild",
+ "game": "The Legend of Zelda: Breath of the Wild",
+ "author": "tderop",
+ "needs": "Modded Switch with Atmosphere.",
+ "version": "0.1.0",
+ "release": "0.1.0, 30 Nov 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Native save editor for Breath of the Wild on Switch, editing rupees, hearts, stamina, inventory and equipment.",
+ "source_link": "https://github.com/tderop/RUNE/releases",
+ "source_links": [
+  "https://github.com/tderop/RUNE/releases"
+ ]
+}

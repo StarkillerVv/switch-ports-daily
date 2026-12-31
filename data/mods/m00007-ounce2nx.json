@@ -1,0 +1,20 @@
+{
+ "pid": "m00007",
+ "id": "mod-ounce2nx",
+ "name": "Ounce2NX",
+ "group": "Multi-game tools",
+ "game": "Switch 2 games on Switch 1 (multi-game)",
+ "scope": "multi-game",
+ "author": "traumzip",
+ "needs": "Your own Switch 2 game dumps and prod.keys, a Linux PC (Windows works through WSL2), and a hacked Switch 1 with Atmosphère and an NSP installer",
+ "status": "Early",
+ "version": "v0.1.8",
+ "release": "v0.1.8, Dec 28, 2026",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Plays your own Switch 2 game dumps natively on a Switch 1. The desktop app takes a dump's exefs and romfs folders (or a .nup file), builds an installable NSP for the game, converts its shaders for the Switch 1 GPU, and copies everything to the console. Work in progress: Pokopia, Mario Tennis Fever and Fast Fusion are the tested games so far, other games are untested. You need your own dumped copy of each game.",
+ "source_link": "https://github.com/traumzip/Ounce2NX",
+ "source_links": [
+  "https://github.com/traumzip/Ounce2NX"
+ ]
+}

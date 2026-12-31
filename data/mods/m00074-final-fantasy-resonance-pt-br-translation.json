@@ -1,0 +1,19 @@
+{
+ "pid": "m00074",
+ "id": "mod-final-fantasy-resonance-pt-br-translation",
+ "name": "Final Fantasy Resonance PT-BR Translation",
+ "group": "Final Fantasy Resonance",
+ "game": "Final Fantasy Resonance",
+ "author": "mineirinhodev",
+ "needs": "Final Fantasy Resonance on Switch 1 with Atmosphere.",
+ "status": "Released",
+ "version": "v1.0",
+ "release": "v1.0, 14 Nov 2026",
+ "added": "2026-12-17",
+ "checked": "2026-12-30",
+ "description": "Unofficial Brazilian Portuguese translation of Final Fantasy Resonance: interface, menus, items, techniques, tutorials, quests and all story dialogue (20,103 translated texts), installed as a LayeredFS romfs patch.",
+ "source_link": "https://github.com/mineirinhodev/final-fantasy-resonance-ptbr",
+ "source_links": [
+  "https://github.com/mineirinhodev/final-fantasy-resonance-ptbr"
+ ]
+}

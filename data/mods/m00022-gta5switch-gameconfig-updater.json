@@ -1,0 +1,26 @@
+{
+ "pid": "m00022",
+ "id": "mod-gta5switch-gameconfig-updater",
+ "name": "GTA5Switch GameConfig Updater",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Geekmaxxer",
+ "needs": "A PC and the GTA V Switch port.",
+ "status": "Early",
+ "version": "v0.2",
+ "release": "v0.2",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "PC companion tool for the GTA V Switch port. When an update changes only gameconfig.xml, it merges the new gameconfig into your update.rpf in one click instead of a full repatch.",
+ "source_link": "https://github.com/Geekmaxxer/GTA5SwitchGCUpdater",
+ "source_links": [
+  "https://github.com/Geekmaxxer/GTA5SwitchGCUpdater"
+ ]
+}

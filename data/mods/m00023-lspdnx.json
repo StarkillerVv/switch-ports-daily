@@ -1,0 +1,26 @@
+{
+ "pid": "m00023",
+ "id": "mod-lspdnx",
+ "name": "LSPDNX",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "StarkillerVv",
+ "needs": "The GTA V Switch port with ScriptHookV-NX installed.",
+ "status": "Early",
+ "version": "v0.9.6",
+ "release": "v0.9.6, 3 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Police roleplay mod for GTA V on Switch, with duty, traffic stops, custody, callouts, backup and pursuit systems.",
+ "source_link": "https://github.com/StarkillerVv/LSPDNX-on-SHVNX/releases",
+ "source_links": [
+  "https://github.com/StarkillerVv/LSPDNX-on-SHVNX/releases"
+ ]
+}

@@ -27,5 +27,8 @@
     "author": "HarbourMasters",
     "version": "v8.0.6",
     "released": "2024-08-13"
-  }
+  },
+ "mods": [
+  "m00059"
+ ]
 }

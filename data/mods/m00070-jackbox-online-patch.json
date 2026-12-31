@@ -1,0 +1,18 @@
+{
+ "pid": "m00070",
+ "id": "mod-jackbox-online-patch",
+ "name": "Jackbox Online Patch",
+ "group": "Jackbox Party Packs",
+ "game": "Jackbox Party Packs",
+ "author": "SomeOrdinarySanya",
+ "needs": "Jackbox Party Pack games on Switch 1 with Atmosphere.",
+ "status": "Early",
+ "release": "Unversioned, 26 Oct 2025",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "LayeredFS patch that removes the Nintendo server connection requirement when playing Jackbox games.",
+ "source_link": "https://github.com/SomeOrdinarySanya/jackbox-online-patch",
+ "source_links": [
+  "https://github.com/SomeOrdinarySanya/jackbox-online-patch"
+ ]
+}

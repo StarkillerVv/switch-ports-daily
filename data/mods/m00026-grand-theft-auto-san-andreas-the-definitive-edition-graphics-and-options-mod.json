@@ -1,0 +1,19 @@
+{
+ "pid": "m00026",
+ "id": "mod-grand-theft-auto-san-andreas-the-definitive-edition-graphics-and-options-mod",
+ "name": "Grand Theft Auto San Andreas - The Definitive Edition - Graphics and Options Mod",
+ "group": "Grand Theft Auto: San Andreas: The Definitive Edition",
+ "game": "Grand Theft Auto: San Andreas: The Definitive Edition (official Switch release)",
+ "author": "ecl0674",
+ "needs": "Grand Theft Auto: San Andreas: The Definitive Edition on Switch, Atmosphere.",
+ "status": "Early",
+ "version": "2022",
+ "release": "2022, 6 Mar 2022",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Graphics and options mod for San Andreas Definitive Edition on Switch, in the same series as the GTA III and Vice City mods: extra graphics settings and visual adjustments.",
+ "source_link": "https://www.gamebrew.org/wiki/Grand_Theft_Auto_San_Andreas_-_The_Definitive_Edition_-_Graphics_and_Options_Mod_Switch",
+ "source_links": [
+  "https://www.gamebrew.org/wiki/Grand_Theft_Auto_San_Andreas_-_The_Definitive_Edition_-_Graphics_and_Options_Mod_Switch"
+ ]
+}

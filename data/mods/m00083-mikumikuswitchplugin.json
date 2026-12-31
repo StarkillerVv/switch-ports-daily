@@ -1,0 +1,19 @@
+{
+ "pid": "m00083",
+ "id": "mod-mikumikuswitchplugin",
+ "name": "MikuMikuSwitchPlugin",
+ "group": "Hatsune Miku: Project DIVA Mega Mix",
+ "game": "Hatsune Miku: Project DIVA Mega Mix",
+ "author": "lsmsmx",
+ "needs": "Your own Hatsune Miku: Project DIVA Mega Mix v1.0.6 on Switch 1 with Atmosphere.",
+ "status": "Released",
+ "version": "Version 13",
+ "release": "Version 13, 25 Dec 2026",
+ "added": "2026-12-28",
+ "checked": "2026-12-30",
+ "description": "Plugin framework that lets Project DIVA Mega Mix on Switch load PC mods, with FT restoration, freecam and resolution options. The release ships the Atmosphere plugin files (main.npdm and subsdk9) directly. This is the upstream lsmsmx plugin; a leleletus fork built for a Switch 2 flow was checked and not listed.",
+ "source_link": "https://github.com/lsmsmx/MikuMikuSwitchPlugin",
+ "source_links": [
+  "https://github.com/lsmsmx/MikuMikuSwitchPlugin"
+ ]
+}

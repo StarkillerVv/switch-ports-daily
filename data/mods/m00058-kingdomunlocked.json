@@ -1,0 +1,19 @@
+{
+ "pid": "m00058",
+ "id": "mod-kingdomunlocked",
+ "name": "KingdomUnlocked",
+ "group": "MySims Kingdom",
+ "game": "MySims Kingdom",
+ "author": "j4ceee",
+ "needs": "MySims Kingdom on Switch.",
+ "status": "Released",
+ "version": "v1.3.4",
+ "release": "v1.3.4, 10 Feb 2025",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Unlocks content in MySims Kingdom; v1.3.4 is the newest release with a Switch build.",
+ "source_link": "https://github.com/j4ceee/KingdomUnlocked",
+ "source_links": [
+  "https://github.com/j4ceee/KingdomUnlocked"
+ ]
+}

@@ -29,5 +29,8 @@
     "author": "YoshiCrystal9",
     "version": "v4.0.0",
     "released": "2026-01-30"
-  }
+  },
+ "mods": [
+  "m00066"
+ ]
 }

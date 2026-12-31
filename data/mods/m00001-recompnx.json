@@ -1,0 +1,20 @@
+{
+ "pid": "m00001",
+ "id": "mod-recompnx",
+ "name": "RecompNX",
+ "group": "Multi-game tools",
+ "game": "Switch ports (multi-game)",
+ "scope": "multi-game",
+ "author": "Cody Gunter (CodyG0228)",
+ "needs": "A hacked Switch and your own game files",
+ "status": "Released",
+ "version": "v1.2.1",
+ "release": "v1.2.1, Dec 13, 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "A launcher that runs on the Switch itself. It browses Switch recompilations, decompilations and native ports, downloads and installs the latest release of each from GitHub in one click, sorts your own ROMs and game files into the folders each port expects, and launches the games. Its in-app catalog now covers 579 playable Switch ports, sorted A-Z, pulled from Switch Ports Daily and AllRecomps, with cover art thumbnails. Since v1.1.0 it also downloads companion release files (shader packs, asset folders), not just the .nro, and it updates itself in the app.",
+ "source_link": "https://github.com/CodyG0228/RecompNX",
+ "source_links": [
+  "https://github.com/CodyG0228/RecompNX"
+ ]
+}

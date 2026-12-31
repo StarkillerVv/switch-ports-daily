@@ -1,0 +1,19 @@
+{
+ "pid": "m00068",
+ "id": "mod-silent-virtues-rdr-mod-menu",
+ "name": "Silent Virtues RDR Mod Menu",
+ "group": "Red Dead Redemption",
+ "game": "Red Dead Redemption",
+ "author": "CabooseSayzWTF",
+ "needs": "Red Dead Redemption on Switch 1.",
+ "status": "Released",
+ "version": "1.14.7",
+ "release": "1.14.7, 19 Apr 2024",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Mod menu for Red Dead Redemption on Switch, shipped as scripts in the release's Switch archive.",
+ "source_link": "https://github.com/CabooseSayzWTF/RDR1-Switch-and-PS4-Mod-Menu",
+ "source_links": [
+  "https://github.com/CabooseSayzWTF/RDR1-Switch-and-PS4-Mod-Menu"
+ ]
+}

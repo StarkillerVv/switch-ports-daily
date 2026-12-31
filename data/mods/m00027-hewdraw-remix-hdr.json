@@ -1,0 +1,18 @@
+{
+ "pid": "m00027",
+ "id": "mod-hewdraw-remix-hdr",
+ "name": "HewDraw Remix (HDR)",
+ "group": "Super Smash Bros. Ultimate",
+ "game": "Super Smash Bros. Ultimate",
+ "author": "HDR-Development",
+ "needs": "Modded Switch with Atmosphere and Super Smash Bros. Ultimate.",
+ "version": "v0.50.12-beta",
+ "release": "v0.50.12-beta, 3 Dec 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "Full gameplay overhaul with new mechanics, balance changes and custom content.",
+ "source_link": "https://github.com/HDR-Development/HDR-Releases/releases",
+ "source_links": [
+  "https://github.com/HDR-Development/HDR-Releases/releases"
+ ]
+}

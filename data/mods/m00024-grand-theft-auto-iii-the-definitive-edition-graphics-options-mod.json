@@ -1,0 +1,19 @@
+{
+ "pid": "m00024",
+ "id": "mod-grand-theft-auto-iii-the-definitive-edition-graphics-options-mod",
+ "name": "Grand Theft Auto III - The Definitive Edition - Graphics / Options Mod",
+ "group": "Grand Theft Auto III: The Definitive Edition",
+ "game": "Grand Theft Auto III: The Definitive Edition (official Switch release)",
+ "author": "ecl0674",
+ "needs": "Grand Theft Auto III: The Definitive Edition on Switch, game version 1.0.3, Atmosphere.",
+ "status": "Early",
+ "version": "Update #4",
+ "release": "Update #4, 25 Nov 2021",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Graphics and options mod for GTA III Definitive Edition on Switch: extra graphics settings, reduced brightness, adjusted draw distance, shadow and SSAO changes.",
+ "source_link": "https://gbatemp.net/threads/grand-theft-auto-iii-the-definitive-edition-graphics-options-mod.603048/",
+ "source_links": [
+  "https://gbatemp.net/threads/grand-theft-auto-iii-the-definitive-edition-graphics-options-mod.603048/"
+ ]
+}

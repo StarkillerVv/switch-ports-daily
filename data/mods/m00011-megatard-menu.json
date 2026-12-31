@@ -1,0 +1,27 @@
+{
+ "pid": "m00011",
+ "id": "mod-megatard-menu",
+ "name": "MEGATARD Menu",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Geekmaxxer",
+ "needs": "The GTA5NX Switch port. The bundle installs its scripts into script_rel.rpf.",
+ "status": "Released",
+ "version": "v1.1",
+ "release": "v1.1, 1 Nov 2026",
+ "added": "2026-12-11",
+ "checked": "2026-12-30",
+ "description": "SanScript single-player mod menu for the GTA V Switch port: player, weapon, vehicle, world and teleport options, Object Spooner and a custom .nsc loader, in eight languages. The same repo is the MG-Menu SDK other SanScript mods build on. The newer v1.1 source is build-it-yourself.",
+ "source_link": "https://github.com/Geekmaxxer/GTA5NX-MG-Menu",
+ "source_links": [
+  "https://github.com/Geekmaxxer/GTA5NX-MG-Menu",
+  "https://geekmaxxer.github.io/GTA5-NX-Tutorial/#extras"
+ ]
+}

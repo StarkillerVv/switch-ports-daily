@@ -1,0 +1,26 @@
+{
+ "pid": "m00021",
+ "id": "mod-rpf-radio-editor",
+ "name": "RPF Radio Editor",
+ "group": "Grand Theft Auto V (gta5nx)",
+ "game": "Grand Theft Auto V (Switch port)",
+ "game_card": "port-gta-v",
+ "ports": [
+  "p00555",
+  "p00556",
+  "p00557",
+  "p00558"
+ ],
+ "author": "Geekmaxxer",
+ "needs": "A PC and the GTA V Switch port.",
+ "status": "Early",
+ "version": "v0.6",
+ "release": "v0.6",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "PC companion tool for the GTA V Switch port. Edits and manages radio station audio inside GTA V RPF files, and auto converts your music files to the required .wav format when needed. Pairs with Self Radio V NX.",
+ "source_link": "https://github.com/Geekmaxxer/gta-radio-editor",
+ "source_links": [
+  "https://github.com/Geekmaxxer/gta-radio-editor"
+ ]
+}

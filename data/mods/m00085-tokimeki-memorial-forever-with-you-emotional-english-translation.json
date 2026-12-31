@@ -1,0 +1,19 @@
+{
+ "pid": "m00085",
+ "id": "mod-tokimeki-memorial-forever-with-you-emotional-english-translation",
+ "name": "Tokimeki Memorial: Forever with You Emotional English Translation",
+ "group": "Tokimeki Memorial: Forever with You Emotional",
+ "game": "Tokimeki Memorial: Forever with You Emotional",
+ "author": "rsc-pl",
+ "needs": "The Japanese Switch release of Tokimeki Memorial: Forever with You Emotional updated to v1.1.0, on Switch 1 with Atmosphere (LayeredFS romfs plus an ExeFS pchtxt patch).",
+ "status": "Early",
+ "version": "v0.6.0",
+ "release": "v0.6.0, 28 Dec 2026",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "description": "English fan translation and technical overhaul for the Japanese Switch remaster, covering the Classic and HD modes, the manual, karaoke and minigames. The v0.6.0 release adds the Switch version, shipped as its own Switch zip in the release.",
+ "source_link": "https://github.com/rsc-pl/Tokimeki-Memorial-Human-Overhaul",
+ "source_links": [
+  "https://github.com/rsc-pl/Tokimeki-Memorial-Human-Overhaul"
+ ]
+}

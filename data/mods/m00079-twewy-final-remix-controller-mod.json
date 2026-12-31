@@ -1,0 +1,18 @@
+{
+ "pid": "m00079",
+ "id": "mod-twewy-final-remix-controller-mod",
+ "name": "TWEWY Final Remix Controller Mod",
+ "group": "The World Ends with You: Final Remix",
+ "game": "The World Ends with You: Final Remix",
+ "author": "AndreaNec",
+ "needs": "The World Ends with You: Final Remix for Switch, build ID 2A5408063198B646AFB74F47A3520622, with Atmosphere. Precompiled exefs files are in the repo.",
+ "status": "Early",
+ "release": "Unversioned, 23 Dec 2026",
+ "added": "2026-12-24",
+ "checked": "2026-12-30",
+ "description": "Exlaunch mod that adds native Pro Controller, dual Joy-Con and handheld Joy-Con support to the Switch version, with an analog-stick virtual cursor, left-stick movement and dodge, and direct pin-slot battle controls.",
+ "source_link": "https://github.com/AndreaNec/twewy-controller-mod",
+ "source_links": [
+  "https://github.com/AndreaNec/twewy-controller-mod"
+ ]
+}

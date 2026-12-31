@@ -1,0 +1,19 @@
+{
+ "pid": "m00081",
+ "id": "mod-elsa-modloader",
+ "name": "ELSA - Modloader",
+ "group": "Nintendo Switch Sports",
+ "game": "Nintendo Switch Sports",
+ "author": "JediSolar1",
+ "needs": "Nintendo Switch Sports 1.5.0 for Switch, with Atmosphere. The v0.3.2 zip ships in the repo download folder. Offline play only.",
+ "status": "Early",
+ "version": "v0.3.2",
+ "release": "v0.3.2, 25 Dec 2026",
+ "added": "2026-12-25",
+ "checked": "2026-12-30",
+ "description": "Mod loader for Nintendo Switch Sports with an in-game menu and store: turn mods on and off, add courts, outfits, hats, rackets and balls, with the companion mod collection in the switch-sports-mods repo.",
+ "source_link": "https://github.com/JediSolar1/elsa-modloader",
+ "source_links": [
+  "https://github.com/JediSolar1/elsa-modloader"
+ ]
+}

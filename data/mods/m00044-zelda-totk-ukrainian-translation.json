@@ -1,0 +1,19 @@
+{
+ "pid": "m00044",
+ "id": "mod-zelda-totk-ukrainian-translation",
+ "name": "Zelda TotK Ukrainian Translation",
+ "group": "The Legend of Zelda: Tears of the Kingdom",
+ "game": "The Legend of Zelda: Tears of the Kingdom",
+ "author": "rashevskyv",
+ "needs": "Tears of the Kingdom v1.5.0 on Switch 1 with Atmosphere (LayeredFS).",
+ "status": "Released",
+ "version": "v5",
+ "release": "v5, 29 Dec 2026",
+ "added": "2026-12-30",
+ "checked": "2026-12-30",
+ "description": "Ukrainian fan translation of Tears of the Kingdom. The release ships a dedicated Switch 1 LayeredFS pack for game version 1.5.0, alongside a separate Switch 2 pack that is not part of this listing.",
+ "source_link": "https://github.com/rashevskyv/ZeldaTotK-Ukrainian-translation",
+ "source_links": [
+  "https://github.com/rashevskyv/ZeldaTotK-Ukrainian-translation"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "pid": "m00003",
+ "id": "mod-checkpoint",
+ "name": "Checkpoint",
+ "group": "Multi-game tools",
+ "game": "Any Switch game (multi-game)",
+ "scope": "multi-game",
+ "author": "FlagBrew (BernardoGiordano)",
+ "needs": "A hacked Switch (also runs on 3DS)",
+ "status": "Released",
+ "version": "v5.3.0",
+ "release": "v5.3.0",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Save manager for Switch and 3DS. Backs up and restores saves in a couple of presses and ships a cheat database for supported games.",
+ "source_link": "https://github.com/FlagBrew/Checkpoint",
+ "source_links": [
+  "https://github.com/FlagBrew/Checkpoint"
+ ]
+}

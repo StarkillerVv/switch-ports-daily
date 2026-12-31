@@ -1,0 +1,19 @@
+{
+ "pid": "m00069",
+ "id": "mod-miitopia-but-harder",
+ "name": "Miitopia But Harder",
+ "group": "Miitopia",
+ "game": "Miitopia",
+ "author": "AbdyyEee",
+ "needs": "Miitopia on Switch 1.",
+ "status": "Released",
+ "version": "v2.1.0",
+ "release": "v2.1.0, 1 Sep 2022",
+ "added": "2026-12-13",
+ "checked": "2026-12-30",
+ "description": "Difficulty mod that makes Miitopia substantially harder through RomFS edits.",
+ "source_link": "https://github.com/AbdyyEee/Miitopia-But-Harder",
+ "source_links": [
+  "https://github.com/AbdyyEee/Miitopia-But-Harder"
+ ]
+}

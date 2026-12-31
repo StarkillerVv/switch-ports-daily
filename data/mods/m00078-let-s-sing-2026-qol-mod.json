@@ -1,0 +1,19 @@
+{
+ "pid": "m00078",
+ "id": "mod-let-s-sing-2026-qol-mod",
+ "name": "Let's Sing 2026 QoL Mod",
+ "group": "Let's Sing 2026",
+ "game": "Let's Sing 2026",
+ "author": "leleletus",
+ "needs": "Let's Sing 2026 for Switch with update v131072 and Atmosphere. Use the Switch 1 Atmosphere zip from the release.",
+ "status": "Released",
+ "version": "v11",
+ "release": "v11, Dec 22, 2026",
+ "added": "2026-12-23",
+ "checked": "2026-12-30",
+ "description": "Quality of life mod for Let's Sing 2026 on Switch: press ZL and ZR together in the song list for a random song, skip long song intros and the wait after the last note, raise the USB microphone limit from 2 to 4, and use a phone as a microphone with the CantaMic app.",
+ "source_link": "https://github.com/leleletus/letssing2026-skip-intro",
+ "source_links": [
+  "https://github.com/leleletus/letssing2026-skip-intro"
+ ]
+}

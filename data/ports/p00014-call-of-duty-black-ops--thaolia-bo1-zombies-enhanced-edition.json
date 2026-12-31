@@ -28,5 +28,8 @@
     "host": "github",
     "author": "Thaolia",
     "label": "Early"
-  }
+  },
+ "mods": [
+  "m00010"
+ ]
 }

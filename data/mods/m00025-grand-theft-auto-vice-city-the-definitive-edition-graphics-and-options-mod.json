@@ -1,0 +1,19 @@
+{
+ "pid": "m00025",
+ "id": "mod-grand-theft-auto-vice-city-the-definitive-edition-graphics-and-options-mod",
+ "name": "Grand Theft Auto Vice City - The Definitive Edition Graphics and Options Mod",
+ "group": "Grand Theft Auto: Vice City: The Definitive Edition",
+ "game": "Grand Theft Auto: Vice City: The Definitive Edition (official Switch release)",
+ "author": "ecl0674",
+ "needs": "Grand Theft Auto: Vice City: The Definitive Edition on Switch, game version 1.0.6, Atmosphere, overclock recommended.",
+ "status": "Early",
+ "version": "2022",
+ "release": "2022, 3 Mar 2022",
+ "added": "2026-12-12",
+ "checked": "2026-12-30",
+ "description": "Graphics and options mod for Vice City Definitive Edition on Switch: enables graphics options in handheld and docked modes and adjusts dynamic resolution, TAA, brightness, sharpness, draw distance and shadows.",
+ "source_link": "https://www.gamebrew.org/wiki/Grand_Theft_Auto_Vice_City_-_The_Definitive_Edition_Graphics_and_Options_Mod_Switch",
+ "source_links": [
+  "https://www.gamebrew.org/wiki/Grand_Theft_Auto_Vice_City_-_The_Definitive_Edition_Graphics_and_Options_Mod_Switch"
+ ]
+}
