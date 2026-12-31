@@ -8,16 +8,17 @@
   "description": "Native port built on the Foxhollow PC port / SFA decompilation. Needs your own GameCube disc image.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-fox-adventures.webp",
   "added": "2026-11-23",
-  "updated": "2026-12-23",
+  "updated": "2026-12-31",
   "source_links": [
-    "https://github.com/digdat0/sfa-nx"
+    "https://github.com/digdat0/sfa-nx",
+    "https://github.com/djaysan/blue-grubtub"
   ],
   "author": "digdat0 (sfa-nx)",
   "status_full": "Released",
   "method": "Native port · SFA decompilation",
   "switch_release": "v1.0.9, 17 Dec 2026, release ships SFA-NX.nro plus a shader pack",
   "first_release": "2026-11-22",
-  "latest_release": "2026-12-17",
+  "latest_release": "2026-12-31",
   "stars": 16,
   "port": {
     "pid": "p00481",

@@ -1,0 +1,28 @@
+{
+  "id": "port-killer-instinct",
+  "title": "Killer Instinct",
+  "group": "Midway",
+  "console": "arcade",
+  "original": "Arcade",
+  "genre": "Fighting",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://github.com/Thorhax/Killer-Instinct-NX-Modern",
+    "https://github.com/Thorhax/KI-Ultimate-NX"
+  ],
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.1, 29 Sep 2026",
+  "first_release": "2026-09-27",
+  "latest_release": "2026-09-29",
+  "stars": 8,
+  "port": {
+    "pid": "p01401",
+    "repo": "Thorhax/KI-Ultimate-NX",
+    "url": "https://github.com/Thorhax/KI-Ultimate-NX",
+    "host": "github",
+    "author": "Thorhax",
+    "label": "WIP",
+    "format": "installer"
+  }
+}

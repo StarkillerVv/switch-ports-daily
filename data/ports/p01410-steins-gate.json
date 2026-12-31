@@ -1,0 +1,36 @@
+{
+  "id": "port-steins-gate",
+  "title": "Steins;Gate",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2009",
+  "genre": "Visual Novel",
+  "description": "A Switch port of the Steam PC version of the MAGES. and Nitroplus visual novel, running on a modified Committee of Zero impacto engine. Per the README it was tested with the plain game and with improvement and translation patches, with gameplay screenshots captured on a Switch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-steins-gate.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://github.com/dofumo/steins-gate-nx"
+  ],
+  "author": "dofumo (steins-gate-nx)",
+  "status_full": "Playable",
+  "method": "Source port",
+  "switch_release": "v1.6.1, 31 Dec 2026, Playable; the release (tag: stable) ships sg-pc-switch.zip with the NRO and an NSP, and you copy your own Steam game files in",
+  "first_release": "2026-12-31",
+  "latest_release": "2026-12-31",
+  "stars": 1,
+  "port": {
+    "pid": "p01410",
+    "repo": "dofumo/steins-gate-nx",
+    "url": "https://github.com/dofumo/steins-gate-nx",
+    "host": "github",
+    "author": "dofumo",
+    "version": "v1.6.1",
+    "released": "2026-12-31",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.6.1, Playable"
+  }
+}

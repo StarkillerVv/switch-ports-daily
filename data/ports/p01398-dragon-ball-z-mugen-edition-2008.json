@@ -1,0 +1,37 @@
+{
+  "id": "port-dragon-ball-z-mugen-edition-2008",
+  "title": "Dragon Ball Z M.U.G.E.N Edition 2008",
+  "group": "Bandai Namco",
+  "console": "pc",
+  "original": "PC, 2008",
+  "genre": "Fighting",
+  "playable": true,
+  "description": "The 2008 edition of the WinMUGEN fan fighting game, recompiled statically to C++17 on SDL2 and libnx like the 2007 edition (separate card), no emulator. The README badges the port Playable, with full controller support and local two player fights; your own copy of the original game data is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-mugen-edition-2008.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://github.com/Bonanno1234/DBME2008-NX"
+  ],
+  "author": "Bonanno1234 (DBME2008-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.4.6, 31 Dec 2026, Playable; the release ships DBME2008-NX_v1.4.6_Switch_Release.zip",
+  "first_release": "2026-12-31",
+  "latest_release": "2026-12-31",
+  "stars": 0,
+  "port": {
+    "pid": "p01398",
+    "repo": "Bonanno1234/DBME2008-NX",
+    "url": "https://github.com/Bonanno1234/DBME2008-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v1.4.6",
+    "released": "2026-12-31",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4.6, Playable"
+  }
+}

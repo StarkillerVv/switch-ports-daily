@@ -1,9 +1,9 @@
 {
   "format": "porthubnx-port-files-index",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "counts": {
-    "games": 1094,
-    "port_files": 1397
+    "games": 1099,
+    "port_files": 1411
   },
   "games": [
     {
@@ -439,6 +439,12 @@
       "id": "port-dragon-ball-z-mugen-edition-2007",
       "files": [
         "p00093-dragon-ball-z-mugen-edition-2007.json"
+      ]
+    },
+    {
+      "id": "port-dragon-ball-z-mugen-edition-2008",
+      "files": [
+        "p01398-dragon-ball-z-mugen-edition-2008.json"
       ]
     },
     {
@@ -1769,7 +1775,8 @@
     {
       "id": "port-halo-reach",
       "files": [
-        "p00366-halo-reach.json"
+        "p00366-halo-reach.json",
+        "p01399-halo-reach--boss-shifu-jeiloreachnx.json"
       ]
     },
     {
@@ -1818,7 +1825,8 @@
       "id": "port-mass-effect",
       "files": [
         "p00374-mass-effect.json",
-        "p00375-mass-effect--the1day-meinfiltrator-nx.json"
+        "p00375-mass-effect--the1day-meinfiltrator-nx.json",
+        "p01400-mass-effect--chazq2023-me1-nx.json"
       ]
     },
     {
@@ -1873,7 +1881,8 @@
     {
       "id": "port-killer-instinct",
       "files": [
-        "p00385-killer-instinct.json"
+        "p00385-killer-instinct.json",
+        "p01401-killer-instinct--thorhax-ki-ultimate-nx.json"
       ]
     },
     {
@@ -2355,7 +2364,8 @@
     {
       "id": "port-star-fox-adventures",
       "files": [
-        "p00481-star-fox-adventures.json"
+        "p00481-star-fox-adventures.json",
+        "p01402-star-fox-adventures--djaysan-blue-grubtub.json"
       ]
     },
     {
@@ -2498,13 +2508,15 @@
     {
       "id": "port-wii-sports",
       "files": [
-        "p00519-wii-sports.json"
+        "p00519-wii-sports.json",
+        "p01403-wii-sports--arcanetech55-motionisland-nx.json"
       ]
     },
     {
       "id": "port-wii-sports-resort",
       "files": [
-        "p00520-wii-sports-resort.json"
+        "p00520-wii-sports-resort.json",
+        "p01404-wii-sports-resort--arcanetech55-motionisland-nx.json"
       ]
     },
     {
@@ -2623,7 +2635,8 @@
       "files": [
         "p00552-grand-theft-auto-iii.json",
         "p00553-grand-theft-auto-iii--agraber-re3-nx.json",
-        "p00554-grand-theft-auto-iii--aarvsn-gta3-nx.json"
+        "p00554-grand-theft-auto-iii--aarvsn-gta3-nx.json",
+        "p01405-grand-theft-auto-iii--holymagi-libertynx.json"
       ]
     },
     {
@@ -3586,6 +3599,12 @@
       ]
     },
     {
+      "id": "port-secret-of-mana",
+      "files": [
+        "p01406-secret-of-mana.json"
+      ]
+    },
+    {
       "id": "port-sleeping-dogs",
       "files": [
         "p00755-sleeping-dogs.json",
@@ -3744,7 +3763,8 @@
     {
       "id": "port-assassins-creed",
       "files": [
-        "p01392-assassins-creed.json"
+        "p01392-assassins-creed.json",
+        "p01407-assassins-creed--iqbalriz-ac1-nx.json"
       ]
     },
     {
@@ -4435,6 +4455,12 @@
       ]
     },
     {
+      "id": "port-euryales-gambit",
+      "files": [
+        "p01408-euryales-gambit.json"
+      ]
+    },
+    {
       "id": "port-the-executive",
       "files": [
         "p00915-the-executive.json"
@@ -4995,7 +5021,8 @@
     {
       "id": "port-rimworld",
       "files": [
-        "p01018-rimworld.json"
+        "p01018-rimworld.json",
+        "p01409-rimworld--etonedemid-rimworld-nx.json"
       ]
     },
     {
@@ -6647,6 +6674,12 @@
       ]
     },
     {
+      "id": "port-steins-gate",
+      "files": [
+        "p01410-steins-gate.json"
+      ]
+    },
+    {
       "id": "port-summer-carnival-92-recca",
       "files": [
         "p01336-summer-carnival-92-recca.json",
@@ -6865,6 +6898,12 @@
       "id": "port-blood-omen-2",
       "files": [
         "p01376-blood-omen-2.json"
+      ]
+    },
+    {
+      "id": "port-bloodborne",
+      "files": [
+        "p01411-bloodborne.json"
       ]
     },
     {
@@ -7768,9 +7807,9 @@
     "port-zumas-revenge"
   ],
   "catalogue_about": {
-    "generated": "2026-12-30",
-    "generated_at": "2026-12-31T04:15:30+00:00",
-    "page_sha256": "d105ea767cef430db3e2a8df2d98b79c7f4a4872074593b07c78b3892e8cab0a",
+    "generated": "2026-12-31",
+    "generated_at": "2026-12-31T11:06:33+00:00",
+    "page_sha256": "345a44fc73641ced0a075bde14ea39b82d0b10cdabeb873da297409f89e89fbe",
     "schema_version": 1
   }
 }

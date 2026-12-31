@@ -8,7 +8,7 @@
   "genre2": "Action",
   "multiplayer": "online",
   "description": "DevilutionX (from Devilution reverse-engineering); first Switch build lantus 2019. The Hellfire expansion has its own card.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/diasurgical/DevilutionX",
     "https://github.com/dxmxlxtxxn/damnationx-nx",
@@ -18,7 +18,7 @@
   "author": "diasurgical (DevilutionX)",
   "status_full": "Released",
   "method": "Source port · DevilutionX",
-  "switch_release": "DevilutionX v1.5.5, 30 Oct 2025",
+  "switch_release": "DevilutionX v1.5.6, 31 Dec 2026",
   "first_release": "2019-07-01",
   "latest_release": "2025-10-30",
   "stars": 891,

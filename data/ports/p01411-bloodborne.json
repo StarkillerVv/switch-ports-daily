@@ -1,0 +1,29 @@
+{
+  "id": "port-bloodborne",
+  "title": "Bloodborne",
+  "group": "What the research could not verify",
+  "console": "ps4",
+  "genre": "Action",
+  "genre2": "RPG",
+  "description": "Announced on GBAtemp as a PS4 to Switch 1 recompilation by GorillaDev. No repository, release or Switch build has surfaced: title searches on GitHub found only PC projects and a Switch 2 project (out of scope here), so this stays unverified, an announcement only. Not counted as a released port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bloodborne.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://gbatemp.net/threads/bloodborne-switch-1-gorilladev-recomp-ps4-switch-1.688193/"
+  ],
+  "author": "GorillaDev",
+  "status_full": "Unverified",
+  "port": {
+    "pid": "p01411",
+    "url": "https://gbatemp.net/threads/bloodborne-switch-1-gorilladev-recomp-ps4-switch-1.688193/",
+    "host": "gbatemp",
+    "author": "GorillaDev",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_worthy": "not-worthy",
+    "hub_note": "Announcement only; no repository, release or Switch build has surfaced"
+  }
+}

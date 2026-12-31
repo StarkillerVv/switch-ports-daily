@@ -9,16 +9,16 @@
   "description": "A fan game rebuilt for Switch: the 2007 MUGEN edition recompiled statically from x86 to C++17 on SDL2 and libnx, no emulator and no Ikemen GO. The release contains only the port executable and runtime; you supply your own DBME2007.exe and the chars, data, font, sound and stages folders. Per the README it runs natively at 60 fps, with screenshots taken on Switch hardware. Repo starred. Update, v1.5.5 (30 Dec 2026): three same-day fix releases covering a Joy-Con input overhaul, freeze fixes and move-command fixes; still Playable.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-mugen-edition-2007.webp",
   "added": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/Bonanno1234/DBME2007-NX"
   ],
   "author": "Bonanno1234 (DBME2007-NX)",
   "status_full": "Playable",
   "method": "Static recompilation",
-  "switch_release": "v1.5.5, 30 Dec 2026, Playable",
+  "switch_release": "v1.5.6, 31 Dec 2026, Playable",
   "first_release": "2026-12-30",
-  "latest_release": "2026-12-30",
+  "latest_release": "2026-12-31",
   "stars": 2,
   "port": {
     "pid": "p00093",
@@ -26,12 +26,12 @@
     "url": "https://github.com/Bonanno1234/DBME2007-NX",
     "host": "github",
     "author": "Bonanno1234",
-    "version": "v1.5.5",
-    "released": "2026-12-30",
+    "version": "v1.5.6",
+    "released": "2026-12-31",
     "is_main": true
   },
   "files": {
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.5.5 ships the Switch release zip; the README badges the port Playable and claims native ARM64 at 60 fps with Switch hardware screenshots"
+    "hub_note": "Full release v1.5.6 ships the Switch release zip; the README badges the port Playable and claims native ARM64 at 60 fps with Switch hardware screenshots"
   }
 }

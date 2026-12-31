@@ -1,0 +1,32 @@
+{
+  "id": "port-wii-sports",
+  "title": "Wii Sports",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii, 2006",
+  "genre": "Sports",
+  "description": "Static recompilation; the web installer builds the launcher and the game NRO in the browser from your own American SP2E01 disc image, the combined disc that also carries Wii Sports Resort (separate card). The README says the game runs, with slowdowns at stock clocks, Mii avatar corruption, and golf motion controls unfinished.",
+  "added": "2026-12-14",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/youlaX/sports-collection-nx",
+    "https://github.com/ArcaneTech55/MotionIsland-NX"
+  ],
+  "author": "youlaX (sports-collection-nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "First release v1.5.0, 26 Dec 2026, Playable, Installer; the release ships wiisports-launcher.nro, and the web installer builds the game from your own disc",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-30",
+  "stars": 27,
+  "port": {
+    "pid": "p01403",
+    "repo": "ArcaneTech55/MotionIsland-NX",
+    "url": "https://github.com/ArcaneTech55/MotionIsland-NX",
+    "host": "github",
+    "author": "ArcaneTech55",
+    "version": "v3.0.1",
+    "released": "2026-12-30",
+    "format": "build"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "port-halo-reach",
+  "title": "Halo: Reach",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Shooter",
+  "description": "Native Switch port by static AOT recompilation (ReXGlue, Vulkan). Its README carries full Switch build instructions producing haloreach.nro, but no prebuilt build is published and there is no hardware evidence yet.",
+  "added": "2026-12-10",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://github.com/Boss-Shifu/haloreach-nx",
+    "https://github.com/Boss-Shifu/jeiloReachNX"
+  ],
+  "author": "Boss-Shifu (haloreach-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "WIP, source-build only, no prebuilt build, no hardware testing yet",
+  "first_release": "2026-10-19",
+  "stars": 4,
+  "port": {
+    "pid": "p01399",
+    "repo": "Boss-Shifu/jeiloReachNX",
+    "url": "https://github.com/Boss-Shifu/jeiloReachNX",
+    "host": "github",
+    "author": "Boss-Shifu",
+    "format": "build"
+  }
+}

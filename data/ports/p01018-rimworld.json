@@ -9,16 +9,17 @@
   "description": "Unofficial Switch port of the colony simulation. The base game runs locally on Switch with controller and touchscreen support, saving and loading; the GBAtemp release post reports 29.5 FPS on average in a small colony on a 250 by 250 map, capped at 30 FPS. Controller support and performance in larger colonies still need work, and DLC and Steam Workshop are disabled in this build. Your own Windows copy of RimWorld 1.7.5021 rev1365 is required, no game files are included. Added from a catalogue submission (repo issue) and the porter announcement on GBAtemp.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rimworld.webp",
   "added": "2026-12-19",
-  "updated": "2026-12-22",
+  "updated": "2026-12-31",
   "source_links": [
-    "https://github.com/Lazzarov/Colony-NX"
+    "https://github.com/Lazzarov/Colony-NX",
+    "https://github.com/etonedemid/rimworld-nx"
   ],
   "author": "Lazzarov (Colony-NX)",
   "status_full": "Early",
   "method": "Native port",
   "switch_release": "v0.20.26-beta.5, 22 Dec 2026, Early; the release ships Colony-NX-Installer.exe, a Windows installer that builds a personal package (RimWorld.nsp plus switch/RimWorld-NX/RimWorld.nro) from your own copy",
   "first_release": "2026-12-19",
-  "latest_release": "2026-12-22",
+  "latest_release": "2026-12-31",
   "stars": 12,
   "port": {
     "pid": "p01018",

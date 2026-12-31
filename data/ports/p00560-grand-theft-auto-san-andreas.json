@@ -8,16 +8,17 @@
   "genre2": "Action",
   "description": "v0.9.1, 29 Dec 2026 (Early), a native port of the PC v1.0 game (via sa_modern, libnx/GLES2). The v0.9.1 notes call it the last feature update before v1.0.0, with 85 shaders pre-made behind the loading screen to cut stutters. Per its README it boots and runs in-game/free-roam on real hardware at 46-60 FPS at stock clocks, with save/load still in testing. Update, v1.0.0-rc1 (30 Dec 2026, prerelease): a release candidate for community testing ahead of v1.0.0 stable, with atomic saves and recovery, a VSync toggle and upscaler modes; the port stays Early on the prerelease.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-grand-theft-auto-san-andreas.webp",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/Holymagi/CarlNX",
     "https://github.com/NaGaa95/gtasa_nx"
   ],
   "author": "Holymagi (CarlNX)",
-  "status_full": "Early",
+  "status_full": "Playable",
   "method": "Native port",
-  "switch_release": "v1.0.0-rc1, 30 Dec 2026, prerelease ships gta_sa.nro",
+  "switch_release": "v1.0.0, 31 Dec 2026, Playable; the first stable release ships gta_sa.nro",
   "first_release": "2026-07-01",
+  "latest_release": "2026-12-31",
   "stars": 85,
   "port": {
     "pid": "p00560",
@@ -25,15 +26,15 @@
     "url": "https://github.com/Holymagi/CarlNX",
     "host": "github",
     "author": "Holymagi",
-    "version": "v1.0.0-rc1",
-    "released": "2026-12-30",
+    "version": "v1.0.0",
+    "released": "2026-12-31",
     "is_main": true,
     "asset_hint": "gta_sa.nro"
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Prerelease v1.0.0-rc1, Early; native port runs in-game at 46 to 60 FPS on real hardware per its README, save and load still in testing"
+    "hub_note": "Full release v1.0.0, Playable; native port runs in-game at 46 to 60 FPS on real hardware per its README"
   },
   "placement": {
     "target_folder": "sdmc:/switch/grand_theft_auto_san_andreas",

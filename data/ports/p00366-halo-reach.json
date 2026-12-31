@@ -8,9 +8,10 @@
   "description": "Native Switch port by static AOT recompilation (ReXGlue, Vulkan). Its README carries full Switch build instructions producing haloreach.nro, but no prebuilt build is published and there is no hardware evidence yet.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-halo-reach.webp",
   "added": "2026-12-10",
-  "updated": "2026-11-05",
+  "updated": "2026-12-31",
   "source_links": [
-    "https://github.com/Boss-Shifu/haloreach-nx"
+    "https://github.com/Boss-Shifu/haloreach-nx",
+    "https://github.com/Boss-Shifu/jeiloReachNX"
   ],
   "author": "Boss-Shifu (haloreach-nx)",
   "status_full": "WIP",

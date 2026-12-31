@@ -6,9 +6,10 @@
   "original": "Arcade",
   "genre": "Fighting",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-killer-instinct.webp",
-  "updated": "2026-09-29",
+  "updated": "2026-12-31",
   "source_links": [
-    "https://github.com/Thorhax/Killer-Instinct-NX-Modern"
+    "https://github.com/Thorhax/Killer-Instinct-NX-Modern",
+    "https://github.com/Thorhax/KI-Ultimate-NX"
   ],
   "status_full": "Released",
   "method": "Static recompilation",

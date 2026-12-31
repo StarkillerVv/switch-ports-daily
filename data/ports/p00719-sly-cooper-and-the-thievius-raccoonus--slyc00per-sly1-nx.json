@@ -5,17 +5,17 @@
   "console": "ps2",
   "original": "PS2",
   "genre": "Platformer",
-  "description": "The Switch port began as NaGaa95's ProjectCane (v0.5.0); that repo is gone and the project has moved into SafeHouse. Update, v0.5.519 (30 Dec 2026): a 0.x bump shipping the Switch 1 NRO among the launcher assets.",
-  "updated": "2026-12-30",
+  "description": "The Switch port began as NaGaa95's ProjectCane (v0.5.0); that repo is gone and the project has moved into SafeHouse. Update, v0.6.531 (31 Dec 2026): a 0.x bump shipping the Switch 1 NRO among the launcher assets, with Sly 3 gameplay fixes.",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/FridiNaTor1/SafeHouse",
     "https://github.com/SlyC00per/sly1-nx"
   ],
   "status_full": "Early",
   "method": "Recompilation / adaptation",
-  "switch_release": "v0.5.519, 30 Dec 2026",
+  "switch_release": "v0.6.531, 31 Dec 2026",
   "first_release": "2026-11-05",
-  "latest_release": "2026-12-30",
+  "latest_release": "2026-12-31",
   "stars": 277,
   "port": {
     "pid": "p00719",
