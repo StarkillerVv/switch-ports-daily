@@ -27,11 +27,11 @@ Site and catalogue features only. Port updates are not posted here; the daily po
 
 **2026-12-30**: Installable web app: the catalogue can now be installed as an app on Android (Chrome menu, Install app) and added to the home screen on iPhone, with the new Switch Ports Daily logo as its icon. It opens full screen, without the browser bars.
 
-**2026-12-30** — Back to top arrow: the floating button on the catalogue page is now a round up arrow that takes you straight back to the search and filters. Asked for by readers on GBAtemp, and a lot handier on a phone than scrolling all the way back up.
+**2026-12-30**: Back to top arrow: the floating button on the catalogue page is now a round up arrow that takes you straight back to the search and filters. Asked for by readers on GBAtemp, and a lot handier on a phone than scrolling all the way back up.
 
-**2026-12-30** — Permanent port IDs: every port and mod in the catalogue now carries a pid that never changes (ports p00001 and up, mods m00001 and up), registered in port-ids.json and carried in the data export, so tools can point at a port forever.
+**2026-12-30**: Permanent port IDs: every port and mod in the catalogue now carries a pid that never changes (ports p00001 and up, mods m00001 and up), registered in port-ids.json and carried in the data export, so tools can point at a port forever.
 
-**2026-12-30** — The catalogue page now shelves games by their original publisher, with fan-made games sitting with their franchise's publisher.
+**2026-12-30**: The catalogue page now shelves games by their original publisher, with fan-made games sitting with their franchise's publisher.
 
 
 
@@ -86,6 +86,6 @@ Missing a port, yours or someone else's? Open an [add-a-port request](https://gi
 [![Forks](https://img.shields.io/github/forks/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/network/members)
 [![Watchers](https://img.shields.io/github/watchers/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/watchers)
 [![Last commit](https://img.shields.io/github/last-commit/StarkillerVv/switch-ports-daily)](https://github.com/StarkillerVv/switch-ports-daily/commits/main)
-[![Catalogue size](https://img.shields.io/badge/games-1080-blue)](CATALOGUE.md)
+[![Catalogue size](https://img.shields.io/badge/games-1094-blue)](CATALOGUE.md)
 
 187 views (19 unique), 442 clones (165 unique) as of 2026-11-19.
