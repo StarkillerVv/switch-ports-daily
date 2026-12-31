@@ -1,0 +1,50 @@
+{
+  "id": "port-world-of-illusion",
+  "title": "World of Illusion Starring Mickey Mouse and Donald Duck",
+  "group": "Sega",
+  "console": "genesis",
+  "original": "Genesis / Mega Drive, 1990–92",
+  "genre": "Platformer",
+  "description": "Native port, one of the three games in simplePsyduck’s Mickey & Donald Collection.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-world-of-illusion.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX"
+  ],
+  "author": "simplePsyduck",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.1.2, 17 Nov 2026",
+  "first_release": "2026-11-05",
+  "latest_release": "2026-11-17",
+  "stars": 4,
+  "port": {
+    "pid": "p00680",
+    "repo": "simplePsyduck/MickeyAndDonaldCollection-NX",
+    "url": "https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX",
+    "host": "github",
+    "author": "simplePsyduck",
+    "version": "v1.1.2",
+    "released": "2026-11-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MickeyAndDonaldCollection-NX",
+    "nro_name": "MickeyDonald_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/MickeyAndDonaldCollection-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

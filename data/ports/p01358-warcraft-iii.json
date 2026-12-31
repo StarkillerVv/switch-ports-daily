@@ -1,0 +1,52 @@
+{
+  "id": "port-warcraft-iii",
+  "title": "Warcraft III",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2002",
+  "genre": "Strategy",
+  "description": "Early Switch port of Blizzard's strategy game Warcraft III. Own copy of the PC game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-warcraft-iii.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-19",
+  "source_links": [
+    "https://github.com/zqzhuhai-commits/Warcraft3-switch"
+  ],
+  "author": "zqzhuhai-commits (Warcraft3-switch)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.1.8, 19 Oct 2026",
+  "first_release": "2026-10-19",
+  "latest_release": "2026-10-19",
+  "stars": 3,
+  "port": {
+    "pid": "p01358",
+    "repo": "zqzhuhai-commits/Warcraft3-switch",
+    "url": "https://github.com/zqzhuhai-commits/Warcraft3-switch",
+    "host": "github",
+    "author": "zqzhuhai-commits",
+    "version": "v0.1.8",
+    "released": "2026-10-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Formal v0.1.8 release (2026-10-19) ships NSP and NRO packages that passed regression checks and package verification, with full touch and controller support documented."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/warcraft3",
+    "nro_name": "Warcraft3-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (zqzhuhai-commits/Warcraft3-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/zqzhuhai-commits/Warcraft3-switch). Folder corrected sdmc:/switch/Warcraft3-switch -> sdmc:/switch/warcraft3."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

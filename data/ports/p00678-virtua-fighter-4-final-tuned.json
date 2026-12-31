@@ -1,0 +1,46 @@
+{
+  "id": "port-virtua-fighter-4-final-tuned",
+  "title": "Virtua Fighter 4: Final Tuned",
+  "group": "Sega",
+  "console": "arcade",
+  "original": "Arcade (Sega Naomi 2), 2004",
+  "genre": "Fighting",
+  "description": "Switch port (deko3d NRO) of the VF4-Final-Tuned-Rev-B-Recomp native recompilation of Sega AM2's arcade fighter. The README documents full Switch build steps, controls, a settings file and dynamic-resolution/FPS options. The author labels it work in progress.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-virtua-fighter-4-final-tuned.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-11",
+  "source_links": [
+    "https://github.com/toniisound/vf4-nx"
+  ],
+  "author": "toniisound (vf4-nx)",
+  "status_full": "WIP",
+  "status_note": "source-build",
+  "method": "Static recompilation · deko3d",
+  "switch_release": "Source-build only, no release yet; you build the NRO from your own MAME vf4tuned set",
+  "stars": 2,
+  "port": {
+    "pid": "p00678",
+    "repo": "toniisound/vf4-nx",
+    "url": "https://github.com/toniisound/vf4-nx",
+    "host": "github",
+    "author": "toniisound",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the repo returns 404 from the GitHub API for its README, releases and commits, so no current evidence could be verified from the port's own repo."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/vf4-nx",
+    "nro_name": "vf4-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (toniisound/vf4-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

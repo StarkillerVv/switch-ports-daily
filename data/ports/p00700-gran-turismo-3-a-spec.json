@@ -1,0 +1,54 @@
+{
+  "id": "port-gran-turismo-3-a-spec",
+  "title": "Gran Turismo 3: A-Spec",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2001",
+  "genre": "Racing",
+  "genre2": "Simulation",
+  "description": "Switch build of the GT3-revisited recompilation (a fork of matt-pulsipher/GT3-revisited with its own Switch branch and deko3d build). The v0.6.1-deko release (16 Dec 2026) ships gt3r.nro, a native NRO for Atmosphere; you supply your own PS2 disc image (.iso or .chd). Its README says the whole game is playable, at 60 FPS on daytime tracks and about 25 to 38 FPS on night tracks, so it is playable in part at best for now and the label is Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gran-turismo-3-a-spec.webp",
+  "added": "2026-12-17",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/tomplayer07/GT3-revisited-switch"
+  ],
+  "author": "tomplayer07 (GT3-revisited-switch)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.6.1-deko, 16 Dec 2026, Early; the release ships gt3r.nro",
+  "first_release": "2026-11-08",
+  "latest_release": "2026-12-16",
+  "stars": 43,
+  "port": {
+    "pid": "p00700",
+    "repo": "tomplayer07/GT3-revisited-switch",
+    "url": "https://github.com/tomplayer07/GT3-revisited-switch",
+    "host": "github",
+    "author": "tomplayer07",
+    "version": "v0.6.1-deko",
+    "released": "2026-12-16",
+    "is_main": true,
+    "asset_hint": "gt3r.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "the whole game is playable at 60 fps on daytime tracks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gt3r",
+    "nro_name": "gt3r.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/tomplayer07/GT3-revisited-switch). Folder corrected sdmc:/switch/GT3-revisited-switch -> sdmc:/switch/gt3r."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

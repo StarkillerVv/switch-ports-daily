@@ -1,0 +1,74 @@
+{
+  "id": "port-steven-universe-attack-the-light",
+  "title": "Steven Universe: Attack the Light",
+  "group": "Warner Bros. Games",
+  "console": "android",
+  "original": "Android, 2015",
+  "genre": "RPG",
+  "description": "Early Switch loader for the Steven Universe RPG Attack the Light. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-steven-universe-attack-the-light.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-30",
+  "source_links": [
+    "https://github.com/iqbalriz/stevenrpg_nx"
+  ],
+  "author": "iqbalriz (stevenrpg_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 30 Oct 2026",
+  "first_release": "2026-10-30",
+  "latest_release": "2026-10-30",
+  "stars": 6,
+  "port": {
+    "pid": "p00847",
+    "repo": "iqbalriz/stevenrpg_nx",
+    "url": "https://github.com/iqbalriz/stevenrpg_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-10-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs natively at 60 fps with sound, saves and touchscreen"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/stevenrpg_nx",
+    "nro_name": "stevenrpg_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/stevenrpg_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/stevenrpg_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "port-midnight-club-3-dub-edition-remix",
+  "title": "Midnight Club 3: DUB Edition / Remix",
+  "group": "Rockstar Games",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Racing",
+  "genre2": "Open World",
+  "description": "A Switch port, a continuation of the mcdub3-nx repo, 24 commits ahead of it: v1.0.0, distributed only through its companion web installer, which builds the package from your own Xbox disc and carries the universal NRO. Per its README it holds a locked 30 fps during races on real Switch hardware, at 1280x720 handheld and 1920x1080 docked, with saves and Bink video working. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-midnight-club-3-dub-edition-remix.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/EN07Z/mc3remix-nx",
+    "https://github.com/laureladastra/mcdub3-nx"
+  ],
+  "author": "EN07Z (mc3remix-nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, distributed through its web installer",
+  "first_release": "2026-10-21",
+  "stars": 129,
+  "port": {
+    "pid": "p00584",
+    "repo": "laureladastra/mcdub3-nx",
+    "url": "https://github.com/laureladastra/mcdub3-nx",
+    "host": "github",
+    "author": "laureladastra",
+    "version": "v1.1.0",
+    "released": "2026-11-05"
+  }
+}

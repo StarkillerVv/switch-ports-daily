@@ -1,0 +1,34 @@
+{
+  "id": "port-pokemmo",
+  "title": "PokeMMO",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC, 2012",
+  "genre": "RPG",
+  "multiplayer": "online",
+  "playable": true,
+  "description": "Switch client for PokeMMO, the fan made Pokemon MMO. Played online with other players. Own Pokemon ROMs required, per the PokeMMO rules.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemmo.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/Petit-Prince-dev/PokeMMO-NX",
+    "https://github.com/TomSellecksMustache/PokeMMO-NXpanded"
+  ],
+  "author": "Petit-Prince-dev (PokeMMO-NX)",
+  "status_full": "Released",
+  "method": "Native client port",
+  "switch_release": "v1.1.11, 10 Nov 2026",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-12-29",
+  "stars": 101,
+  "port": {
+    "pid": "p00464",
+    "repo": "TomSellecksMustache/PokeMMO-NXpanded",
+    "url": "https://github.com/TomSellecksMustache/PokeMMO-NXpanded",
+    "host": "github",
+    "author": "TomSellecksMustache",
+    "version": "v2.0.1",
+    "released": "2026-10-14"
+  }
+}

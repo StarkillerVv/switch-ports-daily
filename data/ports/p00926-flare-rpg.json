@@ -1,0 +1,54 @@
+{
+  "id": "port-flare-rpg",
+  "title": "Flare RPG",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "RPG",
+  "genre2": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-flare-rpg.webp",
+  "updated": "2026-05-18",
+  "source_links": [
+    "https://github.com/Riviera71/Flare-Switch-port"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "v1.11, 24 Jan 2020, ships flare.nro",
+  "first_release": "2020-01-24",
+  "latest_release": "2020-01-24",
+  "stars": 9,
+  "port": {
+    "pid": "p00926",
+    "repo": "Riviera71/Flare-Switch-port",
+    "url": "https://github.com/Riviera71/Flare-Switch-port",
+    "host": "github",
+    "author": "Riviera71",
+    "version": "v1.11",
+    "released": "2020-01-24",
+    "is_main": true,
+    "asset_hint": "flare.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.11, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/flare",
+    "nro_name": "flare.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Riviera71/Flare-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Riviera71/Flare-Switch-port). Folder corrected sdmc:/switch/Flare-Switch -> sdmc:/switch/flare."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_title_match",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

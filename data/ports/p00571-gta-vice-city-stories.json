@@ -1,0 +1,78 @@
+{
+  "id": "port-gta-vice-city-stories",
+  "title": "GTA: Vice City Stories",
+  "group": "Rockstar Games",
+  "console": "psp",
+  "original": "PSP, 2006",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "Early static recomp. Found by the 15 Nov 2026 GitHub scrub, it is in none of SwitchPorts, GameBrew or AllRecomps, and it overturns this catalogue's previous “no standalone port found” for VCS (corrected in §13).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gta-vice-city-stories.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-15",
+  "source_links": [
+    "https://github.com/fsalamancar/VCSNX",
+    "https://github.com/unlimited6204/vcs_nx",
+    "https://github.com/marmota94/gtavcs_nx"
+  ],
+  "author": "fsalamancar (VCSNX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.4.0, 18 Oct 2026",
+  "first_release": "2026-10-13",
+  "latest_release": "2026-12-09",
+  "stars": 17,
+  "port": {
+    "pid": "p00571",
+    "repo": "fsalamancar/VCSNX",
+    "url": "https://github.com/fsalamancar/VCSNX",
+    "host": "github",
+    "author": "fsalamancar",
+    "version": "v0.4.0",
+    "released": "2026-10-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "gameplay runs at a steady 30 fps in the opening test"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/VCSNX",
+    "nro_name": "vcsnx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fsalamancar/VCSNX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/fsalamancar/VCSNX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

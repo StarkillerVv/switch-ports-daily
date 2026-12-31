@@ -1,0 +1,74 @@
+{
+  "id": "port-doki-doki-literature-club",
+  "title": "Doki Doki Literature Club",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Visual Novel",
+  "genre2": "Horror",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doki-doki-literature-club.webp",
+  "updated": "2021-09-16",
+  "source_links": [
+    "https://github.com/LukeZGD/DDLC-LOVE"
+  ],
+  "author": "LukeZGD (DDLC-LOVE)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "v1.2.3, 16 Sep 2021",
+  "first_release": "2018-09-22",
+  "latest_release": "2021-09-16",
+  "stars": 297,
+  "port": {
+    "pid": "p00904",
+    "repo": "LukeZGD/DDLC-LOVE",
+    "url": "https://github.com/LukeZGD/DDLC-LOVE",
+    "host": "github",
+    "author": "LukeZGD",
+    "version": "v1.2.3",
+    "released": "2021-09-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/DDLC-LOVE",
+    "nro_name": "DDLC-LOVE.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (LukeZGD/DDLC-LOVE).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/LukeZGD/DDLC-LOVE)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

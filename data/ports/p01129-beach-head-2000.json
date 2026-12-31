@@ -1,0 +1,36 @@
+{
+  "id": "port-beach-head-2000",
+  "title": "Beach Head 2000",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Shooter",
+  "description": "A work-in-progress fan-made native Switch port and reimplementation in C++20, OpenGL ES 2.0 and libnx, based on the catalogued Beach Head 2002 port code. A playable 3D vertical slice, not the full game yet: real Beach Head 2000 geometry and textures rendered on Switch, a first-person turret with right stick aim, a barge target, a main menu, the Level_00 data parsed and all 61 level scripts parsing; wave scheduling, other unit types, damage, sound and saves are not yet implemented. A real Switch capture of the 3D test demo is in the README. A different game from Beach Head 2002. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beach-head-2000.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/GreenieSparkles/BH2000-NX"
+  ],
+  "author": "GreenieSparkles (BH2000-NX)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "No releases yet, 26 Dec 2026, WIP, Build it yourself; you build it from source with your own PC game data",
+  "first_release": "2026-12-26",
+  "stars": 2,
+  "port": {
+    "pid": "p01129",
+    "repo": "GreenieSparkles/BH2000-NX",
+    "url": "https://github.com/GreenieSparkles/BH2000-NX",
+    "host": "github",
+    "author": "GreenieSparkles",
+    "released": "2026-12-26",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "README calls it a playable 3D test demo and vertical slice only: wave scheduling, damage, sound and saves are not implemented, and the release was removed (commit 2026-12-26)."
+  }
+}

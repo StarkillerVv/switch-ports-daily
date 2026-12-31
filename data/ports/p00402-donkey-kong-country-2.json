@@ -1,0 +1,76 @@
+{
+  "id": "port-donkey-kong-country-2",
+  "title": "Donkey Kong Country 2",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES",
+  "genre": "Platformer",
+  "description": "Static recompilation of the SNES original, tested on real hardware per its README: game boot, working controls and button mapping, SNES audio, 16:9 presentation at 1280x720 and persistent SRAM. The widescreen route is still being validated screen by screen, so small transition artifacts may remain. Own copy of the game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-donkey-kong-country-2.webp",
+  "updated": "2026-09-22",
+  "source_links": [
+    "https://github.com/1weell/DKC2Recomp-Switch",
+    "https://github.com/souldbminerr/DKC2Recomp-NX"
+  ],
+  "author": "1weell (DKC2Recomp-Switch)",
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.1, 22 Sep 2026, release ships DKC2RecompSwitch.nro",
+  "first_release": "2026-09-09",
+  "latest_release": "2026-09-22",
+  "stars": 12,
+  "port": {
+    "pid": "p00402",
+    "repo": "1weell/DKC2Recomp-Switch",
+    "url": "https://github.com/1weell/DKC2Recomp-Switch",
+    "host": "github",
+    "author": "1weell",
+    "version": "v1.1",
+    "released": "2026-09-22",
+    "is_main": true,
+    "asset_hint": "DKC2RecompSwitch.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/DKC2Recomp",
+    "nro_name": "DKC2RecompSwitch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (souldbminerr/DKC2Recomp-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/1weell/DKC2Recomp-Switch). Folder corrected sdmc:/switch/DKC2Recomp-NX -> sdmc:/switch/DKC2Recomp. NRO name corrected dkc2-ounce.nro -> DKC2RecompSwitch.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

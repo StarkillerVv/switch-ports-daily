@@ -1,0 +1,72 @@
+{
+  "id": "port-sonic-adventure",
+  "title": "Sonic Adventure",
+  "group": "Sega",
+  "console": "dreamcast",
+  "original": "Dreamcast",
+  "genre": "Platformer",
+  "description": "Built on reshaped's sonic-adventure decompilation, with a Vulkan renderer; every story played through on Switch per its README.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-adventure.webp",
+  "updated": "2026-11-27",
+  "source_links": [
+    "https://github.com/FurryLilManChild/SonicAdventureRe-NX"
+  ],
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 26 Nov 2026",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-26",
+  "stars": 12,
+  "port": {
+    "pid": "p00631",
+    "repo": "FurryLilManChild/SonicAdventureRe-NX",
+    "url": "https://github.com/FurryLilManChild/SonicAdventureRe-NX",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v1.0.0",
+    "released": "2026-11-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SonicAdventureRe-NX",
+    "nro_name": "SonicAdventureRe-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/SonicAdventureRe-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/SonicAdventureRe-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

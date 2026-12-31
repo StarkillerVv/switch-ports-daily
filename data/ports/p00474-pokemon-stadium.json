@@ -1,0 +1,37 @@
+{
+  "id": "port-pokemon-stadium",
+  "title": "Pokémon Stadium",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 2000",
+  "genre": "Strategy",
+  "description": "Decompilation port (pret/team-hippodrome pokestadium decomp). The Windows builder builds the Switch .nro from your own ROM, no prebuilt NRO by design, as the built program contains game code. GitHub scrub find.\n\nIts releases are PC builds, the v1.0.0 of 28 Nov 2026 is a Windows setup release, and no release in either repo carries a Switch build. The Switch port remains the source-only Kyujo above.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-stadium.webp",
+  "added": "2026-11-23",
+  "updated": "2026-11-15",
+  "source_links": [
+    "https://github.com/clearmoon247/Kyujo",
+    "https://github.com/clearmoon247/kyujo-trilogy"
+  ],
+  "author": "clearmoon247 (Kyujo)",
+  "status_full": "WIP",
+  "method": "Decompilation port",
+  "switch_release": "0.1.0, 15 Nov 2026, source-build only",
+  "first_release": "2026-11-15",
+  "stars": 72,
+  "port": {
+    "pid": "p00474",
+    "repo": "clearmoon247/kyujo-trilogy",
+    "url": "https://github.com/clearmoon247/kyujo-trilogy",
+    "host": "github",
+    "author": "clearmoon247",
+    "version": "v1.0.0",
+    "released": "2026-11-28",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: no release carries a Switch build, the Switch port is source-only and hardware play evidence is conflicting"
+  }
+}

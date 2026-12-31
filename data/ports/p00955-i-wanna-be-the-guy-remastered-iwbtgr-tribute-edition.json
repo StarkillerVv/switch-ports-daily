@@ -1,0 +1,47 @@
+{
+  "id": "port-i-wanna-be-the-guy-remastered-iwbtgr-tribute-edition",
+  "title": "I Wanna Be the Guy Remastered, IWBTGR Tribute Edition",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC fangame",
+  "genre": "Platformer",
+  "description": "first Switch release, via HB App Store",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-i-wanna-be-the-guy-remastered-iwbtgr-tribute-edition.webp",
+  "added": "2026-11-16",
+  "source_links": [
+    "https://hb-app.store/switch/iwbtgrt",
+    "https://shmshp.itch.io/iwbtgrt"
+  ],
+  "author": "shaman",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Fan-edition port",
+  "switch_release": "v1.6.6.6, 2 Nov 2026",
+  "first_release": "2026-11-02",
+  "port": {
+    "pid": "p00955",
+    "url": "https://hb-app.store/switch/iwbtgrt",
+    "host": "other",
+    "version": "v1.6.6.6",
+    "released": "2026-11-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.6.6.6, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/i_wanna_be_the_guy_remastered_iwbtgr_tribute_edition",
+    "nro_name": "i_wanna_be_the_guy_remastered_iwbtgr_tribute_edition.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://hb-app.store/switch/iwbtgrt)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

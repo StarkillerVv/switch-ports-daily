@@ -1,0 +1,28 @@
+{
+  "id": "port-vvvvvv",
+  "title": "VVVVVV",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2010",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-vvvvvv.webp",
+  "source_links": [
+    "https://github.com/NicholeMattera/NX-VVVVVV",
+    "https://github.com/auggeythecat/NX-VVVVVV--recomp",
+    "https://github.com/leo60228/vvvvvv-switch-docker"
+  ],
+  "author": "NicholeMattera",
+  "status_full": "Released",
+  "method": "NX-VVVVVV; recomp build 2026",
+  "switch_release": "v2.3.6, 14 Jun 2023",
+  "first_release": "2023-06-14",
+  "port": {
+    "pid": "p01073",
+    "repo": "auggeythecat/NX-VVVVVV--recomp",
+    "url": "https://github.com/auggeythecat/NX-VVVVVV--recomp",
+    "host": "github",
+    "author": "auggeythecat",
+    "label": "Early",
+    "released": "2026-05-04"
+  }
+}

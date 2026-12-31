@@ -1,0 +1,53 @@
+{
+  "id": "port-ssx-on-tour",
+  "title": "SSX On Tour",
+  "group": "Electronic Arts",
+  "console": "gamecube",
+  "original": "GameCube, 2005",
+  "genre": "Sports",
+  "genre2": "Racing",
+  "description": "Static recompilation of the GameCube version, running natively on Switch with widescreen, Switch controls and button prompts. The browser installer builds the package from your own USA disc image (GXOE69); no game data is included. A different game from SSX 3, listed separately. Found by the porter watch. Same-run sibling check: no other Switch port of SSX On Tour found (a Linux recomp and a GameCube decompilation exist, neither builds for Switch).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ssx-on-tour.webp",
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/sBananz/SSXOnTourNX"
+  ],
+  "author": "sBananz (SSXOnTourNX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.9.0, 19 Dec 2026, Early; the release ships ssxot.nro, and the README badges this build preview",
+  "first_release": "2026-12-19",
+  "latest_release": "2026-12-19",
+  "stars": 2,
+  "port": {
+    "pid": "p00287",
+    "repo": "sBananz/SSXOnTourNX",
+    "url": "https://github.com/sBananz/SSXOnTourNX",
+    "host": "github",
+    "author": "sBananz",
+    "version": "v0.9.0",
+    "released": "2026-12-19",
+    "is_main": true,
+    "asset_hint": "ssxot.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "the whole game plays, busiest race moments drop to about 23 FPS at worst"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ssxot",
+    "nro_name": "ssxot.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sBananz/SSXOnTourNX). Folder corrected sdmc:/switch/SSXOnTourNX -> sdmc:/switch/ssxot."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "port-dark-cloud-2",
+  "title": "Dark Cloud 2",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PlayStation 2, 2002",
+  "genre": "RPG",
+  "description": "Dark Cloud 2 (Dark Chronicle in Europe), through Vroccolli's ChronicleTwo project: an offline Windows packager turns your own European PAL Dark Chronicle ISO into a ready Switch folder with the native engine build (0.9.1 preview, built from recovered game source). Hardware reports call it demo-grade for now: it runs, but bugs out after chapter 1.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dark-cloud-2.webp",
+  "added": "2026-12-14",
+  "updated": "2026-11-06",
+  "source_links": [
+    "https://github.com/Vroccolli/ChronicleTwo-Switch-Packager"
+  ],
+  "author": "Vroccolli (ChronicleTwo)",
+  "status_full": "Early",
+  "method": "Decompilation",
+  "switch_release": "v0.1.2 packager, 6 Nov 2026, full release, the packager zip carries the bundled Switch build (engine 0.9.1 preview)",
+  "first_release": "2026-11-05",
+  "latest_release": "2026-11-06",
+  "stars": 3,
+  "port": {
+    "pid": "p00685",
+    "repo": "Vroccolli/ChronicleTwo-Switch-Packager",
+    "url": "https://github.com/Vroccolli/ChronicleTwo-Switch-Packager",
+    "host": "github",
+    "author": "Vroccolli",
+    "version": "v0.1.2",
+    "released": "2026-11-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: packager v0.1.2 ships engine 0.9.1 preview, but the README states it is not hardware-tested, so Switch playability rests on no repo evidence."
+  }
+}

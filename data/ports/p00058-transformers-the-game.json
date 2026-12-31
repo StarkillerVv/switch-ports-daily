@@ -1,0 +1,51 @@
+{
+  "id": "port-transformers-the-game",
+  "title": "Transformers: The Game",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Shooter",
+  "genre2": "Action",
+  "description": "ReXGlue static recompilation of the Xbox 360 version (Title Update 1 code) with the Renut renderer on deko3d. The README reports 1280x720 in handheld and docked modes at up to 60 frames per second, about 56 fps in gameplay. The browser installer builds the package from your own copy of the game; no game files are included. A different game from War for Cybertron, Revenge of the Fallen and Dark of the Moon, listed separately. Found by the porter watch. Same-run sibling check: no other Switch port of Transformers: The Game found.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-transformers-the-game.webp",
+  "added": "2026-12-19",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/iqbalriz/transformers-nx"
+  ],
+  "author": "iqbalriz (transformers-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.4.0, 21 Dec 2026, Released; the release ships transformers-nx.nro",
+  "first_release": "2026-12-19",
+  "latest_release": "2026-12-21",
+  "stars": 2,
+  "port": {
+    "pid": "p00058",
+    "repo": "iqbalriz/transformers-nx",
+    "url": "https://github.com/iqbalriz/transformers-nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v1.4.0",
+    "released": "2026-12-21",
+    "is_main": true,
+    "asset_hint": "transformers-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/transformers-nx",
+    "nro_name": "transformers-nx.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

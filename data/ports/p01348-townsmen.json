@@ -1,0 +1,52 @@
+{
+  "id": "port-townsmen",
+  "title": "Townsmen",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2016",
+  "genre": "Strategy",
+  "description": "Early Switch loader for the medieval city builder Townsmen. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-townsmen.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-16",
+  "source_links": [
+    "https://github.com/Ibnuard/townsmen_nx"
+  ],
+  "author": "Ibnuard (townsmen_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 16 Aug 2026",
+  "first_release": "2026-08-16",
+  "latest_release": "2026-08-16",
+  "stars": 2,
+  "port": {
+    "pid": "p01348",
+    "repo": "Ibnuard/townsmen_nx",
+    "url": "https://github.com/Ibnuard/townsmen_nx",
+    "host": "github",
+    "author": "Ibnuard",
+    "version": "v0.1.0",
+    "released": "2026-08-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early loader: the v0.1.0 release notes (16 Aug 2026) state it boots the compatible ARM64 Android release with graphics and save support, with touchscreen, Joy-Con cursor and pinch zoom mapped."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/townsmen_nx",
+    "nro_name": "townsmen_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Ibnuard/townsmen_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Ibnuard/townsmen_nx). NRO name corrected townsmen_nx-v0.1.0.nro -> townsmen_nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

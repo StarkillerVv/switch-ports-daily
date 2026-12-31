@@ -1,0 +1,36 @@
+{
+  "id": "port-minecraft-beta-1-7-3-oxide",
+  "title": "Minecraft Beta 1.7.3 (Oxide client)",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2011",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "description": "Native libnx/Vulkan Switch source with BUILDING-SWITCH.md; README version 0.5.2. A from-scratch client for Minecraft Beta 1.7.3, distinct from the other Minecraft cards.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minecraft-beta-1-7-3-oxide.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/semiluukl/Oxide-NX"
+  ],
+  "author": "semiluukl (Oxide-NX)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "WIP, no release yet",
+  "first_release": "2026-12-13",
+  "stars": 3,
+  "port": {
+    "pid": "p01268",
+    "repo": "semiluukl/Oxide-NX",
+    "url": "https://github.com/semiluukl/Oxide-NX",
+    "host": "github",
+    "author": "semiluukl",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "README v0.5.2 states the client was built and tested during development on a modded original Switch, with singleplayer and multiplayer; source-build only."
+  }
+}

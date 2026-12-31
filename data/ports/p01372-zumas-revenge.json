@@ -1,0 +1,51 @@
+{
+  "id": "port-zumas-revenge",
+  "title": "Zuma's Revenge",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC (PopCap)",
+  "genre": "Puzzle",
+  "description": "Static recompilation in ChanseyIsTheBest's PopCap line, alongside Zuma, Peggle, Bejeweled 3 and Feeding Frenzy. Release ships the Switch build; own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zumas-revenge.webp",
+  "added": "2026-11-25",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/zumasrevenge-nx"
+  ],
+  "author": "ChanseyIsTheBest (zumasrevenge-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.2, 25 Nov 2026",
+  "first_release": "2026-10-28",
+  "latest_release": "2026-11-25",
+  "stars": 6,
+  "port": {
+    "pid": "p01372",
+    "repo": "ChanseyIsTheBest/zumasrevenge-nx",
+    "url": "https://github.com/ChanseyIsTheBest/zumasrevenge-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.2",
+    "released": "2026-11-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/zumasrevenge-nx",
+    "nro_name": "zumasrevenge.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/zumasrevenge-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

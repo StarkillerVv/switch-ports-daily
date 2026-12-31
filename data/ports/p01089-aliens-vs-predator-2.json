@@ -1,0 +1,34 @@
+{
+  "id": "port-aliens-vs-predator-2",
+  "title": "Aliens vs Predator 2",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Shooter",
+  "description": "The build script reads your own installed PC copy (base game v1.0.9.6, plus the Primal Hunt expansion v1.0.2.2), translates its code for the Switch and builds the .nro on your PC. The README status table reports several chapters played as Marine and as Alien in single player on a real Switch; LAN and internet play have not been tried on a Switch. No downloadable build yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-aliens-vs-predator-2.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-20",
+  "source_links": [
+    "https://github.com/jrigdon1/AVP2-Switch-Recomp"
+  ],
+  "author": "jrigdon1 (AVP2-Switch-Recomp)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No release yet, build-it-yourself from your own installed PC copy",
+  "stars": 6,
+  "port": {
+    "pid": "p01089",
+    "repo": "jrigdon1/AVP2-Switch-Recomp",
+    "url": "https://github.com/jrigdon1/AVP2-Switch-Recomp",
+    "host": "github",
+    "author": "jrigdon1",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, several chapters played on a real Switch as Marine and Alien"
+  }
+}

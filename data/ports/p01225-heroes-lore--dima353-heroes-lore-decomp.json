@@ -1,0 +1,35 @@
+{
+  "id": "port-heroes-lore",
+  "title": "Heroes Lore",
+  "group": "Other publishers",
+  "console": "mobile",
+  "original": "Mobile (J2ME), 2007",
+  "genre": "RPG",
+  "playable": true,
+  "description": "Recompilation of the J2ME action RPG Heroes Lore: Winds of Soltia, based on the official Brazilian 240x320 release of the game. Its README badges it 100% playable with working saves, and documents a frame limiter switching between 15 FPS (the classic J2ME cadence) and 30 FPS Turbo. The release ships heroes_lore.nro. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-lore.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
+    "https://github.com/Dima353/heroes_lore_decomp"
+  ],
+  "author": "davidkalil10 (Heroes-Lore-Wind-Of-Soltia-Recomp)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Native port · recompilation",
+  "switch_release": "v1.2.9, 17 Dec 2026",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-12-17",
+  "stars": 24,
+  "port": {
+    "pid": "p01225",
+    "repo": "Dima353/heroes_lore_decomp",
+    "url": "https://github.com/Dima353/heroes_lore_decomp",
+    "host": "github",
+    "author": "Dima353",
+    "version": "v0.9.3",
+    "label": "Early",
+    "released": "2026-11-13"
+  }
+}

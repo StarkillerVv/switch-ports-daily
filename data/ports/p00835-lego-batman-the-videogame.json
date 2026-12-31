@@ -1,0 +1,78 @@
+{
+  "id": "port-lego-batman-the-videogame",
+  "title": "LEGO Batman: The Videogame",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Action",
+  "description": "Early/experimental, about 30 FPS, with most of the game still unchecked. Needs your own Xbox 360 game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-batman-the-videogame.webp",
+  "added": "2026-11-18",
+  "updated": "2026-11-18",
+  "source_links": [
+    "https://github.com/surblazer/legobatman-recomp"
+  ],
+  "author": "surblazer (legobatman-recomp)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.2, 18 Nov 2026",
+  "first_release": "2026-11-11",
+  "latest_release": "2026-11-18",
+  "stars": 13,
+  "port": {
+    "pid": "p00835",
+    "repo": "surblazer/legobatman-recomp",
+    "url": "https://github.com/surblazer/legobatman-recomp",
+    "host": "github",
+    "author": "surblazer",
+    "version": "v0.1.2",
+    "released": "2026-11-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "typical gameplay runs at about 30 fps on a stock Switch Lite"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/legobatman",
+    "nro_name": "legobatman-recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (surblazer/legobatman-recomp).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/surblazer/legobatman-recomp). Folder corrected sdmc:/switch/legobatman-recomp -> sdmc:/switch/legobatman."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "LEGO Batman - The Videogame (USA, Europe) (En,Fr,De,Es,It,Da).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

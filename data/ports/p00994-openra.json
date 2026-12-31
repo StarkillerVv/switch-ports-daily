@@ -1,0 +1,49 @@
+{
+  "id": "port-openra",
+  "title": "OpenRA",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2010",
+  "genre": "Strategy",
+  "description": "Switch port of OpenRA, the open source engine for Command & Conquer, Red Alert and Dune 2000. Free engine; the original games' assets are freeware or need your own copies.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-openra.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-16",
+  "source_links": [
+    "https://github.com/zqzhuhai-commits/OpenRA-switch"
+  ],
+  "author": "zqzhuhai-commits (OpenRA-switch)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v1.0, 15 Oct 2026",
+  "first_release": "2026-10-15",
+  "latest_release": "2026-10-15",
+  "stars": 2,
+  "port": {
+    "pid": "p00994",
+    "repo": "zqzhuhai-commits/OpenRA-switch",
+    "url": "https://github.com/zqzhuhai-commits/OpenRA-switch",
+    "host": "github",
+    "author": "zqzhuhai-commits",
+    "version": "v1.0",
+    "released": "2026-10-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenRA-switch",
+    "nro_name": "OpenRA-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (zqzhuhai-commits/OpenRA-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

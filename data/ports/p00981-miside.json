@@ -1,0 +1,55 @@
+{
+  "id": "port-miside",
+  "title": "MiSide",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2024",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "description": "Android Unity loader for the horror game MiSide. Your own copy of the game is required. Per its README the port boots into gameplay.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-miside.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/BanhMi93P/miside-nx"
+  ],
+  "author": "BanhMi93P (miside-nx)",
+  "status_full": "Released",
+  "method": "Android Unity loader",
+  "switch_release": "v1.0.1, 17 Dec 2026, release ships miside_nx-v1.0.1.zip and miside_nx.nro",
+  "first_release": "2026-12-12",
+  "latest_release": "2026-12-17",
+  "stars": 9,
+  "port": {
+    "pid": "p00981",
+    "repo": "BanhMi93P/miside-nx",
+    "url": "https://github.com/BanhMi93P/miside-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0.1",
+    "released": "2026-12-17",
+    "is_main": true,
+    "asset_hint": "miside_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/miside_nx",
+    "nro_name": "miside_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (BanhMi93P/miside-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/miside-nx). Folder corrected sdmc:/switch/miside-nx -> sdmc:/switch/miside_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

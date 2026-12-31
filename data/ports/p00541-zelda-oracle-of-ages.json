@@ -1,0 +1,76 @@
+{
+  "id": "port-zelda-oracle-of-ages",
+  "title": "Zelda: Oracle of Ages",
+  "group": "Nintendo",
+  "console": "gbc",
+  "original": "GBC, 2001",
+  "genre": "Adventure",
+  "description": "Decompilation, native C, “no CPU emulator and no ROM code” · own USA ROM · 60fps-class.\n\nAdditional repo, the-oracles-project-nx (toniisound): Released 1.3.0, 29 Oct 2026, the project repo behind the oracles-nx port; the release ships the-oracles-project-nx.nro. github.com/toniisound/the-oracles-project-nx",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-oracle-of-ages.webp",
+  "source_links": [
+    "https://github.com/toniisound/the-oracles-project-nx",
+    "https://github.com/Leerp-debug/The-Oracles-Project-NX"
+  ],
+  "author": "toniisound (oracles-nx)",
+  "status_full": "Released",
+  "method": "Decompilation · native C",
+  "switch_release": "v1.0.0, 10 Oct 2026",
+  "first_release": "2026-10-10",
+  "stars": 33,
+  "port": {
+    "pid": "p00541",
+    "repo": "toniisound/the-oracles-project-nx",
+    "url": "https://github.com/toniisound/the-oracles-project-nx",
+    "host": "github",
+    "author": "toniisound",
+    "version": "v1.0.0",
+    "released": "2026-10-10",
+    "is_main": true,
+    "asset_hint": "the-oracles-project-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/the-oracles-project-nx",
+    "nro_name": "the-oracles-project-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (toniisound/oracles-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/toniisound/the-oracles-project-nx). Folder corrected sdmc:/switch/oracles-nx -> sdmc:/switch/the-oracles-project-nx. NRO name corrected oracles.nro -> the-oracles-project-nx.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_title_match",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

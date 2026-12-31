@@ -1,0 +1,33 @@
+{
+  "id": "port-final-fantasy-xiii-2",
+  "title": "Final Fantasy XIII-2",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "RPG",
+  "description": "Static recompilation of the Xbox 360 version. Its README documents performance in detail: prologue cutscenes run at almost locked 30 FPS at stock handheld clocks, prologue battles drop to around 20 FPS, later areas drop to 10-20 FPS at stock, and with the CPU overclocked to 1963 MHz about 99% of the game runs at 30 FPS. Own Xbox 360 copy + title update required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-xiii-2.webp",
+  "added": "2026-11-17",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/recomp-nx/fnxf_xiii-2",
+    "https://github.com/BlackDes1/FFXIII-2-NX"
+  ],
+  "author": "recomp-nx (fnxf_xiii-2)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.2, 19 Dec 2026, release ships fnxf_xiii-2.zip",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-12-19",
+  "stars": 21,
+  "port": {
+    "pid": "p00742",
+    "repo": "BlackDes1/FFXIII-2-NX",
+    "url": "https://github.com/BlackDes1/FFXIII-2-NX",
+    "host": "github",
+    "author": "BlackDes1",
+    "version": "v1.2",
+    "label": "WIP",
+    "released": "2026-12-30"
+  }
+}

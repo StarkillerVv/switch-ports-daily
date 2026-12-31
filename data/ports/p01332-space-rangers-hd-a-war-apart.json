@@ -1,0 +1,35 @@
+{
+  "id": "port-space-rangers-hd-a-war-apart",
+  "title": "Space Rangers HD: A War Apart",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2013",
+  "genre": "Strategy",
+  "genre2": "RPG",
+  "description": "Buildable Switch source (port/switch Makefile, docs/build-switch.md with devkitA64 and libnx instructions) producing the .nro from your own installed game copy; the author states hardware testing is still pending.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-space-rangers-hd-a-war-apart.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/sklart/space_rangers_hd_a_war_apart_port"
+  ],
+  "author": "sklart",
+  "status_full": "WIP",
+  "method": "Source port",
+  "switch_release": "WIP, no release yet",
+  "first_release": "2026-10-05",
+  "stars": 4,
+  "port": {
+    "pid": "p01332",
+    "repo": "sklart/space_rangers_hd_a_war_apart_port",
+    "url": "https://github.com/sklart/space_rangers_hd_a_war_apart_port",
+    "host": "github",
+    "author": "sklart",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Source port with no releases; the author states hardware testing is still pending, so playability on Switch is unverified"
+  }
+}

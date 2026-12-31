@@ -1,0 +1,36 @@
+{
+  "id": "port-sleeping-dogs",
+  "title": "Sleeping Dogs",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "Static recompilation (ReXGlue). The release ships sleeping-dogs-nx-v1.0.6.zip; Title Update 1 (TU1) and DLC are supported. Needs your own Xbox 360 game files. Updated to v1.0.6 on 2 Dec 2026.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sleeping-dogs.webp",
+  "added": "2026-11-28",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/BanhMi93P/sleeping-dogs-nx",
+    "https://github.com/YottaImoto/SDNX",
+    "https://github.com/Ibnuard/sleepingdogs_nx"
+  ],
+  "author": "BanhMi93P (sleeping-dogs-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.7, 25 Dec 2026",
+  "first_release": "2026-11-28",
+  "latest_release": "2026-12-25",
+  "stars": 55,
+  "port": {
+    "pid": "p00757",
+    "repo": "Ibnuard/sleepingdogs_nx",
+    "url": "https://github.com/Ibnuard/sleepingdogs_nx",
+    "host": "github",
+    "author": "Ibnuard",
+    "version": "v0.1.1",
+    "label": "Early",
+    "released": "2026-10-13",
+    "asset_hint": "sleepingdogs-fex.nro"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "port-doom-64-doom64ex",
+  "title": "Doom 64 (Doom64EX)",
+  "group": "Bethesda / id Software",
+  "console": "n64",
+  "original": "N64, 1997",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom-64-doom64ex.webp",
+  "updated": "2019-10-23",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/Doom64EX"
+  ],
+  "author": "fgsfdsfgs",
+  "status_full": "Early",
+  "method": "Reverse-engineering port",
+  "switch_release": "v0.2.0-nx, 23 Oct 2019",
+  "first_release": "2018-10-08",
+  "latest_release": "2019-10-23",
+  "stars": 16,
+  "port": {
+    "pid": "p00124",
+    "repo": "fgsfdsfgs/Doom64EX",
+    "url": "https://github.com/fgsfdsfgs/Doom64EX",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "version": "v0.2.0-nx",
+    "released": "2019-10-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Switch build: v0.2.0-nx (2019-10-23) ships doom64ex_nx_v020.zip, was rebuilt with the then-latest libnx for firmware 9.0 support, and includes step-by-step play instructions; no breakage on current firmware is reported in the repo."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Doom64EX",
+    "nro_name": "Doom64EX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fgsfdsfgs/Doom64EX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

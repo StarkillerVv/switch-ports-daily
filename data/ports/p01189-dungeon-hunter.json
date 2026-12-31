@@ -1,0 +1,55 @@
+{
+  "id": "port-dungeon-hunter",
+  "title": "Dungeon Hunter",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2010",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Android wrapper for the 32-bit Android build. Your own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dungeon-hunter.webp",
+  "added": "2026-11-30",
+  "updated": "2026-11-28",
+  "source_links": [
+    "https://github.com/iqbalriz/dungeonhunter_nx"
+  ],
+  "author": "iqbalriz (dungeonhunter_nx)",
+  "status_full": "Early",
+  "method": "Android wrapper · 32-bit",
+  "switch_release": "v0.1.0, 28 Nov 2026, release ships dungeonhunter_nx.nro",
+  "first_release": "2026-11-28",
+  "latest_release": "2026-11-28",
+  "stars": 2,
+  "port": {
+    "pid": "p01189",
+    "repo": "iqbalriz/dungeonhunter_nx",
+    "url": "https://github.com/iqbalriz/dungeonhunter_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-11-28",
+    "is_main": true,
+    "asset_hint": "dungeonhunter_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "game code runs directly on the hardware at full native speed with sound, movies and saves"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dungeonhunter_nx",
+    "nro_name": "dungeonhunter_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/dungeonhunter_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/dungeonhunter_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "port-far-cry-3",
+  "title": "Far Cry 3",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Shooter",
+  "genre2": "Open World",
+  "description": "Static recompilation (ReXGlue, deko3d renderer). Screenshots captured on a real Switch. Needs your own Xbox 360 disc + title update. GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-far-cry-3.webp",
+  "added": "2026-11-23",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/plv890/F-Cry3-NX",
+    "https://github.com/markaurel13/farcry3-nx",
+    "https://github.com/barbaruiva25/fc3-nx"
+  ],
+  "author": "plv890 (F-Cry3-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.7, 24 Dec 2026 (first release v1.0.0, 22 Nov 2026, shipped F-Cry3-NX-v1.0.0.zip containing fc3.nro)",
+  "first_release": "2026-11-22",
+  "latest_release": "2026-12-24",
+  "stars": 49,
+  "port": {
+    "pid": "p00791",
+    "repo": "markaurel13/farcry3-nx",
+    "url": "https://github.com/markaurel13/farcry3-nx",
+    "host": "github",
+    "author": "markaurel13",
+    "label": "WIP"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-pizza-vs-skeletons",
+  "title": "Pizza vs. Skeletons",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "genre2": "Puzzle",
+  "description": "Riverman Media's giant rolling pizza vs. the undead, across 100+ absurd levels. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pizza-vs-skeletons.webp",
+  "added": "2026-12-09",
+  "updated": "2026-09-02",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/pvs_nx"
+  ],
+  "author": "ChanseyIsTheBest (pvs_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 2 Sep 2026",
+  "first_release": "2026-09-02",
+  "latest_release": "2026-09-02",
+  "stars": 3,
+  "port": {
+    "pid": "p01008",
+    "repo": "ChanseyIsTheBest/pvs_nx",
+    "url": "https://github.com/ChanseyIsTheBest/pvs_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-09-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pvs_nx",
+    "nro_name": "pvs_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/pvs_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/pvs_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

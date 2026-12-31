@@ -1,0 +1,50 @@
+{
+  "id": "port-the-beatles-rock-band",
+  "title": "The Beatles: Rock Band",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Rhythm",
+  "description": "Static recompilation. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-beatles-rock-band.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/SantiBros/Pepperland-NX"
+  ],
+  "author": "SantiBros (Pepperland-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.0, 19 Dec 2026",
+  "first_release": "2026-11-27",
+  "latest_release": "2026-12-19",
+  "stars": 12,
+  "port": {
+    "pid": "p01131",
+    "repo": "SantiBros/Pepperland-NX",
+    "url": "https://github.com/SantiBros/Pepperland-NX",
+    "host": "github",
+    "author": "SantiBros",
+    "version": "v1.1.0",
+    "released": "2026-12-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Pepperland-NX",
+    "nro_name": "pepperland_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (SantiBros/Pepperland-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

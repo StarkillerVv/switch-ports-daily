@@ -1,0 +1,53 @@
+{
+  "id": "port-angry-birds-forever",
+  "title": "Angry Birds Forever",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2023",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "Switch wrapper for Rovio's Angry Birds Forever, running the 32-bit Android build natively. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-forever.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-06",
+  "source_links": [
+    "https://github.com/aks796/abforever_nx"
+  ],
+  "author": "aks796 (abforever_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 6 Oct 2026",
+  "first_release": "2026-10-06",
+  "latest_release": "2026-10-06",
+  "stars": 2,
+  "port": {
+    "pid": "p01100",
+    "repo": "aks796/abforever_nx",
+    "url": "https://github.com/aks796/abforever_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.0",
+    "released": "2026-10-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/abforever_nx",
+    "nro_name": "abforever_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/abforever_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/abforever_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

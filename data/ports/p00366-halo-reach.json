@@ -1,0 +1,78 @@
+{
+  "id": "port-halo-reach",
+  "title": "Halo: Reach",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Shooter",
+  "description": "Native Switch port by static AOT recompilation (ReXGlue, Vulkan). Its README carries full Switch build instructions producing haloreach.nro, but no prebuilt build is published and there is no hardware evidence yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-halo-reach.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-05",
+  "source_links": [
+    "https://github.com/Boss-Shifu/haloreach-nx"
+  ],
+  "author": "Boss-Shifu (haloreach-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "WIP, source-build only, no prebuilt build, no hardware testing yet",
+  "first_release": "2026-10-19",
+  "stars": 4,
+  "port": {
+    "pid": "p00366",
+    "repo": "Boss-Shifu/haloreach-nx",
+    "url": "https://github.com/Boss-Shifu/haloreach-nx",
+    "host": "github",
+    "author": "Boss-Shifu",
+    "is_main": true,
+    "asset_hint": "haloreach.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Evidence is thin: the README claims menus at 40 to 60 FPS and 3D scenes at 20 to 30 FPS, but there is no release, no stated hardware run, and no commits since 5 Nov 2026 to confirm those figures on a Switch."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/HaloReach",
+    "nro_name": "haloreach.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Boss-Shifu/haloreach-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Boss-Shifu/haloreach-nx). Folder corrected sdmc:/switch/haloreach-nx -> sdmc:/switch/HaloReach. NRO name corrected haloreach-nx.nro -> haloreach.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Halo - Reach (World) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

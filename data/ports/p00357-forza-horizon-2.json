@@ -1,0 +1,50 @@
+{
+  "id": "port-forza-horizon-2",
+  "title": "Forza Horizon 2",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Racing",
+  "description": "A static recompilation of the Xbox 360 version of Forza Horizon 2, forked from Gabrick75’s PC and Android project and declared work in progress by its author. The game starts, and free roam and races run with sound and saving at about 22 to 30 FPS with an overclock, depending on the area. A companion web installer can build the game-files package from your own copy. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-forza-horizon-2.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/santiagax99/fh2-recompiled-nx"
+  ],
+  "author": "santiagax99 (fh2-recompiled-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "Early, Installer; prerelease test builds nx-v0.1.0 to nx-v0.1.2, 29 Dec 2026",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-28",
+  "stars": 13,
+  "port": {
+    "pid": "p00357",
+    "repo": "santiagax99/fh2-recompiled-nx",
+    "url": "https://github.com/santiagax99/fh2-recompiled-nx",
+    "host": "github",
+    "author": "santiagax99",
+    "released": "2026-12-29",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "free roam and races run with sound and saving at about 22 to 30 fps overclocked"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fh2",
+    "nro_name": "fh2.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/santiagax99/fh2-recompiled-nx). Folder corrected sdmc:/switch/fh2-recompiled-nx -> sdmc:/switch/fh2. NRO name corrected None -> fh2.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "port-monster-hunter-4-ultimate",
+  "title": "Monster Hunter 4 Ultimate",
+  "group": "Capcom",
+  "console": "3ds",
+  "original": "Nintendo 3DS",
+  "genre": "Action",
+  "description": "Static recompilation (MH4UltimateDC) with a native Horizon runtime. Per the project README, the native route is tested on a real Switch 1 handheld, it boots and plays village and field with sound and controls, at a median 35.4 fps in the village and 36.3 fps in the field at 2x resolution on stock clocks. Docked play is untested, a full hunt is not proven, and it is not completable-proven. Update, v0.2.0 (30 Dec 2026): the first public releases (v0.1.0 then v0.2.0) ship the porter own PC installer, which builds a Switch 1 version from your own decrypted European copy (base game plus the v1.1.0 update) in a guided window; the label flips from WIP to Early and the format from Build it yourself to Installer.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-monster-hunter-4-ultimate.webp",
+  "added": "2026-12-06",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/ZeroUnoDLC/MH4-GENESIS-SWITCH"
+  ],
+  "author": "ZeroUnoDLC (MH4-GENESIS-SWITCH / MH4 Genesis)",
+  "status_full": "Early",
+  "method": "Static recompilation · native Horizon runtime",
+  "switch_release": "v0.2.0, 30 Dec 2026, Early, Installer; the PC installer builds a Switch 1 version from your own decrypted European copy",
+  "first_release": "2026-12-06",
+  "latest_release": "2026-12-30",
+  "stars": 7,
+  "port": {
+    "pid": "p00173",
+    "repo": "ZeroUnoDLC/MH4-GENESIS-SWITCH",
+    "url": "https://github.com/ZeroUnoDLC/MH4-GENESIS-SWITCH",
+    "host": "github",
+    "author": "ZeroUnoDLC",
+    "version": "v0.2.0",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays village and field on real hardware, steady 30 fps at 2x in village and a large monster fight"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MH4-GENESIS-SWITCH",
+    "nro_name": "MH4-GENESIS-SWITCH.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ZeroUnoDLC/MH4-GENESIS-SWITCH)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

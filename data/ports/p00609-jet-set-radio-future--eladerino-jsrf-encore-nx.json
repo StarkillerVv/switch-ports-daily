@@ -1,0 +1,32 @@
+{
+  "id": "port-jet-set-radio-future",
+  "title": "Jet Set Radio Future",
+  "group": "Sega",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Action",
+  "description": "Two separate static recomps. jsrf-nx: playable, ~60fps handheld on stock clocks.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jet-set-radio-future.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/skeammer/jsrf-nx",
+    "https://github.com/Eladerino/jsrf-encore-nx"
+  ],
+  "author": "skeammer (jsrf-nx) · Eladerino (JSRF Encore)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "jsrf-nx v0.1.0, 1 Nov 2026 · Unleashed v0.7.3, 29 Dec 2026",
+  "first_release": "2026-10-30",
+  "latest_release": "2026-12-28",
+  "stars": 25,
+  "port": {
+    "pid": "p00609",
+    "repo": "Eladerino/jsrf-encore-nx",
+    "url": "https://github.com/Eladerino/jsrf-encore-nx",
+    "host": "github",
+    "author": "Eladerino",
+    "version": "v0.7.3",
+    "released": "2026-12-29"
+  }
+}

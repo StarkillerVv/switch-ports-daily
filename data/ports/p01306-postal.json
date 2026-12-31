@@ -1,0 +1,48 @@
+{
+  "id": "port-postal",
+  "title": "Postal",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-postal.webp",
+  "updated": "2019-06-21",
+  "source_links": [
+    "https://github.com/lantus/postal-nx"
+  ],
+  "author": "lantus",
+  "status_full": "Released",
+  "method": "Postal Switch",
+  "switch_release": "v1.0, 25 May 2018",
+  "first_release": "2018-05-25",
+  "latest_release": "2018-05-25",
+  "stars": 35,
+  "port": {
+    "pid": "p01306",
+    "repo": "lantus/postal-nx",
+    "url": "https://github.com/lantus/postal-nx",
+    "host": "github",
+    "author": "lantus",
+    "version": "v1.0",
+    "released": "2018-05-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/postal-nx",
+    "nro_name": "postal-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (lantus/postal-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "port-the-lost-vikings",
+  "title": "The Lost Vikings",
+  "group": "Other publishers",
+  "console": "dos",
+  "original": "PC (DOS), 1993",
+  "genre": "Platformer",
+  "genre2": "Puzzle",
+  "description": "A native Switch port of the first Lost Vikings game, based on the akaWolf LostVikings reconstruction with an SDL engine; the repo's Makefile.switch builds vikings.nro from your own game files. No public build yet, and the README warns that its listed features do not all have the same level of finish. The Lost Vikings 2, by the same author, is also in the catalogue. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-lost-vikings.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/alguembarbudo/lost-vikings-nx"
+  ],
+  "author": "alguembarbudo (lost-vikings-nx)",
+  "status_full": "WIP",
+  "method": "Source port",
+  "switch_release": "No releases yet, WIP, Build it yourself; the Switch Makefile builds vikings.nro",
+  "stars": 1,
+  "port": {
+    "pid": "p01249",
+    "repo": "alguembarbudo/lost-vikings-nx",
+    "url": "https://github.com/alguembarbudo/lost-vikings-nx",
+    "host": "github",
+    "author": "alguembarbudo",
+    "is_main": true,
+    "asset_hint": "vikings.nro",
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "No releases and no playability report; the README warns its listed features do not all have the same level of finish"
+  }
+}

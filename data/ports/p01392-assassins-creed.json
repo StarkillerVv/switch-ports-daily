@@ -1,0 +1,37 @@
+{
+  "id": "port-assassins-creed",
+  "title": "Assassin's Creed",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "An experimental native recompilation of the first Assassin's Creed (Xbox 360) for Switch. The prereleases ship no assets, so the port is built from source with your own copy. Per the README milestone, it has run 15 to 20 minutes of continuous gameplay on real hardware at 19.7 fps; it is an early alpha. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-assassins-creed.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/themperr0r/ac1-nx"
+  ],
+  "author": "themperr0r (ac1-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.2-alpha, 30 Dec 2026, Early, Build it yourself; the prereleases ship no assets, you build from your own Xbox 360 copy",
+  "first_release": "2026-12-25",
+  "latest_release": "2026-12-30",
+  "stars": 0,
+  "port": {
+    "pid": "p01392",
+    "repo": "themperr0r/ac1-nx",
+    "url": "https://github.com/themperr0r/ac1-nx",
+    "host": "github",
+    "author": "themperr0r",
+    "version": "v0.1.2-alpha",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Alpha prereleases with no assets; the README milestone reports 15 to 20 minutes of continuous hardware gameplay at 19.7 fps, early alpha"
+  }
+}

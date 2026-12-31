@@ -1,0 +1,36 @@
+{
+  "id": "port-onimusha-3-demon-siege",
+  "title": "Onimusha 3: Demon Siege",
+  "group": "Capcom",
+  "console": "ps2",
+  "original": "PS2, 2004",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "The game program translated ahead of time to C++ and compiled for the Switch, drawn through deko3d; it is not an emulator. Per the author, play runs at 60 frames a second in most places at stock clocks, the films run at 30, and fights in front of large effects can be slower, the waterfall fight estimated at about 50. Saves live in a memory card file. The European and Japanese discs do not work. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-onimusha-3-demon-siege.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/youlaX/onimusha3-nx"
+  ],
+  "author": "youlaX (onimusha3-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "27 Dec 2026, Early, Installer; the author web installer builds the game from your own American disc (SLUS-20694)",
+  "first_release": "2026-12-27",
+  "stars": 1,
+  "port": {
+    "pid": "p00174",
+    "repo": "youlaX/onimusha3-nx",
+    "url": "https://github.com/youlaX/onimusha3-nx",
+    "host": "github",
+    "author": "youlaX",
+    "released": "2026-12-27",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Web installer builds the game from your own US disc; the author documents play at 60 fps in most places at stock clocks, with one named fight estimated near 50 fps"
+  }
+}

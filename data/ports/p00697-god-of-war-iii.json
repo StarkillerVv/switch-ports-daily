@@ -1,0 +1,37 @@
+{
+  "id": "port-god-of-war-iii",
+  "title": "God of War III",
+  "group": "Sony / PlayStation",
+  "console": "ps3",
+  "original": "PS3, 2010",
+  "genre": "Action",
+  "description": "V0.1.10-alpha (prerelease), 24 Dec 2026, the PS4 Remastered version statically recompiled for Switch; the releases carry no assets by design, the repo's builder generates the package locally from your own PS4 dump (CUSA01623); its README status says playable, most of the game at 30 FPS.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-god-of-war-iii.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/KaueSantosOFC/OlympusPort",
+    "https://github.com/tbittech/gow3-nx"
+  ],
+  "author": "KaueSantosOFC (OlympusPort)",
+  "status_full": "Early",
+  "method": "Static recompilation · ps3recomp",
+  "switch_release": "v0.1.10-alpha, 24 Dec 2026, playable per its README; builder generates the package from your own PS4 dump",
+  "first_release": "2026-12-11",
+  "latest_release": "2026-12-24",
+  "stars": 54,
+  "port": {
+    "pid": "p00697",
+    "repo": "KaueSantosOFC/OlympusPort",
+    "url": "https://github.com/KaueSantosOFC/OlympusPort",
+    "host": "github",
+    "author": "KaueSantosOFC",
+    "version": "v0.1.10-alpha",
+    "released": "2026-12-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "OlympusPort v0.1.10-alpha (prerelease): playable, most of the game at 30 FPS per its README; the builder generates the package from your own PS4 dump"
+  }
+}

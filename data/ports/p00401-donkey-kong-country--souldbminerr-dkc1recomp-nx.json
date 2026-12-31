@@ -1,0 +1,32 @@
+{
+  "id": "port-donkey-kong-country",
+  "title": "Donkey Kong Country",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-donkey-kong-country.webp",
+  "updated": "2026-10-09",
+  "source_links": [
+    "https://github.com/mrot4/dkc1recomp-nx",
+    "https://github.com/souldbminerr/DKC1Recomp-NX"
+  ],
+  "author": "mrot4 (dkc1recomp-nx)",
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.0.3, 9 Oct 2026, release ships DKC1Recomp-NX-switch.zip",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-10-09",
+  "stars": 16,
+  "port": {
+    "pid": "p00401",
+    "repo": "souldbminerr/DKC1Recomp-NX",
+    "url": "https://github.com/souldbminerr/DKC1Recomp-NX",
+    "host": "github",
+    "author": "souldbminerr",
+    "version": "v0.1.0-nx",
+    "label": "Early",
+    "released": "2026-09-09",
+    "asset_hint": "dkc1.nro"
+  }
+}

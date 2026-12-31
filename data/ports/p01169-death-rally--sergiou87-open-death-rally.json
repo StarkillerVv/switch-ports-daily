@@ -1,0 +1,34 @@
+{
+  "id": "port-death-rally",
+  "title": "Death Rally",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Racing",
+  "playable": true,
+  "description": "playable, own DOS v1.1 files required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-death-rally.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/VLPLAY-Games/dRally_S",
+    "https://github.com/sergiou87/open-death-rally"
+  ],
+  "author": "VLPLAY-Games",
+  "status_full": "Released",
+  "method": "Source port of the dRally engine",
+  "switch_release": "v1.2.0, 17 Nov 2026",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-11-17",
+  "stars": 8,
+  "port": {
+    "pid": "p01169",
+    "repo": "sergiou87/open-death-rally",
+    "url": "https://github.com/sergiou87/open-death-rally",
+    "host": "github",
+    "author": "sergiou87",
+    "version": "v1.0.0",
+    "label": "Playable",
+    "released": "2026-12-14"
+  }
+}

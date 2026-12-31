@@ -1,0 +1,54 @@
+{
+  "id": "port-beetle-adventure-racing",
+  "title": "Beetle Adventure Racing",
+  "group": "Electronic Arts",
+  "console": "n64",
+  "original": "N64, 1999",
+  "genre": "Racing",
+  "playable": true,
+  "description": "The N64 racer rebuilt with N64Recomp and drawn by GLideN64 on OpenGL: races, replays and the intro in 16:9, at up to 1280x960 and 30, 45 or 60 fps, with gyro steering, four-player support and save states. Its README calls v1.2.0 fully playable. The installer NRO asks where your own USA cartridge dump is, copies the game and the ROM into place, builds the shaders and puts an icon on the HOME menu. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beetle-adventure-racing.webp",
+  "added": "2026-12-25",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/solidTensionExperiment/Adventure-Run-NX"
+  ],
+  "author": "solidTensionExperiment (Adventure-Run-NX)",
+  "status_full": "Released",
+  "method": "N64Recomp",
+  "switch_release": "v1.2.0, 24 Dec 2026, Playable, Installer; release ships AdventureRunNX-Installer.nro and BeetleAdventureRacing.nro",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 2,
+  "port": {
+    "pid": "p00199",
+    "repo": "solidTensionExperiment/Adventure-Run-NX",
+    "url": "https://github.com/solidTensionExperiment/Adventure-Run-NX",
+    "host": "github",
+    "author": "solidTensionExperiment",
+    "version": "v1.2.0",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "AdventureRunNX-Installer.nro",
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/adventurerunnx",
+    "nro_name": "BeetleAdventureRacing.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/solidTensionExperiment/Adventure-Run-NX). Folder corrected sdmc:/switch/Adventure-Run-NX -> sdmc:/switch/adventurerunnx. NRO name corrected AdventureRunNX-Installer.nro -> BeetleAdventureRacing.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

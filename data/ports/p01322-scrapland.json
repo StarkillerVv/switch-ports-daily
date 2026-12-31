@@ -1,0 +1,33 @@
+{
+  "id": "port-scrapland",
+  "title": "Scrapland",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of the Xbox original for Switch, with a deko3d renderer. No prebuilt NRO is distributed: you bring your own Xbox copy and build the NRO locally from the documented build. Per the README, the menu, early Orbit gameplay and one teleport were tested on a Switch Lite in a separate build, at about 30 fps in sampled views and below 30 in heavy views at stock clocks; a full playthrough is not verified. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-scrapland.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/vault-boy-13/scrapcomp-nx"
+  ],
+  "author": "vault-boy-13 (scrapcomp-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; a static x86 to ARM64 recompilation with deko3d, docs build a local NRO",
+  "stars": 1,
+  "port": {
+    "pid": "p01322",
+    "repo": "vault-boy-13/scrapcomp-nx",
+    "url": "https://github.com/vault-boy-13/scrapcomp-nx",
+    "host": "github",
+    "author": "vault-boy-13",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "No public build; menu and early Orbit gameplay tested on a Switch Lite in a separate build at about 30 fps, the standard build NRO is not tested on hardware yet"
+  }
+}

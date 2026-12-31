@@ -1,0 +1,53 @@
+{
+  "id": "port-fallout-new-vegas",
+  "title": "Fallout: New Vegas",
+  "group": "Bethesda / id Software",
+  "console": "xbox360 pc",
+  "original": "Xbox 360, 2010",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "description": "Now released: FNV-NX by CypherNoodle is an Xbox 360 static recompilation; the reference build was tested on a physical Switch per its release notes. Requires your own Xbox 360 disc (Title ID 425307E0, Title Update 5).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fallout-new-vegas.webp",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/CypherNoodle/FNV-NX",
+    "https://github.com/antoxa2584x/nv-rs-nx"
+  ],
+  "author": "CypherNoodle (FNV-NX) · DerilDX (nv-rs-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.3, 19 Dec 2026, full release",
+  "first_release": "2026-12-04",
+  "latest_release": "2026-12-19",
+  "stars": 65,
+  "port": {
+    "pid": "p00140",
+    "repo": "CypherNoodle/FNV-NX",
+    "url": "https://github.com/CypherNoodle/FNV-NX",
+    "host": "github",
+    "author": "CypherNoodle",
+    "version": "v1.3",
+    "released": "2026-12-19",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/FNV-NX",
+    "nro_name": "FNV-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (CypherNoodle/FNV-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

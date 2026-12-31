@@ -1,0 +1,54 @@
+{
+  "id": "port-touhou-20-fossilized-wonders",
+  "title": "Touhou 20: Fossilized Wonders",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "description": "Native port. No game files included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-touhou-20-fossilized-wonders.webp",
+  "added": "2026-11-30",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/saekaze/th20-switch"
+  ],
+  "author": "saekaze (th20-switch)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.00a-r1, 25 Nov 2026, release ships touhou20.nro",
+  "first_release": "2026-11-25",
+  "latest_release": "2026-11-25",
+  "stars": 4,
+  "port": {
+    "pid": "p01059",
+    "repo": "saekaze/th20-switch",
+    "url": "https://github.com/saekaze/th20-switch",
+    "host": "github",
+    "author": "saekaze",
+    "version": "v1.00",
+    "released": "2026-11-25",
+    "is_main": true,
+    "asset_hint": "touhou20.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.00, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/touhou/touhou20",
+    "nro_name": "touhou20.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (saekaze/th20-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/saekaze/th20-switch). Folder corrected sdmc:/switch/th20-switch -> sdmc:/switch/touhou/touhou20."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

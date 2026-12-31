@@ -1,0 +1,51 @@
+{
+  "id": "port-outrun-cannonball-engine",
+  "title": "OutRun (Cannonball engine)",
+  "group": "Sega",
+  "console": "arcade",
+  "original": "Arcade, 1986",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-outrun-cannonball-engine.webp",
+  "updated": "2021-05-22",
+  "source_links": [
+    "https://github.com/rsn8887/cannonball",
+    "https://github.com/lantus/cannonball-nx",
+    "https://github.com/Thorhax/Cannonball-NX-Modern"
+  ],
+  "author": "lantus / rsn8887 / Thorhax",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Cannonball",
+  "switch_release": "cannonball-nx v1.00, 23 May 2018 (lantus); Cannonball v1.08, 22 May 2021 (rsn8887)",
+  "first_release": "2018-05-23",
+  "latest_release": "2021-05-22",
+  "stars": 85,
+  "port": {
+    "pid": "p00613",
+    "repo": "rsn8887/cannonball",
+    "url": "https://github.com/rsn8887/cannonball",
+    "host": "github",
+    "author": "rsn8887",
+    "version": "v1.00",
+    "released": "2018-05-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.00, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cannonball",
+    "nro_name": "cannonball.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rsn8887/cannonball)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "port-slay-the-spire",
+  "title": "Slay the Spire",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2021",
+  "genre": "Strategy",
+  "description": "Early Switch loader for the deckbuilding roguelike Slay the Spire. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-slay-the-spire.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-13",
+  "source_links": [
+    "https://github.com/Ibnuard/slay_the_spire_nx"
+  ],
+  "author": "Ibnuard (slay_the_spire_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.1, 13 Aug 2026",
+  "first_release": "2026-08-13",
+  "latest_release": "2026-08-13",
+  "stars": 2,
+  "port": {
+    "pid": "p01027",
+    "repo": "Ibnuard/slay_the_spire_nx",
+    "url": "https://github.com/Ibnuard/slay_the_spire_nx",
+    "host": "github",
+    "author": "Ibnuard",
+    "version": "v0.1.1",
+    "released": "2026-08-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early loader: v0.1.1 (13 Aug 2026) carries a Verified section for the supported Android build booting through the menu, plus gameplay screenshots in the README and native touch and OpenAL audio support."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sts_nx",
+    "nro_name": "sts_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Ibnuard/slay_the_spire_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Ibnuard/slay_the_spire_nx). Folder corrected sdmc:/switch/slay_the_spire_nx -> sdmc:/switch/sts_nx. NRO name corrected sts_nx-v0.1.1.nro -> sts_nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

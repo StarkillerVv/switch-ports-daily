@@ -1,0 +1,54 @@
+{
+  "id": "port-mega-man-x-dive-offline",
+  "title": "Mega Man X DiVE Offline",
+  "group": "Capcom",
+  "console": "android",
+  "original": "Android, 2023",
+  "genre": "Platformer",
+  "genre2": "Action",
+  "description": "A wrapper port that loads the Android ARM64 build of Mega Man X DiVE Offline (Unity IL2CPP) in a minimal Android-compatible environment on Switch. The v1.0.1 release (21 Dec 2026) ships xdive_nx.nro. Your own ARM64 copy of Mega Man X DiVE Offline v1.0.1 is required, no game files are included. Found by the porter watch.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mega-man-x-dive-offline.webp",
+  "added": "2026-12-18",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/NaGaa95/xdive_nx"
+  ],
+  "author": "NaGaa95 (xdive_nx)",
+  "status_full": "Released",
+  "method": "Android wrapper · 64-bit",
+  "switch_release": "v1.0.1, 21 Dec 2026; the release ships xdive_nx.nro",
+  "first_release": "2026-12-18",
+  "latest_release": "2026-12-21",
+  "stars": 8,
+  "port": {
+    "pid": "p00172",
+    "repo": "NaGaa95/xdive_nx",
+    "url": "https://github.com/NaGaa95/xdive_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.1",
+    "released": "2026-12-21",
+    "is_main": true,
+    "asset_hint": "xdive_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/xdive",
+    "nro_name": "xdive_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/xdive_nx). Folder corrected sdmc:/switch/xdive_nx -> sdmc:/switch/xdive."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

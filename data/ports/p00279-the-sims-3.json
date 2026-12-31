@@ -1,0 +1,83 @@
+{
+  "id": "port-the-sims-3",
+  "title": "The Sims 3",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "description": "Playable since the v2.0 full release (25 Dec 2026, not a prerelease, ships a prebuilt NRO; the release note says it needs less overclock than before). Needs your own USA/Europe Xbox 360 disc (media ID 21CDDF46) plus Title Update 1; overclock strongly recommended. Found by the 15 Nov 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-sims-3.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/Zumoly/sims3-nx",
+    "https://github.com/barbaruiva25/TS3NX"
+  ],
+  "author": "Zumoly (Sims3-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue / deko3d",
+  "switch_release": "v2.0, 25 Dec 2026, Playable; the release ships sims3_ult3_fast.nro (v0.1.1, 16 Nov 2026 before it)",
+  "first_release": "2026-11-15",
+  "latest_release": "2026-12-25",
+  "stars": 21,
+  "port": {
+    "pid": "p00279",
+    "repo": "Zumoly/sims3-nx",
+    "url": "https://github.com/Zumoly/sims3-nx",
+    "host": "github",
+    "author": "Zumoly",
+    "version": "v2.0",
+    "released": "2026-12-25",
+    "is_main": true,
+    "asset_hint": "sims3_ult3_fast.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Sims3",
+    "nro_name": "sims3.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Zumoly/sims3-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Zumoly/sims3-nx). Folder corrected sdmc:/switch/sims3-nx -> sdmc:/switch/Sims3. NRO name corrected sims3-nx.nro -> sims3.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Sims 3, The (USA, Europe) (En,Fr,De,Es,It,Nl).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

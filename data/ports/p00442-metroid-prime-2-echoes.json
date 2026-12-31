@@ -1,0 +1,47 @@
+{
+  "id": "port-metroid-prime-2-echoes",
+  "title": "Metroid Prime 2: Echoes",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metroid-prime-2-echoes.webp",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/FurryLilManChild/MP2-nx"
+  ],
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "MP2-nx v0.5.1, 21 Nov 2026",
+  "first_release": "2026-11-09",
+  "latest_release": "2026-11-21",
+  "stars": 23,
+  "port": {
+    "pid": "p00442",
+    "repo": "FurryLilManChild/MP2-nx",
+    "url": "https://github.com/FurryLilManChild/MP2-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.1",
+    "released": "2026-11-21",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "played from the start through Agon Wastes with smooth areas and a 60 fps map"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MP2-nx",
+    "nro_name": "MP2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/MP2-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "port-fire-emblem-path-of-radiance",
+  "title": "Fire Emblem: Path of Radiance",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube, 2005",
+  "genre": "RPG",
+  "genre2": "Strategy",
+  "description": "The Switch side of the fepor-recomp project (repo renamed from fepor-nx to PathofRadiance-NX on 26 Dec 2026): a recompilation of the GameCube original with a deko3d renderer. The v1.4.0 release ships a prebuilt fepor-nx.nro; your own USA copy (GFEE01) is required. The author played from the prologue into chapter 2 on a real Switch, mostly at 60 FPS at stock clocks; a full-game completion is not claimed. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fire-emblem-path-of-radiance.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/seaman-271/PathofRadiance-NX"
+  ],
+  "author": "seaman-271 (PathofRadiance-NX)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "Early; v1.4.0, 26 Dec 2026, release ships fepor-nx.nro",
+  "first_release": "2026-12-21",
+  "latest_release": "2026-12-26",
+  "stars": 9,
+  "port": {
+    "pid": "p00411",
+    "repo": "seaman-271/PathofRadiance-NX",
+    "url": "https://github.com/seaman-271/PathofRadiance-NX",
+    "host": "github",
+    "author": "seaman-271",
+    "version": "v1.4.0",
+    "released": "2026-12-26",
+    "is_main": true,
+    "asset_hint": "fepor-nx.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs mostly at 60 fps on stock clocks, played into later chapters on a real Switch"
+  }
+}

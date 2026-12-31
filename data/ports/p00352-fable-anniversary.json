@@ -1,0 +1,36 @@
+{
+  "id": "port-fable-anniversary",
+  "title": "Fable Anniversary",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "RPG",
+  "description": "A ReXGlue static recompilation of the Xbox 360 remaster of Fable, with a deko3d renderer. A different game from Fable: The Lost Chapters and Fable II, which are also in the catalogue. The README reports the Guild and the first towns playable, at about 30 FPS overclocked and 12 to 22 FPS at stock clocks in towns, with later areas untested; BUILDING.md says a complete NRO build from this repo is not verified end to end yet, so there is no prebuilt download. Your own Xbox 360 copy is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fable-anniversary.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Fishnoop/Fable-Anniversary-NX"
+  ],
+  "author": "Fishnoop (Fable-Anniversary-NX)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "Prerelease v1.0.0-beta.1, 28 Dec 2026, WIP, Build it yourself; source archives only, no NRO",
+  "first_release": "2026-12-28",
+  "latest_release": "2026-12-28",
+  "stars": 1,
+  "port": {
+    "pid": "p00352",
+    "repo": "Fishnoop/Fable-Anniversary-NX",
+    "url": "https://github.com/Fishnoop/Fable-Anniversary-NX",
+    "host": "github",
+    "author": "Fishnoop",
+    "version": "v1.0.0-beta.1 (prerelease)",
+    "released": "2026-12-28",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Prerelease source only; the README reports the early areas playable at about 30 FPS overclocked, and BUILDING.md says a complete build from this repo is not verified end to end yet"
+  }
+}

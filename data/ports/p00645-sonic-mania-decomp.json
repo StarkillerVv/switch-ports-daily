@@ -1,0 +1,49 @@
+{
+  "id": "port-sonic-mania-decomp",
+  "title": "Sonic Mania (decomp)",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC/consoles, 2017",
+  "genre": "Platformer",
+  "description": "Switch build instructions are in the repo (devkitPro); there is no prebuilt Switch release. Note: Sonic Mania ALSO has an official eShop release, this is the unofficial decomp build",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-mania-decomp.webp",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/RSDKModding/Sonic-Mania-Decompilation"
+  ],
+  "author": "Rubberduckycooly / RSDKModding",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Decompilation (RSDKv5)",
+  "switch_release": "source build only, no prebuilt Switch release",
+  "first_release": "2020-02-13",
+  "latest_release": "2022-08-15",
+  "stars": 861,
+  "port": {
+    "pid": "p00645",
+    "repo": "RSDKModding/Sonic-Mania-Decompilation",
+    "url": "https://github.com/RSDKModding/Sonic-Mania-Decompilation",
+    "host": "github",
+    "author": "RSDKModding",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Complete decompilation (latest release v1.1.1) with a documented devkitPro Switch build in the README; the game itself is finished and fully playable."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Sonic-Mania-Decompilation",
+    "nro_name": "Sonic-Mania-Decompilation.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (RSDKModding/Sonic-Mania-Decompilation)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

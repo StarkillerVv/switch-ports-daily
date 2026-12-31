@@ -1,0 +1,50 @@
+{
+  "id": "port-brutal-legend",
+  "title": "Brütal Legend",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2013",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Static recompilation of the GOG Linux build. On Switch 1 it runs into the first mission with sound at 25–30 fps handheld; little beyond the first mission has been tried. Videos play without sound, and there is no online multiplayer.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-brutal-legend.webp",
+  "added": "2026-12-06",
+  "updated": "2026-12-09",
+  "source_links": [
+    "https://github.com/dtnprt/brutal-recomp"
+  ],
+  "author": "dtnprt (brutal-recomp)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Static recompilation",
+  "switch_release": "WIP, initial public drop, 6 Dec 2026; source-build only, your own GOG installer required",
+  "first_release": "2026-12-06",
+  "stars": 3,
+  "port": {
+    "pid": "p00877",
+    "repo": "dtnprt/brutal-recomp",
+    "url": "https://github.com/dtnprt/brutal-recomp",
+    "host": "github",
+    "author": "dtnprt",
+    "released": "2026-12-06",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "README states the Switch build runs into the first mission with sound at 25 to 30 fps handheld; source-build only, videos silent and no online multiplayer."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/brutal-recomp",
+    "nro_name": "brutal-recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (dtnprt/brutal-recomp)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

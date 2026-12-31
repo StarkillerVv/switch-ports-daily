@@ -1,0 +1,52 @@
+{
+  "id": "port-class-of-09",
+  "title": "Class of '09",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2021 (SBN3)",
+  "genre": "Visual Novel",
+  "description": "SBN3’s 2021 visual novel. A native runtime port, not Ren’Py: it interprets the game’s script.json and decodes the WebM cutscenes and MP3 voice lines from your own copy of the game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-class-of-09.webp",
+  "added": "2026-12-09",
+  "updated": "2026-11-08",
+  "source_links": [
+    "https://github.com/dannyboyjaros/switchclassof09"
+  ],
+  "author": "dannyboyjaros (switchclassof09)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 8 Nov 2026",
+  "first_release": "2026-11-08",
+  "latest_release": "2026-11-08",
+  "stars": 2,
+  "port": {
+    "pid": "p00888",
+    "repo": "dannyboyjaros/switchclassof09",
+    "url": "https://github.com/dannyboyjaros/switchclassof09",
+    "host": "github",
+    "author": "dannyboyjaros",
+    "version": "v1.0.0",
+    "released": "2026-11-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/class09",
+    "nro_name": "class09.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (dannyboyjaros/switchclassof09).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/dannyboyjaros/switchclassof09). Folder corrected sdmc:/switch/switchclassof09 -> sdmc:/switch/class09. NRO name corrected switchclassof09.nro -> class09.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

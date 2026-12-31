@@ -1,0 +1,72 @@
+{
+  "id": "port-metroid-samus-returns",
+  "title": "Metroid: Samus Returns",
+  "group": "Nintendo",
+  "console": "3ds",
+  "original": "3DS",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metroid-samus-returns.webp",
+  "updated": "2026-11-12",
+  "source_links": [
+    "https://github.com/FurryLilManChild/MSR-nx"
+  ],
+  "status_full": "Playable",
+  "method": "Recompilation",
+  "switch_release": "MSR-nx v0.6.1, 12 Nov 2026",
+  "first_release": "2026-11-10",
+  "latest_release": "2026-11-12",
+  "stars": 12,
+  "port": {
+    "pid": "p00446",
+    "repo": "FurryLilManChild/MSR-nx",
+    "url": "https://github.com/FurryLilManChild/MSR-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.6.1",
+    "label": "Early",
+    "released": "2026-11-12",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable from the start at 30 fps handheld or docked at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/msr",
+    "nro_name": "msr.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/MSR-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/MSR-nx). Folder corrected sdmc:/switch/MSR-nx -> sdmc:/switch/msr. NRO name corrected msr_0.6.2.nro -> msr.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

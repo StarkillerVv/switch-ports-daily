@@ -1,0 +1,75 @@
+{
+  "id": "port-wario-land-virtual-boy",
+  "title": "Wario Land (Virtual Boy)",
+  "group": "Nintendo",
+  "console": "virtualboy",
+  "original": "Virtual Boy, 1995",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Switch player port for Virtual Boy Wario Land. Own copy of the Virtual Boy game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wario-land-virtual-boy.webp",
+  "added": "2026-12-11",
+  "updated": "2026-07-14",
+  "source_links": [
+    "https://github.com/IgnacioLeivaP/VB-Wario-land-Switch"
+  ],
+  "author": "IgnacioLeivaP (VB-Wario-land-Switch)",
+  "status_full": "Released",
+  "method": "Dedicated player port",
+  "switch_release": "v1.0, 14 Jul 2026",
+  "first_release": "2026-07-14",
+  "latest_release": "2026-07-14",
+  "stars": 3,
+  "port": {
+    "pid": "p00516",
+    "repo": "IgnacioLeivaP/VB-Wario-land-Switch",
+    "url": "https://github.com/IgnacioLeivaP/VB-Wario-land-Switch",
+    "host": "github",
+    "author": "IgnacioLeivaP",
+    "version": "v1.0",
+    "released": "2026-07-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/vb-wario-land",
+    "nro_name": "vb_wario_switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (IgnacioLeivaP/VB-Wario-land-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/IgnacioLeivaP/VB-Wario-land-Switch). Folder corrected sdmc:/switch/VB-Wario-land-Switch -> sdmc:/switch/vb-wario-land."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

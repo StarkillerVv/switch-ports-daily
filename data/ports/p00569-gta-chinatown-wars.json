@@ -1,0 +1,75 @@
+{
+  "id": "port-gta-chinatown-wars",
+  "title": "GTA: Chinatown Wars",
+  "group": "Rockstar Games",
+  "console": "ds",
+  "original": "Nintendo DS, 2009, Android version used",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "Needs Android data.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gta-chinatown-wars.webp",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/NaGaa95/gtactw_nx"
+  ],
+  "author": "NaGaa95 (gtactw_nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader",
+  "switch_release": "v1.0.3, 3 Dec 2026",
+  "first_release": "2026-06-11",
+  "latest_release": "2026-12-03",
+  "stars": 40,
+  "port": {
+    "pid": "p00569",
+    "repo": "NaGaa95/gtactw_nx",
+    "url": "https://github.com/NaGaa95/gtactw_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.3",
+    "released": "2026-12-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gtactw",
+    "nro_name": "gtactw_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/gtactw_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/gtactw_nx). Folder corrected sdmc:/switch/gtactw_nx -> sdmc:/switch/gtactw."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

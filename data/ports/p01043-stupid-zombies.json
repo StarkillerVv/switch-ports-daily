@@ -1,0 +1,53 @@
+{
+  "id": "port-stupid-zombies",
+  "title": "Stupid Zombies",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "description": "Found by the 15 Nov 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps. The v1.0.0 release (28 Dec 2026) describes full lighting and shadow fixes and cutscene video at full speed, replacing the old black screen state; no explicit full playthrough claim yet, so completable is not established.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-stupid-zombies.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/Terremotixx/Stupid-Zombies-NX"
+  ],
+  "author": "Terremotixx (Stupid-Zombies-NX)",
+  "status_full": "Released",
+  "status_note": "early/playable",
+  "method": "Android loader",
+  "switch_release": "v1.0.2, 11 Nov 2026",
+  "first_release": "2026-10-04",
+  "latest_release": "2026-11-11",
+  "stars": 3,
+  "port": {
+    "pid": "p01043",
+    "repo": "Terremotixx/Stupid-Zombies-NX",
+    "url": "https://github.com/Terremotixx/Stupid-Zombies-NX",
+    "host": "github",
+    "author": "Terremotixx",
+    "version": "v1.0.2",
+    "released": "2026-11-11",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/stupidzombies",
+    "nro_name": "stupidzombies_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Terremotixx/Stupid-Zombies-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Terremotixx/Stupid-Zombies-NX). Folder corrected sdmc:/switch/Stupid-Zombies-NX -> sdmc:/switch/stupidzombies."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

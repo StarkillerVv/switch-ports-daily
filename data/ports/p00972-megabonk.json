@@ -1,0 +1,55 @@
+{
+  "id": "port-megabonk",
+  "title": "Megabonk",
+  "group": "Indie / Self-published",
+  "console": "pc android",
+  "original": "PC / Android",
+  "genre": "Action",
+  "description": "Runs Megabonk on Switch through OpenBonk 0.1.45, an Android Unity IL2CPP compatibility loader. The release ships megabonk_nx.nro. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-megabonk.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/BanhMi93P/megabonk-nx",
+    "https://github.com/falk/openbonk-nx",
+    "https://github.com/megakip/megabonk-port"
+  ],
+  "author": "BanhMi93P (megabonk-nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.4, 25 Dec 2026, Playable; release ships megabonk_nx-v1.0.4.zip, megabonk_nx.nro and shaders",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-25",
+  "stars": 30,
+  "port": {
+    "pid": "p00972",
+    "repo": "BanhMi93P/megabonk-nx",
+    "url": "https://github.com/BanhMi93P/megabonk-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0.4",
+    "released": "2026-12-25",
+    "is_main": true,
+    "asset_hint": "megabonk_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/megabonk_nx",
+    "nro_name": "megabonk_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/megabonk-nx). Folder corrected sdmc:/switch/megabonk-nx -> sdmc:/switch/megabonk_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

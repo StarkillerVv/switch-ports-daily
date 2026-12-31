@@ -1,0 +1,53 @@
+{
+  "id": "port-devil-may-cry-4-refrain",
+  "title": "Devil May Cry 4 Refrain",
+  "group": "Capcom",
+  "console": "mobile",
+  "original": "iOS, mobile edition of Devil May Cry 4",
+  "genre": "Action",
+  "description": "Customized touchHLE runtime port of the iOS edition. You supply your own iOS game .ipa (v1.05.01). Released hours ago, no independent hardware reports yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-devil-may-cry-4-refrain.webp",
+  "added": "2026-11-29",
+  "updated": "2026-12-02",
+  "source_links": [
+    "https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch"
+  ],
+  "author": "JoaoDavi-201000 (LunarX Studios)",
+  "status_full": "Released",
+  "method": "touchHLE runtime port",
+  "switch_release": "1.0.0, 2 Dec 2026, release ships a ZIP with Devil_May_Cry_4_Refrain.nro plus an optional NSP forwarder",
+  "first_release": "2026-12-02",
+  "latest_release": "2026-12-02",
+  "stars": 4,
+  "port": {
+    "pid": "p00163",
+    "repo": "JoaoDavi-201000/DMC4-Refrain-Switch",
+    "url": "https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch",
+    "host": "github",
+    "author": "JoaoDavi-201000",
+    "version": "v1.0.0",
+    "released": "2026-12-02",
+    "is_main": true,
+    "asset_hint": "Devil_May_Cry_4_Refrain.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dmc4-refrain",
+    "nro_name": "Devil_May_Cry_4_Refrain.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (JoaoDavi-201000/DMC4-Refrain-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch). Folder corrected sdmc:/switch/DMC4-Refrain-Switch -> sdmc:/switch/dmc4-refrain. NRO name corrected DMC4-Refrain-Switch.nro -> Devil_May_Cry_4_Refrain.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "port-odamex",
+  "title": "Odamex",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (Doom engine), 2007",
+  "genre": "Shooter",
+  "description": "The Switch build of the multiplayer Doom source port, with client and server play and an uncapped framerate. The GitHub releases carry the desktop builds; the Switch build itself is the GameBrew download, also listed in the HB App Store. Known issues include desync, keyboard and quit problems, and GameBrew notes the project is no longer updated. Your own Doom WADs are required. The cover image is a gameplay screenshot. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-odamex.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/odamex/odamex"
+  ],
+  "author": "Ch0wW and The Odamex Team (odamex)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.9.2, 27 May 2021, Early; the Switch build is distributed through GameBrew and the HB App Store, WADs go in sdmc:/switch/odamex/wads/",
+  "first_release": "2021-05-27",
+  "latest_release": "2021-05-27",
+  "stars": 311,
+  "port": {
+    "pid": "p00988",
+    "repo": "odamex/odamex",
+    "url": "https://github.com/odamex/odamex",
+    "host": "github",
+    "author": "odamex",
+    "version": "v0.9.2",
+    "released": "2021-05-27",
+    "is_main": true
+  },
+  "files": {
+    "hub_note": "Switch build v0.9.2 is distributed through GameBrew and the HB App Store; a full client and server Doom port with known desync and quit issues, no longer updated per GameBrew"
+  }
+}

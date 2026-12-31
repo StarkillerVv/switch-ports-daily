@@ -1,0 +1,38 @@
+{
+  "id": "port-triplane-turmoil",
+  "title": "Triplane Turmoil",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (DOS), 1996",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "playable": true,
+  "description": "A source port of the DOS dogfighting game, built with devkitPro and libnx. Per its README the whole game should be playable, with controls adapted to the Switch including touch screen and left joystick menu navigation; the roster is not functional because text input is not supported, so four players are created by default. The cover image is a gameplay screenshot. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-triplane-turmoil.webp",
+  "added": "2026-12-28",
+  "updated": "2024-10-16",
+  "source_links": [
+    "https://github.com/sergiou87/triplane-turmoil"
+  ],
+  "author": "sergiou87 (triplane-turmoil)",
+  "status_full": "Playable",
+  "method": "Source port",
+  "switch_release": "v1.0.11, 16 Oct 2024, Playable; the release ships triplane-turmoil-switch-1.0.11.zip",
+  "first_release": "2019-04-28",
+  "latest_release": "2024-10-16",
+  "stars": 10,
+  "port": {
+    "pid": "p01061",
+    "repo": "sergiou87/triplane-turmoil",
+    "url": "https://github.com/sergiou87/triplane-turmoil",
+    "host": "github",
+    "author": "sergiou87",
+    "version": "v1.0.11",
+    "released": "2024-10-16",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.11 ships a Switch zip; the README says the whole game should be playable with Switch controls adapted, roster text input is not functional"
+  }
+}

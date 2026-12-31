@@ -1,0 +1,57 @@
+{
+  "id": "port-conkers-bad-fur-day",
+  "title": "Conker's Bad Fur Day",
+  "group": "Other publishers",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-conkers-bad-fur-day.webp",
+  "updated": "2026-10-18",
+  "source_links": [
+    "https://github.com/DomazinUS/CBFD-Switch"
+  ],
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "RC1, 18 Oct 2026",
+  "first_release": "2026-10-18",
+  "latest_release": "2026-10-18",
+  "stars": 29,
+  "port": {
+    "pid": "p01157",
+    "repo": "DomazinUS/CBFD-Switch",
+    "url": "https://github.com/DomazinUS/CBFD-Switch",
+    "host": "github",
+    "author": "DomazinUS",
+    "released": "2026-10-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "fully playable at 60 fps at 720p portable and 1080p docked at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ConkerRecomp",
+    "nro_name": "ConkerRecomp.nro",
+    "required_files": [
+      "sdmc:/switch/ConkerRecomp/conker.z64"
+    ],
+    "required_identity": "00e2920665f2329b95797a7eaabc2390,45ebc11fd5431816e9500f9f01436256",
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".z64",
+      ".v64",
+      ".n64"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Conker's Bad Fur Day (USA) ROM in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

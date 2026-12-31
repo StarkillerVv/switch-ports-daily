@@ -1,0 +1,46 @@
+{
+  "id": "port-naruto-rise-of-a-ninja",
+  "title": "Naruto: Rise of a Ninja",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-naruto-rise-of-a-ninja.webp",
+  "updated": "2026-11-10",
+  "source_links": [
+    "https://github.com/malinkin-s/naruto-rise-of-a-ninja-nx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "first_release": "2026-10-24",
+  "latest_release": "2026-11-08",
+  "stars": 19,
+  "port": {
+    "pid": "p00799",
+    "repo": "malinkin-s/naruto-rise-of-a-ninja-nx",
+    "url": "https://github.com/malinkin-s/naruto-rise-of-a-ninja-nx",
+    "host": "github",
+    "author": "malinkin-s",
+    "version": "v0.1.5",
+    "released": "2026-11-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable test build, story mode and fights play on a real console at up to 30 fps"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/naruto-rise-of-a-ninja-nx",
+    "nro_name": "naruto.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (malinkin-s/naruto-rise-of-a-ninja-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

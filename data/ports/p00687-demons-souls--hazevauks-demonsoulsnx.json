@@ -1,0 +1,34 @@
+{
+  "id": "port-demons-souls",
+  "title": "Demon’s Souls",
+  "group": "Sony / PlayStation",
+  "console": "ps3",
+  "original": "PS3, 2009",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Static recompilation (ps3recomp). Reaches the title screen, menus, character creation and real-time gameplay on hardware per its README (tested on one console with a European PS3 disc dump, BLES00932). Targets 30 FPS with uneven frame pacing and known audio crackle; full-game completion unverified. Your own PS3 disc dump required. Update, v0.1.1 (30 Dec 2026, prerelease): fixes and the game movies are in; the notes warn some graphical glitches may remain; still Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-demons-souls.webp",
+  "added": "2026-12-03",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/plv890/dsouls-nx",
+    "https://github.com/hazevauks/DemonSoulsNX",
+    "https://github.com/liartes/demons-souls-nx"
+  ],
+  "author": "plv890 (dsouls-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · ps3recomp",
+  "switch_release": "v0.1.1, 30 Dec 2026, Early",
+  "first_release": "2026-12-03",
+  "latest_release": "2026-12-30",
+  "stars": 53,
+  "port": {
+    "pid": "p00687",
+    "repo": "hazevauks/DemonSoulsNX",
+    "url": "https://github.com/hazevauks/DemonSoulsNX",
+    "host": "github",
+    "author": "hazevauks",
+    "version": "v0.0.1",
+    "label": null
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "port-gran-turismo-4",
+  "title": "Gran Turismo 4",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2004",
+  "genre": "Racing",
+  "description": "Static recompilation (GT4Recomp fork, deko3d renderer in progress). The current main port is GT4-revisited: switch-v1.1 (11 Dec 2026) ships gt4r-switch-1.1.zip and gt4r.nro, and the Spec II build updated to switch-specii-v1.2 on 13 Dec 2026, shipping gt4specii-switch-1.2.zip and gt4specii.nro. An earlier build ran races at 11-15 FPS. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gran-turismo-4.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/MicleaChristian/GT4-revisited",
+    "https://github.com/MicleaChristian/gt4-switch-native-port",
+    "https://github.com/ArakiW/GT4-revisited-Switch",
+    "https://github.com/radicalten/gt4-switch-native-port-MicleaChristian"
+  ],
+  "author": "MicleaChristian (GT4-revisited)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "switch-v1.1, 11 Dec 2026, release ships gt4r-switch-1.1.zip and gt4r.nro",
+  "first_release": "2026-12-10",
+  "latest_release": "2026-12-13",
+  "stars": 57,
+  "port": {
+    "pid": "p00704",
+    "repo": "radicalten/gt4-switch-native-port-MicleaChristian",
+    "url": "https://github.com/radicalten/gt4-switch-native-port-MicleaChristian",
+    "host": "github",
+    "author": "radicalten",
+    "label": "WIP",
+    "format": "build"
+  }
+}

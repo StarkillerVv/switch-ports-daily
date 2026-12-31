@@ -1,0 +1,48 @@
+{
+  "id": "port-mighty-mike-power-pete",
+  "title": "Mighty Mike (Power Pete)",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "Mac, 1995",
+  "genre": "Shooter",
+  "description": "Switch port of Pangea Software's top down run and gun Mighty Mike, originally released in 1995 as Power Pete, based on jorio's modern source port. Documented on GameBrew with a download; the GitHub repo carries no releases. Known limit per GameBrew: A/B and X/Y are swapped in the controller mapping.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mighty-mike-power-pete.webp",
+  "added": "2026-12-11",
+  "updated": "2025-10-25",
+  "source_links": [
+    "https://github.com/carstene1ns/MightyMike"
+  ],
+  "author": "carstene1ns (MightyMike)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v2025, 26 Oct 2025 (per GameBrew)",
+  "first_release": "2025-10-25",
+  "stars": 5,
+  "port": {
+    "pid": "p01267",
+    "repo": "carstene1ns/MightyMike",
+    "url": "https://github.com/carstene1ns/MightyMike",
+    "host": "github",
+    "author": "carstene1ns",
+    "released": "2025-10-26",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "GameBrew documents the Switch build with a download, based on jorio's complete modern source port; the repo gained its Switch port commit on 2025-10-25."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MightyMike",
+    "nro_name": "MightyMike.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (carstene1ns/MightyMike)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-plants-vs-zombies-dlc-edition",
+  "title": "Plants vs. Zombies: DLC Edition",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC fan-made edition",
+  "genre": "Strategy",
+  "description": "release includes the Switch zip",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-plants-vs-zombies-dlc-edition.webp",
+  "added": "2026-11-18",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/aks796/pvzdlc_nx",
+    "https://github.com/HayatoG/PvZ-Portable",
+    "https://github.com/ChanseyIsTheBest/pvz_ultimate_nx"
+  ],
+  "author": "aks796 (pvzdlc_nx)",
+  "status_full": "Early",
+  "method": "Port",
+  "switch_release": "Beta 2.5.3, 23 Nov 2026",
+  "first_release": "2026-11-18",
+  "latest_release": "2026-11-23",
+  "stars": 35,
+  "port": {
+    "pid": "p00268",
+    "repo": "aks796/pvzdlc_nx",
+    "url": "https://github.com/aks796/pvzdlc_nx",
+    "host": "github",
+    "author": "aks796",
+    "released": "2026-11-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Beta 2.5.3, Early, release ships the Switch zip"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pvzdlc_nx",
+    "nro_name": "pvzdlc_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/pvzdlc_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

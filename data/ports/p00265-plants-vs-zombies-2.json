@@ -1,0 +1,50 @@
+{
+  "id": "port-plants-vs-zombies-2",
+  "title": "Plants vs. Zombies 2",
+  "group": "Electronic Arts",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "description": "Listed among the other major Android loaders.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-plants-vs-zombies-2.webp",
+  "updated": "2026-12-02",
+  "source_links": [
+    "https://github.com/xflipperkast/PVZ2_NX",
+    "https://github.com/xflipperkast/PVZ2RF_NX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader",
+  "switch_release": "v1.2.0, 26 Aug 2026",
+  "first_release": "2026-08-12",
+  "latest_release": "2026-08-26",
+  "stars": 32,
+  "port": {
+    "pid": "p00265",
+    "repo": "xflipperkast/PVZ2_NX",
+    "url": "https://github.com/xflipperkast/PVZ2_NX",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.2.0",
+    "released": "2026-08-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/PVZ2_NX",
+    "nro_name": "pvz2_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/PVZ2_NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

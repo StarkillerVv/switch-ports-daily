@@ -1,0 +1,52 @@
+{
+  "id": "port-poker-smash",
+  "title": "Poker Smash",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA)",
+  "genre": "Puzzle",
+  "description": "Static recompilation (ReXGlue, deko3d).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-poker-smash.webp",
+  "added": "2026-11-30",
+  "updated": "2026-11-26",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/pokersmash-nx"
+  ],
+  "author": "ChanseyIsTheBest (pokersmash-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue / deko3d",
+  "switch_release": "v1.0.0, 26 Nov 2026, release ships pokersmash-nx.nro",
+  "first_release": "2026-11-26",
+  "latest_release": "2026-11-26",
+  "stars": 3,
+  "port": {
+    "pid": "p00377",
+    "repo": "ChanseyIsTheBest/pokersmash-nx",
+    "url": "https://github.com/ChanseyIsTheBest/pokersmash-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-11-26",
+    "is_main": true,
+    "asset_hint": "pokersmash-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pokersmash-nx",
+    "nro_name": "pokersmash-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/pokersmash-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "port-call-of-duty-black-ops",
+  "title": "Call of Duty: Black Ops",
+  "group": "Activision",
+  "console": "pc ps3 xbox360",
+  "original": "PC/PS3/Xbox 360, 2010, PC version used",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "playable": true,
+  "description": "OpenBLOPS-NX, source reconstruction for Windows PC & Nintendo Switch, in the same family as the Requiem NX port above (release signed HDErick, NaGa & TheGabr0). v1.0.0 “Full Release”, 16 Nov 2026 (supersedes the first public beta of 13 Nov 2026): the release notes say “Whole campaign should be completable now!”, campaign completable per the release notes; online multiplayer and online Zombies playable, including the DLC Zombies maps; local split-screen experimental. The v1.0.0 release also adds Switch 2 support, language support and SaltyNX support. v1.1.0, 21 Nov 2026 adds support for every game language in the Switch keyboard and better controller support in menus. Needs your own PC game files (plus the DLC files for DLC content).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops.webp",
+  "added": "2026-11-14",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/HDErick/OpenBLOPS-NX",
+    "https://github.com/Thaolia/bo1-zombies-enhanced-edition"
+  ],
+  "author": "HDErick & NaGaa95 (OpenBLOPS-NX)",
+  "status_full": "Released",
+  "method": "Source reconstruction",
+  "switch_release": "1.2.0, 23 Dec 2026",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-12-23",
+  "stars": 71,
+  "port": {
+    "pid": "p00013",
+    "repo": "HDErick/OpenBLOPS-NX",
+    "url": "https://github.com/HDErick/OpenBLOPS-NX",
+    "host": "github",
+    "author": "HDErick & NaGaa95",
+    "version": "1.2.0",
+    "released": "2026-12-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenBLOPS-NX",
+    "nro_name": "OpenBLOPS-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (HDErick/OpenBLOPS-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/HDErick/OpenBLOPS-NX). NRO name corrected openblops_nx.nro -> OpenBLOPS-NX.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Call of Duty - Black Ops (USA, Europe).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

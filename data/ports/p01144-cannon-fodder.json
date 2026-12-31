@@ -1,0 +1,54 @@
+{
+  "id": "port-cannon-fodder",
+  "title": "Cannon Fodder",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "Amiga, 1993",
+  "genre": "Strategy",
+  "genre2": "Action",
+  "description": "Port of the Open Fodder engine; ships openfodder-switch.nro; your own DOS or Amiga game files are required. Also a GameBrew-hosted download.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cannon-fodder.webp",
+  "added": "2026-12-15",
+  "updated": "2018-07-03",
+  "source_links": [
+    "https://github.com/keeganatorr/openfodder-switch"
+  ],
+  "author": "keeganatorr (openfodder-switch)",
+  "status_full": "Released",
+  "method": "Engine port",
+  "switch_release": "v1.4, 3 Jul 2018",
+  "first_release": "2018-07-03",
+  "latest_release": "2018-07-03",
+  "stars": 12,
+  "port": {
+    "pid": "p01144",
+    "repo": "keeganatorr/openfodder-switch",
+    "url": "https://github.com/keeganatorr/openfodder-switch",
+    "host": "github",
+    "author": "keeganatorr",
+    "version": "v1.4",
+    "released": "2018-07-03",
+    "is_main": true,
+    "asset_hint": "openfodder-switch.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/openfodder",
+    "nro_name": "openfodder-switch.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/keeganatorr/openfodder-switch). Folder corrected sdmc:/switch/openfodder-switch -> sdmc:/switch/openfodder."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

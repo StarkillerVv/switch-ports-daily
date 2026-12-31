@@ -1,0 +1,54 @@
+{
+  "id": "port-friday-night-funkin-fnf-v-slice",
+  "title": "Friday Night Funkin', FNF: V-Slice",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC open-source, 2020",
+  "genre": "Rhythm",
+  "description": "via HB App Store",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-friday-night-funkin-fnf-v-slice.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/leleletus/Funkin",
+    "https://hb-app.store/switch/FNFVSliceNX"
+  ],
+  "author": "leleletus",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Unofficial source port",
+  "switch_release": "v1.2.0, 10 Dec 2026",
+  "first_release": "2026-10-20",
+  "latest_release": "2026-12-10",
+  "stars": 5,
+  "port": {
+    "pid": "p00928",
+    "repo": "leleletus/Funkin",
+    "url": "https://github.com/leleletus/Funkin",
+    "host": "github",
+    "author": "leleletus",
+    "version": "v1.2.0",
+    "released": "2026-12-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Friday-Night-Funkin",
+    "nro_name": "Funkin.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (leleletus/Funkin).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/leleletus/Funkin). Folder corrected sdmc:/switch/Funkin -> sdmc:/switch/Friday-Night-Funkin. NRO name corrected Funkin-Switch2.nro -> Funkin.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

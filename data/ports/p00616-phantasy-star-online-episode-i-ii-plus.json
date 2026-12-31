@@ -1,0 +1,76 @@
+{
+  "id": "port-phantasy-star-online-episode-i-ii-plus",
+  "title": "Phantasy Star Online Episode I & II Plus",
+  "group": "Sega",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "RPG",
+  "genre2": "Action",
+  "multiplayer": "online",
+  "description": "Port of the GameCube game. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-phantasy-star-online-episode-i-ii-plus.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/FurryLilManChild/PSOPlus-nx"
+  ],
+  "author": "FurryLilManChild (PSOPlus-nx)",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "v1.2.0, 1 Dec 2026, release ships PSOPlus-nx-1.2.0.zip",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-12-01",
+  "stars": 12,
+  "port": {
+    "pid": "p00616",
+    "repo": "FurryLilManChild/PSOPlus-nx",
+    "url": "https://github.com/FurryLilManChild/PSOPlus-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v1.2.0",
+    "released": "2026-12-01",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/psoplus",
+    "nro_name": "psoplus.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/PSOPlus-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/PSOPlus-nx). Folder corrected sdmc:/switch/PSOPlus-nx -> sdmc:/switch/psoplus. NRO name corrected psoplus_nx.nro -> psoplus.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

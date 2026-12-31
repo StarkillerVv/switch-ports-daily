@@ -1,0 +1,51 @@
+{
+  "id": "port-handkerchief-2000",
+  "title": "Handkerchief 2000",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC / Windows, 1999 (OPUS Corp. / ASK Co.)",
+  "genre": "Adventure",
+  "description": "Static recompilation (x86 to C) of the 1999 Windows game. Chinese text, save/load/delete slots, native widescreen. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-handkerchief-2000.webp",
+  "added": "2026-11-24",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/lsyymmilo/Handkerchief2000-NX",
+    "https://github.com/lsyymmilo/handkerchief-vita"
+  ],
+  "author": "lsyymmilo (Handkerchief2000-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v2.0, 24 Nov 2026, release provides an install package",
+  "first_release": "2026-11-24",
+  "latest_release": "2026-11-24",
+  "stars": 4,
+  "port": {
+    "pid": "p01216",
+    "repo": "lsyymmilo/Handkerchief2000-NX",
+    "url": "https://github.com/lsyymmilo/Handkerchief2000-NX",
+    "host": "github",
+    "author": "lsyymmilo",
+    "version": "v2.0",
+    "released": "2026-11-24",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Handkerchief2000-NX",
+    "nro_name": "Handkerchief2000-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (lsyymmilo/Handkerchief2000-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

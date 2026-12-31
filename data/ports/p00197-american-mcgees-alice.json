@@ -1,0 +1,54 @@
+{
+  "id": "port-american-mcgees-alice",
+  "title": "American McGee's Alice",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "Port of Looking Glass, the open-source re-remaster of the game, running as a single NRO from your own copy of the 2011 remaster files. Per the README, the whole campaign's 39 visits load and run on the console, locked at 30 FPS in 35 of 39 visits at stock clocks, 576p handheld / 720p docked, with screenshots captured on a real Switch Lite.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-american-mcgees-alice.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-19",
+  "source_links": [
+    "https://github.com/adumah/lookingglass-nx",
+    "https://github.com/huntergdavis/LookingGlassNX"
+  ],
+  "author": "adumah (lookingglass-nx)",
+  "status_full": "Early",
+  "method": "Source port · Looking Glass",
+  "switch_release": "v0.33.0-preview.4-switch, 12 Nov 2026, release ships LookingGlass.nro",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-11-12",
+  "stars": 10,
+  "port": {
+    "pid": "p00197",
+    "repo": "adumah/lookingglass-nx",
+    "url": "https://github.com/adumah/lookingglass-nx",
+    "host": "github",
+    "author": "adumah",
+    "version": "v0.33.0-preview.4",
+    "released": "2026-11-12",
+    "is_main": true,
+    "asset_hint": "LookingGlass.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays well, whole campaign runs locked at 30 FPS"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lookingglass-nx",
+    "nro_name": "LookingGlass.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (adumah/lookingglass-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

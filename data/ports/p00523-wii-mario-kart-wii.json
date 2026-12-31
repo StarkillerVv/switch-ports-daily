@@ -1,0 +1,36 @@
+{
+  "id": "port-wii-mario-kart-wii",
+  "title": "Wii, Mario Kart Wii",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii",
+  "genre": "Racing",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wii-mario-kart-wii.webp",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/KawaiiBunga/KartPadNX"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "KartPadNX 0.6.3, 26 Dec 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-12-26",
+  "stars": 50,
+  "port": {
+    "pid": "p00523",
+    "repo": "KawaiiBunga/KartPadNX",
+    "url": "https://github.com/KawaiiBunga/KartPadNX",
+    "host": "github",
+    "author": "KawaiiBunga",
+    "version": "v0.6.3",
+    "released": "2026-12-26",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README documents playing Mario Kart Wii and Retro Rewind on Switch and releases fix online play"
+  }
+}

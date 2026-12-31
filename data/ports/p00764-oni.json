@@ -1,0 +1,53 @@
+{
+  "id": "port-oni",
+  "title": "Oni",
+  "group": "Take-Two",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "description": "A built oni_nx.nro (5.7 MB) is committed in the repo tree with SD card install instructions.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-oni.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+    "https://github.com/DaemonArchangel/Konoko-NX"
+  ],
+  "author": "unsupported-transceiver",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "Built oni_nx.nro committed in the repo, no tagged release",
+  "first_release": "2026-12-12",
+  "stars": 5,
+  "port": {
+    "pid": "p00764",
+    "repo": "unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+    "url": "https://github.com/unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+    "host": "github",
+    "author": "unsupported-transceiver",
+    "is_main": true,
+    "asset_hint": "oni_nx.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "A built oni_nx.nro is committed in the main repo with SD install instructions, and the additional port Konoko-NX is a playable alpha tested on a physical Switch OLED"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/oni_nx",
+    "nro_name": "oni_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/unsupported-transceiver/oni-pc-game-on-nintendo-switch). Folder corrected sdmc:/switch/oni-pc-game-on-nintendo-switch -> sdmc:/switch/oni_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

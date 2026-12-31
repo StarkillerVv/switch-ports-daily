@@ -1,0 +1,52 @@
+{
+  "id": "port-the-house-of-the-dead-2",
+  "title": "The House of the Dead 2",
+  "group": "Sega",
+  "console": "dreamcast",
+  "original": "Dreamcast, 1999",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "description": "Unofficial homebrew port of Sega's light gun shooter. The newest release, 1.1.0 (23 Dec 2026), ships hotd2.nro, with gyro and stick aiming and local two-player support. The repo's first release is tagged v9.6 (22 Dec 2026), so its tag numbering is inconsistent. Needs your own Dreamcast USA v1.001 game files, no game data included. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-house-of-the-dead-2.webp",
+  "added": "2026-12-22",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/gserect-gif/HOTD2-NX"
+  ],
+  "author": "MasterOfPorting (HOTD2-NX, repo gserect-gif)",
+  "status_full": "Released",
+  "method": "Homebrew port",
+  "switch_release": "1.1.0, 23 Dec 2026, Playable; release ships hotd2.nro",
+  "first_release": "2026-12-22",
+  "latest_release": "2026-12-23",
+  "stars": 1,
+  "port": {
+    "pid": "p00606",
+    "repo": "gserect-gif/HOTD2-NX",
+    "url": "https://github.com/gserect-gif/HOTD2-NX",
+    "host": "github",
+    "author": "MasterOfPorting",
+    "version": "1.1.0",
+    "released": "2026-12-23",
+    "is_main": true,
+    "asset_hint": "hotd2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/HOTD2-NX",
+    "nro_name": "hotd2.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

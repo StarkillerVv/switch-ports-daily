@@ -1,0 +1,80 @@
+{
+  "id": "port-silent-hill-downpour",
+  "title": "Silent Hill: Downpour",
+  "group": "Konami",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Horror",
+  "genre2": "Action",
+  "description": "Early, 30fps. GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-silent-hill-downpour.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/fungalspores/silent-hill-downpour-switch"
+  ],
+  "author": "fungalspores",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.3.0, 26 Oct 2026",
+  "first_release": "2026-10-23",
+  "latest_release": "2026-10-26",
+  "stars": 4,
+  "port": {
+    "pid": "p00332",
+    "repo": "fungalspores/silent-hill-downpour-switch",
+    "url": "https://github.com/fungalspores/silent-hill-downpour-switch",
+    "host": "github",
+    "author": "fungalspores",
+    "version": "v0.3.0",
+    "released": "2026-10-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README status says everything works at 30 FPS with a playable badge"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/shd-nx",
+    "nro_name": "shd.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fungalspores/silent-hill-downpour-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/fungalspores/silent-hill-downpour-switch). Folder corrected sdmc:/switch/silent-hill-downpour-switch -> sdmc:/switch/shd-nx. NRO name corrected silent-hill-downpour-switch.nro -> shd.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Silent Hill - Downpour (USA, Europe) (En,Fr,De,Es,It,Pt).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-ridge-racer-slipstream",
+  "title": "Ridge Racer Slipstream",
+  "group": "Bandai Namco",
+  "console": "android",
+  "original": "Android, 2013",
+  "genre": "Racing",
+  "description": "Native wrapper running the 32-bit Android build of Ridge Racer Slipstream 2.3.7 on the Tegra X1, up to 60 fps per its README; the release ships ridgeracer_nx.nro and a zip. You supply your own APK and OBB. Built and tested against the Slipstream Premium fan mod by Techboy1997; an unmodified 2.3.7 copy is expected to work but untested. A different game from Ridge Racer 6.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ridge-racer-slipstream.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/iqbalriz/ridgeracer_nx"
+  ],
+  "author": "iqbalriz (ridgeracer_nx)",
+  "status_full": "Early",
+  "method": "Android wrapper · 32-bit",
+  "switch_release": "0.1.2, 17 Dec 2026",
+  "first_release": "2026-12-15",
+  "latest_release": "2026-12-17",
+  "stars": 2,
+  "port": {
+    "pid": "p00101",
+    "repo": "iqbalriz/ridgeracer_nx",
+    "url": "https://github.com/iqbalriz/ridgeracer_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "0.1.2",
+    "released": "2026-12-17",
+    "is_main": true,
+    "asset_hint": "ridgeracer_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "tested build runs at full native speed, up to 60 FPS"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ridgeracer_nx",
+    "nro_name": "ridgeracer_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/ridgeracer_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

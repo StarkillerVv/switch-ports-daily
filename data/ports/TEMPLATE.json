@@ -1,0 +1,114 @@
+{
+  "added": "2026-12-09",
+  "author": "samuelcaldas (tetris-dx-switch-recomp)",
+  "companion_assets": [
+    "companion-file.zip"
+  ],
+  "console": "gbc",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tetris-dx.webp",
+  "description": "Static recompilation of the Game Boy Color code to native ARM64 for Switch, explicitly not emulation. Needs your own ROM; the README lists the verified ROM hashes.",
+  "files": {
+    "files_status": "app",
+    "hub_note": "One-line evidence reason for the Hub Select verdict.",
+    "hub_worthy": "unassessed"
+  },
+  "first_release": "2026-12-06",
+  "genre": "Puzzle",
+  "genre2": "Arcade",
+  "group": "Nintendo",
+  "id": "port-tetris-dx",
+  "known_issues": [
+    "Dated note about what is broken or unconfirmed on real hardware for this port."
+  ],
+  "latest_release": "2026-12-06",
+  "lossless": {
+    "compatible": true,
+    "dll_version": "Version or hash of Lossless.dll the port was checked against, when the author docs pin one."
+  },
+  "method": "Static recompilation",
+  "multiplayer": "local",
+  "original": "Game Boy Color, 1998",
+  "placement": {
+    "accepted_extensions": [
+      ".gbc"
+    ],
+    "confidence": "high",
+    "evidence_sources": [
+      "port_readme_install_section"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "notes": [
+      "Install layout corrected 2026-12-27 from the port author's README and the NRO's own embedded strings: both name sdmc:/switch/tetrisdx/. The ROM is verified by the NRO at boot: exact name in required_files, 524288 bytes, MD5 65973d7a1446346294f8ca9d2d1b7e66, SHA-256 d349dc93423c6abcd775d3b6a8797df715a44a42ec837afb21bf17ae43b40a9e."
+    ],
+    "nro_name": "tetrisdx.nro",
+    "required_files": [
+      "sdmc:/switch/tetrisdx/Tetris DX (World) (SGB Enhanced) (GB Compatible).gbc"
+    ],
+    "required_identity": "65973d7a1446346294f8ca9d2d1b7e66",
+    "target_folder": "sdmc:/switch/tetrisdx"
+  },
+  "playable": true,
+  "port": {
+    "asset_hint": "tetrisdx.nro",
+    "author": "samuelcaldas",
+    "format": "installer",
+    "host": "github",
+    "installer_tool": {
+      "description": "The porter's web installer, which builds the installable package from the user's game files.",
+      "repacked_as_prep": true
+    },
+    "is_main": true,
+    "label": "Early",
+    "pid": "p00514",
+    "released": "2026-12-06",
+    "repo": "samuelcaldas/tetris-dx-switch-recomp",
+    "url": "https://github.com/samuelcaldas/tetris-dx-switch-recomp",
+    "version": "v0.1.0"
+  },
+  "prep": {
+    "experimental": true,
+    "fat32Split": false,
+    "input": {
+      "archive": "iso9660",
+      "form": "B",
+      "member": "DIABDAT.MPQ"
+    },
+    "manualSteps": [],
+    "minFreeSpace": 0,
+    "needsComputer": false,
+    "requiredFiles": [
+      "diabdat.mpq"
+    ],
+    "steps": [
+      {
+        "format": "iso9660",
+        "op": "extract"
+      }
+    ],
+    "testedFiles": {},
+    "unavailable": null,
+    "verified": false
+  },
+  "region_version_preference": {
+    "region_order": [
+      "World",
+      "USA",
+      "Europe"
+    ],
+    "version": "newest"
+  },
+  "source_links": [
+    "https://github.com/samuelcaldas/tetris-dx-switch-recomp"
+  ],
+  "stars": 2,
+  "status_full": "Early",
+  "status_note": "source-build only",
+  "switch_release": "v0.1.0, 6 Dec 2026 (pre-release), release ships tetrisdx.nro",
+  "tested_build_pin": {
+    "repo": "samuelcaldas/tetris-dx-switch-recomp",
+    "version": "v0.1.0"
+  },
+  "title": "Tetris DX",
+  "unpack_route": "on-device",
+  "updated": "2026-12-06"
+}

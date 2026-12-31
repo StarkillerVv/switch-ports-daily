@@ -1,0 +1,80 @@
+{
+  "id": "port-super-mario-3d-land",
+  "title": "Super Mario 3D Land",
+  "group": "Nintendo",
+  "console": "3ds",
+  "original": "Nintendo 3DS, 2011",
+  "genre": "Platformer",
+  "multiplayer": "local",
+  "description": "Early static recompilation: it boots, the menus work, and the World 1 map and Worlds 1-1 and 1-2 play at full speed on real hardware. Needs your own cartridge dump.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-3d-land.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Thorhax/sm3dl-nx",
+    "https://github.com/HDErick/sm3dl-2P",
+    "https://github.com/starboard-nx/sm3dl-switch"
+  ],
+  "author": "Thorhax (sm3dl-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1, 8 Dec 2026",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-12-30",
+  "stars": 59,
+  "port": {
+    "pid": "p00485",
+    "repo": "Thorhax/sm3dl-nx",
+    "url": "https://github.com/Thorhax/sm3dl-nx",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v1.0.1",
+    "released": "2026-12-08",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sm3dl",
+    "nro_name": "sm3dl-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/sm3dl-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/sm3dl-nx). Folder corrected sdmc:/switch/sm3dl-nx -> sdmc:/switch/sm3dl."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

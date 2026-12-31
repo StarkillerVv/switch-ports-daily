@@ -1,0 +1,51 @@
+{
+  "id": "port-sonic-time-twisted",
+  "title": "Sonic Time Twisted",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC fangame",
+  "genre": "Platformer",
+  "description": "Switch port of the PC Sonic fangame.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-time-twisted.webp",
+  "added": "2026-12-08",
+  "updated": "2022-07-14",
+  "source_links": [
+    "https://github.com/MDashK/Sonic-Time-Twisted-NSW",
+    "https://github.com/ninjaclub2/sonic-time-twisted-for-switch"
+  ],
+  "author": "MDashK (Sonic-Time-Twisted-NSW)",
+  "status_full": "Released",
+  "method": "Fangame port",
+  "switch_release": "v1.1.2.1-nsw, 14 Jul 2022 (NSP)",
+  "first_release": "2022-07-14",
+  "latest_release": "2022-07-14",
+  "stars": 7,
+  "port": {
+    "pid": "p00668",
+    "repo": "MDashK/Sonic-Time-Twisted-NSW",
+    "url": "https://github.com/MDashK/Sonic-Time-Twisted-NSW",
+    "host": "github",
+    "author": "MDashK",
+    "version": "v1.1.2.1",
+    "released": "2022-07-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.2.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Sonic-Time-Twisted-NSW",
+    "nro_name": "Sonic-Time-Twisted-NSW.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (MDashK/Sonic-Time-Twisted-NSW)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

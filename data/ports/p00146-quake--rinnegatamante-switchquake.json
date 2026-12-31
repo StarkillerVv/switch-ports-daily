@@ -1,0 +1,31 @@
+{
+  "id": "port-quake",
+  "title": "Quake",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quake.webp",
+  "updated": "2021-05-20",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/QuakespasmNX",
+    "https://github.com/Rinnegatamante/SwitchQuake",
+    "https://github.com/Thorhax/Quakespasm-NX-Modern"
+  ],
+  "author": "fgsfdsfgs",
+  "status_full": "Released",
+  "method": "NXQuake (TyrQuake); QuakespasmNX; Thorhax Modern",
+  "switch_release": "2018–2026",
+  "first_release": "2018-09-16",
+  "latest_release": "2021-04-20",
+  "stars": 48,
+  "port": {
+    "pid": "p00146",
+    "repo": "Rinnegatamante/SwitchQuake",
+    "url": "https://github.com/Rinnegatamante/SwitchQuake",
+    "host": "github",
+    "author": "Rinnegatamante",
+    "label": "WIP"
+  }
+}

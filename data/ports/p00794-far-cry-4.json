@@ -1,0 +1,82 @@
+{
+  "id": "port-far-cry-4",
+  "title": "Far Cry 4",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Shooter",
+  "genre2": "Open World",
+  "description": "Early. Its README reports it in-game on a real console at about 15–20 FPS (540p handheld / 648p docked), with dark water and occasional black frames. Needs your own disc image. SwitchPorts catch-up (row added 16 Nov 2026), verified against its own repo.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-far-cry-4.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Steammaker212/FC4-NX",
+    "https://github.com/plv890/F-Cry4-NX"
+  ],
+  "author": "Steammaker212 (FC4-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1.1, 24 Dec 2026, first GitHub releases (v0.1.0 and v0.1.1 the same day), shipping fc4-nx.nro.locked",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-12-24",
+  "stars": 22,
+  "port": {
+    "pid": "p00794",
+    "repo": "Steammaker212/FC4-NX",
+    "url": "https://github.com/Steammaker212/FC4-NX",
+    "host": "github",
+    "author": "Steammaker212",
+    "version": "v0.1.1",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "fc4-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v0.1.1 (24 Dec 2026) ships fc4-nx.nro.locked; README reports it in-game on a real console at about 15 to 20 FPS; labelled Early at the owner's call, 30 Dec 2026"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/FC4-NX",
+    "nro_name": "FC4-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Steammaker212/FC4-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Steammaker212/FC4-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Far Cry 4 (USA) (En,Fr,Es,Pt).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

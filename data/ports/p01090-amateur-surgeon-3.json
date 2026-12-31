@@ -1,0 +1,55 @@
+{
+  "id": "port-amateur-surgeon-3",
+  "title": "Amateur Surgeon 3",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Simulation",
+  "playable": true,
+  "description": "Fully playable in the author's tests per its release notes. Needs your own APK + OBB (v1.43).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-amateur-surgeon-3.webp",
+  "added": "2026-11-19",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/simplePsyduck/AmateurSurgeon3_nx"
+  ],
+  "author": "simplePsyduck (AmateurSurgeon3_nx)",
+  "status_full": "Released",
+  "method": "Android wrapper · android32 (32-bit)",
+  "switch_release": "v1.0, 19 Nov 2026, release ships amateursurgeon3_nx.nro",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-11-19",
+  "stars": 2,
+  "port": {
+    "pid": "p01090",
+    "repo": "simplePsyduck/AmateurSurgeon3_nx",
+    "url": "https://github.com/simplePsyduck/AmateurSurgeon3_nx",
+    "host": "github",
+    "author": "simplePsyduck",
+    "version": "v1.0",
+    "released": "2026-11-19",
+    "is_main": true,
+    "asset_hint": "amateursurgeon3_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/AmateurSurgeon3_nx",
+    "nro_name": "amateursurgeon3_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/AmateurSurgeon3_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/simplePsyduck/AmateurSurgeon3_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

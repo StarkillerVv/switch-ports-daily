@@ -1,0 +1,55 @@
+{
+  "id": "port-tom-clancys-hawx-hd",
+  "title": "Tom Clancy’s H.A.W.X HD",
+  "group": "Ubisoft",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "genre2": "Simulation",
+  "description": "Native wrapper for the Android game. Needs your own APK and game data.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tom-clancys-hawx-hd.webp",
+  "added": "2026-12-09",
+  "updated": "2026-11-30",
+  "source_links": [
+    "https://github.com/iqbalriz/hawx_nx"
+  ],
+  "author": "iqbalriz (hawx_nx)",
+  "status_full": "Early",
+  "method": "Android wrapper",
+  "switch_release": "v0.1.0, 30 Nov 2026, release ships hawx_nx.nro",
+  "first_release": "2026-11-30",
+  "latest_release": "2026-11-30",
+  "stars": 2,
+  "port": {
+    "pid": "p00817",
+    "repo": "iqbalriz/hawx_nx",
+    "url": "https://github.com/iqbalriz/hawx_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-11-30",
+    "is_main": true,
+    "asset_hint": "hawx_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "README says the game runs at 60 fps with sound, intro movie and saves working"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/hawx_nx",
+    "nro_name": "hawx_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/hawx_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/hawx_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

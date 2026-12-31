@@ -1,0 +1,25 @@
+{
+  "id": "port-the-ur-quan-masters-star-control-ii",
+  "title": "The Ur-Quan Masters (Star Control II)",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1992",
+  "genre": "Adventure",
+  "genre2": "Open World",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-ur-quan-masters-star-control-ii.webp",
+  "author": "YokaiShogun",
+  "status_full": "Early",
+  "method": "UQM MegaMod",
+  "switch_release": "v0.8.0.85, 6 Feb 2021",
+  "first_release": "2021-02-06",
+  "port": {
+    "pid": "p01355",
+    "version": "v0.8.0.85",
+    "released": "2021-02-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the card carries no source link or release data, so no live play evidence could be checked"
+  }
+}

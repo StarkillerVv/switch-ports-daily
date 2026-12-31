@@ -1,0 +1,45 @@
+{
+  "id": "port-sonic-robo-blast-2-kart",
+  "title": "Sonic Robo Blast 2 Kart",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC fangame (Doom Legacy)",
+  "genre": "Racing",
+  "multiplayer": "online",
+  "description": "Kart racer built on the SRB2 engine, listed with the SRB2 family source ports. heyjoeway's Kart-Public repository has been deleted.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-robo-blast-2-kart.webp",
+  "source_links": [
+    "https://github.com/heyjoeway/Kart-Public"
+  ],
+  "author": "SRB2 team; Switch carstene1ns/heyjoeway/Craftyawesome",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Source port",
+  "switch_release": "v1.3, 2020, heyjoeway Switch port",
+  "port": {
+    "pid": "p00653",
+    "repo": "heyjoeway/Kart-Public",
+    "url": "https://github.com/heyjoeway/Kart-Public",
+    "host": "github",
+    "author": "heyjoeway",
+    "version": "v1.3",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Kart-Public",
+    "nro_name": "Kart-Public.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (heyjoeway/Kart-Public)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

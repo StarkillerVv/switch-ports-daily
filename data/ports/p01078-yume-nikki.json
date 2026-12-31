@@ -1,0 +1,52 @@
+{
+  "id": "port-yume-nikki",
+  "title": "Yume Nikki",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Adventure",
+  "genre2": "Horror",
+  "playable": true,
+  "description": "playable, NRO + NSP. GitHub scrub find, in none of the master catalogues",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-yume-nikki.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-10",
+  "source_links": [
+    "https://github.com/Electr0Whale/nx-yumenikki"
+  ],
+  "author": "Electr0Whale",
+  "status_full": "Released",
+  "method": "EasyRPG engine port",
+  "switch_release": "v1.2.1, 10 Nov 2026",
+  "first_release": "2026-11-02",
+  "latest_release": "2026-11-10",
+  "stars": 3,
+  "port": {
+    "pid": "p01078",
+    "repo": "Electr0Whale/nx-yumenikki",
+    "url": "https://github.com/Electr0Whale/nx-yumenikki",
+    "host": "github",
+    "author": "Electr0Whale",
+    "version": "v1.2.1",
+    "released": "2026-11-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nx-yumenikki",
+    "nro_name": "_standalone.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Electr0Whale/nx-yumenikki)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

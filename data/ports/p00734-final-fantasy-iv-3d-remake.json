@@ -1,0 +1,53 @@
+{
+  "id": "port-final-fantasy-iv-3d-remake",
+  "title": "Final Fantasy IV 3D Remake",
+  "group": "Square Enix",
+  "console": "android",
+  "original": "Android",
+  "genre": "RPG",
+  "description": "Android loader port, part of the Nov 2026 RPG / Square Enix wave.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-iv-3d-remake.webp",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/NaGaa95/ff4_3d_nx",
+    "https://github.com/GlitchedDeveloper/ff4_nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.5, 3 Dec 2026",
+  "first_release": "2026-06-19",
+  "latest_release": "2026-12-03",
+  "stars": 35,
+  "port": {
+    "pid": "p00734",
+    "repo": "NaGaa95/ff4_3d_nx",
+    "url": "https://github.com/NaGaa95/ff4_3d_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.5",
+    "released": "2026-12-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ff4_3d",
+    "nro_name": "ff4_3d_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/ff4_3d_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/ff4_3d_nx). Folder corrected sdmc:/switch/ff4_3d_nx -> sdmc:/switch/ff4_3d."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

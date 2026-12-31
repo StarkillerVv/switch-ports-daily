@@ -1,0 +1,25 @@
+{
+  "id": "port-tony-hawks-project-8",
+  "title": "Tony Hawk's Project 8",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Sports",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tony-hawks-project-8.webp",
+  "source_links": [
+    "https://github.com/SubterraneanHomesickAyan/project8recomp_nx",
+    "https://github.com/R-drg/project8-sw"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "port": {
+    "pid": "p00053",
+    "repo": "R-drg/project8-sw",
+    "url": "https://github.com/R-drg/project8-sw",
+    "host": "github",
+    "author": "R-drg",
+    "version": "v1.0.0",
+    "released": "2026-10-01"
+  }
+}

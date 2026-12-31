@@ -1,0 +1,30 @@
+{
+  "id": "port-theme-hospital",
+  "title": "Theme Hospital",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Simulation",
+  "genre2": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-theme-hospital.webp",
+  "source_links": [
+    "https://github.com/Exvat/CorsixTH"
+  ],
+  "author": "Exvat",
+  "status_full": "Early",
+  "method": "CorsixTH",
+  "switch_release": "v0.62, May 2019",
+  "port": {
+    "pid": "p00290",
+    "repo": "Exvat/CorsixTH",
+    "url": "https://github.com/Exvat/CorsixTH",
+    "host": "github",
+    "author": "Exvat",
+    "version": "v0.62",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "The linked repo Exvat/CorsixTH now returns 404 on GitHub and no other repo evidence survives, so nothing can be verified."
+  }
+}

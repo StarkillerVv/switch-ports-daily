@@ -1,0 +1,50 @@
+{
+  "id": "port-barnyard",
+  "title": "Barnyard",
+  "group": "THQ / THQ Nordic",
+  "console": "pc",
+  "original": "PC, 2006",
+  "genre": "Adventure",
+  "description": "Native port based on OpenBarnyard. Tested on a Switch OLED at stock clocks: 30 FPS, 720p handheld / 1080p docked, and saves work. Needs your own PC game files. The v0.92.0 release, 12 Dec 2026, carries no assets on the release.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-barnyard.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/JohnJames29/Barnyard-NX"
+  ],
+  "author": "JohnJames29 (Barnyard-NX)",
+  "status_full": "Released",
+  "method": "Native port · OpenBarnyard",
+  "switch_release": "v1.0.0, 16 Dec 2026, full release; the web installer builds the package from your own PC copy",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-16",
+  "stars": 2,
+  "port": {
+    "pid": "p00772",
+    "repo": "JohnJames29/Barnyard-NX",
+    "url": "https://github.com/JohnJames29/Barnyard-NX",
+    "host": "github",
+    "author": "JohnJames29",
+    "version": "v1.0.0",
+    "released": "2026-12-16",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Barnyard-NX",
+    "nro_name": "Barnyard-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (JohnJames29/Barnyard-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

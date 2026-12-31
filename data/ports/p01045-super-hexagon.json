@@ -1,0 +1,54 @@
+{
+  "id": "port-super-hexagon",
+  "title": "Super Hexagon",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2012",
+  "genre": "Action",
+  "genre2": "Rhythm",
+  "playable": true,
+  "description": "Switch port of Terry Cavanagh's rhythm twitch game Super Hexagon. Own copy of the game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-hexagon.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-29",
+  "source_links": [
+    "https://github.com/r4lix/superhexagon-nx"
+  ],
+  "author": "r4lix (superhexagon-nx)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 29 Oct 2026",
+  "first_release": "2026-10-29",
+  "latest_release": "2026-10-29",
+  "stars": 2,
+  "port": {
+    "pid": "p01045",
+    "repo": "r4lix/superhexagon-nx",
+    "url": "https://github.com/r4lix/superhexagon-nx",
+    "host": "github",
+    "author": "r4lix",
+    "version": "v1.0.0",
+    "released": "2026-10-29",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/superhexagon",
+    "nro_name": "superhexagon_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (r4lix/superhexagon-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/r4lix/superhexagon-nx). Folder corrected sdmc:/switch/superhexagon-nx -> sdmc:/switch/superhexagon."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

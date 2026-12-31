@@ -1,0 +1,30 @@
+{
+  "id": "port-stepmania",
+  "title": "StepMania",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Rhythm",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-stepmania.webp",
+  "updated": "2026-01-13",
+  "source_links": [
+    "https://github.com/retronx-team/stepmania-nx",
+    "https://github.com/brendongl/stepmania-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "v5.1-nx3, 13 Jan 2026",
+  "first_release": "2019-08-27",
+  "latest_release": "2026-01-13",
+  "stars": 49,
+  "port": {
+    "pid": "p01040",
+    "repo": "brendongl/stepmania-nx",
+    "url": "https://github.com/brendongl/stepmania-nx",
+    "host": "github",
+    "author": "brendongl",
+    "label": "WIP",
+    "format": "build"
+  }
+}

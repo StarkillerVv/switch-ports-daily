@@ -1,0 +1,53 @@
+{
+  "id": "port-silent-hill-4",
+  "title": "Silent Hill 4",
+  "group": "Konami",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-silent-hill-4.webp",
+  "updated": "2026-10-22",
+  "source_links": [
+    "https://github.com/72ak/sh4-nx",
+    "https://github.com/cutarev/sh4-nx"
+  ],
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "v0.1, 12 Oct 2026, ships sh4-nx.nro",
+  "first_release": "2026-10-12",
+  "latest_release": "2026-10-12",
+  "stars": 24,
+  "port": {
+    "pid": "p00329",
+    "repo": "72ak/sh4-nx",
+    "url": "https://github.com/72ak/sh4-nx",
+    "host": "github",
+    "author": "72ak",
+    "version": "v0.1",
+    "released": "2026-10-12",
+    "is_main": true,
+    "asset_hint": "sh4-nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "v0.1 release ships sh4-nx.nro; README states it runs on a Switch in widescreen, and cutarev's build adds a launcher release v0.01."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sh4-nx",
+    "nro_name": "sh4-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (72ak/sh4-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/72ak/sh4-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

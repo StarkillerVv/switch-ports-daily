@@ -1,0 +1,48 @@
+{
+  "id": "port-wave-race-64",
+  "title": "Wave Race 64",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wave-race-64.webp",
+  "updated": "2026-10-17",
+  "source_links": [
+    "https://github.com/DomazinUS/RaceWave46-Switch",
+    "https://github.com/1weell/racewave46-switch"
+  ],
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "RaceWave46-Switch RC7, 17 Oct 2026",
+  "first_release": "2026-09-30",
+  "latest_release": "2026-10-17",
+  "stars": 13,
+  "port": {
+    "pid": "p00517",
+    "repo": "DomazinUS/RaceWave46-Switch",
+    "url": "https://github.com/DomazinUS/RaceWave46-Switch",
+    "host": "github",
+    "author": "DomazinUS",
+    "released": "2026-10-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README claims 60 fps at 720p handheld and 1080p docked at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/RaceWave46-Switch",
+    "nro_name": "RaceWave46.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (DomazinUS/RaceWave46-Switch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "port-the-warriors",
+  "title": "The Warriors",
+  "group": "Rockstar Games",
+  "console": "ps2 xbox",
+  "original": "PS2/Xbox, 2005",
+  "genre": "Action",
+  "description": "GBAtemp WIP thread, 31 Oct 2026: video of a build running on Switch; “early work-in-progress preview. There is no release date or public download yet.”",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-warriors.webp",
+  "source_links": [
+    "https://gbatemp.net/threads/wip-the-warriors-for-nintendo-switch-original-xbox-recompilation-port.686073/#post-10939040"
+  ],
+  "author": "GorillaTranslate",
+  "status_full": "WIP",
+  "status_note": "no public download",
+  "method": "Original-Xbox recompilation",
+  "port": {
+    "pid": "p00586",
+    "url": "https://gbatemp.net/threads/wip-the-warriors-for-nintendo-switch-original-xbox-recompilation-port.686073/#post-10939040",
+    "host": "gbatemp",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Nothing runnable yet: the GBAtemp thread shows video of an early build on the author's Switch but states there is no release date or public download yet."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/the_warriors",
+    "nro_name": "the_warriors.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://gbatemp.net/threads/wip-the-warriors-for-nintendo-switch-original-xbox-recompilation-port.686073/#post-10939040)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "port-altered-beast",
+  "title": "Altered Beast",
+  "group": "Sega",
+  "console": "ps2",
+  "original": "PS2, 2005",
+  "genre": "Action",
+  "description": "The 2005 PlayStation 2 remake, its program translated ahead of time to C++ and compiled for the Switch, drawn through deko3d. Per the author it makes 30 pictures a second at 60 Hz, as on the PS2, and asks for 50 or 60 Hz at the first start (pick 60 Hz). Saves live in a memory card file. The Japanese disc does not work. This is the PS2 remake, not the 1988 arcade and Genesis original. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-altered-beast.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/youlaX/alteredbeast-nx"
+  ],
+  "author": "youlaX (alteredbeast-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "27 Dec 2026, Early, Installer; the author web installer builds the game from your own European disc (SLES-53024)",
+  "first_release": "2026-12-27",
+  "stars": 5,
+  "port": {
+    "pid": "p00588",
+    "repo": "youlaX/alteredbeast-nx",
+    "url": "https://github.com/youlaX/alteredbeast-nx",
+    "host": "github",
+    "author": "youlaX",
+    "released": "2026-12-27",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "hub_note": "Web installer builds the game from your own European disc; the author documents 30 fps at 60 Hz as on the PS2; no deeper playability report yet"
+  }
+}

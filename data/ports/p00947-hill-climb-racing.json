@@ -1,0 +1,50 @@
+{
+  "id": "port-hill-climb-racing",
+  "title": "Hill Climb Racing",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hill-climb-racing.webp",
+  "updated": "2026-08-24",
+  "source_links": [
+    "https://github.com/xflipperkast/HCR_NX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader · 64-bit",
+  "switch_release": "v1.1.0, 24 Aug 2026",
+  "first_release": "2026-08-16",
+  "latest_release": "2026-08-24",
+  "stars": 10,
+  "port": {
+    "pid": "p00947",
+    "repo": "xflipperkast/HCR_NX",
+    "url": "https://github.com/xflipperkast/HCR_NX",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.1.0",
+    "released": "2026-08-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/HCR_NX",
+    "nro_name": "hcr_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/HCR_NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xflipperkast/HCR_NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

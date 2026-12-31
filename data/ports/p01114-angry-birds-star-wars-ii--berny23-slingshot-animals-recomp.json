@@ -1,0 +1,30 @@
+{
+  "id": "port-angry-birds-star-wars-ii",
+  "title": "Angry Birds Star Wars II",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-star-wars-ii.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/markaurel13/abstarwars2_nx",
+    "https://github.com/Berny23/slingshot-animals-recomp"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v1.0.2, 8 Oct 2026",
+  "first_release": "2026-10-01",
+  "latest_release": "2026-12-28",
+  "stars": 104,
+  "port": {
+    "pid": "p01114",
+    "repo": "Berny23/slingshot-animals-recomp",
+    "url": "https://github.com/Berny23/slingshot-animals-recomp",
+    "host": "github",
+    "author": "Berny23",
+    "version": "v1.3.9",
+    "released": "2026-12-28"
+  }
+}

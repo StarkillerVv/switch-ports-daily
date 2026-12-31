@@ -1,0 +1,35 @@
+{
+  "id": "port-dragon-ball-z-infinite-world",
+  "title": "Dragon Ball Z: Infinite World",
+  "group": "Bandai Namco",
+  "console": "ps2",
+  "original": "PS2, 2008",
+  "genre": "Fighting",
+  "description": "Native Switch port of the PS2 game (USA release SLUS-21842): the EE executable is recompiled to C, VU1 to C/NEON, and the GS is rendered directly with deko3d; this is not an emulator. The repo contains no game files; a file preparer builds the Switch folder from your own original USA image. Version 1.2.1 (16 Dec 2026) fixes the automatic updater; earlier 1.2 notes report a Dragon Mission mission completed by a user on a real Switch. Local two-player Dragon Duel is supported; online play is compiled but not yet tested between two consoles.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-infinite-world.webp",
+  "added": "2026-12-16",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/DBZIW-NX"
+  ],
+  "author": "alexyt2021es (DBZIW-NX, on GitLab)",
+  "status_full": "Released",
+  "method": "Native port · Recompilation",
+  "switch_release": "v1.2.1, 16 Dec 2026, GitLab release ships the Switch NRO package",
+  "first_release": "2026-12-15",
+  "latest_release": "2026-12-16",
+  "port": {
+    "pid": "p00092",
+    "url": "https://gitlab.com/alexyt2021es/DBZIW-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es, GitLab",
+    "version": "v1.2.1",
+    "released": "2026-12-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.1, Released"
+  }
+}

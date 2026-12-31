@@ -1,0 +1,78 @@
+{
+  "id": "port-splinter-cell-chaos-theory",
+  "title": "Splinter Cell: Chaos Theory",
+  "group": "Ubisoft",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-chaos-theory.webp",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/itouchdennis/scct-nx",
+    "https://github.com/falk/chaostheory-nx"
+  ],
+  "author": "itouchdennis (scct-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.6.0, 25 Dec 2026, Early, Build it yourself; the release ships only the NRO build scripts and build notes, no prebuilt NRO",
+  "first_release": "2026-12-09",
+  "latest_release": "2026-12-25",
+  "stars": 16,
+  "port": {
+    "pid": "p00809",
+    "repo": "itouchdennis/scct-nx",
+    "url": "https://github.com/itouchdennis/scct-nx",
+    "host": "github",
+    "author": "itouchdennis",
+    "version": "v0.6.0",
+    "released": "2026-12-25",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots on Switch and runs through menus and briefing into the first mission"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/scct",
+    "nro_name": "scct.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (itouchdennis/scct-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/itouchdennis/scct-nx). Folder corrected sdmc:/switch/scct-nx -> sdmc:/switch/scct. NRO name corrected scct-nx.nro -> scct.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Tom Clancy's Splinter Cell - Chaos Theory (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "port-angry-birds-space",
+  "title": "Angry Birds Space",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "description": "Android loader port. The Xbox 360 Angry Birds Trilogy release (§10) does not include Space.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-space.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/aks796/abspace_nx",
+    "https://github.com/Berny23/slingshot-animals-recomp"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 32-bit",
+  "switch_release": "32-bit Android wave, Sep–Oct 2026",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-12-28",
+  "stars": 107,
+  "port": {
+    "pid": "p01110",
+    "repo": "Berny23/slingshot-animals-recomp",
+    "url": "https://github.com/Berny23/slingshot-animals-recomp",
+    "host": "github",
+    "author": "Berny23",
+    "version": "v1.3.9",
+    "released": "2026-12-28"
+  }
+}

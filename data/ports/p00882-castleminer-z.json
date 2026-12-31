@@ -1,0 +1,51 @@
+{
+  "id": "port-castleminer-z",
+  "title": "CastleMiner Z",
+  "group": "Indie / Self-published",
+  "console": "xbox360",
+  "original": "Xbox 360 (Xbox Live Indie Games)",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "description": "Earlier builds boot on a physical Switch to the title screen, load an offline world and render the full first-person scene with working movement, camera, pause menu and controller input; frame rate on hardware is still poor and validation continues. v0.5.2 itself is not yet hardware-tested, the hardware results above are from earlier builds.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castleminer-z.webp",
+  "added": "2026-11-22",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/Bizzerowasnotavailable/castleminerz-nx"
+  ],
+  "author": "Bizzerowasnotavailable (castleminerz-nx)",
+  "status_full": "WIP",
+  "status_note": "source-build",
+  "method": "Static-AOT port",
+  "switch_release": "v0.5.2, 22 Nov 2026, tagged source release (no binaries; the NRO embeds code from your own copy, built with the included script)",
+  "first_release": "2026-11-22",
+  "latest_release": "2026-11-22",
+  "stars": 4,
+  "port": {
+    "pid": "p00882",
+    "repo": "Bizzerowasnotavailable/castleminerz-nx",
+    "url": "https://github.com/Bizzerowasnotavailable/castleminerz-nx",
+    "host": "github",
+    "author": "Bizzerowasnotavailable",
+    "version": "v0.5.2",
+    "released": "2026-11-22",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "fully playable on a physical Switch, steady 60 fps feel with logging off, core game loop works"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/castleminerz-nx",
+    "nro_name": "castleminerz-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Bizzerowasnotavailable/castleminerz-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

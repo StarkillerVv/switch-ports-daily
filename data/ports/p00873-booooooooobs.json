@@ -1,0 +1,32 @@
+{
+  "id": "port-booooooooobs",
+  "title": "BOOOOOOOOOOBS",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2022",
+  "genre": "Puzzle",
+  "description": "An unofficial native Switch port of the Unity match-3 game (adults only). No release is published: build.sh builds the homebrew NRO from your own Steam copy with devkitPro and libnx. A README screenshot shows the game board running in the Switch port. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-booooooooobs.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/dxmxlxtxxn/booobs-switch"
+  ],
+  "author": "dxmxlxtxxn (booobs-switch)",
+  "status_full": "WIP",
+  "method": "Source port",
+  "switch_release": "No releases yet, 30 Dec 2026, WIP, Build it yourself; build.sh builds the NRO from your own Steam copy (app 2087450)",
+  "stars": 2,
+  "port": {
+    "pid": "p00873",
+    "repo": "dxmxlxtxxn/booobs-switch",
+    "url": "https://github.com/dxmxlxtxxn/booobs-switch",
+    "host": "github",
+    "author": "dxmxlxtxxn",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "No releases; build.sh builds an NRO from the reader own Steam copy, a README screenshot shows the game board running in the Switch port, no performance or completable claim"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "port-bakugan-battle-brawlers",
+  "title": "Bakugan Battle Brawlers",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Action",
+  "description": "ReXGlue static recompilation. Needs your own game files. Verified backlog find, surfaced via its GBAtemp thread.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bakugan-battle-brawlers.webp",
+  "added": "2026-11-25",
+  "source_links": [
+    "https://gitlab.com/wiredlainn/Bakugan-NX"
+  ],
+  "author": "Wiredlainn (Bakugan-NX, GitLab)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.2.3, 2 Nov 2026, release ships bakugan.nro plus a web installer",
+  "first_release": "2026-11-02",
+  "port": {
+    "pid": "p00004",
+    "url": "https://gitlab.com/wiredlainn/Bakugan-NX",
+    "host": "gitlab",
+    "author": "Wiredlainn",
+    "version": "v0.2.3",
+    "released": "2026-11-02",
+    "is_main": true,
+    "asset_hint": "bakugan.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Release v0.2.3 ships bakugan.nro; in the author's GBAtemp release post the game logic runs at 30 FPS and runs smoothly at 1.25x resolution on Switch."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/bakugan_battle_brawlers",
+    "nro_name": "bakugan_battle_brawlers.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://gitlab.com/wiredlainn/Bakugan-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "port-gravity-rush",
+  "title": "Gravity Rush",
+  "group": "Sony / PlayStation",
+  "console": "vita",
+  "original": "PS Vita, 2012",
+  "genre": "Action",
+  "description": "A dedicated Switch 1 build of the Vita3K emulator set up for Gravity Rush, so the PS Vita game runs on the console. Own copy of the PS Vita game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gravity-rush.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-02",
+  "source_links": [
+    "https://github.com/Electr0Whale/nx-gravityrush"
+  ],
+  "author": "Electr0Whale (nx-gravityrush)",
+  "status_full": "Released",
+  "method": "Dedicated emulator build · Vita3K",
+  "switch_release": "v1.0.0, 2 Dec 2026",
+  "first_release": "2026-12-02",
+  "latest_release": "2026-12-02",
+  "stars": 7,
+  "port": {
+    "pid": "p00705",
+    "repo": "Electr0Whale/nx-gravityrush",
+    "url": "https://github.com/Electr0Whale/nx-gravityrush",
+    "host": "github",
+    "author": "Electr0Whale",
+    "version": "v1.0.0",
+    "released": "2026-12-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gravityrush",
+    "nro_name": "GravityRush.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Electr0Whale/nx-gravityrush).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Electr0Whale/nx-gravityrush). Folder corrected sdmc:/switch/nx-gravityrush -> sdmc:/switch/gravityrush."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

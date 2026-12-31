@@ -1,0 +1,50 @@
+{
+  "id": "port-condemned-2-bloodshot",
+  "title": "Condemned 2: Bloodshot",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Horror",
+  "genre2": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-condemned-2-bloodshot.webp",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/ipungsx/condemned2BSx360-Port-Switch"
+  ],
+  "author": "ipungsx (condemned2BSx360-Port-Switch)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.2.4, 13 Dec 2026, release ships condemned2-nx-0.2.4.zip",
+  "first_release": "2026-10-31",
+  "latest_release": "2026-12-13",
+  "stars": 4,
+  "port": {
+    "pid": "p00592",
+    "repo": "ipungsx/condemned2BSx360-Port-Switch",
+    "url": "https://github.com/ipungsx/condemned2BSx360-Port-Switch",
+    "host": "github",
+    "author": "ipungsx",
+    "version": "v0.2.4",
+    "released": "2026-12-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "v0.2.4, Early"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/condemned2BSx360-Port-Switch",
+    "nro_name": "condemned2BSx360-Port-Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ipungsx/condemned2BSx360-Port-Switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

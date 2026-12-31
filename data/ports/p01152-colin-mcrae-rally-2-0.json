@@ -1,0 +1,37 @@
+{
+  "id": "port-colin-mcrae-rally-2-0",
+  "title": "Colin McRae Rally 2.0",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Racing",
+  "description": "Native ARM64 Switch build at 60 FPS based on OpenCMR2; the release ships ColinMcRaeRally2.0-SWITCH.zip. Own PC copy required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-colin-mcrae-rally-2-0.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-06",
+  "source_links": [
+    "https://github.com/kenowall/ColinMcRaeRally2.0-SWITCH"
+  ],
+  "author": "kenowall (ColinMcRaeRally2.0-SWITCH)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 6 Dec 2026",
+  "first_release": "2026-12-06",
+  "latest_release": "2026-12-06",
+  "stars": 5,
+  "port": {
+    "pid": "p01152",
+    "repo": "kenowall/ColinMcRaeRally2.0-SWITCH",
+    "url": "https://github.com/kenowall/ColinMcRaeRally2.0-SWITCH",
+    "host": "github",
+    "author": "kenowall",
+    "version": "v1.0.0",
+    "released": "2026-12-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  }
+}

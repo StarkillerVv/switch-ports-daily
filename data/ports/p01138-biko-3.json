@@ -1,0 +1,51 @@
+{
+  "id": "port-biko-3",
+  "title": "Biko 3",
+  "group": "Other publishers",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Visual Novel",
+  "description": "GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-biko-3.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-02",
+  "source_links": [
+    "https://github.com/ruje0504-2/biko3-switch-runtime"
+  ],
+  "author": "ruje0504-2",
+  "status_full": "Released",
+  "status_note": "early/playable",
+  "method": "Native port",
+  "switch_release": "NRO v1.0.79",
+  "first_release": "2026-09-28",
+  "stars": 15,
+  "port": {
+    "pid": "p01138",
+    "repo": "ruje0504-2/biko3-switch-runtime",
+    "url": "https://github.com/ruje0504-2/biko3-switch-runtime",
+    "host": "github",
+    "author": "ruje0504-2",
+    "version": "v1.0.79",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.79, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/biko3",
+    "nro_name": "biko3-runtime.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ruje0504-2/biko3-switch-runtime).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ruje0504-2/biko3-switch-runtime). Folder corrected sdmc:/switch/biko3-switch-runtime -> sdmc:/switch/biko3. NRO name corrected biko3-switch-runtime.nro -> biko3-runtime.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

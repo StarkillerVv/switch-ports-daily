@@ -1,0 +1,33 @@
+{
+  "id": "port-yu-gi-oh-forbidden-memories",
+  "title": "Yu-Gi-Oh! Forbidden Memories",
+  "group": "Konami",
+  "console": "ps1",
+  "original": "PlayStation, 1999",
+  "genre": "Strategy",
+  "description": "Switch build of the decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories, the PS1 card game. Own copy of the PlayStation game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-yu-gi-oh-forbidden-memories.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/Hellsing/yugiohfmr-nx",
+    "https://github.com/hitaloose/Yu-Gi-Oh-Forbidden-Memories-Recompiled"
+  ],
+  "author": "Hellsing (yugiohfmr-nx)",
+  "status_full": "Early",
+  "method": "Decompilation · recompilation",
+  "switch_release": "v0.3.1.2, 17 Dec 2026",
+  "first_release": "2026-12-02",
+  "latest_release": "2026-12-17",
+  "stars": 12,
+  "port": {
+    "pid": "p00340",
+    "repo": "hitaloose/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+    "url": "https://github.com/hitaloose/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+    "host": "github",
+    "author": "hitaloose",
+    "version": "v0.3.0-switch.2",
+    "released": "2026-10-19",
+    "asset_hint": "yfm-redecomp-v0.3.0-switch.2-switch.nro"
+  }
+}

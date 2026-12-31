@@ -1,0 +1,54 @@
+{
+  "id": "port-titan-souls",
+  "title": "Titan Souls",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2015",
+  "genre": "Action",
+  "description": "Tested on a Switch Lite per its README/release notes, 60 FPS at stock clocks, 720p handheld. Needs your own Android v1.03 APK + OBB.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-titan-souls.webp",
+  "added": "2026-11-19",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/siiiimooooon/TitanSouls-nx"
+  ],
+  "author": "siiiimooooon (TitanSouls-nx)",
+  "status_full": "Released",
+  "method": "Android loader · so-loader / android32",
+  "switch_release": "v1.0.1, 21 Nov 2026, release ships titansouls_nx.nro",
+  "first_release": "2026-11-21",
+  "latest_release": "2026-11-21",
+  "stars": 3,
+  "port": {
+    "pid": "p01343",
+    "repo": "siiiimooooon/TitanSouls-nx",
+    "url": "https://github.com/siiiimooooon/TitanSouls-nx",
+    "host": "github",
+    "author": "siiiimooooon",
+    "version": "v1.0.1",
+    "released": "2026-11-21",
+    "is_main": true,
+    "asset_hint": "titansouls_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/titansouls_nx",
+    "nro_name": "titansouls_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (siiiimooooon/TitanSouls-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/siiiimooooon/TitanSouls-nx). Folder corrected sdmc:/switch/TitanSouls-nx -> sdmc:/switch/titansouls_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

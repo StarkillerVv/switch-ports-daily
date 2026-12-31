@@ -1,0 +1,70 @@
+{
+  "id": "port-rocks-n-diamonds",
+  "title": "Rocks'n'Diamonds",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rocks-n-diamonds.webp",
+  "updated": "2021-05-22",
+  "source_links": [
+    "https://github.com/rsn8887/rocksndiamonds"
+  ],
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "first_release": "2018-05-17",
+  "latest_release": "2021-05-22",
+  "stars": 17,
+  "port": {
+    "pid": "p01019",
+    "repo": "rsn8887/rocksndiamonds",
+    "url": "https://github.com/rsn8887/rocksndiamonds",
+    "host": "github",
+    "author": "rsn8887",
+    "version": "v1.15",
+    "released": "2021-05-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rocksndiamonds",
+    "nro_name": "rocksndiamonds.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rsn8887/rocksndiamonds).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/rsn8887/rocksndiamonds). NRO name corrected mirrormagic.nro -> rocksndiamonds.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

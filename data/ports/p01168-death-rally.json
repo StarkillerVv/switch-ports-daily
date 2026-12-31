@@ -1,0 +1,76 @@
+{
+  "id": "port-death-rally",
+  "title": "Death Rally",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Racing",
+  "playable": true,
+  "description": "playable, own DOS v1.1 files required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-death-rally.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/VLPLAY-Games/dRally_S",
+    "https://github.com/sergiou87/open-death-rally"
+  ],
+  "author": "VLPLAY-Games",
+  "status_full": "Released",
+  "method": "Source port of the dRally engine",
+  "switch_release": "v1.2.0, 17 Nov 2026",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-11-17",
+  "stars": 8,
+  "port": {
+    "pid": "p01168",
+    "repo": "VLPLAY-Games/dRally_S",
+    "url": "https://github.com/VLPLAY-Games/dRally_S",
+    "host": "github",
+    "author": "VLPLAY-Games",
+    "version": "v1.2.0",
+    "released": "2026-11-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dRally",
+    "nro_name": "dRally.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (VLPLAY-Games/dRally_S).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/VLPLAY-Games/dRally_S). Folder corrected sdmc:/switch/dRally_S -> sdmc:/switch/dRally."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

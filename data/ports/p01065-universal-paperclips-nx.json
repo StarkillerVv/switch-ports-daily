@@ -1,0 +1,30 @@
+{
+  "id": "port-universal-paperclips-nx",
+  "title": "Universal Paperclips NX",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "Web, 2017",
+  "genre": "Simulation",
+  "description": "Port of Frank Lantz's browser incremental game; GameBrew-hosted download; a full public build with no 0.x or prerelease marker.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-universal-paperclips-nx.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/Universal_Paperclips_NX_Switch"
+  ],
+  "author": "TheStonedModder",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "2025 build, 2 Mar 2025",
+  "port": {
+    "pid": "p01065",
+    "url": "https://www.gamebrew.org/wiki/Universal_Paperclips_NX_Switch",
+    "host": "gamebrew",
+    "released": "2025-03-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "port-mario-party",
+  "title": "Mario Party",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "Nintendo 64, 1998",
+  "genre": "Puzzle",
+  "description": "A native Switch port of the N64 original, built from the Mario Party recompilation with devkitPro and drawn by RT64 on the NVK Vulkan driver, by the author of the catalogued Mario Party 4 port. Per the README it boots straight into the game and was play-tested on real hardware, at native 720p handheld and 1080p docked, with optional 60 fps interpolation and up to four players. The first public build, v0.1.0, shipped on 29 Dec 2026 and ships StarRoll-switch.zip plus a forwarder NSP. Repo starred. Update, v0.1.3 (30 Dec 2026): three quick 0.1.x bumps in one night, each shipping StarRoll-switch.zip and a forwarder NSP. Update, v0.1.4 (30 Dec 2026): a fix release adding a Switch pause menu; still Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-party.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Yirr777/StarRoll-NX",
+    "https://github.com/Yirr777/StarRollTrilogy-NX"
+  ],
+  "author": "Yirr777 (StarRoll-NX)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "v0.1.4, 30 Dec 2026, Early",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-30",
+  "stars": 3,
+  "port": {
+    "pid": "p00433",
+    "repo": "Yirr777/StarRoll-NX",
+    "url": "https://github.com/Yirr777/StarRoll-NX",
+    "host": "github",
+    "author": "Yirr777",
+    "version": "v0.1.4",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "hub_note": "Release v0.1.3 ships StarRoll-switch.zip; play-tested on real hardware per README at native 720p handheld and 1080p docked, no completion report yet"
+  }
+}

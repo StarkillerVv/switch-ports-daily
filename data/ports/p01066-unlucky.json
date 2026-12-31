@@ -1,0 +1,31 @@
+{
+  "id": "port-unlucky",
+  "title": "Unlucky",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "RPG",
+  "description": "SwitchGDX port of Ming Li's Android LibGDX RPG; GameBrew-hosted download; ships an NRO.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-unlucky.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/Unlucky_Switch"
+  ],
+  "author": "TheLogicMaster",
+  "status_full": "Released",
+  "method": "SwitchGDX port",
+  "switch_release": "v1.0, 20 Jun 2022",
+  "port": {
+    "pid": "p01066",
+    "url": "https://www.gamebrew.org/wiki/Unlucky_Switch",
+    "host": "gamebrew",
+    "version": "v1.0",
+    "released": "2022-06-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  }
+}

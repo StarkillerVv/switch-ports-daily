@@ -1,0 +1,76 @@
+{
+  "id": "port-world-of-warcraft-wrath-of-the-lich-king",
+  "title": "World of Warcraft: Wrath of the Lich King",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 3.3.5a client",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "multiplayer": "online",
+  "description": "Native client port (libnx + NVK Vulkan) of the WoWee client. Builds wowee.nro from your own 3.3.5a game data; plays against a built-in local realm or non-Warden private servers.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-world-of-warcraft-wrath-of-the-lich-king.webp",
+  "added": "2026-12-08",
+  "updated": "2026-10-13",
+  "source_links": [
+    "https://github.com/joshshiman/wowee-switch"
+  ],
+  "author": "joshshiman (wowee-switch)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Native client port · WoWee",
+  "switch_release": "WIP, Oct 2026, source-build only, no prebuilt release",
+  "stars": 14,
+  "port": {
+    "pid": "p01362",
+    "repo": "joshshiman/wowee-switch",
+    "url": "https://github.com/joshshiman/wowee-switch",
+    "host": "github",
+    "author": "joshshiman",
+    "is_main": true,
+    "asset_hint": "wowee.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README project status says it runs on hardware in-world and is playable offline and online"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wowee",
+    "nro_name": "wowee.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (joshshiman/wowee-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/joshshiman/wowee-switch). Folder corrected sdmc:/switch/wowee-switch -> sdmc:/switch/wowee. NRO name corrected wowee-switch.nro -> wowee.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

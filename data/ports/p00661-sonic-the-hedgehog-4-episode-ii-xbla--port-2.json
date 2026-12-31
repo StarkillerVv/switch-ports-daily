@@ -1,0 +1,28 @@
+{
+  "id": "port-sonic-the-hedgehog-4-episode-ii-xbla",
+  "title": "Sonic the Hedgehog 4: Episode II",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360 XBLA, 2012",
+  "genre": "Platformer",
+  "description": "Static recompilation of the Xbox 360 XBLA version, early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-the-hedgehog-4-episode-ii-xbla.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/FurryLilManChild/S4ep2-XBLA-nx",
+    "https://github.com/boraeskicioglu/s4ep2-nx"
+  ],
+  "author": "FurryLilManChild (S4ep2-XBLA-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.1 (first release v0.5.0, 20 Nov 2026, release ships S4ep2-XBLA-nx-0.5.0-switch.zip)",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-23",
+  "stars": 21,
+  "port": {
+    "pid": "p00661",
+    "author": "64-bit",
+    "label": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "port-n64-goldeneye-007",
+  "title": "N64, GoldenEye 007",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 1997",
+  "genre": "Shooter",
+  "multiplayer": "local",
+  "description": "“Project Dam”, Switch port of jkdansereau/goldeneye-pc-port (the decomp-based PC port) · early. Its repository (christphe/project-dam-nx) has since been deleted, so the stated v0.2.0 (16 Nov 2026) can no longer be verified. A surviving copy exists at christphe/project-dam-nx-old, and the project-dam-v0.1.0 release (11 Nov 2026) is there.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-goldeneye-007.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/christphe/project-dam-nx-old",
+    "https://github.com/jshsakura/goldeneye-007-switch"
+  ],
+  "author": "christphe",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2.0, 16 Nov 2026 (v0.1.0, 12 Nov 2026)",
+  "first_release": "2026-11-11",
+  "latest_release": "2026-11-11",
+  "stars": 1,
+  "port": {
+    "pid": "p00454",
+    "repo": "jshsakura/goldeneye-007-switch",
+    "url": "https://github.com/jshsakura/goldeneye-007-switch",
+    "host": "github",
+    "author": "jshsakura",
+    "label": "WIP",
+    "asset_hint": "ge007.nro"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-jet-set-radio-android",
+  "title": "Jet Set Radio (Android)",
+  "group": "Sega",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "description": "Android loader port, the Jet Set Radio Future recomps have their own card in this section.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jet-set-radio-android.webp",
+  "updated": "2026-11-07",
+  "source_links": [
+    "https://github.com/lemasterxar5/jet-set-radio-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader · 32-bit",
+  "switch_release": "jet-set-radio-nx v1.2.0, 7 Nov 2026",
+  "first_release": "2026-10-21",
+  "latest_release": "2026-11-07",
+  "stars": 14,
+  "port": {
+    "pid": "p00607",
+    "repo": "lemasterxar5/jet-set-radio-nx",
+    "url": "https://github.com/lemasterxar5/jet-set-radio-nx",
+    "host": "github",
+    "author": "lemasterxar5",
+    "version": "v1.2.0",
+    "released": "2026-11-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/jsr_nx",
+    "nro_name": "jsr_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (lemasterxar5/jet-set-radio-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/lemasterxar5/jet-set-radio-nx). Folder corrected sdmc:/switch/jet-set-radio-nx -> sdmc:/switch/jsr_nx. NRO name corrected jet-set-radio-nx.nro -> jsr_nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

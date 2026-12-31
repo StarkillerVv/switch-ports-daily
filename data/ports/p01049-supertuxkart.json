@@ -1,0 +1,48 @@
+{
+  "id": "port-supertuxkart",
+  "title": "SuperTuxKart",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-supertuxkart.webp",
+  "updated": "2026-12-11",
+  "source_links": [
+    "https://github.com/supertuxkart/stk-code"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "v1.5, 20 Oct 2025, ships SuperTuxKart-1.5-switch.zip",
+  "first_release": "2021-08-30",
+  "latest_release": "2025-10-20",
+  "stars": 5554,
+  "port": {
+    "pid": "p01049",
+    "repo": "supertuxkart/stk-code",
+    "url": "https://github.com/supertuxkart/stk-code",
+    "host": "github",
+    "author": "supertuxkart",
+    "version": "v1.5",
+    "released": "2025-10-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.5, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/stk-code",
+    "nro_name": "stk-code.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (supertuxkart/stk-code)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

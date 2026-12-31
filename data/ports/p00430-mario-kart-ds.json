@@ -1,0 +1,78 @@
+{
+  "id": "port-mario-kart-ds",
+  "title": "Mario Kart DS",
+  "group": "Nintendo",
+  "console": "ds",
+  "original": "Nintendo DS, 2005",
+  "genre": "Racing",
+  "multiplayer": "local",
+  "description": "Runs natively, in widescreen, with up to 4 players on one console, plus the CTGP Nitro extra cups. Needs your own European MKDS ROM.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-kart-ds.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/xflipperkast/MKDS_RE_NX",
+    "https://github.com/sylvyrbullyt/mkds-nx"
+  ],
+  "author": "xflipperkast (MKDS_RE_NX)",
+  "status_full": "Released",
+  "method": "Native port · reverse engineering",
+  "switch_release": "v1.0.4, 25 Dec 2026, release ships MKDS_RE_NX-v1.0.4.nro",
+  "first_release": "2026-12-09",
+  "latest_release": "2026-12-25",
+  "stars": 20,
+  "port": {
+    "pid": "p00430",
+    "repo": "xflipperkast/MKDS_RE_NX",
+    "url": "https://github.com/xflipperkast/MKDS_RE_NX",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.0.4",
+    "released": "2026-12-25",
+    "is_main": true,
+    "asset_hint": "MKDS_RE_NX-v1.0.4.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MKDS_RE_NX",
+    "nro_name": "MKDS_RE_NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/MKDS_RE_NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xflipperkast/MKDS_RE_NX). NRO name corrected MKDS_RE_NX-v1.0.2.nro -> MKDS_RE_NX.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

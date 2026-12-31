@@ -1,0 +1,37 @@
+{
+  "id": "port-pokepark-2-wonders-beyond",
+  "title": "PokéPark 2: Wonders Beyond",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii, 2011",
+  "genre": "Adventure",
+  "description": "A static recompilation project for the Wii game. Its build guide covers building for Switch and Switch 2 from your own European disc image and installing to the SD card; the first build took about 38 minutes on the author machine. The first full release, v1.0 on 28 Dec 2026, carries no files, so you build it yourself; its release notes report Switch 1 handheld testing at about 59 fps across the measured areas. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokepark-2-wonders-beyond.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/InoriAizawa/Wonders-Beyond-Switch"
+  ],
+  "author": "InoriAizawa (Wonders-Beyond-Switch)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0, 28 Dec 2026, Playable, Build it yourself; you build from your own European disc image with devkitPro",
+  "first_release": "2026-12-28",
+  "latest_release": "2026-12-28",
+  "stars": 3,
+  "port": {
+    "pid": "p00477",
+    "repo": "InoriAizawa/Wonders-Beyond-Switch",
+    "url": "https://github.com/InoriAizawa/Wonders-Beyond-Switch",
+    "host": "github",
+    "author": "InoriAizawa",
+    "version": "v1.0",
+    "released": "2026-12-28",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "First full release v1.0 (28 Dec 2026); the release body reports Switch 1 handheld testing at about 59 fps across measured areas"
+  }
+}

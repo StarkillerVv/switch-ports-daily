@@ -1,0 +1,33 @@
+{
+  "id": "port-dragon-ball-z-budokai-3-hd",
+  "title": "Dragon Ball Z: Budokai 3 HD",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Fighting",
+  "description": "Source-build: the release tools generate B3.nro from your own USA/Japan Xbox 360 dump of the HD Collection (2012). Battles, campaign and menus tested on a physical Switch; about 46 FPS average in the heaviest measured scenes on mildly overclocked test clocks. A second Switch port also exists, Budokai-NX by alexyt2021es (GitLab), at version 1.0 (14 Nov 2026, Budokai-NX-v1.0.zip), deko3d renderer, based on NovaPowers’ PC upstream (that upstream itself ships Windows/Linux/macOS only and is not a Switch port).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-budokai-3-hd.webp",
+  "added": "2026-11-18",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/ramonDias07/Budokai3-nx",
+    "https://gitlab.com/alexyt2021es/Budokai-NX",
+    "https://gitlab.com/alexyt2021es/DBZB3-NX"
+  ],
+  "author": "ramonDias07 (Budokai3-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1.62, 26 Nov 2026",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-26",
+  "stars": 8,
+  "port": {
+    "pid": "p00088",
+    "url": "https://gitlab.com/alexyt2021es/DBZB3-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es",
+    "version": "1.0",
+    "label": "Released",
+    "released": "2026-12-16"
+  }
+}

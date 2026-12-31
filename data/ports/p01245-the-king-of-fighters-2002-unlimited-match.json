@@ -1,0 +1,73 @@
+{
+  "id": "port-the-king-of-fighters-2002-unlimited-match",
+  "title": "The King of Fighters 2002 Unlimited Match",
+  "group": "Other publishers",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Fighting",
+  "description": "SwitchPorts catch-up [SP].",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-king-of-fighters-2002-unlimited-match.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-12",
+  "source_links": [
+    "https://github.com/tbittech/kof2002um-nx"
+  ],
+  "author": "tbittech",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "v0.1.2, 12 Nov 2026",
+  "first_release": "2026-11-07",
+  "stars": 11,
+  "port": {
+    "pid": "p01245",
+    "repo": "tbittech/kof2002um-nx",
+    "url": "https://github.com/tbittech/kof2002um-nx",
+    "host": "github",
+    "author": "tbittech",
+    "version": "v0.1.2",
+    "released": "2026-11-12",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "a full fight runs at about 58 FPS in handheld at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/kof2002um-nx",
+    "nro_name": "kof2002um-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (tbittech/kof2002um-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/tbittech/kof2002um-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

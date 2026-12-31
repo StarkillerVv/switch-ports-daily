@@ -1,0 +1,35 @@
+{
+  "id": "port-zelda-the-minish-cap",
+  "title": "Zelda: The Minish Cap",
+  "group": "Nintendo",
+  "console": "gba",
+  "original": "GBA, 2004",
+  "genre": "Adventure",
+  "playable": true,
+  "description": "The NX fork's v2.0.4 release ships tmc_aleks_ultimate_nx.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-the-minish-cap.webp",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
+    "https://github.com/HayatoG/tmc"
+  ],
+  "author": "HayatoG (tmc); NX fork Alexgg1014",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Decompilation port",
+  "switch_release": "v2.0.4, 22 Dec 2026",
+  "first_release": "2026-08-20",
+  "latest_release": "2026-12-22",
+  "stars": 110,
+  "port": {
+    "pid": "p00547",
+    "repo": "HayatoG/tmc",
+    "url": "https://github.com/HayatoG/tmc",
+    "host": "github",
+    "author": "HayatoG",
+    "version": "v0.2.5",
+    "label": "Early",
+    "released": "2026-06-04",
+    "asset_hint": "TMC-Switch-USA-v0.2.5.nro"
+  }
+}

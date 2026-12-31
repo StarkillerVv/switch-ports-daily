@@ -1,0 +1,73 @@
+{
+  "id": "port-sly-cooper-and-the-thievius-raccoonus",
+  "title": "Sly Cooper and the Thievius Raccoonus",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Platformer",
+  "description": "The Switch port began as NaGaa95's ProjectCane (v0.5.0); that repo is gone and the project has moved into SafeHouse. Update, v0.5.519 (30 Dec 2026): a 0.x bump shipping the Switch 1 NRO among the launcher assets.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sly-cooper-and-the-thievius-raccoonus.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/FridiNaTor1/SafeHouse",
+    "https://github.com/SlyC00per/sly1-nx"
+  ],
+  "status_full": "Early",
+  "method": "Recompilation / adaptation",
+  "switch_release": "v0.5.519, 30 Dec 2026",
+  "first_release": "2026-11-05",
+  "latest_release": "2026-12-30",
+  "stars": 277,
+  "port": {
+    "pid": "p00718",
+    "repo": "FridiNaTor1/SafeHouse",
+    "url": "https://github.com/FridiNaTor1/SafeHouse",
+    "host": "github",
+    "author": "FridiNaTor1",
+    "version": "v0.5.519",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "repo status table lists Sly 1 as playable and the Switch build is actively updated"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SafeHouse",
+    "nro_name": "SafeHouse.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FridiNaTor1/SafeHouse).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FridiNaTor1/SafeHouse). NRO name corrected SafeHouse-NX2.nro -> SafeHouse.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

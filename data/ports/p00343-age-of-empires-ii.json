@@ -1,0 +1,49 @@
+{
+  "id": "port-age-of-empires-ii",
+  "title": "Age of Empires II",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "pc",
+  "original": "PC, 1999",
+  "genre": "Strategy",
+  "multiplayer": "online lan",
+  "description": "Early recomp / source port of Age of Empires II, currently at v0.7.1 (prerelease), with online and LAN multiplayer.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-age-of-empires-ii.webp",
+  "updated": "2026-12-05",
+  "source_links": [
+    "https://github.com/Zaydme/openaok"
+  ],
+  "author": "Zaydme (openaok)",
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "v0.7.1, 5 Dec 2026, prerelease",
+  "latest_release": "2026-12-05",
+  "stars": 104,
+  "port": {
+    "pid": "p00343",
+    "repo": "Zaydme/openaok",
+    "url": "https://github.com/Zaydme/openaok",
+    "host": "github",
+    "author": "Zaydme",
+    "version": "v0.7.1",
+    "released": "2026-12-05",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, full original game playable on Switch with shipped builds"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/openaok",
+    "nro_name": "openaok.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Zaydme/openaok)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

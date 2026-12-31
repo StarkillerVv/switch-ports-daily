@@ -1,0 +1,51 @@
+{
+  "id": "port-the-room-three",
+  "title": "The Room Three",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2015",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "Switch loader for Fireproof Games' puzzle game The Room Three. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-room-three.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-08",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/theroomthree_nx"
+  ],
+  "author": "ChanseyIsTheBest (theroomthree_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 6 Aug 2026",
+  "first_release": "2026-08-06",
+  "latest_release": "2026-08-06",
+  "stars": 3,
+  "port": {
+    "pid": "p01020",
+    "repo": "ChanseyIsTheBest/theroomthree_nx",
+    "url": "https://github.com/ChanseyIsTheBest/theroomthree_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-08-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/theroomthree_nx",
+    "nro_name": "theroom3_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/theroomthree_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

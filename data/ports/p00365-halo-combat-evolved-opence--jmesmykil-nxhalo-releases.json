@@ -1,0 +1,36 @@
+{
+  "id": "port-halo-combat-evolved-opence",
+  "title": "Halo: Combat Evolved (OpenCE-nx)",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "[AR] notes deko3d, controller + documented multiplayer.\n\nShips OpenCE.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-halo-combat-evolved-opence.webp",
+  "updated": "2026-10-10",
+  "source_links": [
+    "https://github.com/seamusduncmcgrath/OpenCE-nx",
+    "https://github.com/thelinkin3000/SlipstreamCE",
+    "https://github.com/ChupathingyCE/warthog-switch",
+    "https://github.com/Jmesmykil/NxHalo-Releases"
+  ],
+  "author": "OpenCE-nx · halo-ce-universal",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "OpenCE-nx v1.0.0, Oct 2026 · halo-ce-universal Build 144, 30 Nov 2026",
+  "first_release": "2026-10-23",
+  "latest_release": "2026-11-30",
+  "stars": 121,
+  "port": {
+    "pid": "p00365",
+    "repo": "Jmesmykil/NxHalo-Releases",
+    "url": "https://github.com/Jmesmykil/NxHalo-Releases",
+    "host": "github",
+    "author": "Jmesmykil",
+    "version": "v0.2.9.9",
+    "label": "Early",
+    "released": "2026-10-26"
+  }
+}

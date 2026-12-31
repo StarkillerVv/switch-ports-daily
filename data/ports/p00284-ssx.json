@@ -1,0 +1,51 @@
+{
+  "id": "port-ssx",
+  "title": "SSX",
+  "group": "Electronic Arts",
+  "console": "android",
+  "original": "Android, 2012",
+  "genre": "Sports",
+  "genre2": "Racing",
+  "description": "Tested on a real Switch through 18 Nov 2026 per its console log, World Tour / Explore at 60 FPS, with long sessions and no crash since the 18 Nov memory fixes.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ssx.webp",
+  "added": "2026-11-19",
+  "updated": "2026-12-11",
+  "source_links": [
+    "https://github.com/maafeu/SSX-nx"
+  ],
+  "author": "maafeu (SSX-nx)",
+  "status_full": "Early",
+  "method": "Android loader · android32 (32-bit)",
+  "switch_release": "v0.2.0, 11 Dec 2026, release ships SSX-nx-0.2.0.zip; the build / web installer produces the Switch package from your own SSX APK (0.0.8430)",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-12-11",
+  "stars": 3,
+  "port": {
+    "pid": "p00284",
+    "repo": "maafeu/SSX-nx",
+    "url": "https://github.com/maafeu/SSX-nx",
+    "host": "github",
+    "author": "maafeu",
+    "version": "v0.2.0",
+    "released": "2026-12-11",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "World Tour and Explore at 60 FPS, long sessions and no crash since the November memory fixes"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SSX-nx",
+    "nro_name": "SSX-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (maafeu/SSX-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

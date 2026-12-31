@@ -1,0 +1,51 @@
+{
+  "id": "port-assassins-creed-altairs-chronicles-hd",
+  "title": "Assassin's Creed: Altaïr's Chronicles HD",
+  "group": "Ubisoft",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-assassins-creed-altairs-chronicles-hd.webp",
+  "updated": "2026-10-18",
+  "source_links": [
+    "https://github.com/iqbalriz/assassinscreed_nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 32-bit",
+  "switch_release": "assassinscreed_nx v0.1.1, 18 Oct 2026, ships assassinscreed_nx.nro",
+  "first_release": "2026-10-09",
+  "latest_release": "2026-10-18",
+  "stars": 5,
+  "port": {
+    "pid": "p00786",
+    "repo": "iqbalriz/assassinscreed_nx",
+    "url": "https://github.com/iqbalriz/assassinscreed_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.1",
+    "released": "2026-10-18",
+    "is_main": true,
+    "asset_hint": "assassinscreed_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early port: release 0.1.1 (18 Oct 2026) ships assassinscreed_nx.nro and adds the intro movie playing with sound, on top of the running 0.1.0 game build."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/assassinscreed_nx",
+    "nro_name": "assassinscreed_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/assassinscreed_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/assassinscreed_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

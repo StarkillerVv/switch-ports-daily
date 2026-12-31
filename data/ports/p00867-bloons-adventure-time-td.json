@@ -1,0 +1,52 @@
+{
+  "id": "port-bloons-adventure-time-td",
+  "title": "Bloons Adventure Time TD",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "description": "Ninja Kiwi's tower defense crossed with Adventure Time: Finn, Jake and the Bloons monkeys defend the Land of Ooo. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bloons-adventure-time-td.webp",
+  "added": "2026-12-09",
+  "updated": "2026-09-23",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/battd_nx"
+  ],
+  "author": "ChanseyIsTheBest (battd_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.3, 23 Sep 2026",
+  "first_release": "2026-09-14",
+  "latest_release": "2026-09-23",
+  "stars": 3,
+  "port": {
+    "pid": "p00867",
+    "repo": "ChanseyIsTheBest/battd_nx",
+    "url": "https://github.com/ChanseyIsTheBest/battd_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.3",
+    "released": "2026-09-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/battd",
+    "nro_name": "battd_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/battd_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/battd_nx). Folder corrected sdmc:/switch/battd_nx -> sdmc:/switch/battd."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

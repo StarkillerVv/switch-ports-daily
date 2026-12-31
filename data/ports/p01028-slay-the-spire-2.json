@@ -1,0 +1,54 @@
+{
+  "id": "port-slay-the-spire-2",
+  "title": "Slay the Spire 2",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "description": "Catalogue entry, early. Whether it is a native port vs. a compatibility-layer recreation could not be confirmed (see §14).\n\nNew fork (Hahalegend), 21 Nov 2026: updated for Steam v0.111.1 compatibility, with loading and FPS optimisations. github.com/Hahalegend/Slay-the-Spire-2",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-slay-the-spire-2.webp",
+  "updated": "2026-11-22",
+  "source_links": [
+    "https://github.com/Hahalegend/Slay-the-Spire-2",
+    "https://github.com/ChanseyIsTheBest/sts2_nx",
+    "https://github.com/WhitePepperLambSoup/sts2-switch"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Android loader · 64-bit",
+  "switch_release": "v1.1.1-v0.111.1, 22 Nov 2026",
+  "first_release": "2026-11-22",
+  "latest_release": "2026-11-22",
+  "stars": 23,
+  "port": {
+    "pid": "p01028",
+    "repo": "Hahalegend/Slay-the-Spire-2",
+    "url": "https://github.com/Hahalegend/Slay-the-Spire-2",
+    "host": "github",
+    "author": "Hahalegend",
+    "version": "v1.1.1-v0.111.1",
+    "released": "2026-11-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.1-v0.111.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sls2_nx",
+    "nro_name": "sts2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Hahalegend/Slay-the-Spire-2).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Hahalegend/Slay-the-Spire-2). Folder corrected sdmc:/switch/Slay-the-Spire-2 -> sdmc:/switch/sls2_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

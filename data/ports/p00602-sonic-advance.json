@@ -1,0 +1,76 @@
+{
+  "id": "port-sonic-advance",
+  "title": "GBA, Sonic Advance",
+  "group": "Sega",
+  "console": "gba",
+  "original": "GBA, 2001",
+  "genre": "Platformer",
+  "description": "Release ships sonic_advance_nx.nro · 60 FPS per its README · own USA ROM + GBA BIOS required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-advance.webp",
+  "added": "2026-11-19",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/Niecks90/sonicadvance-nx",
+    "https://github.com/FurryLilManChild/SonAdvance-nx"
+  ],
+  "author": "Niecks90 (sonicadvance-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation (GBARecomp)",
+  "switch_release": "v0.1.3; second port (FurryLilManChild) 0.5.0, 21 Nov 2026",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-11-19",
+  "stars": 6,
+  "port": {
+    "pid": "p00602",
+    "repo": "Niecks90/sonicadvance-nx",
+    "url": "https://github.com/Niecks90/sonicadvance-nx",
+    "host": "github",
+    "author": "Niecks90",
+    "version": "v0.1.3",
+    "is_main": true,
+    "asset_hint": "sonic_advance_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs at a locked 60 FPS with native recompiled code"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonicadvance_nx",
+    "nro_name": "sonic_advance_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (FurryLilManChild/SonAdvance-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Niecks90/sonicadvance-nx). Folder corrected sdmc:/switch/SonAdvance-nx -> sdmc:/switch/sonicadvance_nx. NRO name corrected SonAdvance-nx.nro -> sonic_advance_nx.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

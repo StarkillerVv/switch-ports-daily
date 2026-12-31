@@ -1,0 +1,34 @@
+{
+  "id": "port-descent",
+  "title": "Descent",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1995",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "A DXX-Rebirth source port covering Descent and Descent II in one release, with motion controls, weapon wheels, HD Rumble, cross-platform multiplayer and Labo VR stereoscopic 3D. Release ships DXX-Rebirth-Switch-v1.1.zip; your own game data is required. Repo starred. Update, switch-v1.2 (30 Dec 2026): ships DXX-Rebirth-Switch-v1.2.zip.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-descent.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/ClusterM/dxx-rebirth-switch",
+    "https://github.com/dimag0g/dxx-rebirth",
+    "https://github.com/Thorhax/Descent1-NX-Modern"
+  ],
+  "author": "multiple",
+  "status_full": "Released",
+  "method": "Source port · DXX",
+  "switch_release": "switch-v1.1, 26 Dec 2026",
+  "first_release": "2020-12-16",
+  "latest_release": "2026-12-26",
+  "stars": 14,
+  "port": {
+    "pid": "p01172",
+    "repo": "Thorhax/Descent1-NX-Modern",
+    "url": "https://github.com/Thorhax/Descent1-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v0.58.6-nx",
+    "label": "Early",
+    "released": "2026-09-09"
+  }
+}

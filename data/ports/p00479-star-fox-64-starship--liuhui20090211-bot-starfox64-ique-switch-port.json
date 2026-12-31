@@ -1,0 +1,30 @@
+{
+  "id": "port-star-fox-64-starship",
+  "title": "Star Fox 64, Starship",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 1997",
+  "genre": "Shooter",
+  "description": "own US 1.0/1.1 ROM; generate sf64.o2r on PC first",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-fox-64-starship.webp",
+  "updated": "2026-11-15",
+  "source_links": [
+    "https://github.com/HarbourMasters/Starship",
+    "https://github.com/liuhui20090211-bot/StarFox64-iQue-Switch_Port"
+  ],
+  "author": "Harbour Masters",
+  "status_full": "Released",
+  "method": "Decompilation (libultraship)",
+  "switch_release": "v2.0.0, 25 May 2025",
+  "first_release": "2024-05-21",
+  "latest_release": "2025-05-25",
+  "stars": 2176,
+  "port": {
+    "pid": "p00479",
+    "repo": "liuhui20090211-bot/StarFox64-iQue-Switch_Port",
+    "url": "https://github.com/liuhui20090211-bot/StarFox64-iQue-Switch_Port",
+    "host": "github",
+    "author": "liuhui20090211-bot",
+    "label": null
+  }
+}

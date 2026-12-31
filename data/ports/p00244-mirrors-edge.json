@@ -1,0 +1,54 @@
+{
+  "id": "port-mirrors-edge",
+  "title": "Mirror’s Edge",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "Static recompilation (ReXGlue, Vulkan/NVK renderer). The release ships mirrorsedge-nx.nro plus a launcher NRO; the author measured ~27–49 FPS at the start of every chapter (prologue–ch. 9) handheld with a moderate overclock. Own Xbox 360 copy required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mirrors-edge.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/etonedemid/mirrorsedge-nx"
+  ],
+  "author": "etonedemid (mirrorsedge-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "launcher-v1.5.0, 18 Dec 2026",
+  "first_release": "2026-11-30",
+  "latest_release": "2026-12-18",
+  "stars": 15,
+  "port": {
+    "pid": "p00244",
+    "repo": "etonedemid/mirrorsedge-nx",
+    "url": "https://github.com/etonedemid/mirrorsedge-nx",
+    "host": "github",
+    "author": "etonedemid",
+    "released": "2026-12-18",
+    "is_main": true,
+    "asset_hint": "mirrorsedge-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mirrorsedge-nx",
+    "nro_name": "mirrorsedge-launcher.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (etonedemid/mirrorsedge-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

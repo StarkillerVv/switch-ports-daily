@@ -1,0 +1,34 @@
+{
+  "id": "port-return-to-castle-wolfenstein",
+  "title": "Return to Castle Wolfenstein",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "Native iortcw-based port of the single-player campaign, 60 FPS in handheld per its README, measured across all 26 campaign maps. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-return-to-castle-wolfenstein.webp",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/g-brrzzn/return-to-castle-nx",
+    "https://github.com/capsterx-switch/iortcw",
+    "https://github.com/hazevauks/RtCWNX"
+  ],
+  "author": "g-brrzzn (return-to-castle-nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Iortcw port",
+  "switch_release": "v1.3.0, 26 Dec 2026",
+  "first_release": "2026-11-25",
+  "latest_release": "2026-12-26",
+  "stars": 20,
+  "port": {
+    "pid": "p00155",
+    "repo": "capsterx-switch/iortcw",
+    "url": "https://github.com/capsterx-switch/iortcw",
+    "host": "github",
+    "author": "capsterx-switch",
+    "label": "Early",
+    "released": "2020-11-21"
+  }
+}

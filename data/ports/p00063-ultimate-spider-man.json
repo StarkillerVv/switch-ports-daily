@@ -1,0 +1,55 @@
+{
+  "id": "port-ultimate-spider-man",
+  "title": "Ultimate Spider-Man",
+  "group": "Activision",
+  "console": "pc",
+  "original": "PC, 2005",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "early, 720p handheld 30 FPS stock clocks per README",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ultimate-spider-man.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-20",
+  "source_links": [
+    "https://github.com/the-deshpande/usm_switch",
+    "https://github.com/Eladerino/usm-nx"
+  ],
+  "author": "the-deshpande (usm_switch)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.0, 15 Nov 2026",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-12-20",
+  "stars": 16,
+  "port": {
+    "pid": "p00063",
+    "repo": "the-deshpande/usm_switch",
+    "url": "https://github.com/the-deshpande/usm_switch",
+    "host": "github",
+    "author": "the-deshpande",
+    "version": "v1.1.0",
+    "released": "2026-11-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/usm",
+    "nro_name": "usm_switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (the-deshpande/usm_switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/the-deshpande/usm_switch). Folder corrected sdmc:/switch/usm_switch -> sdmc:/switch/usm."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

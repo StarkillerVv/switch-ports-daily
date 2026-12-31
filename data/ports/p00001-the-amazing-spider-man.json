@@ -1,0 +1,54 @@
+{
+  "id": "port-the-amazing-spider-man",
+  "title": "The Amazing Spider-Man",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "An unofficial native Switch port of the 2012 open world game by static recompilation (ReXGlue) with the reNut deko3d renderer, no emulation. Per the README it covers the whole game: story, open city and DLC challenges. Needs your own Xbox 360 disc files (title ID 415608B5), no game files are included. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-amazing-spider-man.webp",
+  "added": "2026-12-22",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/daitama/re_tasm-nx",
+    "https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch"
+  ],
+  "author": "daitama (re_tasm-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.0, 24 Dec 2026, Playable; release ships re_tasm-nx.nro, adds optional LSFG frame generation",
+  "first_release": "2026-12-22",
+  "latest_release": "2026-12-24",
+  "stars": 12,
+  "port": {
+    "pid": "p00001",
+    "repo": "daitama/re_tasm-nx",
+    "url": "https://github.com/daitama/re_tasm-nx",
+    "host": "github",
+    "author": "daitama",
+    "version": "v1.1.0",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "re_tasm-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/re_tasm-nx",
+    "nro_name": "re_tasm-nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/daitama/re_tasm-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

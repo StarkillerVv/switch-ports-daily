@@ -1,0 +1,54 @@
+{
+  "id": "port-asphalt-6-adrenaline",
+  "title": "Asphalt 6: Adrenaline",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Racing",
+  "description": "Wrapper port of the Android racing game. Needs your own Android game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-asphalt-6-adrenaline.webp",
+  "added": "2026-11-18",
+  "updated": "2026-11-18",
+  "source_links": [
+    "https://github.com/7UNC46/a6_nx"
+  ],
+  "author": "7UNC46 (a6_nx)",
+  "status_full": "Early",
+  "method": "Android wrapper",
+  "switch_release": "v0.8.0, 18 Nov 2026, release ships a6_nx.nro",
+  "first_release": "2026-11-18",
+  "latest_release": "2026-11-18",
+  "stars": 4,
+  "port": {
+    "pid": "p01120",
+    "repo": "7UNC46/a6_nx",
+    "url": "https://github.com/7UNC46/a6_nx",
+    "host": "github",
+    "author": "7UNC46",
+    "version": "v0.8.0",
+    "released": "2026-11-18",
+    "is_main": true,
+    "asset_hint": "a6_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, described as widely playable and dock mode works"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/a6_nx",
+    "nro_name": "a6_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (7UNC46/a6_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/7UNC46/a6_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

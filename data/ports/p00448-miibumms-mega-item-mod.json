@@ -1,0 +1,52 @@
+{
+  "id": "port-miibumms-mega-item-mod",
+  "title": "MiiBumm's Mega Item Mod",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC fangame",
+  "genre": "Platformer",
+  "multiplayer": "online local",
+  "description": "Switch port by aks796 of MiiBumm's Mega Item Mod, an item mod of the fan game NSMB Mario vs. Luigi. Local play for 1 to 4 players on one console in split screen, and online play with crossplay against PC, Android and web players.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-miibumms-mega-item-mod.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-20",
+  "source_links": [
+    "https://github.com/aks796/mmim_nx"
+  ],
+  "author": "aks796 (mmim_nx)",
+  "status_full": "Released",
+  "method": "Fangame port",
+  "switch_release": "v1.0.3, 20 Nov 2026, release ships MMIM_Switch_v1.0.3.zip",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-20",
+  "stars": 4,
+  "port": {
+    "pid": "p00448",
+    "repo": "aks796/mmim_nx",
+    "url": "https://github.com/aks796/mmim_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.3",
+    "released": "2026-11-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mmim_nx",
+    "nro_name": "mmim_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (aks796/mmim_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/mmim_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

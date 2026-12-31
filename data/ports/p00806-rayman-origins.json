@@ -1,0 +1,76 @@
+{
+  "id": "port-rayman-origins",
+  "title": "Rayman Origins",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Platformer",
+  "description": "Static recompilation of the Xbox 360 version. It requires your own copy of the game; its first source releases (v0.1.0 and v0.1.1) carry no assets, and the build is not yet verified on hardware.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rayman-origins.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/Hihoffff/RaymanOriginsRecomp-Switch"
+  ],
+  "author": "Hihoffff (RaymanOriginsRecomp-Switch)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "WIP, source-build only, not yet verified on hardware; the first source releases, v0.1.0 and v0.1.1, carry no assets",
+  "first_release": "2026-11-23",
+  "stars": 5,
+  "port": {
+    "pid": "p00806",
+    "repo": "Hihoffff/RaymanOriginsRecomp-Switch",
+    "url": "https://github.com/Hihoffff/RaymanOriginsRecomp-Switch",
+    "host": "github",
+    "author": "Hihoffff",
+    "version": "v0.1.1",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Source releases v0.1.0 and v0.1.1 carry no assets and the card records the build as not yet verified on hardware"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/RaymanOriginsRecomp",
+    "nro_name": "rayman_switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Hihoffff/RaymanOriginsRecomp-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Hihoffff/RaymanOriginsRecomp-Switch). Folder corrected sdmc:/switch/RaymanOriginsRecomp-Switch -> sdmc:/switch/RaymanOriginsRecomp. NRO name corrected RaymanOriginsRecomp-Switch.nro -> rayman_switch.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Rayman Origins (USA, Europe) (En,Fr,De,Es,It,Nl,Pt).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "port-half-life-2",
+  "title": "Half-Life 2",
+  "group": "Valve",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-half-life-2.webp",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/NaGaa95/hl2_nx/releases",
+    "https://github.com/aarvsn/hl2-nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android Source-engine wrapper (nillerusr binaries)",
+  "switch_release": "v1.0.6, 3 Dec 2026 (previous v1.0.5, 3 Nov 2026)",
+  "first_release": "2026-06-15",
+  "latest_release": "2026-12-03",
+  "stars": 107,
+  "port": {
+    "pid": "p00827",
+    "repo": "aarvsn/hl2-nx",
+    "url": "https://github.com/aarvsn/hl2-nx",
+    "host": "github",
+    "author": "aarvsn",
+    "version": "v1.1.0",
+    "released": "2026-07-29"
+  }
+}

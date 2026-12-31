@@ -1,0 +1,32 @@
+{
+  "id": "port-conker-live-and-reloaded",
+  "title": "Conker: Live & Reloaded",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Platformer",
+  "description": "A static recompilation of the Xbox original. Its README states the single player game is playable on Switch at a stable 30 fps, tested on a console; multiplayer does not work. V0.58.1, a prerelease dated 29 Dec 2026, ships a Switch zip, a test build fixing missing textures on Switch. Made the main port at the owner's call on 30 Dec 2026, as the port shipping the playable builds. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-conker-live-and-reloaded.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/rashevskyv/conker-lr-recomp",
+    "https://github.com/bluecyborg-dev/conker-nx",
+    "https://github.com/ip-xc/conkerlr-nx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.58.2, 29 Dec 2026",
+  "first_release": "2026-10-17",
+  "stars": 54,
+  "port": {
+    "pid": "p00349",
+    "repo": "ip-xc/conkerlr-nx",
+    "url": "https://github.com/ip-xc/conkerlr-nx",
+    "host": "github",
+    "author": "ip-xc",
+    "version": "v0.1",
+    "label": "WIP",
+    "released": "2026-12-29",
+    "format": "build"
+  }
+}

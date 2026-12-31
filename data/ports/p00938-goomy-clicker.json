@@ -1,0 +1,30 @@
+{
+  "id": "port-goomy-clicker",
+  "title": "Goomy Clicker",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "Web",
+  "genre": "Simulation",
+  "description": "NX.JS port of the browser idle game; GameBrew-hosted download; a full public build.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-goomy-clicker.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/Goomy_Clicker_Switch"
+  ],
+  "author": "TheStonedModder",
+  "status_full": "Released",
+  "method": "Nx.js loader port",
+  "switch_release": "2026 build, 29 Jan 2026",
+  "port": {
+    "pid": "p00938",
+    "url": "https://www.gamebrew.org/wiki/Goomy_Clicker_Switch",
+    "host": "gamebrew",
+    "released": "2026-01-29",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  }
+}

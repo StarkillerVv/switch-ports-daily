@@ -1,0 +1,32 @@
+{
+  "id": "port-pokemon-emerald",
+  "title": "Pokémon Emerald",
+  "group": "Nintendo",
+  "console": "gba",
+  "original": "GBA, 2004",
+  "genre": "RPG",
+  "description": "V0.1.0-preview.1 (prerelease), 15 Dec 2026, a native port built from the pret/pokeemerald decompilation; it reads all data from your own USA ROM, runs in 16:9 widescreen at 59.73 fps measured on a Switch OLED, and its saves are mGBA-compatible.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-emerald.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Larbaco/esmeralda-nx",
+    "https://github.com/eonlynx/emerald-nx"
+  ],
+  "author": "Larbaco (esmeralda-nx)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.1.0-preview.1, 15 Dec 2026, prerelease ships Switch zips",
+  "first_release": "2026-11-26",
+  "latest_release": "2026-11-26",
+  "stars": 36,
+  "port": {
+    "pid": "p00471",
+    "repo": "eonlynx/emerald-nx",
+    "url": "https://github.com/eonlynx/emerald-nx",
+    "host": "github",
+    "author": "eonlynx",
+    "version": "v0.5.0",
+    "released": "2026-11-26"
+  }
+}

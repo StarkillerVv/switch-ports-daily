@@ -1,0 +1,47 @@
+{
+  "id": "port-doom-ii",
+  "title": "Doom II",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1994",
+  "genre": "Shooter",
+  "description": "Chocolate Doom NX / GZDoom line, listed with Doom.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom-ii.webp",
+  "updated": "2020-10-08",
+  "source_links": [
+    "https://github.com/lantus/chocolate-doom-nx"
+  ],
+  "author": "lantus/MVG · fgsfdsfgs · Thorhax",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "2018–2026",
+  "first_release": "2018-06-08",
+  "latest_release": "2018-07-26",
+  "stars": 65,
+  "port": {
+    "pid": "p00125",
+    "repo": "lantus/chocolate-doom-nx",
+    "url": "https://github.com/lantus/chocolate-doom-nx",
+    "host": "github",
+    "author": "lantus",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/chocolate-doom-nx",
+    "nro_name": "chocolate-doom-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (lantus/chocolate-doom-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

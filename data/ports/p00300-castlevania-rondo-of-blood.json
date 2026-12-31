@@ -1,0 +1,50 @@
+{
+  "id": "port-castlevania-rondo-of-blood",
+  "title": "Castlevania: Rondo of Blood",
+  "group": "Konami",
+  "console": "pcengine",
+  "original": "PC Engine CD, 1993",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Native port of Castlevania: Rondo of Blood, translated from the player's own disc image. Played on real hardware and runs well; not yet played to the end on Switch. Own copy of the game (with the English fan translation) and a System Card 3.0 BIOS required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-rondo-of-blood.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-12",
+  "source_links": [
+    "https://github.com/FurryLilManChild/rondo-nx"
+  ],
+  "author": "FurryLilManChild (rondo-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.2.1, 12 Nov 2026",
+  "first_release": "2026-11-03",
+  "latest_release": "2026-11-12",
+  "stars": 5,
+  "port": {
+    "pid": "p00300",
+    "repo": "FurryLilManChild/rondo-nx",
+    "url": "https://github.com/FurryLilManChild/rondo-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v1.2.1",
+    "released": "2026-11-12",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rondo-nx",
+    "nro_name": "rondo-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (FurryLilManChild/rondo-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

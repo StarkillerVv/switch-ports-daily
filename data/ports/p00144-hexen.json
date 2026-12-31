@@ -1,0 +1,47 @@
+{
+  "id": "port-hexen",
+  "title": "Hexen",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "description": "Via GZDoom.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hexen.webp",
+  "updated": "2023-07-10",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/gzdoom"
+  ],
+  "author": "fgsfdsfgs (GZDoom)",
+  "status_full": "Released",
+  "method": "Source port · GZDoom",
+  "switch_release": "2023",
+  "first_release": "2019-05-07",
+  "latest_release": "2023-07-10",
+  "stars": 27,
+  "port": {
+    "pid": "p00144",
+    "repo": "fgsfdsfgs/gzdoom",
+    "url": "https://github.com/fgsfdsfgs/gzdoom",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gzdoom",
+    "nro_name": "gzdoom.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fgsfdsfgs/gzdoom)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

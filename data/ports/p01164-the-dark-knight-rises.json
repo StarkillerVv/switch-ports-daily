@@ -1,0 +1,48 @@
+{
+  "id": "port-the-dark-knight-rises",
+  "title": "The Dark Knight Rises",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-dark-knight-rises.webp",
+  "source_links": [
+    "https://github.com/lemasterxar5/tdkr_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v1.1.0, 8 Oct 2026 (32-bit Android wave)",
+  "first_release": "2026-10-07",
+  "latest_release": "2026-10-08",
+  "stars": 5,
+  "port": {
+    "pid": "p01164",
+    "repo": "lemasterxar5/tdkr_nx",
+    "url": "https://github.com/lemasterxar5/tdkr_nx",
+    "host": "github",
+    "author": "lemasterxar5",
+    "version": "v1.1.0",
+    "released": "2026-10-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tdkr_nx",
+    "nro_name": "tdkr_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (lemasterxar5/tdkr_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/lemasterxar5/tdkr_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

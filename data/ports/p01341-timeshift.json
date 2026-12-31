@@ -1,0 +1,77 @@
+{
+  "id": "port-timeshift",
+  "title": "TimeShift",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Shooter",
+  "description": "Early, a prebuilt release package is now available (7 Dec 2026). Its README reports a playable state on physical hardware at about 10–15 FPS, menus, saves/checkpoints, campaign levels and time abilities working; audio stutters in heavy combat. SwitchPorts catch-up (row added 16 Nov 2026), verified against its own repo.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-timeshift.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-07",
+  "source_links": [
+    "https://github.com/Vasin228/timeshift-nx"
+  ],
+  "author": "Vasin228 (timeshift-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "First GitHub release p310-notel, 7 Dec 2026, release ships TimeShift-NX_p310-notel_GitHub_Release.zip",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-07",
+  "stars": 8,
+  "port": {
+    "pid": "p01341",
+    "repo": "Vasin228/timeshift-nx",
+    "url": "https://github.com/Vasin228/timeshift-nx",
+    "host": "github",
+    "author": "Vasin228",
+    "released": "2026-12-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the Early build p310-notel is reported playable on hardware at about 10 to 15 FPS with audio stutters in heavy combat"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/timeshift",
+    "nro_name": "timeshift-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Vasin228/timeshift-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Vasin228/timeshift-nx). Folder corrected sdmc:/switch/timeshift-nx -> sdmc:/switch/timeshift."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "TimeShift (USA, Europe) (En,Fr,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

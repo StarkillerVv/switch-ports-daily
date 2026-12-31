@@ -1,0 +1,28 @@
+{
+  "id": "port-sonic-cd-2011",
+  "title": "Sonic CD (2011)",
+  "group": "Sega",
+  "console": "mobile segacd",
+  "original": "Mobile/RSDK, 2011 (Sega CD 1993)",
+  "genre": "Platformer",
+  "description": "full decomp port",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-cd-2011.webp",
+  "source_links": [
+    "https://github.com/LittlePlanetCD/Sonic-CD-2011-SwitchEdition"
+  ],
+  "author": "heyjoeway",
+  "status_full": "Released",
+  "method": "Decompilation",
+  "switch_release": "v1.3, 27 Nov 2021",
+  "first_release": "2021-11-27",
+  "stars": 3,
+  "port": {
+    "pid": "p00635",
+    "repo": "LittlePlanetCD/Sonic-CD-2011-SwitchEdition",
+    "url": "https://github.com/LittlePlanetCD/Sonic-CD-2011-SwitchEdition",
+    "host": "github",
+    "author": "LittlePlanetCD",
+    "label": "Early",
+    "released": "2023-09-18"
+  }
+}

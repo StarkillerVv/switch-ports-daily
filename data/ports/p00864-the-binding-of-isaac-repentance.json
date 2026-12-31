@@ -1,0 +1,49 @@
+{
+  "id": "port-the-binding-of-isaac-repentance",
+  "title": "The Binding of Isaac: Repentance+",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2021",
+  "genre": "Action",
+  "description": "SwitchPorts lists it as “*unreleased*”, 1 Nov 2026. A separate Flash-Isaac recomp, IsaacRecomp, IS released [AR], a different project (v1.9.0, 24 Dec 2026, ships IsaacRecomp_Switch.zip). github.com/whylurking/IsaacRecomp\n\nSource-build, repo created 25 Nov 2026, builds on antoniotorres02's isaac-switch-native; a guided builder produces the NRO/SD layout from your own Repentance+ (PC v1.9.7.17). Adds performance settings and on-console Steam Workshop/Cloud; the author reports real-Switch testing.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-binding-of-isaac-repentance.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/whylurking/IsaacRecomp",
+    "https://github.com/NiHuShu/IsaacNX-Plus",
+    "https://github.com/antoniotorres02/isaac-switch-native"
+  ],
+  "author": "antoniotorres02",
+  "status_full": "Unreleased",
+  "method": "Native port attempt",
+  "latest_release": "2026-12-24",
+  "stars": 152,
+  "port": {
+    "pid": "p00864",
+    "repo": "NiHuShu/IsaacNX-Plus",
+    "url": "https://github.com/NiHuShu/IsaacNX-Plus",
+    "host": "github",
+    "author": "NiHuShu",
+    "label": "WIP",
+    "released": "2026-11-25",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "Unassessed: the main port is a guided source build with no prebuilt release; the author reports real-Switch testing"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/IsaacNX-Plus",
+    "nro_name": "IsaacNX-Plus.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (NiHuShu/IsaacNX-Plus)."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

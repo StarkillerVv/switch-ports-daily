@@ -1,0 +1,48 @@
+{
+  "id": "port-ds-metroid-prime-hunters",
+  "title": "DS, Metroid Prime Hunters",
+  "group": "Nintendo",
+  "console": "ds",
+  "original": "DS",
+  "genre": "Shooter",
+  "genre2": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ds-metroid-prime-hunters.webp",
+  "updated": "2026-11-14",
+  "source_links": [
+    "https://github.com/FurryLilManChild/MPH-nx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "MPH-nx v0.5.0, 10 Nov 2026",
+  "first_release": "2026-11-10",
+  "latest_release": "2026-11-10",
+  "stars": 4,
+  "port": {
+    "pid": "p00407",
+    "repo": "FurryLilManChild/MPH-nx",
+    "url": "https://github.com/FurryLilManChild/MPH-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.0",
+    "released": "2026-11-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "single player adventure is the tested path, with full speed held using the CPU clock option at higher resolutions"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MPH-nx",
+    "nro_name": "MPH-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/MPH-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

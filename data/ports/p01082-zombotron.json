@@ -1,0 +1,55 @@
+{
+  "id": "port-zombotron",
+  "title": "Zombotron",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2024 (Zombotron Re-Boot)",
+  "genre": "Action",
+  "description": "Android-loader port of Zombotron Re-Boot, the remaster of Ant.Karlov's 2D zombie shooter. It wraps the Android release's Unity binaries and runs them inside a minimal Android environment on the Switch. You supply your own copy of the game; the release is only the loader, zombotron_nx.nro. The repo is archived.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zombotron.webp",
+  "added": "2026-12-13",
+  "updated": "2026-08-17",
+  "source_links": [
+    "https://github.com/stevensnd/zombotron_nx"
+  ],
+  "author": "StevensND (zombotron_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.2, 16 Aug 2026, release ships zombotron_nx.nro",
+  "first_release": "2026-08-16",
+  "latest_release": "2026-08-16",
+  "stars": 5,
+  "port": {
+    "pid": "p01082",
+    "repo": "stevensnd/zombotron_nx",
+    "url": "https://github.com/stevensnd/zombotron_nx",
+    "host": "github",
+    "author": "StevensND",
+    "version": "v1.0.2",
+    "released": "2026-08-16",
+    "is_main": true,
+    "asset_hint": "zombotron_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/zombotron_nx",
+    "nro_name": "zombotron_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (stevensnd/zombotron_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/stevensnd/zombotron_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

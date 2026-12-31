@@ -1,0 +1,50 @@
+{
+  "id": "port-wheres-my-water",
+  "title": "Where's My Water?",
+  "group": "Disney / LucasArts",
+  "console": "android",
+  "original": "Android, 2011",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "Switch loader for Disney's physics puzzle game Where's My Water?. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wheres-my-water.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-24",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/wmw_nx"
+  ],
+  "author": "ChanseyIsTheBest (wmw_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.1, 24 Sep 2026",
+  "first_release": "2026-07-28",
+  "latest_release": "2026-09-24",
+  "stars": 4,
+  "port": {
+    "pid": "p00191",
+    "repo": "ChanseyIsTheBest/wmw_nx",
+    "url": "https://github.com/ChanseyIsTheBest/wmw_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-09-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wmw_nx",
+    "nro_name": "wmw_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ChanseyIsTheBest/wmw_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

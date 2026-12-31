@@ -1,0 +1,37 @@
+{
+  "id": "port-kirigiri-sou",
+  "title": "Kirigiri Sou",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2016",
+  "genre": "Visual Novel",
+  "description": "A Switch port of Spike Chunsoft's Danganronpa sound novel. The release's player packages contain kirigiriso.nro and a patcher that builds the Switch game files on your own PC from your own PC copy of the game; no game files are included. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kirigiri-sou.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/Vencedo666/kirigiriso-sw"
+  ],
+  "author": "Vencedo666 (kirigiriso-sw)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 24 Dec 2026, Playable, Installer; the player packages carry kirigiriso.nro",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 1,
+  "port": {
+    "pid": "p01246",
+    "repo": "Vencedo666/kirigiriso-sw",
+    "url": "https://github.com/Vencedo666/kirigiriso-sw",
+    "host": "github",
+    "author": "Vencedo666",
+    "version": "v1.0.0",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "kirigiriso.nro",
+    "format": "installer"
+  },
+  "files": {
+    "hub_note": "Full v1.0.0 release; the patcher builds a complete Switch player from the reader own PC copy, no performance or completion claim stated"
+  }
+}

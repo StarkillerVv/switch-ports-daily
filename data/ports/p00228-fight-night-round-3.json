@@ -1,0 +1,37 @@
+{
+  "id": "port-fight-night-round-3",
+  "title": "Fight Night Round 3",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2006",
+  "genre": "Sports",
+  "description": "A static recompilation of the original Xbox version for Switch, with a deko3d renderer. Per the README, tested on a Switch at stock clocks: the intro, menus, whole fights with the corner between rounds, replays, created boxers, saving and loading all work, aiming at 60 fps in fights and 30 fps in cutscenes, handheld and docked. Two players, a whole career and a lone Joy-Con are untested. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fight-night-round-3.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/xsaja/fnr3-nx"
+  ],
+  "author": "xsaja (fnr3-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 29 Dec 2026, Early; the release ships fnr3.nro, built from your own Xbox copy",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 2,
+  "port": {
+    "pid": "p00228",
+    "repo": "xsaja/fnr3-nx",
+    "url": "https://github.com/xsaja/fnr3-nx",
+    "host": "github",
+    "author": "xsaja",
+    "version": "v0.1.0",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "fnr3.nro"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Early v0.1.0 ships fnr3.nro; whole fights, menus and saves work on a real Switch per the README, aiming at 60 fps in fights at stock clocks, career and two players untested"
+  }
+}

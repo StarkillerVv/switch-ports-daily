@@ -1,0 +1,47 @@
+{
+  "id": "port-caesar-iii",
+  "title": "Caesar III",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Simulation",
+  "genre2": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-caesar-iii.webp",
+  "updated": "2019-11-28",
+  "source_links": [
+    "https://github.com/rsn8887/julius"
+  ],
+  "author": "multiple",
+  "status_full": "Released",
+  "method": "Julius reimplementation + Augustus mod",
+  "switch_release": "2023–2025",
+  "first_release": "2019-03-13",
+  "latest_release": "2019-03-13",
+  "stars": 8,
+  "port": {
+    "pid": "p01143",
+    "repo": "rsn8887/julius",
+    "url": "https://github.com/rsn8887/julius",
+    "host": "github",
+    "author": "rsn8887",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/julius",
+    "nro_name": "julius.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rsn8887/julius)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

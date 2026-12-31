@@ -1,0 +1,31 @@
+{
+  "id": "port-the-simpsons-hit-and-run",
+  "title": "The Simpsons: Hit & Run",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Action",
+  "genre2": "Open World",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-simpsons-hit-and-run.webp",
+  "updated": "2026-10-28",
+  "source_links": [
+    "https://github.com/thorhax/the-simpsons-hit-and-run",
+    "https://github.com/ZenoArrows/The-Simpsons-Hit-and-Run"
+  ],
+  "author": "thorhax (the-simpsons-hit-and-run)",
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "v0.7.0, 28 Oct 2026, release ships SimpsonsNTSC.nro and SimpsonsPAL.nro",
+  "first_release": "2026-10-27",
+  "latest_release": "2026-10-28",
+  "stars": 430,
+  "port": {
+    "pid": "p01328",
+    "repo": "ZenoArrows/The-Simpsons-Hit-and-Run",
+    "url": "https://github.com/ZenoArrows/The-Simpsons-Hit-and-Run",
+    "host": "github",
+    "author": "ZenoArrows",
+    "version": "v0.6.1",
+    "released": "2024-07-22"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-garrys-mod",
+  "title": "Garry’s Mod",
+  "group": "Valve",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Simulation",
+  "description": "Garry’s Mod on Switch via the GDroid ARM64 and hl2_nx loader line. Source only, no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-garrys-mod.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-26",
+  "source_links": [
+    "https://github.com/qq541885/gmod-nx"
+  ],
+  "author": "qq541885 (gmod-nx)",
+  "status_full": "WIP",
+  "method": "Loader port · GDroid",
+  "switch_release": "WIP, source only, no releases",
+  "first_release": "2026-11-20",
+  "stars": 2,
+  "port": {
+    "pid": "p00825",
+    "repo": "qq541885/gmod-nx",
+    "url": "https://github.com/qq541885/gmod-nx",
+    "host": "github",
+    "author": "qq541885",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "The README status table marks source compilation and real-hardware boot as still to do and states it has never been compiled; no releases."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gmod_nx",
+    "nro_name": "gmod_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (qq541885/gmod-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/qq541885/gmod-nx). Folder corrected sdmc:/switch/gmod-nx -> sdmc:/switch/gmod_nx. NRO name corrected gmod-nx.nro -> gmod_nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

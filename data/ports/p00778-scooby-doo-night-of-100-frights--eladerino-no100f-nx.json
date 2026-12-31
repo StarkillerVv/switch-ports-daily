@@ -1,0 +1,35 @@
+{
+  "id": "port-scooby-doo-night-of-100-frights",
+  "title": "Scooby-Doo! Night of 100 Frights",
+  "group": "THQ / THQ Nordic",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Platformer",
+  "description": "Early. GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-scooby-doo-night-of-100-frights.webp",
+  "added": "2026-11-15",
+  "updated": "2026-10-16",
+  "source_links": [
+    "https://github.com/matthewperiut/night100",
+    "https://github.com/Eladerino/no100f-nx"
+  ],
+  "author": "matthewperiut",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Recompilation",
+  "switch_release": "v1.0, 16 Oct 2026",
+  "first_release": "2026-10-16",
+  "latest_release": "2026-10-16",
+  "stars": 8,
+  "port": {
+    "pid": "p00778",
+    "repo": "Eladerino/no100f-nx",
+    "url": "https://github.com/Eladerino/no100f-nx",
+    "host": "github",
+    "author": "Eladerino",
+    "version": "v0.1.2",
+    "label": "Early",
+    "released": "2026-12-05",
+    "asset_hint": "no100f-nx.nro"
+  }
+}

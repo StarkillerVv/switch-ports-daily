@@ -1,0 +1,74 @@
+{
+  "id": "port-dead-or-alive-2-ultimate",
+  "title": "Dead or Alive 2 Ultimate",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Fighting",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-or-alive-2-ultimate.webp",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/toniisound/doa2u-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "first_release": "2026-10-29",
+  "stars": 6,
+  "port": {
+    "pid": "p01166",
+    "repo": "toniisound/doa2u-nx",
+    "url": "https://github.com/toniisound/doa2u-nx",
+    "host": "github",
+    "author": "toniisound",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/doa2u-nx",
+    "nro_name": "doa2u-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (toniisound/doa2u-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/toniisound/doa2u-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Dead or Alive 2 Ultimate (Europe) (En,Ja,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

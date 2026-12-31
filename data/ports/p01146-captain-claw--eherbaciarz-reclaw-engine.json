@@ -1,0 +1,32 @@
+{
+  "id": "port-captain-claw",
+  "title": "Captain Claw",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-captain-claw.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/djmuted/ClawSwitch",
+    "https://github.com/eHerbaciarz/reclaw-engine"
+  ],
+  "author": "djmuted",
+  "status_full": "Released",
+  "method": "OpenClaw / ClawSwitch",
+  "switch_release": "beta4, 12 Oct 2021",
+  "first_release": "2019-01-17",
+  "latest_release": "2026-12-26",
+  "stars": 43,
+  "port": {
+    "pid": "p01146",
+    "repo": "eHerbaciarz/reclaw-engine",
+    "url": "https://github.com/eHerbaciarz/reclaw-engine",
+    "host": "github",
+    "author": "eHerbaciarz",
+    "version": "v0.4.1-alpha",
+    "label": "Early",
+    "released": "2026-12-26",
+    "asset_hint": "reclaw-switch.nro"
+  }
+}

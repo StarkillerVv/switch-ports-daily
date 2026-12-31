@@ -1,0 +1,47 @@
+{
+  "id": "port-alice-madness-returns",
+  "title": "Alice: Madness Returns",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-alice-madness-returns.webp",
+  "updated": "2026-11-06",
+  "source_links": [
+    "https://github.com/adumah/alice-nx"
+  ],
+  "status_full": "Playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.2-beta (pre-release), source only, no prebuilt NRO",
+  "first_release": "2026-11-05",
+  "latest_release": "2026-11-05",
+  "stars": 25,
+  "port": {
+    "pid": "p00196",
+    "repo": "adumah/alice-nx",
+    "url": "https://github.com/adumah/alice-nx",
+    "host": "github",
+    "author": "adumah",
+    "version": "v0.2-beta",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, entire game playable on a real Switch at about 29.5 FPS with overclock"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/alice-nx",
+    "nro_name": "alice.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/adumah/alice-nx). NRO name corrected None -> alice.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

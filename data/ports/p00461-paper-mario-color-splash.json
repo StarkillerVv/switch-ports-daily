@@ -1,0 +1,39 @@
+{
+  "id": "port-paper-mario-color-splash",
+  "title": "Paper Mario: Color Splash",
+  "group": "Nintendo",
+  "console": "wiiu",
+  "original": "Wii U, 2016",
+  "genre": "RPG",
+  "genre2": "Adventure",
+  "description": "A static recompilation of the Wii U game for Switch. No prebuilt NRO is included: the release builder is a GUI wizard that builds colorsplash-nx.nro and the SD folder from your own PAL (CNFP01) dump. Per the README it runs at a locked 30 fps handheld at stock clocks across tested maps and six card battles, with native deko3d rendering, native audio, rumble and saves, and full controller play without the touchscreen. Repo starred. Update, v1.0.1 (30 Dec 2026): fixes the opening boat cutscene flickering on Switch OLED and the World Map button in levels.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-paper-mario-color-splash.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/BlackDes1/Color-Splash-NX"
+  ],
+  "author": "BlackDes1 (Color-Splash-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1, 30 Dec 2026, Playable",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-30",
+  "stars": 2,
+  "port": {
+    "pid": "p00461",
+    "repo": "BlackDes1/Color-Splash-NX",
+    "url": "https://github.com/BlackDes1/Color-Splash-NX",
+    "host": "github",
+    "author": "BlackDes1",
+    "version": "v1.0.1",
+    "released": "2026-12-30",
+    "is_main": true,
+    "asset_hint": "colorsplash-nx.nro",
+    "format": "installer"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0; the README and release claim a locked 30 fps handheld at stock clocks across tested maps and 6 card battles, native deko3d rendering, audio, rumble and saves"
+  }
+}

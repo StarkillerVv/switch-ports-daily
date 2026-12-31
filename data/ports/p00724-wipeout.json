@@ -1,0 +1,68 @@
+{
+  "id": "port-wipeout",
+  "title": "WipEout",
+  "group": "Sony / PlayStation",
+  "console": "ps1",
+  "original": "PS1",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wipeout.webp",
+  "updated": "2026-07-12",
+  "source_links": [
+    "https://github.com/emuman100/wipeout-rewrite-nintendo-switch-homebrew"
+  ],
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "wipeout-rewrite, Jul 2026",
+  "first_release": "2026-06-08",
+  "stars": 7,
+  "port": {
+    "pid": "p00724",
+    "repo": "emuman100/wipeout-rewrite-nintendo-switch-homebrew",
+    "url": "https://github.com/emuman100/wipeout-rewrite-nintendo-switch-homebrew",
+    "host": "github",
+    "author": "emuman100",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wipegame",
+    "nro_name": "wipegame.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (emuman100/wipeout-rewrite-nintendo-switch-homebrew).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/emuman100/wipeout-rewrite-nintendo-switch-homebrew). Folder corrected sdmc:/switch/wipeout-rewrite-nintendo-switch-homebrew -> sdmc:/switch/wipegame. NRO name corrected wipeout-rewrite-nintendo-switch-homebrew.nro -> wipegame.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

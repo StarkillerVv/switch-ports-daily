@@ -1,0 +1,51 @@
+{
+  "id": "port-fade-to-black",
+  "title": "Fade to Black",
+  "group": "Electronic Arts",
+  "console": "amiga pc",
+  "original": "Amiga/PC, 1991–95",
+  "genre": "Adventure",
+  "description": "Engine reimplementation (f2bgl).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fade-to-black.webp",
+  "updated": "2022-03-01",
+  "source_links": [
+    "https://github.com/usineur/f2bgl"
+  ],
+  "author": "usineur",
+  "status_full": "Early",
+  "method": "Engine reimplementation",
+  "switch_release": "v0.3.1, 7 May 2021, ships f2bgl.nro",
+  "first_release": "2018-09-24",
+  "latest_release": "2021-05-07",
+  "stars": 21,
+  "port": {
+    "pid": "p00223",
+    "repo": "usineur/f2bgl",
+    "url": "https://github.com/usineur/f2bgl",
+    "host": "github",
+    "author": "usineur",
+    "version": "v0.3.1",
+    "released": "2021-05-07",
+    "is_main": true,
+    "asset_hint": "f2bgl.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "real Switch build with full in-game controls and save and load menus"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/f2bgl",
+    "nro_name": "f2bgl.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (usineur/f2bgl)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

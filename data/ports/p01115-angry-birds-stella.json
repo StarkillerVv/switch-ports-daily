@@ -1,0 +1,39 @@
+{
+  "id": "port-angry-birds-stella",
+  "title": "Angry Birds Stella",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2014",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "The Slingshot Builder release produces a Switch homebrew .nro for Stella from your own game files; the author states the game is fully playable. Stella is the one game in the slingshot series that had no card of its own until now.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-stella.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Berny23/slingshot-animals-recomp"
+  ],
+  "author": "Berny23 (slingshot-animals-recomp)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.3.9, 28 Dec 2026",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-12-28",
+  "stars": 100,
+  "port": {
+    "pid": "p01115",
+    "repo": "Berny23/slingshot-animals-recomp",
+    "url": "https://github.com/Berny23/slingshot-animals-recomp",
+    "host": "github",
+    "author": "Berny23",
+    "version": "v1.3.9",
+    "released": "2026-12-28",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3.9, Released"
+  }
+}

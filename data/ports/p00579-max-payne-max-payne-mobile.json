@@ -1,0 +1,81 @@
+{
+  "id": "port-max-payne-max-payne-mobile",
+  "title": "Max Payne (Max Payne Mobile)",
+  "group": "Rockstar Games",
+  "console": "pc xbox",
+  "original": "PC, 2001",
+  "genre": "Shooter",
+  "description": "V0.1.49, 10 Dec 2026 (release ships MPayne-nx.nro), a static recompilation of the original Xbox version with deko3d. Per its README it runs on a real console at 60 fps in calm play and 30–47 fps in fights at stock handheld clocks.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-max-payne-max-payne-mobile.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/maafeu/MPayne-nx",
+    "https://github.com/NaGaa95/max_nx_v2.1.131",
+    "https://github.com/AshrafHanyy/maxpayne2_nx"
+  ],
+  "author": "maafeu (MPayne-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "first_release": "2026-06-10",
+  "latest_release": "2026-12-03",
+  "stars": 25,
+  "port": {
+    "pid": "p00579",
+    "repo": "maafeu/MPayne-nx",
+    "url": "https://github.com/maafeu/MPayne-nx",
+    "host": "github",
+    "author": "maafeu",
+    "version": "v0.1.49",
+    "released": "2026-12-10",
+    "is_main": true,
+    "asset_hint": "MPayne-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/maxpayne",
+    "nro_name": "max_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/max_nx_v2.1.131).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/max_nx_v2.1.131). Folder corrected sdmc:/switch/max_nx_v2.1.131 -> sdmc:/switch/maxpayne."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Max Payne (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "port-guitar-hero-iii-legends-of-rock",
+  "title": "Guitar Hero III: Legends of Rock",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Rhythm",
+  "description": "Source-build only; plays full songs at ~34–45fps. GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-guitar-hero-iii-legends-of-rock.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-13",
+  "source_links": [
+    "https://github.com/guillermedev75/gh3-nx",
+    "https://github.com/markaurel13/gh3_nx"
+  ],
+  "author": "guillermedev75",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "Source-build only",
+  "first_release": "2026-10-18",
+  "stars": 18,
+  "port": {
+    "pid": "p00034",
+    "repo": "markaurel13/gh3_nx",
+    "url": "https://github.com/markaurel13/gh3_nx",
+    "host": "github",
+    "author": "markaurel13"
+  }
+}

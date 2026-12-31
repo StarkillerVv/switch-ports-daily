@@ -1,0 +1,33 @@
+{
+  "id": "port-mari0",
+  "title": "Mari0",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC (fan game), 2012",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Switch port of Mari0, the fan game that mixes Super Mario Bros. with Portal's portal gun. Free fan game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mari0.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-12",
+  "source_links": [
+    "https://github.com/delsonazevedo/mari0-switch",
+    "https://github.com/aks796/mari0_ae_nx"
+  ],
+  "author": "delsonazevedo (mari0-switch)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 13 Aug 2026",
+  "first_release": "2026-08-13",
+  "latest_release": "2026-08-13",
+  "stars": 7,
+  "port": {
+    "pid": "p00428",
+    "repo": "aks796/mari0_ae_nx",
+    "url": "https://github.com/aks796/mari0_ae_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.0",
+    "released": "2026-09-12"
+  }
+}

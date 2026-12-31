@@ -1,0 +1,78 @@
+{
+  "id": "port-summer-carnival-92-recca",
+  "title": "Summer Carnival ’92: Recca",
+  "group": "Other publishers",
+  "console": "nes",
+  "original": "NES / Famicom, 1992",
+  "genre": "Shooter",
+  "description": "A builder kit (release v1.1, 23 Dec 2026, assets are the per-platform ReccaNX-kit archives (Linux, macOS, Windows)) that builds recca.nro from your own clean Japanese ROM on a PC; the README carries photos of the game running on a Switch. It becomes the main port in this run: it is a full Playable release while the earlier Recomp repo below is still WIP with no build. Needs your own ROM, no game files are included. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-summer-carnival-92-recca.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/sodasoba1/ReccaNX",
+    "https://github.com/sodasoba1/Summer-Carnival-92-Recca-Recomp"
+  ],
+  "author": "sodasoba1 (ReccaNX)",
+  "status_full": "Released",
+  "method": "Static recompilation · NESRecomp",
+  "switch_release": "v1.1, 23 Dec 2026, Playable; the kit builds recca.nro from your own Japanese ROM",
+  "first_release": "2026-12-22",
+  "latest_release": "2026-12-23",
+  "stars": 3,
+  "port": {
+    "pid": "p01336",
+    "repo": "sodasoba1/ReccaNX",
+    "url": "https://github.com/sodasoba1/ReccaNX",
+    "host": "github",
+    "author": "sodasoba1",
+    "version": "v1.1",
+    "released": "2026-12-23",
+    "is_main": true,
+    "asset_hint": "recca.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ReccaNX",
+    "nro_name": "Summer-Carnival-92-Recca-Recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (sodasoba1/Summer-Carnival-92-Recca-Recomp).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sodasoba1/ReccaNX). Folder corrected sdmc:/switch/Summer-Carnival-92-Recca-Recomp -> sdmc:/switch/ReccaNX."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

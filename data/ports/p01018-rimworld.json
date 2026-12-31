@@ -1,0 +1,54 @@
+{
+  "id": "port-rimworld",
+  "title": "RimWorld",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2018",
+  "genre": "Simulation",
+  "genre2": "Strategy",
+  "description": "Unofficial Switch port of the colony simulation. The base game runs locally on Switch with controller and touchscreen support, saving and loading; the GBAtemp release post reports 29.5 FPS on average in a small colony on a 250 by 250 map, capped at 30 FPS. Controller support and performance in larger colonies still need work, and DLC and Steam Workshop are disabled in this build. Your own Windows copy of RimWorld 1.7.5021 rev1365 is required, no game files are included. Added from a catalogue submission (repo issue) and the porter announcement on GBAtemp.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rimworld.webp",
+  "added": "2026-12-19",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/Lazzarov/Colony-NX"
+  ],
+  "author": "Lazzarov (Colony-NX)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.20.26-beta.5, 22 Dec 2026, Early; the release ships Colony-NX-Installer.exe, a Windows installer that builds a personal package (RimWorld.nsp plus switch/RimWorld-NX/RimWorld.nro) from your own copy",
+  "first_release": "2026-12-19",
+  "latest_release": "2026-12-22",
+  "stars": 12,
+  "port": {
+    "pid": "p01018",
+    "repo": "Lazzarov/Colony-NX",
+    "url": "https://github.com/Lazzarov/Colony-NX",
+    "host": "github",
+    "author": "Lazzarov",
+    "version": "v0.20.26-beta.5",
+    "released": "2026-12-22",
+    "is_main": true,
+    "asset_hint": "RimWorld.nro",
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "base game runs on Switch with saving and loading, about 29.5 FPS in a small colony"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/RimWorld-NX",
+    "nro_name": "RimWorld.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Lazzarov/Colony-NX). Folder corrected sdmc:/switch/Colony-NX -> sdmc:/switch/RimWorld-NX."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

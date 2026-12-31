@@ -1,0 +1,33 @@
+{
+  "id": "port-ratchet-and-clank-future-tools-of-destruction",
+  "title": "Ratchet and Clank Future: Tools of Destruction",
+  "group": "Sony / PlayStation",
+  "console": "ps3",
+  "original": "PS3, 2007",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "A native Switch static recompilation of the PS3 game with a deko3d backend, built from your own PS3 files (BCES00052). The README reports the title menu at about 48 to 60 FPS and 3D gameplay at 6 to 15 FPS, and says development is temporarily paused while the author's Switch is in repair. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ratchet-and-clank-future-tools-of-destruction.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/R3nno/RC-tod-nx"
+  ],
+  "author": "R3nno (RC-tod-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, WIP, Build it yourself; switch/build_switch.sh builds with deko3d",
+  "stars": 1,
+  "port": {
+    "pid": "p00716",
+    "repo": "R3nno/RC-tod-nx",
+    "url": "https://github.com/R3nno/RC-tod-nx",
+    "host": "github",
+    "author": "R3nno",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Menus run at about 48 to 60 FPS but 3D gameplay is at 6 to 15 FPS per the README, and the project is paused while the author Switch is in repair"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "port-max-payne-max-payne-mobile",
+  "title": "Max Payne (Max Payne Mobile)",
+  "group": "Rockstar Games",
+  "console": "pc xbox",
+  "original": "PC, 2001",
+  "genre": "Shooter",
+  "description": "V0.1.49, 10 Dec 2026 (release ships MPayne-nx.nro), a static recompilation of the original Xbox version with deko3d. Per its README it runs on a real console at 60 fps in calm play and 30–47 fps in fights at stock handheld clocks.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-max-payne-max-payne-mobile.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/maafeu/MPayne-nx",
+    "https://github.com/NaGaa95/max_nx_v2.1.131",
+    "https://github.com/AshrafHanyy/maxpayne2_nx"
+  ],
+  "author": "maafeu (MPayne-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "first_release": "2026-06-10",
+  "latest_release": "2026-12-03",
+  "stars": 25,
+  "port": {
+    "pid": "p00581",
+    "repo": "AshrafHanyy/maxpayne2_nx",
+    "url": "https://github.com/AshrafHanyy/maxpayne2_nx",
+    "host": "github",
+    "author": "AshrafHanyy",
+    "version": "v0.1.0",
+    "released": "2026-10-28",
+    "asset_hint": "maxpayne.nro"
+  }
+}

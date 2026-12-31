@@ -1,0 +1,47 @@
+{
+  "id": "port-midnight-club-2",
+  "title": "Midnight Club 2",
+  "group": "Rockstar Games",
+  "console": "ps2",
+  "original": "PS2, 2003",
+  "genre": "Racing",
+  "description": "Static recompilation of the PS2 game via MC2Recomp, with a deko3d renderer. There are no GitHub releases: the build flow is build-it-yourself, and a web builder produces the bundle from your own ISO.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-midnight-club-2.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/DevCrashDay/mc22nx"
+  ],
+  "author": "DevCrashDay (mc22nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation · MC2Recomp",
+  "switch_release": "WIP, no releases, web builder produces the bundle from your own ISO",
+  "first_release": "2026-11-14",
+  "stars": 2,
+  "port": {
+    "pid": "p00582",
+    "repo": "DevCrashDay/mc22nx",
+    "url": "https://github.com/DevCrashDay/mc22nx",
+    "host": "github",
+    "author": "DevCrashDay",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots, menus, films and races run on real hardware at about 45 to 50 fps handheld"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mc22nx",
+    "nro_name": "mc22nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (DevCrashDay/mc22nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "port-animal-crossing-city-folk",
+  "title": "Animal Crossing: City Folk",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii, 2008",
+  "genre": "Simulation",
+  "description": "Decompilation port built on the ACreTeam cf-decomp project (about 98 percent complete, bugs expected). Tested on a stock Switch OLED at a steady 60 FPS during most gameplay, with motion controls and Wii save support. Needs your own .iso or .rvz plus keys.bin. A Korean build (v0.1.0-KOR) is also available; its crash was traced to the undecompiled Korean keyboard, and with the author's fixed file the Korean build is confirmed working.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-animal-crossing-city-folk.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/cosmicbrownieabuser/suitcase-switch"
+  ],
+  "author": "cosmicbrownieabuser (suitcase-switch)",
+  "status_full": "Early",
+  "method": "Decompilation",
+  "switch_release": "v0.1.2, 22 Dec 2026, release ships per-region NRO builds (RUUE01, RUUK01, RUUP01)",
+  "first_release": "2026-12-14",
+  "latest_release": "2026-12-22",
+  "stars": 8,
+  "port": {
+    "pid": "p00395",
+    "repo": "cosmicbrownieabuser/suitcase-switch",
+    "url": "https://github.com/cosmicbrownieabuser/suitcase-switch",
+    "host": "github",
+    "author": "cosmicbrownieabuser",
+    "version": "v0.1.2",
+    "released": "2026-12-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early: tested on a stock Switch OLED at a steady 60 FPS during most gameplay, with v0.1.2 releases fixing in-play freezes and crashes found during real sessions."
+  }
+}

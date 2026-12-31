@@ -1,0 +1,46 @@
+{
+  "id": "port-twisted-metal-black",
+  "title": "Twisted Metal: Black",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2001",
+  "genre": "Action",
+  "description": "Native port, released on GitLab.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-twisted-metal-black.webp",
+  "added": "2026-11-30",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/TMB-NX"
+  ],
+  "author": "alexyt2021es (TMB-NX)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 23 Nov 2026, GitLab release",
+  "first_release": "2026-11-23",
+  "port": {
+    "pid": "p00722",
+    "url": "https://gitlab.com/alexyt2021es/TMB-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es",
+    "version": "v1.0.0",
+    "released": "2026-11-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/twisted_metal_black",
+    "nro_name": "twisted_metal_black.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://gitlab.com/alexyt2021es/TMB-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

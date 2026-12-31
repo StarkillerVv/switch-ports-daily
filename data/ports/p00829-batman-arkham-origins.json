@@ -1,0 +1,49 @@
+{
+  "id": "port-batman-arkham-origins",
+  "title": "Batman: Arkham Origins",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of the Xbox 360 version of Batman: Arkham Origins (ReXGlue, Renut renderer on deko3d). Distribution is through the project web installer, which builds the whole Switch package in your browser from your own disc 1, title update 4 and any DLC; the multiplayer disc is not included. The author notes only part of the game has been played through on this port so far. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-batman-arkham-origins.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/FurryLilManChild/BAO-NX"
+  ],
+  "author": "FurryLilManChild (BAO-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "Early, Installer; the web installer builds the package from your own Xbox 360 disc 1 plus title update 4",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-24",
+  "stars": 5,
+  "port": {
+    "pid": "p00829",
+    "repo": "FurryLilManChild/BAO-NX",
+    "url": "https://github.com/FurryLilManChild/BAO-NX",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "0.5.0 Beta",
+    "released": "2026-12-24",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Release 0.5.0 Beta (24 Dec 2026) builds the full Switch package in the web installer; README notes only part of the game has been played through so far."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/BAO-NX",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

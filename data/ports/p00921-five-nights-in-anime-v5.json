@@ -1,0 +1,47 @@
+{
+  "id": "port-five-nights-in-anime-v5",
+  "title": "Five Nights in Anime v5",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC fan game",
+  "genre": "Horror",
+  "description": "Static recompilation of the Five Nights at Freddy's fan game, written in Rust and rendered with deko3d. Per its README, all five nights are now playable and hardware-tested, built from your own copy of the game. The card stays WIP: source-build only, with no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-five-nights-in-anime-v5.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/Bizzerowasnotavailable/fnia-nx"
+  ],
+  "author": "Bizzerowasnotavailable (fnia-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "Source only, no releases yet",
+  "first_release": "2026-12-10",
+  "stars": 3,
+  "port": {
+    "pid": "p00921",
+    "repo": "Bizzerowasnotavailable/fnia-nx",
+    "url": "https://github.com/Bizzerowasnotavailable/fnia-nx",
+    "host": "github",
+    "author": "Bizzerowasnotavailable",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "all five nights playable and the latest build was tested on real hardware"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fnia-nx",
+    "nro_name": "fnia-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Bizzerowasnotavailable/fnia-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

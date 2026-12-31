@@ -1,0 +1,31 @@
+{
+  "id": "port-doom-3",
+  "title": "Doom 3",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom-3.webp",
+  "updated": "2019-06-06",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/dhewm3",
+    "https://github.com/Akeruz/doom3-switch-port"
+  ],
+  "author": "fgsfdsfgs",
+  "status_full": "Early",
+  "method": "Dhewm3",
+  "switch_release": "v0.1.0_nx, 30 Sep 2018",
+  "first_release": "2018-09-30",
+  "latest_release": "2018-09-30",
+  "stars": 22,
+  "port": {
+    "pid": "p00123",
+    "repo": "Akeruz/doom3-switch-port",
+    "url": "https://github.com/Akeruz/doom3-switch-port",
+    "host": "github",
+    "author": "Akeruz",
+    "released": "2020-09-21",
+    "asset_hint": "dhewm3nx.nro"
+  }
+}

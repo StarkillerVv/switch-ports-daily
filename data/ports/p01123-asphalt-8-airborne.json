@@ -1,0 +1,54 @@
+{
+  "id": "port-asphalt-8-airborne",
+  "title": "Asphalt 8: Airborne",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Racing",
+  "description": "Native port of the Android game, separate from the Android-loader entry above. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-asphalt-8-airborne.webp",
+  "added": "2026-12-12",
+  "updated": "2026-10-05",
+  "source_links": [
+    "https://github.com/Kevin-J2006/AirborneNX"
+  ],
+  "author": "Kevin-J2006 (AirborneNX)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "v1.1.0, 5 Oct 2026, release ships AirborneNX.nro",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-10-05",
+  "stars": 4,
+  "port": {
+    "pid": "p01123",
+    "repo": "Kevin-J2006/AirborneNX",
+    "url": "https://github.com/Kevin-J2006/AirborneNX",
+    "host": "github",
+    "author": "Kevin-J2006",
+    "version": "v1.1.0",
+    "released": "2026-10-05",
+    "is_main": true,
+    "asset_hint": "AirborneNX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/AirborneNX",
+    "nro_name": "AirborneNX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Kevin-J2006/AirborneNX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Kevin-J2006/AirborneNX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

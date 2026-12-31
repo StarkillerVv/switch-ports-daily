@@ -1,0 +1,31 @@
+{
+  "id": "port-undress-tournament",
+  "title": "Undress Tournament",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2019",
+  "genre": "Puzzle",
+  "description": "An unofficial native Switch port of the Unity puzzle game (adults only), built with the author nx-unity route from your own Steam copy. No release ships yet. Repo starred. Cover is the Steam capsule: SteamGridDB has no grids for this game (no-SGDB).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-undress-tournament.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/dxmxlxtxxn/undress-tournament-switch"
+  ],
+  "author": "dxmxlxtxxn (undress-tournament-switch)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "No releases yet, 30 Dec 2026, WIP; the source builds a native NRO from your own Steam copy",
+  "stars": 0,
+  "port": {
+    "pid": "p01396",
+    "repo": "dxmxlxtxxn/undress-tournament-switch",
+    "url": "https://github.com/dxmxlxtxxn/undress-tournament-switch",
+    "host": "github",
+    "author": "dxmxlxtxxn",
+    "is_main": true
+  },
+  "files": {
+    "hub_note": "No releases; the README claims a native NRO port from the reader own Steam copy, no build evidence yet"
+  }
+}

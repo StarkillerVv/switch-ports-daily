@@ -1,0 +1,79 @@
+{
+  "id": "port-gears-of-war-2",
+  "title": "Gears of War 2",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Shooter",
+  "description": "ReXGlue static recompilation with deko3d, you build it from your own Xbox 360 disc.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gears-of-war-2.webp",
+  "updated": "2026-11-07",
+  "source_links": [
+    "https://github.com/VasilkovND/gears2-nx"
+  ],
+  "author": "VasilkovND (gears2-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.1.0, 7 Nov 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-11-07",
+  "stars": 45,
+  "port": {
+    "pid": "p00360",
+    "repo": "VasilkovND/gears2-nx",
+    "url": "https://github.com/VasilkovND/gears2-nx",
+    "host": "github",
+    "author": "VasilkovND",
+    "version": "v1.1.0",
+    "released": "2026-11-07",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gears2-nx",
+    "nro_name": "gears2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (VasilkovND/gears2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/VasilkovND/gears2-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Gears of War 2 (USA, Europe) (En,Fr,De,Es,It) (Limited Edition Bonus Disc).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

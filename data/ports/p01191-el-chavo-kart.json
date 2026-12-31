@@ -1,0 +1,53 @@
+{
+  "id": "port-el-chavo-kart",
+  "title": "El Chavo Kart",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Racing",
+  "description": "Static recompilation of the Xbox 360 disc version of El Chavo Kart (Title ID 475807D7) with ReXGlue and the reNut deko3d renderer. The v0.0.1 release (15 Dec 2026) ships a zip whose package contains the prebuilt chaves.nro plus a small shader patch; you supply your own extracted Xbox 360 copy and run a setup step that builds the shaders on a PC. The PS3 and Android versions do not work with this port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-el-chavo-kart.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/FelipheStival/chaves-kart-nx"
+  ],
+  "author": "FelipheStival (chaves-kart-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "0.0.6, 29 Dec 2026, Early; the release package contains the prebuilt chaves.nro",
+  "first_release": "2026-12-15",
+  "latest_release": "2026-12-29",
+  "stars": 5,
+  "port": {
+    "pid": "p01191",
+    "repo": "FelipheStival/chaves-kart-nx",
+    "url": "https://github.com/FelipheStival/chaves-kart-nx",
+    "host": "github",
+    "author": "FelipheStival",
+    "version": "0.0.6",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "chaves.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "tested on console with an average of about 31 fps"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/chaves-nx",
+    "nro_name": "chaves.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FelipheStival/chaves-kart-nx). Folder corrected sdmc:/switch/chaves-kart-nx -> sdmc:/switch/chaves-nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-mafia-the-city-of-lost-heaven",
+  "title": "Mafia: The City of Lost Heaven",
+  "group": "Take-Two",
+  "console": "pc",
+  "original": "PC, 2002",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "720p handheld / 1080p docked. The Switch README says untested on hardware at the time of writing, so treat this as WIP rather than a confirmed hardware port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mafia-the-city-of-lost-heaven.webp",
+  "added": "2026-11-21",
+  "updated": "2026-11-22",
+  "source_links": [
+    "https://github.com/csskillbad/Mafia-City-of-Lost-Heaven-Switch-Port"
+  ],
+  "author": "csskillbad",
+  "status_full": "WIP",
+  "status_note": "source-build · hardware untested",
+  "method": "Static recompilation",
+  "switch_release": "Source-build, 21 Nov 2026, the included GUI builder builds a standalone NSP from your own PC v1.2 files",
+  "first_release": "2026-11-21",
+  "stars": 4,
+  "port": {
+    "pid": "p00763",
+    "repo": "csskillbad/Mafia-City-of-Lost-Heaven-Switch-Port",
+    "url": "https://github.com/csskillbad/Mafia-City-of-Lost-Heaven-Switch-Port",
+    "host": "github",
+    "author": "csskillbad",
+    "released": "2026-11-21",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "The Switch README states the port is untested on hardware; only the upstream PortMaster build was tested, on an RG40XX H, so Switch playability is unproven."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Mafia-City-of-Lost-Heaven-Switch-Port",
+    "nro_name": "Mafia-City-of-Lost-Heaven-Switch-Port.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (csskillbad/Mafia-City-of-Lost-Heaven-Switch-Port)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

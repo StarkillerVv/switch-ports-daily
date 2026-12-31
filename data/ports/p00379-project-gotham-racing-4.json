@@ -1,0 +1,50 @@
+{
+  "id": "port-project-gotham-racing-4",
+  "title": "Project Gotham Racing 4",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Racing",
+  "description": "Static recompilation (ReXGlue, Renut renderer). The whole game with Title Update 2 and Geometry Wars: Waves, running at 720p handheld and 900p docked at 30 fps. A web installer builds the package from your own Xbox 360 disc and Title Update 2, both required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-project-gotham-racing-4.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/pgr4-nx"
+  ],
+  "author": "ChanseyIsTheBest (pgr4-nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.1, 18 Dec 2026, full release ships pgr4-nx.nro via a web installer",
+  "first_release": "2026-12-14",
+  "latest_release": "2026-12-18",
+  "stars": 11,
+  "port": {
+    "pid": "p00379",
+    "repo": "ChanseyIsTheBest/pgr4-nx",
+    "url": "https://github.com/ChanseyIsTheBest/pgr4-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-12-18",
+    "is_main": true,
+    "asset_hint": "pgr4-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pgr4-nx",
+    "nro_name": "pgr4-nx.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

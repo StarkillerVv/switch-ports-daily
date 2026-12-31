@@ -1,0 +1,47 @@
+{
+  "id": "port-half-life-opposing-force",
+  "title": "Half-Life: Opposing Force",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "description": "Expansion, Xash3D libraries merged upstream (HL/BS/OpFor), automatic builds.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-half-life-opposing-force.webp",
+  "updated": "2023-06-25",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/xash3d-fwgs"
+  ],
+  "author": "FWGS team / fgsfdsfgs",
+  "status_full": "Released",
+  "method": "Source port · Xash3D",
+  "switch_release": "2019–2026",
+  "first_release": "2021-01-10",
+  "latest_release": "2023-06-25",
+  "stars": 15,
+  "port": {
+    "pid": "p01215",
+    "repo": "fgsfdsfgs/xash3d-fwgs",
+    "url": "https://github.com/fgsfdsfgs/xash3d-fwgs",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/xash3d-fwgs",
+    "nro_name": "xash3d-fwgs.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fgsfdsfgs/xash3d-fwgs)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

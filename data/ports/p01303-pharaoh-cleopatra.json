@@ -1,0 +1,48 @@
+{
+  "id": "port-pharaoh-cleopatra",
+  "title": "Pharaoh + Cleopatra (Pharaoh Gold)",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC (GOG)",
+  "genre": "Simulation",
+  "genre2": "Strategy",
+  "description": "Repeated real-hardware rounds are logged: playable to the city screen at about 15 FPS, with save bugs still open. Needs your own GOG copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pharaoh-cleopatra.webp",
+  "added": "2026-11-29",
+  "updated": "2026-12-06",
+  "source_links": [
+    "https://github.com/lsyymmilo/Pharaoh_Cleopatra-NX"
+  ],
+  "author": "lsyymmilo",
+  "status_full": "WIP",
+  "method": "Akhenaten engine port",
+  "switch_release": "No release, source-build only; the Akhenaten engine builds to an NRO",
+  "first_release": "2026-11-23",
+  "stars": 2,
+  "port": {
+    "pid": "p01303",
+    "repo": "lsyymmilo/Pharaoh_Cleopatra-NX",
+    "url": "https://github.com/lsyymmilo/Pharaoh_Cleopatra-NX",
+    "host": "github",
+    "author": "lsyymmilo",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Repo docs log repeated real-hardware rounds: playable to the city screen at about 15 FPS, with save bugs still open (last commit 2026-12-06)."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Pharaoh_Cleopatra-NX",
+    "nro_name": "Pharaoh_Cleopatra-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (lsyymmilo/Pharaoh_Cleopatra-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

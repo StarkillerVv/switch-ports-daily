@@ -1,0 +1,48 @@
+{
+  "id": "port-space-cadet-pinball-3d-pinball",
+  "title": "Space Cadet Pinball (3D Pinball)",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "pc",
+  "original": "Windows, 1995",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-space-cadet-pinball-3d-pinball.webp",
+  "updated": "2026-10-03",
+  "source_links": [
+    "https://github.com/averne/SpaceCadetPinball-NX"
+  ],
+  "author": "averne",
+  "status_full": "Released",
+  "method": "Decompilation port",
+  "switch_release": "v1.1.1-NX3 3 Oct 2026",
+  "first_release": "2021-10-14",
+  "latest_release": "2026-10-03",
+  "stars": 77,
+  "port": {
+    "pid": "p00380",
+    "repo": "averne/SpaceCadetPinball-NX",
+    "url": "https://github.com/averne/SpaceCadetPinball-NX",
+    "host": "github",
+    "author": "averne",
+    "version": "v1.1.1-NX3",
+    "released": "2026-10-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.1-NX3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SpaceCadetPinball-NX",
+    "nro_name": "SpaceCadetPinball.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (averne/SpaceCadetPinball-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "port-nova-2",
+  "title": "N.O.V.A. 2",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2010",
+  "genre": "Shooter",
+  "description": "A native wrapper running the 32-bit Android release of N.O.V.A. 2 HD 1.0.5 on Switch, with the game code running natively in AArch32 and OpenGL ES 2 via mesa32; the README claims 60 fps. The v0.1.0 release (18 Dec 2026) ships nova2_nx.nro and a zip. Your own APK and data folder are required, no game files are included. This port is the main port since 18 Dec 2026: it ships a public build while the mzy1996 port below is still WIP with no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nova-2.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/iqbalriz/nova2_nx",
+    "https://github.com/mzy1996/nova2_nx"
+  ],
+  "author": "iqbalriz (nova2_nx)",
+  "status_full": "Early",
+  "method": "Android port · 32-bit engine",
+  "switch_release": "v0.1.0, 18 Dec 2026, Early; the release ships nova2_nx.nro",
+  "first_release": "2026-12-18",
+  "latest_release": "2026-12-18",
+  "stars": 3,
+  "port": {
+    "pid": "p01284",
+    "repo": "iqbalriz/nova2_nx",
+    "url": "https://github.com/iqbalriz/nova2_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-12-18",
+    "is_main": true,
+    "asset_hint": "nova2_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "runs natively at 60 frames a second with hardware accelerated graphics"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nova2_nx",
+    "nro_name": "nova2_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/nova2_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

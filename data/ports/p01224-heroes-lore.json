@@ -1,0 +1,58 @@
+{
+  "id": "port-heroes-lore",
+  "title": "Heroes Lore",
+  "group": "Other publishers",
+  "console": "mobile",
+  "original": "Mobile (J2ME), 2007",
+  "genre": "RPG",
+  "playable": true,
+  "description": "Recompilation of the J2ME action RPG Heroes Lore: Winds of Soltia, based on the official Brazilian 240x320 release of the game. Its README badges it 100% playable with working saves, and documents a frame limiter switching between 15 FPS (the classic J2ME cadence) and 30 FPS Turbo. The release ships heroes_lore.nro. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-lore.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
+    "https://github.com/Dima353/heroes_lore_decomp"
+  ],
+  "author": "davidkalil10 (Heroes-Lore-Wind-Of-Soltia-Recomp)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Native port · recompilation",
+  "switch_release": "v1.2.9, 17 Dec 2026",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-12-17",
+  "stars": 24,
+  "port": {
+    "pid": "p01224",
+    "repo": "davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
+    "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
+    "host": "github",
+    "author": "davidkalil10",
+    "version": "v1.2.9",
+    "released": "2026-12-17",
+    "is_main": true,
+    "asset_hint": "heroes_lore.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.9, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/heroes_lore",
+    "nro_name": "heroes_lore_decomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Dima353/heroes_lore_decomp).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp). Folder corrected sdmc:/switch/heroes_lore_decomp -> sdmc:/switch/heroes_lore."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

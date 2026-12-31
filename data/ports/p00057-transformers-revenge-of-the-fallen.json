@@ -1,0 +1,49 @@
+{
+  "id": "port-transformers-revenge-of-the-fallen",
+  "title": "Transformers: Revenge of the Fallen",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Action",
+  "description": "Found by the 15 Nov 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-transformers-revenge-of-the-fallen.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/mzy1996/Transformers2ROTF-NX"
+  ],
+  "author": "mzy1996 (Transformers2ROTF-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.0, 28 Dec 2026, Playable; the release zip contains T2ROTF.nro",
+  "first_release": "2026-12-28",
+  "latest_release": "2026-12-28",
+  "stars": 2,
+  "port": {
+    "pid": "p00057",
+    "repo": "mzy1996/Transformers2ROTF-NX",
+    "url": "https://github.com/mzy1996/Transformers2ROTF-NX",
+    "host": "github",
+    "author": "mzy1996",
+    "version": "v1.0.0",
+    "released": "2026-12-28",
+    "is_main": true,
+    "asset_hint": "T2ROTF.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "v1.0.0 release notes describe full lighting and shadow fixes and an NRO install flow, replacing the old black screen state; no explicit playthrough or frame rate claim yet"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Transformers2ROTF",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/mzy1996/Transformers2ROTF-NX). Folder corrected sdmc:/switch/Transformers2ROTF-NX -> sdmc:/switch/Transformers2ROTF."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

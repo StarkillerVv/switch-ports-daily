@@ -1,0 +1,51 @@
+{
+  "id": "port-brother-hais-pho-restaurant",
+  "title": "Brother Hai's Pho Restaurant",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2026",
+  "genre": "Simulation",
+  "genre2": "Horror",
+  "description": "Native NRO port of the Godot 4.5.1 PC game: the godot-switch-nro 0.3.0 engine backported to Godot 4.5.1 (OpenGL), plus a controller layer for a mouse-and-keyboard-only game, performance patches and a forwarder NSP build.\n\nThe author verified it on his own Mariko Switch: menu, Day 1, walking in and out of the restaurant, dialogue, pause and settings, Vietnamese UI; not every scene has been played through.\n\nNeeds your own copy of the game from Steam (the .pck is extracted from the Steam exe; no game files are included). Known issue: about a 30 second black frame on the first menu load.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-brother-hais-pho-restaurant.webp",
+  "added": "2026-12-10",
+  "updated": "2026-10-22",
+  "source_links": [
+    "https://github.com/brendongl/pho-anh-hai-switch"
+  ],
+  "author": "brendongl (pho-anh-hai-switch)",
+  "status_full": "WIP",
+  "method": "Native port (godot-switch-nro)",
+  "switch_release": "source-build only, no release yet, repo last pushed 22 Oct 2026",
+  "first_release": "2026-10-22",
+  "stars": 2,
+  "port": {
+    "pid": "p00876",
+    "repo": "brendongl/pho-anh-hai-switch",
+    "url": "https://github.com/brendongl/pho-anh-hai-switch",
+    "host": "github",
+    "author": "brendongl",
+    "released": "2026-10-22",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, verified on a real Switch through menu and Day 1 gameplay"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pho-anh-hai",
+    "nro_name": "pho-anh-hai-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (brendongl/pho-anh-hai-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/brendongl/pho-anh-hai-switch). Folder corrected sdmc:/switch/pho-anh-hai-switch -> sdmc:/switch/pho-anh-hai."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

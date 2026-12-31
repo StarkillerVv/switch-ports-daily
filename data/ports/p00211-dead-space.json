@@ -1,0 +1,80 @@
+{
+  "id": "port-dead-space",
+  "title": "Dead Space",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Horror",
+  "genre2": "Shooter",
+  "description": "Verified playable: 540p/30fps stock, 720p/30 OC, first level tested on hardware.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-space.webp",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/VasilkovND/ds1-nx",
+    "https://github.com/zqzhuhai-commits/DeadSpace-Switch"
+  ],
+  "author": "VasilkovND (ds1-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.0, Oct 2026",
+  "first_release": "2026-10-29",
+  "latest_release": "2026-10-29",
+  "stars": 27,
+  "port": {
+    "pid": "p00211",
+    "repo": "VasilkovND/ds1-nx",
+    "url": "https://github.com/VasilkovND/ds1-nx",
+    "host": "github",
+    "author": "VasilkovND",
+    "version": "v1.0.0",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ds1-nx",
+    "nro_name": "ds1-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (VasilkovND/ds1-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/VasilkovND/ds1-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Dead Space (Europe) (En,Pl,Ru,Cs,Hu).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "port-crosscraft",
+  "title": "CrossCraft",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2009 (Minecraft Classic)",
+  "genre": "Simulation",
+  "description": "A clean-room reimplementation of Minecraft Classic (2009) that also runs on Switch. The Switch build ships inside the classic-client v1.2.0 release; later client releases so far ship the 3DS build only.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crosscraft.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/CrossCraft/CrossCraft"
+  ],
+  "author": "The CrossCraft team (CrossCraft)",
+  "status_full": "Released",
+  "method": "Clean-room reimplementation",
+  "switch_release": "classic-client/v1.2.0, 25 Dec 2026, release ships game_switch.zip (classic-server/v1.2.0, 30 Sep 2026 before it)",
+  "first_release": "2026-03-30",
+  "latest_release": "2026-12-25",
+  "stars": 128,
+  "port": {
+    "pid": "p00895",
+    "repo": "CrossCraft/CrossCraft",
+    "url": "https://github.com/CrossCraft/CrossCraft",
+    "host": "github",
+    "author": "The CrossCraft team",
+    "released": "2026-12-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/CrossCraft",
+    "nro_name": "CrossCraft.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (CrossCraft/CrossCraft)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "port-quake-4",
+  "title": "Quake 4",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 2005",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "playable (single-player campaign), own Steam/GOG data required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quake-4.webp",
+  "added": "2026-11-16",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/VLPLAY-Games/openQ4_S",
+    "https://github.com/hazevauks/Quake4NX"
+  ],
+  "author": "VLPLAY-Games",
+  "status_full": "Released",
+  "method": "Source port of the openQ4 engine",
+  "switch_release": "v1.2.0, 15 Nov 2026",
+  "first_release": "2026-11-10",
+  "latest_release": "2026-11-15",
+  "stars": 10,
+  "port": {
+    "pid": "p00148",
+    "repo": "VLPLAY-Games/openQ4_S",
+    "url": "https://github.com/VLPLAY-Games/openQ4_S",
+    "host": "github",
+    "author": "VLPLAY-Games",
+    "version": "v1.2.0",
+    "released": "2026-11-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/openQ4",
+    "nro_name": "openQ4.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (VLPLAY-Games/openQ4_S).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/VLPLAY-Games/openQ4_S). Folder corrected sdmc:/switch/openQ4_S -> sdmc:/switch/openQ4."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

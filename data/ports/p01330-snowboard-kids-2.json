@@ -1,0 +1,49 @@
+{
+  "id": "port-snowboard-kids-2",
+  "title": "Snowboard Kids 2",
+  "group": "Other publishers",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Racing",
+  "multiplayer": "local",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-snowboard-kids-2.webp",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/D35P4C1T0/snowboardkids2-recomp-switch"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Recompilation",
+  "switch_release": "v1.3.0-switch.1, 10 Dec 2026",
+  "first_release": "2026-08-04",
+  "latest_release": "2026-12-10",
+  "stars": 6,
+  "port": {
+    "pid": "p01330",
+    "repo": "D35P4C1T0/snowboardkids2-recomp-switch",
+    "url": "https://github.com/D35P4C1T0/snowboardkids2-recomp-switch",
+    "host": "github",
+    "author": "D35P4C1T0",
+    "version": "v1.3.0-switch.1",
+    "released": "2026-12-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3.0-switch.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/snowboardkids2-recomp-switch",
+    "nro_name": "snowboardkids2-recompiled.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (D35P4C1T0/snowboardkids2-recomp-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

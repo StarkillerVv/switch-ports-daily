@@ -1,0 +1,37 @@
+{
+  "id": "port-final-fantasy-vii",
+  "title": "Final Fantasy VII",
+  "group": "Square Enix",
+  "console": "pc",
+  "original": "PC (Steam), 2013",
+  "genre": "RPG",
+  "description": "The Steam PC release of Final Fantasy VII recompiled to run natively on Switch 1 as homebrew, on the FFNx engine layer, forked from the Android recompilation project. This is an unofficial recompilation of the PC version with its own mod support, not the official Switch release of the game. Per the README, Switch 1 support is a completed roadmap item, the game runs at up to 60 fps on Switch 1 with optimisations for large mods, and each release candidate is checked on console before release; known issues include a rare crash in the first seconds and movie stutter at 2x and 3x speed. No game code or data is included. Repo starred. Update, nx-v0.3.0 (30 Dec 2026): the builder now has a window instead of typed commands and turns your own current Steam copy (not the 2013 Edition) into the Switch app. Update, nx-v0.3.1 (30 Dec 2026): fixes choppy movies at 2x and 3x speed and very large mod installs; still Early, Installer.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-vii.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/zakthompson/ff7-recomp-nx"
+  ],
+  "author": "zakthompson (ff7-recomp-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "nx-v0.3.1, 30 Dec 2026, Early, Installer",
+  "first_release": "2026-12-16",
+  "latest_release": "2026-12-30",
+  "stars": 9,
+  "port": {
+    "pid": "p00738",
+    "repo": "zakthompson/ff7-recomp-nx",
+    "url": "https://github.com/zakthompson/ff7-recomp-nx",
+    "host": "github",
+    "author": "zakthompson",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "runs at up to 60 fps on Switch 1 and releases are checked on console"
+  }
+}

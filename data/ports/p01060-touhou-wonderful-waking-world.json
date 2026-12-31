@@ -1,0 +1,53 @@
+{
+  "id": "port-touhou-wonderful-waking-world",
+  "title": "Touhou: Wonderful Waking World",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (fan game)",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "Native Switch port of Touhou: Wonderful Waking World, a Touhou fan game. Free fan game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-touhou-wonderful-waking-world.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-28",
+  "source_links": [
+    "https://github.com/saekaze/thWWW-switch"
+  ],
+  "author": "saekaze (thWWW-switch)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.00d-r1, 28 Oct 2026",
+  "first_release": "2026-09-09",
+  "latest_release": "2026-10-07",
+  "stars": 4,
+  "port": {
+    "pid": "p01060",
+    "repo": "saekaze/thWWW-switch",
+    "url": "https://github.com/saekaze/thWWW-switch",
+    "host": "github",
+    "author": "saekaze",
+    "version": "v1.00",
+    "released": "2026-10-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.00, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/thwww",
+    "nro_name": "thwww.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (saekaze/thWWW-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/saekaze/thWWW-switch). Folder corrected sdmc:/switch/thWWW-switch -> sdmc:/switch/thwww."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

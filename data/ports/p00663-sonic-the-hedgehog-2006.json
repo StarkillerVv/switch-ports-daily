@@ -1,0 +1,52 @@
+{
+  "id": "port-sonic-the-hedgehog-2006",
+  "title": "Sonic the Hedgehog (2006)",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Platformer",
+  "description": "Listed in the 2026 Sega recomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-the-hedgehog-2006.webp",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/MarathonRecomp-NX",
+    "https://github.com/NaGaa95/MarathonRecomp-NX",
+    "https://github.com/JatCool/sonic06-switch"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation",
+  "switch_release": "MarathonRecomp-NX v1.0.3, 2 Oct 2026 (ChanseyIsTheBest); NaGaa95 build v1.0.2, 31 Jul 2026",
+  "first_release": "2026-07-04",
+  "latest_release": "2026-12-22",
+  "stars": 42,
+  "port": {
+    "pid": "p00663",
+    "repo": "ChanseyIsTheBest/MarathonRecomp-NX",
+    "url": "https://github.com/ChanseyIsTheBest/MarathonRecomp-NX",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.3",
+    "released": "2026-10-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MarathonRecomp-NX",
+    "nro_name": "MarathonRecomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/MarathonRecomp-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "port-how-many-dudes",
+  "title": "How Many Dudes?",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2024",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "Switch wrapper for the counting party game How Many Dudes?. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-how-many-dudes.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-03",
+  "source_links": [
+    "https://github.com/boraeskicioglu/hmd_nx",
+    "https://github.com/lucarchives/HMD-NX"
+  ],
+  "author": "boraeskicioglu (hmd_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 3 Aug 2026",
+  "first_release": "2026-08-03",
+  "latest_release": "2026-08-03",
+  "stars": 6,
+  "port": {
+    "pid": "p00949",
+    "repo": "lucarchives/HMD-NX",
+    "url": "https://github.com/lucarchives/HMD-NX",
+    "host": "github",
+    "author": "lucarchives",
+    "version": "v0.7.1",
+    "label": "Early",
+    "released": "2026-12-13"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "port-ultimate-spider-man",
+  "title": "Ultimate Spider-Man",
+  "group": "Activision",
+  "console": "pc",
+  "original": "PC, 2005",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "early, 720p handheld 30 FPS stock clocks per README",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ultimate-spider-man.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-20",
+  "source_links": [
+    "https://github.com/the-deshpande/usm_switch",
+    "https://github.com/Eladerino/usm-nx"
+  ],
+  "author": "the-deshpande (usm_switch)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.0, 15 Nov 2026",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-12-20",
+  "stars": 16,
+  "port": {
+    "pid": "p00064",
+    "repo": "Eladerino/usm-nx",
+    "url": "https://github.com/Eladerino/usm-nx",
+    "host": "github",
+    "author": "Eladerino",
+    "version": "v1.3.0",
+    "released": "2026-12-20",
+    "asset_hint": "usm_switch.nro"
+  }
+}

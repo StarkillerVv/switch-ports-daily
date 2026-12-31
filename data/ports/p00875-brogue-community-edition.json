@@ -1,0 +1,37 @@
+{
+  "id": "port-brogue-community-edition",
+  "title": "Brogue: Community Edition",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "RPG",
+  "description": "Port of the Brogue: Community Edition roguelike; the release ships BrogueCE-1.9.2-r2.zip and the source tree carries the Switch build files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-brogue-community-edition.webp",
+  "added": "2026-12-15",
+  "updated": "2020-11-23",
+  "source_links": [
+    "https://github.com/capsterx-switch/broguece"
+  ],
+  "author": "capsterx-switch (broguece)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v1.9.2-r2, 23 Nov 2020",
+  "first_release": "2020-11-16",
+  "latest_release": "2020-11-23",
+  "stars": 7,
+  "port": {
+    "pid": "p00875",
+    "repo": "capsterx-switch/broguece",
+    "url": "https://github.com/capsterx-switch/broguece",
+    "host": "github",
+    "author": "capsterx-switch",
+    "version": "v1.9.2-r2",
+    "released": "2020-11-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.9.2-r2, Released"
+  }
+}

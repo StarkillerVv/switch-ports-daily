@@ -1,0 +1,49 @@
+{
+  "id": "port-duke-nukem-3d",
+  "title": "Duke Nukem 3D",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-duke-nukem-3d.webp",
+  "updated": "2021-07-14",
+  "source_links": [
+    "https://github.com/Cpasjuste/eduke32"
+  ],
+  "author": "Cpasjuste",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "EDuke32",
+  "switch_release": "v1.5, 13 Jul 2021",
+  "first_release": "2020-05-02",
+  "latest_release": "2021-07-13",
+  "stars": 18,
+  "port": {
+    "pid": "p01187",
+    "repo": "Cpasjuste/eduke32",
+    "url": "https://github.com/Cpasjuste/eduke32",
+    "host": "github",
+    "author": "Cpasjuste",
+    "version": "v1.5",
+    "released": "2021-07-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.5, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/eduke32",
+    "nro_name": "eduke32.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Cpasjuste/eduke32)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

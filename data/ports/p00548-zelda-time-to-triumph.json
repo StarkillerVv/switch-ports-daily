@@ -1,0 +1,49 @@
+{
+  "id": "port-zelda-time-to-triumph",
+  "title": "Zelda: Time To Triumph",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC (fan game)",
+  "genre": "Adventure",
+  "description": "Native C++ Switch port of Vincent Jouillat's Zelda fan game; a Makefile.switch build produces Zelda3T_nx.nro, with SD card install instructions. By the same author as Zelda: Return of the Hylian and Zelda: Oni Link Begins.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-time-to-triumph.webp",
+  "added": "2026-12-15",
+  "updated": "2026-07-27",
+  "source_links": [
+    "https://github.com/worthis/zelda3t"
+  ],
+  "author": "worthis (zelda3t)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "WIP, no release yet",
+  "stars": 3,
+  "port": {
+    "pid": "p00548",
+    "repo": "worthis/zelda3t",
+    "url": "https://github.com/worthis/zelda3t",
+    "host": "github",
+    "author": "worthis",
+    "is_main": true,
+    "asset_hint": "Zelda3T_nx.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Source-build only with no release and no hardware or playability statement in the README, only build and SD install steps."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/zelda3t",
+    "nro_name": "Zelda3T_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/worthis/zelda3t)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

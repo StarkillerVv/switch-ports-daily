@@ -1,0 +1,51 @@
+{
+  "id": "port-senran-kagura-estival-versus",
+  "title": "Senran Kagura: Estival Versus",
+  "group": "Other publishers",
+  "console": "vita",
+  "original": "PS Vita, 2015",
+  "genre": "Action",
+  "description": "Static recompilation of the PS Vita version (AOT ARM/Thumb-2 to C++20, Switch target via libnx and OpenGL). The v0.2-switch release (14 Dec 2026) ships a real Switch NRO, about 86 MB; you supply your own decrypted PS Vita game files, and the game boots silently to the title screen. The release notes describe Switch optimisations, a Photo Mode, a settings menu and DLC VFS support.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-senran-kagura-estival-versus.webp",
+  "added": "2026-12-16",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/roger719/EstivalRecomp"
+  ],
+  "author": "roger719 (EstivalRecomp)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2-switch, 14 Dec 2026, Early; the release ships sk_estival_versus.nro",
+  "first_release": "2026-12-14",
+  "latest_release": "2026-12-14",
+  "stars": 8,
+  "port": {
+    "pid": "p01323",
+    "repo": "roger719/EstivalRecomp",
+    "url": "https://github.com/roger719/EstivalRecomp",
+    "host": "github",
+    "author": "roger719",
+    "version": "v0.2-switch",
+    "released": "2026-12-14",
+    "is_main": true,
+    "asset_hint": "sk_estival_versus.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the v0.2-switch release ships a real Switch NRO, but its notes document only silent boot through the logos to the title screen plus menus and Photo Mode, with no gameplay play record."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sk_estival_versus",
+    "nro_name": "sk_estival_versus.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/roger719/EstivalRecomp). Folder corrected sdmc:/switch/EstivalRecomp -> sdmc:/switch/sk_estival_versus."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

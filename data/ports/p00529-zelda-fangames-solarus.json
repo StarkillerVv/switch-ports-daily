@@ -1,0 +1,51 @@
+{
+  "id": "port-zelda-fangames-solarus",
+  "title": "Zelda fangames via Solarus",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Adventure",
+  "description": "Mystery of Solarus DX etc., via the Solarus engine.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-fangames-solarus.webp",
+  "updated": "2025-11-18",
+  "source_links": [
+    "https://github.com/capsterx/solarus"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "Mystery of Solarus DX v1.12.2, 30 Oct 2020",
+  "first_release": "2020-10-29",
+  "latest_release": "2021-02-22",
+  "stars": 14,
+  "port": {
+    "pid": "p00529",
+    "repo": "capsterx/solarus",
+    "url": "https://github.com/capsterx/solarus",
+    "host": "github",
+    "author": "capsterx",
+    "version": "v1.12.2",
+    "released": "2020-10-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.12.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/solarus",
+    "nro_name": "solarus.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (capsterx/solarus).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/capsterx/solarus)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

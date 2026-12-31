@@ -1,0 +1,37 @@
+{
+  "id": "port-the-sims",
+  "title": "The Sims",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Simulation",
+  "description": "VitaSim NX, Reyanon's native Switch port of the VitaSim engine, plays The Sims with every complete PC edition and all expansion packs, from your own game files. It has a touch interface with smooth pinch zoom, a picture-in-picture view of another Sim, and the full live, buy and build modes. You need your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-sims.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/Reyanon/VitaSim-NX"
+  ],
+  "author": "Reyanon (VitaSim-NX)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.3.5, 24 Dec 2026, full release ships VitaSimNX-v1.3.5.zip",
+  "first_release": "2026-12-13",
+  "latest_release": "2026-12-24",
+  "stars": 15,
+  "port": {
+    "pid": "p00278",
+    "repo": "Reyanon/VitaSim-NX",
+    "url": "https://github.com/Reyanon/VitaSim-NX",
+    "host": "github",
+    "author": "Reyanon",
+    "version": "v1.3.5",
+    "released": "2026-12-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3.5, Released"
+  }
+}

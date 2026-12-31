@@ -1,0 +1,74 @@
+{
+  "id": "port-gba-mario-kart-super-circuit",
+  "title": "GBA, Mario Kart: Super Circuit",
+  "group": "Nintendo",
+  "console": "gba",
+  "original": "GBA, 2001",
+  "genre": "Racing",
+  "description": "early, 60 FPS, adaptive widescreen, own GBA ROM + BIOS required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gba-mario-kart-super-circuit.webp",
+  "added": "2026-11-16",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/Niecks90/mksc-nx"
+  ],
+  "author": "Niecks90 (mksc-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.3.0, 25 Nov 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-11-25",
+  "stars": 7,
+  "port": {
+    "pid": "p00413",
+    "repo": "Niecks90/mksc-nx",
+    "url": "https://github.com/Niecks90/mksc-nx",
+    "host": "github",
+    "author": "Niecks90",
+    "version": "v0.3.0",
+    "released": "2026-11-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs natively at a smooth 60 fps with save states and widescreen"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mksc_nx",
+    "nro_name": "mksc_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Niecks90/mksc-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Niecks90/mksc-nx). Folder corrected sdmc:/switch/mksc-nx -> sdmc:/switch/mksc_nx."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

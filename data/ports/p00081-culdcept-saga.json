@@ -1,0 +1,52 @@
+{
+  "id": "port-culdcept-saga",
+  "title": "Culdcept Saga",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Strategy",
+  "description": "Title, menus and board hold 60 FPS on average at stock clocks per its README, with short drops when loading. The web installer builds the package from your own Xbox 360 disc.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-culdcept-saga.webp",
+  "added": "2026-11-21",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/culdcept-nx"
+  ],
+  "author": "ChanseyIsTheBest (culdcept-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue / reNut / deko3d",
+  "switch_release": "v1.0.1, 21 Nov 2026, release ships culdcept-nx.nro",
+  "first_release": "2026-11-21",
+  "latest_release": "2026-11-21",
+  "stars": 3,
+  "port": {
+    "pid": "p00081",
+    "repo": "ChanseyIsTheBest/culdcept-nx",
+    "url": "https://github.com/ChanseyIsTheBest/culdcept-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-11-21",
+    "is_main": true,
+    "asset_hint": "culdcept-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/culdcept-nx",
+    "nro_name": "culdcept-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/culdcept-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "port-pokemon-pinball-ruby-and-sapphire",
+  "title": "Pokémon Pinball: Ruby and Sapphire",
+  "group": "Nintendo",
+  "console": "gba",
+  "original": "GBA, 2003",
+  "genre": "Simulation",
+  "description": "A fan-made 3D remaster of the GBA pinball game: both tables and the six bonus boards rebuilt in 3D with the original physics, and a Switch NRO in the release. Bring your own ROM. A different game from Pokémon Pinball for the Game Boy Color, which is also in the catalogue. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-pinball-ruby-and-sapphire.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/ZallaxDev/new-pokepinball"
+  ],
+  "author": "ZallaxDev (new-pokepinball)",
+  "status_full": "Playable",
+  "method": "Fan remaster",
+  "switch_release": "v2.0.3, 28 Dec 2026, Playable; the release ships new-pokepinball-import.nro",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-28",
+  "stars": 21,
+  "port": {
+    "pid": "p00473",
+    "repo": "ZallaxDev/new-pokepinball",
+    "url": "https://github.com/ZallaxDev/new-pokepinball",
+    "host": "github",
+    "author": "ZallaxDev",
+    "version": "v2.0.3",
+    "released": "2026-12-28",
+    "is_main": true,
+    "asset_hint": "new-pokepinball-import.nro"
+  },
+  "files": {
+    "hub_note": "Full v2.0.3 release ships a Switch NRO; the README presents a finished 3D rebuild of both tables, with no Switch performance claim"
+  }
+}

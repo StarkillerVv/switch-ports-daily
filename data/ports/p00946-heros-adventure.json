@@ -1,0 +1,52 @@
+{
+  "id": "port-heros-adventure",
+  "title": "Hero's Adventure",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2023",
+  "genre": "RPG",
+  "description": "An Android Unity IL2CPP compatibility loader (switch-mesa) for the wuxia RPG, running the Android v1.2.131 build. Per the README it boots into gameplay maps and cutscenes at 1280x720, 30 to 60 FPS, with all 4 built-in DLCs unlocked. Needs your own copy of the game. No full playthrough statement, so the completable flag is not set. Found by the porter watch.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heros-adventure.webp",
+  "added": "2026-12-21",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/BanhMi93P/heros-adventure-nx"
+  ],
+  "author": "BanhMi93P (heros-adventure-nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.2, 24 Dec 2026, Playable; release ships heros_adventure_nx-v1.0.2.zip and heros_adventure_nx.nro",
+  "first_release": "2026-12-21",
+  "latest_release": "2026-12-24",
+  "stars": 1,
+  "port": {
+    "pid": "p00946",
+    "repo": "BanhMi93P/heros-adventure-nx",
+    "url": "https://github.com/BanhMi93P/heros-adventure-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0.2",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "heros_adventure_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/heros_adventure_nx",
+    "nro_name": "heros_adventure_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/heros-adventure-nx). Folder corrected sdmc:/switch/heros-adventure-nx -> sdmc:/switch/heros_adventure_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

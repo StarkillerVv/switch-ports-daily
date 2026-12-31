@@ -1,0 +1,82 @@
+{
+  "id": "port-metal-gear-rising-revengeance",
+  "title": "Metal Gear Rising: Revengeance",
+  "group": "Konami",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "description": "The first full v1.0 release (not prerelease-flagged), based on tuancapoo's mgr-nx-deko (deko3d); the release ships Mgrr-nx.nro and is billed as full DLC and Title Update 4 support, and a web installer builds the package from your own Xbox 360 copy. Playable at 30 FPS on stock clocks per its README.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-rising-revengeance.webp",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/Spawnn-7/Mgrr-nx",
+    "https://github.com/malinkin-s/mgrr-nx",
+    "https://github.com/tuancapoo/mgr-nx-deko"
+  ],
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0, 14 Dec 2026",
+  "first_release": "2026-11-27",
+  "latest_release": "2026-12-14",
+  "stars": 82,
+  "port": {
+    "pid": "p00308",
+    "repo": "Spawnn-7/Mgrr-nx",
+    "url": "https://github.com/Spawnn-7/Mgrr-nx",
+    "host": "github",
+    "author": "Spawnn-7",
+    "version": "v1.0",
+    "released": "2026-12-14",
+    "is_main": true,
+    "asset_hint": "Mgrr-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Mgrr-nx",
+    "nro_name": "Mgrr-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Spawnn-7/Mgrr-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Spawnn-7/Mgrr-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Metal Gear Rising - Revengeance (USA, Europe) (En,Ja,Fr,De,Es,It,Pt).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

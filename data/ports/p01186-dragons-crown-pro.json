@@ -1,0 +1,53 @@
+{
+  "id": "port-dragons-crown-pro",
+  "title": "Dragon's Crown Pro",
+  "group": "Other publishers",
+  "console": "ps4",
+  "original": "PS4",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Runs the PS4 game via Box64 dynarec with a shadPS4-derived renderer. Needs your own decrypted PS4 package.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragons-crown-pro.webp",
+  "added": "2026-11-30",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/DevCrashDay/dragons-crown-pro-nx"
+  ],
+  "author": "DevCrashDay (dragons-crown-pro-nx)",
+  "status_full": "Released",
+  "method": "Port · Box64 dynarec",
+  "switch_release": "v1.0.0, 24 Nov 2026, release ships dragons_crown_pro.nro",
+  "first_release": "2026-11-24",
+  "latest_release": "2026-11-24",
+  "stars": 12,
+  "port": {
+    "pid": "p01186",
+    "repo": "DevCrashDay/dragons-crown-pro-nx",
+    "url": "https://github.com/DevCrashDay/dragons-crown-pro-nx",
+    "host": "github",
+    "author": "DevCrashDay",
+    "version": "v1.0.0",
+    "released": "2026-11-24",
+    "is_main": true,
+    "asset_hint": "dragons_crown_pro.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dragons-crown-pro-nx",
+    "nro_name": "dragons_crown_pro.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (DevCrashDay/dragons-crown-pro-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

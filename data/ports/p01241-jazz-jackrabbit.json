@@ -1,0 +1,52 @@
+{
+  "id": "port-jazz-jackrabbit",
+  "title": "Jazz Jackrabbit",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1994",
+  "genre": "Platformer",
+  "description": "OpenJazzNX (2019).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jazz-jackrabbit.webp",
+  "updated": "2026-09-01",
+  "source_links": [
+    "https://github.com/KranKRival/OpenJazzNX",
+    "https://github.com/AlisterT/openjazz"
+  ],
+  "author": "KranKRival",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Source port",
+  "switch_release": "v1.2.1, 18 Sep 2019",
+  "first_release": "2019-08-25",
+  "latest_release": "2026-03-01",
+  "stars": 447,
+  "port": {
+    "pid": "p01241",
+    "repo": "KranKRival/OpenJazzNX",
+    "url": "https://github.com/KranKRival/OpenJazzNX",
+    "host": "github",
+    "author": "KranKRival",
+    "version": "v1.2.1",
+    "released": "2019-09-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenJazzNX",
+    "nro_name": "OpenJazzNX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (KranKRival/OpenJazzNX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "port-ford-racing-3",
+  "title": "Ford Racing 3",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Racing",
+  "description": "A Switch port of the PC original, built on the fr3-re reverse-engineering project. Per the README it has a native deko3d renderer at 60 fps, true 16:9 widescreen, full Simplified Chinese localisation, dual saves, gyro and right-stick controls and 48 kHz audio; those are author claims with no independent hardware report yet. The release zip carries no retail assets. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ford-racing-3.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/ArakiW/FR3-Switch"
+  ],
+  "author": "ArakiW (FR3-Switch)",
+  "status_full": "Early",
+  "method": "Reverse-engineered port",
+  "switch_release": "v0.3.0, 29 Dec 2026, Early; the release ships fr3-switch-v0.3.0-no-assets.zip with fr3_switch.nro inside, your own PC copy supplies the game data",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 1,
+  "port": {
+    "pid": "p01200",
+    "repo": "ArakiW/FR3-Switch",
+    "url": "https://github.com/ArakiW/FR3-Switch",
+    "host": "github",
+    "author": "ArakiW",
+    "version": "v0.3.0",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "fr3_switch.nro"
+  },
+  "files": {
+    "hub_note": "Early v0.3.0 ships a prebuilt NRO; the README claims a native deko3d renderer at 60 fps and true 16:9 widescreen, author claims only, no independent hardware report"
+  }
+}

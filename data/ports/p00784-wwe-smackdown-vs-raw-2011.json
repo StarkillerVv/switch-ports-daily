@@ -1,0 +1,76 @@
+{
+  "id": "port-wwe-smackdown-vs-raw-2011",
+  "title": "WWE SmackDown vs. Raw 2011",
+  "group": "THQ / THQ Nordic",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Sports",
+  "description": "~51fps in-ring overclocked, ReXGlue+deko3d/NVK.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-smackdown-vs-raw-2011.webp",
+  "updated": "2026-11-08",
+  "source_links": [
+    "https://github.com/Spaced1127/SVR2011-NX-Port"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1.0, Nov 2026",
+  "first_release": "2026-11-04",
+  "latest_release": "2026-11-05",
+  "stars": 3,
+  "port": {
+    "pid": "p00784",
+    "repo": "Spaced1127/SVR2011-NX-Port",
+    "url": "https://github.com/Spaced1127/SVR2011-NX-Port",
+    "host": "github",
+    "author": "Spaced1127",
+    "version": "v0.1.0",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SVR2011",
+    "nro_name": "svr2011.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Spaced1127/SVR2011-NX-Port).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Spaced1127/SVR2011-NX-Port). Folder corrected sdmc:/switch/SVR2011-NX-Port -> sdmc:/switch/SVR2011."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "WWE SmackDown vs. Raw 2011 (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

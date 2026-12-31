@@ -1,0 +1,31 @@
+{
+  "id": "port-rvgl-re-volt",
+  "title": "RVGL (Re-Volt)",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Racing",
+  "multiplayer": "online local",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rvgl-re-volt.webp",
+  "updated": "2026-02-21",
+  "source_links": [
+    "https://github.com/BirdSentinel/rvgl-for-switch",
+    "https://github.com/ChanseyIsTheBest/revolt_nx",
+    "https://github.com/nesktf/rvgl_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "64-bit Android wave",
+  "first_release": "2024-03-03",
+  "latest_release": "2026-02-21",
+  "stars": 24,
+  "port": {
+    "pid": "p01319",
+    "repo": "ChanseyIsTheBest/revolt_nx",
+    "url": "https://github.com/ChanseyIsTheBest/revolt_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-09-20"
+  }
+}

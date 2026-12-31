@@ -1,0 +1,76 @@
+{
+  "id": "port-god-of-war-betrayal",
+  "title": "God of War: Betrayal",
+  "group": "Sony / PlayStation",
+  "console": "mobile",
+  "original": "Mobile (J2ME), 2007",
+  "genre": "Action",
+  "description": "A native Switch port of the 2007 J2ME phone game, the side-scrolling God of War made for Java phones, with widescreen and gamepad support. Needs your own .jar of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-god-of-war-betrayal.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-14",
+  "source_links": [
+    "https://github.com/harrysof/gow-betrayal-nx"
+  ],
+  "author": "harrysof (gow-betrayal-nx)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.1, 14 Nov 2026, release ships gow_switch.nro",
+  "first_release": "2026-11-14",
+  "latest_release": "2026-11-14",
+  "stars": 9,
+  "port": {
+    "pid": "p00699",
+    "repo": "harrysof/gow-betrayal-nx",
+    "url": "https://github.com/harrysof/gow-betrayal-nx",
+    "host": "github",
+    "author": "harrysof",
+    "version": "v0.1",
+    "released": "2026-11-14",
+    "is_main": true,
+    "asset_hint": "gow_switch.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Switch release ships a playable port with controls, saves and 60 fps display option"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gow-betrayal",
+    "nro_name": "gow_switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (harrysof/gow-betrayal-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/harrysof/gow-betrayal-nx). Folder corrected sdmc:/switch/gow-betrayal-nx -> sdmc:/switch/gow-betrayal."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

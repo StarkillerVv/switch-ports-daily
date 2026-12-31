@@ -1,0 +1,52 @@
+{
+  "id": "port-beat-saber",
+  "title": "Beat Saber",
+  "group": "Indie / Self-published",
+  "console": "quest",
+  "original": "Meta Quest",
+  "genre": "Rhythm",
+  "description": "Gameplay verified in an emulator only, real Switch hardware is untested, so treat this as WIP rather than a confirmed hardware port. Needs your own Quest game files. Newer Switch prereleases exist, v0.3.0, 20 Nov 2026.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beat-saber.webp",
+  "added": "2026-11-18",
+  "updated": "2026-11-22",
+  "source_links": [
+    "https://github.com/RobinVRL/Beatsaber-NSW"
+  ],
+  "author": "RobinVRL (Beatsaber-NSW)",
+  "status_full": "WIP",
+  "status_note": "hardware untested",
+  "method": "Quest engine loader",
+  "switch_release": "v1408-0.2.0, 22 Nov 2026, prerelease ships BeatSaber1408.nro",
+  "first_release": "2026-11-18",
+  "latest_release": "2026-11-22",
+  "stars": 12,
+  "port": {
+    "pid": "p00863",
+    "repo": "RobinVRL/Beatsaber-NSW",
+    "url": "https://github.com/RobinVRL/Beatsaber-NSW",
+    "host": "github",
+    "author": "RobinVRL",
+    "version": "v1408-0.2.0",
+    "released": "2026-11-22",
+    "is_main": true,
+    "asset_hint": "BeatSaber1408.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "Unassessed: the README status table lists song playback and gameplay as working in the Eden emulator and real Switch hardware as untested, across prereleases up to v0.3.0."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Beatsaber-NSW",
+    "nro_name": "BeatSaber1408.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (RobinVRL/Beatsaber-NSW)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

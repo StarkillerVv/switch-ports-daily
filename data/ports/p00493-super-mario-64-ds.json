@@ -1,0 +1,36 @@
+{
+  "id": "port-super-mario-64-ds",
+  "title": "Super Mario 64 DS",
+  "group": "Nintendo",
+  "console": "ds",
+  "original": "Nintendo DS, 2004",
+  "genre": "Platformer",
+  "description": "A Switch port of the Nintendo DS remake, forked from the sm64ds-decomp project with the Switch port and its own Switch release added by this author. Per the README it plays natively on Switch with widescreen, Adventure for up to four players on one Switch, VS mode, cheats and settings, reading assets from your own cartridge dump. A different game from the N64 Super Mario 64 ports. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-64-ds.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/xflipperkast/sm64ds_NX"
+  ],
+  "author": "xflipperkast (sm64ds_NX)",
+  "status_full": "Early",
+  "method": "Decompilation port",
+  "switch_release": "v0.8.0, 29 Dec 2026, Early; the release ships SM64DS_NX.nro, assets are read from your own cartridge dump",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 1,
+  "port": {
+    "pid": "p00493",
+    "repo": "xflipperkast/sm64ds_NX",
+    "url": "https://github.com/xflipperkast/sm64ds_NX",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v0.8.0",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "SM64DS_NX.nro"
+  },
+  "files": {
+    "hub_note": "Early v0.8.0 ships SM64DS_NX.nro; native Switch play with widescreen, Adventure for up to 4 players on one Switch and VS mode per the README, no completion or hardware performance report"
+  }
+}

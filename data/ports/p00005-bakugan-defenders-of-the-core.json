@@ -1,0 +1,53 @@
+{
+  "id": "port-bakugan-defenders-of-the-core",
+  "title": "Bakugan: Defenders of the Core",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Action",
+  "genre2": "Fighting",
+  "description": "A static recompilation of the Xbox 360 game with ReXGlue and a native Vulkan renderer, a different Bakugan game from the catalogued Battle Brawlers. The story mode has been finished on a real console at stock clocks, at about 30 fps in battles in handheld mode, up to 720p handheld and 1080p docked. Loading screens can pause briefly, a first visit to a new place can stutter, and online play is not supported. Your own Xbox 360 USA disc is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bakugan-defenders-of-the-core.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/notrealryan/bakugandotc-nx"
+  ],
+  "author": "notrealryan (bakugandotc-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 26 Dec 2026, Early; the release ships the prebuilt bakugan.nro, and the porter installer page builds the shader package from your own USA disc",
+  "first_release": "2026-12-25",
+  "latest_release": "2026-12-26",
+  "stars": 4,
+  "port": {
+    "pid": "p00005",
+    "repo": "notrealryan/bakugandotc-nx",
+    "url": "https://github.com/notrealryan/bakugandotc-nx",
+    "host": "github",
+    "author": "notrealryan",
+    "version": "v0.1.0",
+    "released": "2026-12-26",
+    "is_main": true,
+    "asset_hint": "bakugan.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays well, story mode finished on a console at about 30 FPS in battles"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/bakugan-dotc",
+    "nro_name": "bakugan.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/notrealryan/bakugandotc-nx). Folder corrected sdmc:/switch/bakugandotc-nx -> sdmc:/switch/bakugan-dotc."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

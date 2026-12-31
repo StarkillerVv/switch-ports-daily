@@ -1,0 +1,37 @@
+{
+  "id": "port-webfishing-demo",
+  "title": "Webfishing Demo (SwitchFishing)",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (game jam demo)",
+  "genre": "Simulation",
+  "description": "Port of Lamedev's Webfishing game-jam demo (not the Steam full release); the release ships an NRO and PCK; the whole demo is playable.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-webfishing-demo.webp",
+  "added": "2026-12-15",
+  "updated": "2026-01-03",
+  "source_links": [
+    "https://github.com/mrowfishing/Switchfishing-Webfishing-Demo"
+  ],
+  "author": "mrowfishing (Switchfishing)",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "v1.0, 3 Jan 2026",
+  "first_release": "2026-01-03",
+  "latest_release": "2026-01-03",
+  "stars": 6,
+  "port": {
+    "pid": "p01076",
+    "repo": "mrowfishing/Switchfishing-Webfishing-Demo",
+    "url": "https://github.com/mrowfishing/Switchfishing-Webfishing-Demo",
+    "host": "github",
+    "author": "mrowfishing",
+    "version": "v1.0",
+    "released": "2026-01-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  }
+}

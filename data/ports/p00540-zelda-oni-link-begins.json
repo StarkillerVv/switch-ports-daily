@@ -1,0 +1,50 @@
+{
+  "id": "port-zelda-oni-link-begins",
+  "title": "Zelda: Oni Link Begins",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC (fan game), 2006",
+  "genre": "Adventure",
+  "description": "Switch build of Zelda: Oni Link Begins, the Solarus fan game sequel to Return of the Hylian, on the new engine. Free fan game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-oni-link-begins.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-25",
+  "source_links": [
+    "https://github.com/worthis/ZeldaOLB-new-engine"
+  ],
+  "author": "worthis (ZeldaOLB-new-engine)",
+  "status_full": "Released",
+  "method": "Engine port · Solarus",
+  "switch_release": "v1.1.1, 25 Aug 2026",
+  "first_release": "2024-07-01",
+  "latest_release": "2026-08-25",
+  "stars": 6,
+  "port": {
+    "pid": "p00540",
+    "repo": "worthis/ZeldaOLB-new-engine",
+    "url": "https://github.com/worthis/ZeldaOLB-new-engine",
+    "host": "github",
+    "author": "worthis",
+    "version": "v1.1.1",
+    "released": "2026-08-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ZeldaOLB-new-engine",
+    "nro_name": "ZeldaOLB-new-engine.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (worthis/ZeldaOLB-new-engine)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

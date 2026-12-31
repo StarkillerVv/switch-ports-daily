@@ -1,0 +1,49 @@
+{
+  "id": "port-angry-birds-journey",
+  "title": "Angry Birds Journey",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-journey.webp",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/NaGaa95/angrybirdsjourney_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "64-bit Android wave",
+  "first_release": "2026-08-06",
+  "latest_release": "2026-12-18",
+  "stars": 7,
+  "port": {
+    "pid": "p01103",
+    "repo": "NaGaa95/angrybirdsjourney_nx",
+    "url": "https://github.com/NaGaa95/angrybirdsjourney_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "1.0.2",
+    "released": "2026-12-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/angrybirdsjourney_nx",
+    "nro_name": "angrybirdsjourney_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/angrybirdsjourney_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/angrybirdsjourney_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

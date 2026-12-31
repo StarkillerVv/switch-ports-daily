@@ -1,0 +1,35 @@
+{
+  "id": "port-mortal-kombat-deadly-alliance",
+  "title": "Mortal Kombat: Deadly Alliance",
+  "group": "Midway",
+  "console": "xbox",
+  "original": "Xbox, 2002",
+  "genre": "Fighting",
+  "playable": true,
+  "description": "XboxRecomp based port of Mortal Kombat: Deadly Alliance. Own copy of the Xbox game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mortal-kombat-deadly-alliance.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/FOTLabs/mkda-nx",
+    "https://github.com/IamEric06/mkda-gc-switch"
+  ],
+  "author": "FOTLabs (mkda-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · XboxRecomp",
+  "switch_release": "v1.0.2, 20 Oct 2026",
+  "first_release": "2026-10-19",
+  "latest_release": "2026-10-20",
+  "stars": 7,
+  "port": {
+    "pid": "p00388",
+    "repo": "IamEric06/mkda-gc-switch",
+    "url": "https://github.com/IamEric06/mkda-gc-switch",
+    "host": "github",
+    "author": "IamEric06",
+    "version": "v0.5",
+    "label": "Early",
+    "released": "2026-12-28",
+    "format": "build"
+  }
+}

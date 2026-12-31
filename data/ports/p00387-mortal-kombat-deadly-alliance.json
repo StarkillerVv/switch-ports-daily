@@ -1,0 +1,81 @@
+{
+  "id": "port-mortal-kombat-deadly-alliance",
+  "title": "Mortal Kombat: Deadly Alliance",
+  "group": "Midway",
+  "console": "xbox",
+  "original": "Xbox, 2002",
+  "genre": "Fighting",
+  "playable": true,
+  "description": "XboxRecomp based port of Mortal Kombat: Deadly Alliance. Own copy of the Xbox game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mortal-kombat-deadly-alliance.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/FOTLabs/mkda-nx",
+    "https://github.com/IamEric06/mkda-gc-switch"
+  ],
+  "author": "FOTLabs (mkda-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · XboxRecomp",
+  "switch_release": "v1.0.2, 20 Oct 2026",
+  "first_release": "2026-10-19",
+  "latest_release": "2026-10-20",
+  "stars": 7,
+  "port": {
+    "pid": "p00387",
+    "repo": "FOTLabs/mkda-nx",
+    "url": "https://github.com/FOTLabs/mkda-nx",
+    "host": "github",
+    "author": "FOTLabs",
+    "version": "v1.0.2",
+    "released": "2026-10-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mkdax",
+    "nro_name": "mkdax.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FOTLabs/mkda-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FOTLabs/mkda-nx). Folder corrected sdmc:/switch/mkda-nx -> sdmc:/switch/mkdax."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Mortal Kombat - Deadly Alliance (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "port-tom-clancys-splinter-cell",
+  "title": "Tom Clancy's Splinter Cell",
+  "group": "Ubisoft",
+  "console": "gamecube",
+  "original": "GameCube, 2002",
+  "genre": "Action",
+  "description": "A static recompilation of the European GameCube version (GCEP41): the game code is translated to C ahead of time and built with a runtime that replaces the GameCube hardware, on libnx. On a real Switch it reaches the first level, with menus, the intro video, sound and profile saving confirmed; progress past the first level is untested. No ready NRO is distributed, since it would contain the game code. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tom-clancys-splinter-cell.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch"
+  ],
+  "author": "VadimVF2312 (Splinter Cell GC recomp)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 24 Dec 2026, Early, Build it yourself; release is source only, build the NRO from your own European GameCube disc",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 2,
+  "port": {
+    "pid": "p00816",
+    "repo": "VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
+    "url": "https://github.com/VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
+    "host": "github",
+    "author": "VadimVF2312",
+    "version": "v0.1.0",
+    "released": "2026-12-24",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "reaches the first level on a real Switch with menus, intro video, sound and profile saving confirmed"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-ketsui",
+  "title": "Ketsui",
+  "group": "Other publishers",
+  "console": "arcade",
+  "original": "Arcade",
+  "genre": "Shooter",
+  "description": "Cave arcade shooter, SwitchPorts catch-up [SP].",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ketsui.webp",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/ketsui-nx"
+  ],
+  "author": "ChanseyIsTheBest",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 28 Oct 2026",
+  "first_release": "2026-10-28",
+  "latest_release": "2026-10-28",
+  "stars": 3,
+  "port": {
+    "pid": "p01244",
+    "repo": "ChanseyIsTheBest/ketsui-nx",
+    "url": "https://github.com/ChanseyIsTheBest/ketsui-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-10-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ketsui-nx",
+    "nro_name": "ketsui.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/ketsui-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

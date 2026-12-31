@@ -1,0 +1,52 @@
+{
+  "id": "port-teeny-titans",
+  "title": "Teeny Titans",
+  "group": "Warner Bros. Games",
+  "console": "android",
+  "original": "Android, 2016",
+  "genre": "RPG",
+  "description": "Early Switch loader for Teeny Titans, the Teen Titans Go! figure battling game. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-teeny-titans.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-31",
+  "source_links": [
+    "https://github.com/iqbalriz/teenytitans_nx"
+  ],
+  "author": "iqbalriz (teenytitans_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 31 Oct 2026",
+  "first_release": "2026-10-31",
+  "latest_release": "2026-10-31",
+  "stars": 4,
+  "port": {
+    "pid": "p00849",
+    "repo": "iqbalriz/teenytitans_nx",
+    "url": "https://github.com/iqbalriz/teenytitans_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-10-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "native release with full controller play, movies, music and saves on the SD card"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/teenytitans_nx",
+    "nro_name": "teenytitans_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/teenytitans_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/teenytitans_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

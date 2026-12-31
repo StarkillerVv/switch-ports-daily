@@ -1,0 +1,32 @@
+{
+  "id": "port-temple-run-oz",
+  "title": "Temple Run: Oz",
+  "group": "Disney / LucasArts",
+  "console": "android",
+  "original": "Android, 2013",
+  "genre": "Action",
+  "description": "An Android loader port of Temple Run: Oz (Android v1.7.0) on the android32 runtime. Per the README it is a work in progress: the first builds are for testing on hardware and the game is not playable yet. It builds through GitHub Actions and a Docker build script. The cover image is a gameplay screenshot. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-temple-run-oz.webp",
+  "added": "2026-12-29",
+  "updated": "2026-11-01",
+  "source_links": [
+    "https://github.com/hazevauks/templerunoz_nx"
+  ],
+  "author": "hazevauks (templerunoz_nx)",
+  "status_full": "WIP",
+  "method": "Android loader",
+  "switch_release": "No releases yet, 1 Nov 2026, WIP, Build it yourself; an Android loader for Temple Run: Oz v1.7.0 on the android32 runtime, your own APK required",
+  "stars": 1,
+  "port": {
+    "pid": "p00190",
+    "repo": "hazevauks/templerunoz_nx",
+    "url": "https://github.com/hazevauks/templerunoz_nx",
+    "host": "github",
+    "author": "hazevauks",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "WIP Android loader; the README says the first builds are for testing on hardware and the game is not playable yet"
+  }
+}

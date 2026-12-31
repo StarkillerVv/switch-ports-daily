@@ -1,0 +1,59 @@
+{
+  "id": "port-n64-bomberman-64",
+  "title": "N64, Bomberman 64",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-bomberman-64.webp",
+  "updated": "2026-10-17",
+  "source_links": [
+    "https://github.com/paulodiasred/BM64Switch"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation",
+  "switch_release": "BM64Switch v1.0.0, 17 Oct 2026, N64Recomp",
+  "first_release": "2026-10-17",
+  "latest_release": "2026-10-17",
+  "stars": 10,
+  "port": {
+    "pid": "p00450",
+    "repo": "paulodiasred/BM64Switch",
+    "url": "https://github.com/paulodiasred/BM64Switch",
+    "host": "github",
+    "author": "paulodiasred",
+    "version": "v1.0.0",
+    "released": "2026-10-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/bm64recomp",
+    "nro_name": "BM64Recompiled-v1.0.0.nro",
+    "required_files": [
+      "sdmc:/switch/bm64recomp/bm64.z64"
+    ],
+    "required_identity": "093058ece14c8cc1a887b2087eb5cfe9",
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".z64",
+      ".v64",
+      ".n64"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Bomberman 64 (USA) ROM in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

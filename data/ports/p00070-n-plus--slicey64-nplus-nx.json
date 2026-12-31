@@ -1,0 +1,31 @@
+{
+  "id": "port-n-plus",
+  "title": "N+",
+  "group": "Atari",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA), 2008",
+  "genre": "Platformer",
+  "description": "A released port of the Metanet ninja platformer with three public releases shipping the NRO (0.1.0 on 7 Dec, 0.1.1 on 11 Dec, 0.1.3 on 12 Dec 2026).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n-plus.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/JediSolar1/N_PLUS-NX",
+    "https://github.com/slicey64/nplus-nx"
+  ],
+  "author": "JediSolar1 (N_PLUS-NX)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "release-0.1.3, 12 Dec 2026, release ships nplus-nx.nro",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-12",
+  "stars": 4,
+  "port": {
+    "pid": "p00070",
+    "repo": "slicey64/nplus-nx",
+    "url": "https://github.com/slicey64/nplus-nx",
+    "host": "github",
+    "author": "slicey64",
+    "label": "WIP"
+  }
+}

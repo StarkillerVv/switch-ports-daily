@@ -1,0 +1,53 @@
+{
+  "id": "port-deus-ex",
+  "title": "Deus Ex",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "RPG",
+  "genre2": "Shooter",
+  "description": "From-scratch reimplementation of Deus Ex (2000) in Rust on the Bevy engine. It reads the maps, textures, sounds, music and conversations from your own copy of the game and reproduces the whole game: every mission, the three endings, skills, augmentations and saves. No game files are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-deus-ex.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/johnuzoka/dx-rust-nx"
+  ],
+  "author": "johnuzoka (dx-rust-nx)",
+  "status_full": "Early",
+  "method": "Reimplementation · Rust/Bevy",
+  "switch_release": "v0.2.0, 18 Dec 2026, release ships DX-RUST-Switch-0.2.0.zip and dxview.nro",
+  "first_release": "2026-10-31",
+  "latest_release": "2026-12-18",
+  "stars": 9,
+  "port": {
+    "pid": "p01177",
+    "repo": "johnuzoka/dx-rust-nx",
+    "url": "https://github.com/johnuzoka/dx-rust-nx",
+    "host": "github",
+    "author": "johnuzoka",
+    "version": "v0.2.0",
+    "released": "2026-12-18",
+    "is_main": true,
+    "asset_hint": "dxview.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Switch release v0.2.0 (2026-12-18) ships dxview.nro; the reimplementation reproduces every mission, the three endings, skills and saves."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dx-rust-nx",
+    "nro_name": "dxview.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (johnuzoka/dx-rust-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

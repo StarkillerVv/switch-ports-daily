@@ -1,0 +1,35 @@
+{
+  "id": "port-modern-combat-sandstorm",
+  "title": "Modern Combat: Sandstorm",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2010",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "Playable; the v1.0.0 release is a full release shipping a Switch zip.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-modern-combat-sandstorm.webp",
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "source_links": [
+    "https://github.com/mzy1996/mc1_nx",
+    "https://github.com/iqbalriz/mcsandstorm_nx"
+  ],
+  "author": "mzy1996 (mc1_nx)",
+  "status_full": "Playable",
+  "method": "Android port",
+  "switch_release": "v1.0.0, 29 Nov 2026, full release shipping a Switch zip",
+  "first_release": "2026-11-29",
+  "latest_release": "2026-11-29",
+  "stars": 5,
+  "port": {
+    "pid": "p01279",
+    "repo": "iqbalriz/mcsandstorm_nx",
+    "url": "https://github.com/iqbalriz/mcsandstorm_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "label": "Early",
+    "released": "2026-11-29",
+    "asset_hint": "mcsandstorm_nx.nro"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "port-def-jam-fight-for-ny",
+  "title": "Def Jam: Fight for NY",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Fighting",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-def-jam-fight-for-ny.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/R-drg/defjam-sw",
+    "https://github.com/markaurel13/defjamHD_nx"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0",
+  "first_release": "2026-10-09",
+  "latest_release": "2026-10-09",
+  "stars": 23,
+  "port": {
+    "pid": "p00219",
+    "repo": "markaurel13/defjamHD_nx",
+    "url": "https://github.com/markaurel13/defjamHD_nx",
+    "host": "github",
+    "author": "markaurel13",
+    "version": "v1.0.1",
+    "released": "2026-12-28",
+    "asset_hint": "defjamx.nro"
+  }
+}

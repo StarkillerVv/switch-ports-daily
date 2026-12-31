@@ -1,0 +1,34 @@
+{
+  "id": "port-super-methane-brothers",
+  "title": "Super Methane Brothers",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "Amiga, 1993",
+  "genre": "Platformer",
+  "description": "Conversion of the Commodore Amiga game; the repo carries Makefile.switch and the Switch NRO download is hosted on GameBrew.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-methane-brothers.webp",
+  "added": "2026-12-15",
+  "updated": "2022-12-31",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/SuperMethane_Brothers_Switch",
+    "https://github.com/carstene1ns/super-methane-brothers"
+  ],
+  "author": "carstene1ns",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "beta, 7 May 2018",
+  "stars": 18,
+  "port": {
+    "pid": "p01339",
+    "repo": "carstene1ns/super-methane-brothers",
+    "url": "https://github.com/carstene1ns/super-methane-brothers",
+    "host": "github",
+    "author": "carstene1ns",
+    "released": "2018-05-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "A 2018 beta build was hosted on GameBrew, whose page now returns 404; the GitHub repo carries no Switch release, so current playability is unverified"
+  }
+}

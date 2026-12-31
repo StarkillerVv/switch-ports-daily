@@ -1,0 +1,45 @@
+{
+  "id": "port-grand-theft-auto-vice-city",
+  "title": "Grand Theft Auto: Vice City",
+  "group": "Rockstar Games",
+  "console": "ps2 pc",
+  "original": "PS2/PC, 2002",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "“Mostly functional, a bit buggy / not 100% stable” at first; later builds improved. Needs PC files. Same Take-Two legal history as re3 above.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-grand-theft-auto-vice-city.webp",
+  "source_links": [
+    "https://github.com/Flex1911/re3"
+  ],
+  "author": "Flex1911, based on Graber's re3-nx (re3 “Miami” branch)",
+  "status_full": "Early",
+  "method": "Decompilation · reVC",
+  "switch_release": "Early build, tag 14102020, 14 Oct 2020, ships reVC.nro",
+  "first_release": "2020-10-14",
+  "port": {
+    "pid": "p00562",
+    "repo": "Flex1911/re3",
+    "url": "https://github.com/Flex1911/re3",
+    "host": "github",
+    "author": "Flex1911, based on Graber's re3-nx",
+    "released": "2020-10-14",
+    "is_main": true,
+    "asset_hint": "reVC.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the Flex1911/re3 repo returns 404 on GitHub, so no README, release or commit evidence could be checked."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/re3",
+    "nro_name": "reVC.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

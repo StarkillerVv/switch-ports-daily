@@ -1,0 +1,52 @@
+{
+  "id": "port-one-must-fall-2097",
+  "title": "One Must Fall: 2097",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC (DOS), 1994",
+  "genre": "Fighting",
+  "description": "Switch build of OpenOMF, the open source reimplementation of the robot fighting game One Must Fall: 2097. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-one-must-fall-2097.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-10",
+  "source_links": [
+    "https://github.com/Thorhax/OpenOMF-NX-Modern"
+  ],
+  "author": "Thorhax (OpenOMF-NX-Modern)",
+  "status_full": "Early",
+  "method": "Source port · OpenOMF",
+  "switch_release": "v0.8.7-nx, 10 Sep 2026",
+  "first_release": "2026-09-10",
+  "latest_release": "2026-09-10",
+  "stars": 2,
+  "port": {
+    "pid": "p01294",
+    "repo": "Thorhax/OpenOMF-NX-Modern",
+    "url": "https://github.com/Thorhax/OpenOMF-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v0.8.7-nx",
+    "released": "2026-09-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "v0.8.7-nx release ships openomf.nro and a pre-packaged zip with full install and control documentation."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/openomf",
+    "nro_name": "openomf.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/OpenOMF-NX-Modern).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/OpenOMF-NX-Modern). Folder corrected sdmc:/switch/OpenOMF-NX-Modern -> sdmc:/switch/openomf."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

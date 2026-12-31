@@ -1,0 +1,77 @@
+{
+  "id": "port-prince-of-persia-2-the-shadow-and-the-flame",
+  "title": "Prince of Persia 2: The Shadow and the Flame",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "DOS, 1993",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Static recompilation on the IR-recomp runtime. Per its README, all levels and cutscenes have been played through on the Switch. Needs your own DOS v1.1 files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prince-of-persia-2-the-shadow-and-the-flame.webp",
+  "added": "2026-12-08",
+  "updated": "2026-10-23",
+  "source_links": [
+    "https://github.com/Cardas26/nx-pop2"
+  ],
+  "author": "Cardas26 (nx-pop2)",
+  "status_full": "Released",
+  "method": "Static recompilation · nx-pop2",
+  "switch_release": "v1.0.0, 23 Oct 2026, release ships nx-pop2.zip with pop2.nro",
+  "first_release": "2026-10-23",
+  "latest_release": "2026-10-23",
+  "stars": 2,
+  "port": {
+    "pid": "p01308",
+    "repo": "Cardas26/nx-pop2",
+    "url": "https://github.com/Cardas26/nx-pop2",
+    "host": "github",
+    "author": "Cardas26",
+    "version": "v1.0.0",
+    "released": "2026-10-23",
+    "is_main": true,
+    "asset_hint": "pop2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pop2-recomp",
+    "nro_name": "pop2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Cardas26/nx-pop2).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Cardas26/nx-pop2). Folder corrected sdmc:/switch/nx-pop2 -> sdmc:/switch/pop2-recomp. NRO name corrected nx-pop2.nro -> pop2.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

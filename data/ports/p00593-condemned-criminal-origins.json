@@ -1,0 +1,47 @@
+{
+  "id": "port-condemned-criminal-origins",
+  "title": "Condemned: Criminal Origins",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Horror",
+  "genre2": "Action",
+  "description": "The Xbox 360 port, v0.2.2, 13 Dec 2026.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-condemned-criminal-origins.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/ipungsx/condemnedCOx360-Port-Switch",
+    "https://github.com/fungalspores/condemned-winenx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "first_release": "2026-09-18",
+  "stars": 9,
+  "port": {
+    "pid": "p00593",
+    "repo": "ipungsx/condemnedCOx360-Port-Switch",
+    "url": "https://github.com/ipungsx/condemnedCOx360-Port-Switch",
+    "host": "github",
+    "author": "ipungsx",
+    "version": "v0.2.2",
+    "released": "2026-12-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/condemned-winenx",
+    "nro_name": "condemned-winenx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (fungalspores/condemned-winenx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

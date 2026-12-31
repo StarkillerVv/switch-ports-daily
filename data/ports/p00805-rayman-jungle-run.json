@@ -1,0 +1,51 @@
+{
+  "id": "port-rayman-jungle-run",
+  "title": "Rayman Jungle Run",
+  "group": "Ubisoft",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rayman-jungle-run.webp",
+  "updated": "2026-10-07",
+  "source_links": [
+    "https://github.com/iqbalriz/rayman_nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 32-bit",
+  "switch_release": "rayman_nx v0.1.1, 7 Oct 2026, ships rayman_nx.nro",
+  "first_release": "2026-10-07",
+  "latest_release": "2026-10-07",
+  "stars": 3,
+  "port": {
+    "pid": "p00805",
+    "repo": "iqbalriz/rayman_nx",
+    "url": "https://github.com/iqbalriz/rayman_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.1",
+    "released": "2026-10-07",
+    "is_main": true,
+    "asset_hint": "rayman_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "runs natively at 60 FPS with hardware graphics"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rayman_nx",
+    "nro_name": "rayman_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/rayman_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/rayman_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

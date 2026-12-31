@@ -1,0 +1,48 @@
+{
+  "id": "port-amsterdoom",
+  "title": "Amsterdoom",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "playable, NRO in repo. GitHub scrub find, in none of the master catalogues",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-amsterdoom.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-01",
+  "source_links": [
+    "https://github.com/DavidStolk/amsterdoom-nintendo-switch-port"
+  ],
+  "author": "DavidStolk",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "Nov 2026",
+  "first_release": "2026-10-30",
+  "stars": 2,
+  "port": {
+    "pid": "p01095",
+    "repo": "DavidStolk/amsterdoom-nintendo-switch-port",
+    "url": "https://github.com/DavidStolk/amsterdoom-nintendo-switch-port",
+    "host": "github",
+    "author": "DavidStolk",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/amsterdoom-nintendo-switch-port",
+    "nro_name": "Amsterdoom.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (DavidStolk/amsterdoom-nintendo-switch-port)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

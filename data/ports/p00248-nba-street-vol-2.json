@@ -1,0 +1,85 @@
+{
+  "id": "port-nba-street-vol-2",
+  "title": "NBA Street Vol. 2",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Sports",
+  "multiplayer": "local",
+  "playable": true,
+  "description": "Static recompilation (xboxrecomp). A builder builds NBASV2NX.nro from your own PAL Xbox ISO; matches run at full 50 FPS in widescreen, and saves, music and commentary work. Updated to v1.2.5 on 1 Dec 2026 (v1.2.4 also landed on 1 Dec 2026; v1.2.0 landed on 30 Nov 2026; v1.1.1 on 28 Nov 2026 was a controls bugfix on menu screens).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nba-street-vol-2.webp",
+  "added": "2026-11-27",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/sBananz/STREETV2-NX"
+  ],
+  "author": "sBananz (STREETV2-NX)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · xboxrecomp",
+  "switch_release": "v1.2.5, 1 Dec 2026",
+  "first_release": "2026-11-26",
+  "latest_release": "2026-12-01",
+  "stars": 4,
+  "port": {
+    "pid": "p00248",
+    "repo": "sBananz/STREETV2-NX",
+    "url": "https://github.com/sBananz/STREETV2-NX",
+    "host": "github",
+    "author": "sBananz",
+    "version": "v1.2.5",
+    "released": "2026-12-01",
+    "is_main": true,
+    "asset_hint": "NBASV2NX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.5, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nbasv2nx",
+    "nro_name": "NBASV2NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sBananz/STREETV2-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sBananz/STREETV2-NX). Folder corrected sdmc:/switch/STREETV2-NX -> sdmc:/switch/nbasv2nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "NBA Street Vol. 2 (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

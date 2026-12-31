@@ -1,0 +1,48 @@
+{
+  "id": "port-geometry-dash",
+  "title": "Geometry Dash",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Rhythm",
+  "genre2": "Platformer",
+  "description": "Listed among the other major Android loaders.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-geometry-dash.webp",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/NaGaa95/gdash_nx",
+    "https://github.com/MinecraftMyGamr/GDLoader-NX-Public"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android loader",
+  "first_release": "2026-07-06",
+  "latest_release": "2026-12-13",
+  "stars": 39,
+  "port": {
+    "pid": "p00933",
+    "repo": "NaGaa95/gdash_nx",
+    "url": "https://github.com/NaGaa95/gdash_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gdash_nx",
+    "nro_name": "gdash_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/gdash_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

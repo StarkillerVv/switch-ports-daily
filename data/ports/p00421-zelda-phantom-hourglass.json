@@ -1,0 +1,49 @@
+{
+  "id": "port-zelda-phantom-hourglass",
+  "title": "The Legend of Zelda: Phantom Hourglass",
+  "group": "Nintendo",
+  "console": "ds",
+  "original": "Nintendo DS, 2007",
+  "genre": "Adventure",
+  "description": "Boots and plays on real hardware at a full 60 FPS at stock clocks with a deko3d GPU renderer, tested through Mercay Island, using your own clean USA DS dump. The project repo was renamed from phantom-hourglass-recomp-nx to phantom-tracks-nx; it is one port, not two.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-phantom-hourglass.webp",
+  "added": "2026-12-05",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Eladerino/phantom-tracks-nx"
+  ],
+  "author": "Eladerino (phantom-tracks-nx)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "switch-v0.2.2, 28 Dec 2026, release ships the Switch zip",
+  "latest_release": "2026-12-28",
+  "stars": 12,
+  "port": {
+    "pid": "p00421",
+    "repo": "Eladerino/phantom-tracks-nx",
+    "url": "https://github.com/Eladerino/phantom-tracks-nx",
+    "host": "github",
+    "author": "Eladerino",
+    "released": "2026-12-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "v0.2.2 boots and plays on real hardware at 60 FPS, tested through Mercay Island"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/phantom-tracks-nx",
+    "nro_name": "ph-recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Eladerino/phantom-tracks-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

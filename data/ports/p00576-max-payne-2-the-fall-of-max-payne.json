@@ -1,0 +1,80 @@
+{
+  "id": "port-max-payne-2-the-fall-of-max-payne",
+  "title": "Max Payne 2: The Fall of Max Payne",
+  "group": "Rockstar Games",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "The author reports the game complete and played through by hand, every level at 60 FPS in handheld (deko3d, 1280×720). Updated to v1.0.2 on 28 Nov 2026, faster frames and a clock-manager fix.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-max-payne-2-the-fall-of-max-payne.webp",
+  "added": "2026-11-25",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/maafeu/MPayne2-nx"
+  ],
+  "author": "maafeu (MPayne2-nx)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.2, 28 Nov 2026, release ships a prebuilt NRO asset",
+  "first_release": "2026-11-25",
+  "latest_release": "2026-11-28",
+  "stars": 12,
+  "port": {
+    "pid": "p00576",
+    "repo": "maafeu/MPayne2-nx",
+    "url": "https://github.com/maafeu/MPayne2-nx",
+    "host": "github",
+    "author": "maafeu",
+    "version": "v1.0.2",
+    "released": "2026-11-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MPayne2-nx",
+    "nro_name": "MPayne2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (maafeu/MPayne2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/maafeu/MPayne2-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Max Payne 2 - The Fall of Max Payne (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

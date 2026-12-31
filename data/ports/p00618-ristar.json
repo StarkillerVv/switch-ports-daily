@@ -1,0 +1,52 @@
+{
+  "id": "port-ristar",
+  "title": "Ristar",
+  "group": "Sega",
+  "console": "genesis",
+  "original": "Genesis / Mega Drive, 1995",
+  "genre": "Platformer",
+  "description": "release ships Ristar_nx.nro; true 16:9 widescreen, save states and filters · own ROM required · GitHub scrub find",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ristar.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-19",
+  "source_links": [
+    "https://github.com/simplePsyduck/Ristar_nx"
+  ],
+  "author": "simplePsyduck",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "beta-v1, 17 Nov 2026",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-17",
+  "stars": 2,
+  "port": {
+    "pid": "p00618",
+    "repo": "simplePsyduck/Ristar_nx",
+    "url": "https://github.com/simplePsyduck/Ristar_nx",
+    "host": "github",
+    "author": "simplePsyduck",
+    "released": "2026-11-17",
+    "is_main": true,
+    "asset_hint": "Ristar_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "game runs in true 16:9 widescreen and users can play either ROM version"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Ristar_nx",
+    "nro_name": "Ristar_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/Ristar_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

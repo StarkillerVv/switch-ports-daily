@@ -1,0 +1,52 @@
+{
+  "id": "port-pewdiepie-legend-of-brofist",
+  "title": "PewDiePie: Legend of Brofist",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2015",
+  "genre": "Platformer",
+  "description": "Android port. Needs your own ARM64 APK (game version 1.4.6).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pewdiepie-legend-of-brofist.webp",
+  "added": "2026-11-19",
+  "updated": "2026-11-18",
+  "source_links": [
+    "https://github.com/xflipperkast/PewDiePie_NX"
+  ],
+  "author": "xflipperkast (PewDiePie_NX)",
+  "status_full": "Released",
+  "method": "Android port",
+  "switch_release": "v1.0.2, 18 Nov 2026, release ships pewdiepie_nx.nro",
+  "first_release": "2026-11-11",
+  "latest_release": "2026-11-18",
+  "stars": 3,
+  "port": {
+    "pid": "p01004",
+    "repo": "xflipperkast/PewDiePie_NX",
+    "url": "https://github.com/xflipperkast/PewDiePie_NX",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.0.2",
+    "released": "2026-11-18",
+    "is_main": true,
+    "asset_hint": "pewdiepie_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/PewDiePie_NX",
+    "nro_name": "pewdiepie_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/PewDiePie_NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "port-drill-dozer",
+  "title": "Drill Dozer",
+  "group": "Nintendo",
+  "console": "gba",
+  "original": "Game Boy Advance, 2005",
+  "genre": "Platformer",
+  "genre2": "Action",
+  "description": "An unofficial native recompilation of the GBA game for Switch with deko3d, true 16:9 and a 3D voxel mode. Per its README, measurements cover 18 minutes of play on a docked Switch at 1080p in voxel mode at a fluid 60 fps, with 720p handheld; known issues are minor. Your own copy of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-drill-dozer.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/lemasterxar5/re-dozer"
+  ],
+  "author": "lemasterxar5 (re-dozer)",
+  "status_full": "Playable",
+  "method": "Native recompilation",
+  "switch_release": "1.0.0, 28 Dec 2026, Playable; the release ships re-dozer.zip",
+  "first_release": "2026-12-28",
+  "latest_release": "2026-12-28",
+  "stars": 3,
+  "port": {
+    "pid": "p00406",
+    "repo": "lemasterxar5/re-dozer",
+    "url": "https://github.com/lemasterxar5/re-dozer",
+    "host": "github",
+    "author": "lemasterxar5",
+    "version": "1.0.0",
+    "released": "2026-12-28",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Playable at full release 1.0.0: measured fluid 60 fps over 18 minutes of play on a docked Switch at 1080p"
+  }
+}

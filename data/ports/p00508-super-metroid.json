@@ -1,0 +1,35 @@
+{
+  "id": "port-super-metroid",
+  "title": "Super Metroid",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES, 1994",
+  "genre": "Action",
+  "description": "listed as WIP, completeness unverified\n\nAlso listed WIP / pre-release in GameBrew, no completable build verified.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-metroid.webp",
+  "updated": "2026-11-29",
+  "source_links": [
+    "https://github.com/snesrev/sm",
+    "https://github.com/JhondyDario/greeny-ports"
+  ],
+  "author": "snesrev, Lywx",
+  "status_full": "WIP",
+  "method": "Decompilation (snesrev sm)",
+  "switch_release": "“wip”, 21 Mar 2023",
+  "first_release": "2023-03-05",
+  "stars": 568,
+  "port": {
+    "pid": "p00508",
+    "repo": "snesrev/sm",
+    "url": "https://github.com/snesrev/sm",
+    "host": "github",
+    "author": "snesrev",
+    "released": "2023-03-21",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable via Greeny Ports: its releases ship sm-greeny.zip as a ready-to-play build, extract to sdmc:/switch/sm/ with your own sm.smc ROM."
+  }
+}

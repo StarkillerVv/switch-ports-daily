@@ -1,0 +1,48 @@
+{
+  "id": "port-kens-labyrinth",
+  "title": "Ken's Labyrinth",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kens-labyrinth.webp",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/sacredbanana/lab3d-sdl"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "v4.4.1, 4 Dec 2026",
+  "first_release": "2019-06-16",
+  "latest_release": "2026-12-04",
+  "stars": 28,
+  "port": {
+    "pid": "p01243",
+    "repo": "sacredbanana/lab3d-sdl",
+    "url": "https://github.com/sacredbanana/lab3d-sdl",
+    "host": "github",
+    "author": "sacredbanana",
+    "version": "v4.4.1",
+    "released": "2026-12-04",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v4.4.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lab3d-sdl",
+    "nro_name": "lab3d-sdl.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sacredbanana/lab3d-sdl)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

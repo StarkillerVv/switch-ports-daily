@@ -1,0 +1,53 @@
+{
+  "id": "port-mercenaries-2-world-in-flames",
+  "title": "Mercenaries 2: World in Flames",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Static recompilation of the Xbox 360 version (ReXGlue) with a custom Vulkan renderer. Own Xbox 360 copy required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mercenaries-2-world-in-flames.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/penettrator/Mercenaries2-NX"
+  ],
+  "author": "penettrator (Mercenaries2-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.3.0 prerelease, 10 Dec 2026; latest full release v0.2.0, 6 Nov 2026, shipped mercenaries2.nro",
+  "first_release": "2026-10-10",
+  "latest_release": "2026-12-10",
+  "stars": 9,
+  "port": {
+    "pid": "p00243",
+    "repo": "penettrator/Mercenaries2-NX",
+    "url": "https://github.com/penettrator/Mercenaries2-NX",
+    "host": "github",
+    "author": "penettrator",
+    "version": "v0.3.0",
+    "released": "2026-12-10",
+    "is_main": true,
+    "asset_hint": "mercenaries2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Preview release v0.3.0 (10 Dec 2026) ships a ready Switch package and forwarder; its notes describe fixes verified in an in-game location and a texture flash observed in normal play on Switch."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Mercenaries2",
+    "nro_name": "mercenaries2.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/penettrator/Mercenaries2-NX). Folder corrected sdmc:/switch/Mercenaries2-NX -> sdmc:/switch/Mercenaries2."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

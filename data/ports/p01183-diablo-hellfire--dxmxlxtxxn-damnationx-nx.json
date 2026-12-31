@@ -1,0 +1,34 @@
+{
+  "id": "port-diablo-hellfire",
+  "title": "Diablo: Hellfire",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "RPG",
+  "genre2": "Action",
+  "multiplayer": "online",
+  "description": "Expansion, covered by the DevilutionX port (see the Diablo card).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-diablo-hellfire.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/diasurgical/DevilutionX",
+    "https://github.com/dxmxlxtxxn/damnationx-nx"
+  ],
+  "author": "diasurgical (DevilutionX)",
+  "status_full": "Released",
+  "method": "Source port · DevilutionX",
+  "switch_release": "DevilutionX v1.5.5, 30 Oct 2025",
+  "first_release": "2018-08-02",
+  "latest_release": "2025-10-30",
+  "port": {
+    "pid": "p01183",
+    "repo": "dxmxlxtxxn/damnationx-nx",
+    "url": "https://github.com/dxmxlxtxxn/damnationx-nx",
+    "host": "github",
+    "author": "dxmxlxtxxn",
+    "version": "v0.1.0",
+    "label": "Early",
+    "released": "2026-12-08",
+    "asset_hint": "damnationx-nx-0.1.0.nro"
+  }
+}

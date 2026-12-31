@@ -1,0 +1,78 @@
+{
+  "id": "port-super-mario-kart",
+  "title": "Super Mario Kart",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES, 1992",
+  "genre": "Racing",
+  "multiplayer": "local",
+  "description": "Native libnx port with true 16:9 widescreen, a locked 60 FPS, 2-player split-screen and save states. Needs your own SNES ROM.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-kart.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/Niecks90/supermk-nx",
+    "https://github.com/sylvyrbullyt/smk-nx"
+  ],
+  "author": "Niecks90 (supermk-nx)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.2.1, 13 Dec 2026, release ships smk-nx.nro",
+  "first_release": "2026-11-29",
+  "latest_release": "2026-12-13",
+  "stars": 4,
+  "port": {
+    "pid": "p00499",
+    "repo": "Niecks90/supermk-nx",
+    "url": "https://github.com/Niecks90/supermk-nx",
+    "host": "github",
+    "author": "Niecks90",
+    "version": "v0.2.1",
+    "released": "2026-12-13",
+    "is_main": true,
+    "asset_hint": "smk-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "locked 60 FPS with 2 player split screen and save states"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/smk-nx",
+    "nro_name": "smk-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Niecks90/supermk-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Niecks90/supermk-nx). Folder corrected sdmc:/switch/supermk-nx -> sdmc:/switch/smk-nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

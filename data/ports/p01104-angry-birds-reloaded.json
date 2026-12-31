@@ -1,0 +1,71 @@
+{
+  "id": "port-angry-birds-reloaded",
+  "title": "Angry Birds Reloaded",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-reloaded.webp",
+  "updated": "2026-08-31",
+  "source_links": [
+    "https://github.com/aks796/abreloaded_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "v1.0.0, 31 Aug 2026, release ships abreloaded.zip",
+  "first_release": "2026-08-31",
+  "latest_release": "2026-08-31",
+  "stars": 4,
+  "port": {
+    "pid": "p01104",
+    "repo": "aks796/abreloaded_nx",
+    "url": "https://github.com/aks796/abreloaded_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.0",
+    "released": "2026-08-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/abreloaded",
+    "nro_name": "abreloaded_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/abreloaded_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/abreloaded_nx). Folder corrected sdmc:/switch/abreloaded_nx -> sdmc:/switch/abreloaded."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

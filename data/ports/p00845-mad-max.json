@@ -1,0 +1,35 @@
+{
+  "id": "port-mad-max",
+  "title": "Mad Max",
+  "group": "Warner Bros. Games",
+  "console": "ps4",
+  "original": "PlayStation 4, 2015",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "A static recompilation of the PS4 original for Switch. No compiled NRO or NSP is included: the README documents running the recompiler against your own PS4 eboot and modules, building the shaders, then linking the NRO with the Switch build scripts. Its status table says boot, the intro video and menus work on real Switch hardware, and cutscenes and early Wasteland gameplay are playable in tested early areas, while later areas still need shader collection. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mad-max.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/YottaImoto/MAD-MAX-NX"
+  ],
+  "author": "YottaImoto (MAD-MAX-NX)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; the documented flow recompiles your own PS4 copy (CUSA00054 v1.04) and links mad-max-nx.nro",
+  "stars": 3,
+  "port": {
+    "pid": "p00845",
+    "repo": "YottaImoto/MAD-MAX-NX",
+    "url": "https://github.com/YottaImoto/MAD-MAX-NX",
+    "host": "github",
+    "author": "YottaImoto",
+    "is_main": true,
+    "asset_hint": "mad-max-nx.nro",
+    "format": "build"
+  },
+  "files": {
+    "hub_worthy": "not-worthy",
+    "hub_note": "No public build; the README status table says boot, intro video and menus work on real hardware and early Wasteland gameplay is playable in tested early areas, later areas still need shader collection"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "port-invizimals-the-lost-kingdom",
+  "title": "Invizimals: The Lost Kingdom",
+  "group": "Sony / PlayStation",
+  "console": "ps3",
+  "original": "PS3, 2013",
+  "genre": "Adventure",
+  "genre2": "Action",
+  "description": "A static recompilation of the PlayStation 3 game. Per its README the Switch build runs at a fairly stable 30 fps at 720p in handheld and docked, all 29 levels load and draw, and battles were tried in every arena; the author says it should be fully playable but has not played it start to finish. Development freezes were traced to the port raising the memory clock, which it no longer does. Your own European disc and PS3 firmware files are required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-invizimals-the-lost-kingdom.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/WarriorCrystal/InvizimalsTLKNX"
+  ],
+  "author": "WarriorCrystal (InvizimalsTLKNX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1, 27 Dec 2026, Playable, Build it yourself; the releases carry no files, you build the program from your own European disc (BLES00000) and PS3 firmware files",
+  "first_release": "2026-12-27",
+  "latest_release": "2026-12-27",
+  "stars": 1,
+  "port": {
+    "pid": "p00708",
+    "repo": "WarriorCrystal/InvizimalsTLKNX",
+    "url": "https://github.com/WarriorCrystal/InvizimalsTLKNX",
+    "host": "github",
+    "author": "WarriorCrystal",
+    "version": "v1.0.1",
+    "released": "2026-12-27",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1; the README reports a fairly stable 30 fps at 720p handheld and docked, all 29 levels load and draw and battles were tried in every arena; not yet played start to finish"
+  }
+}

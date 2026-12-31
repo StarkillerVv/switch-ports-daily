@@ -1,0 +1,45 @@
+{
+  "id": "port-chicken-gun",
+  "title": "Chicken Gun",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2019",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "playable": true,
+  "description": "Switch adaptation of the mobile shooter Chicken Gun, based on a decompilation of the 1.2.6 Android build. Online crossplay with Android players on the same version works.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-chicken-gun.webp",
+  "added": "2026-12-11",
+  "source_links": [
+    "https://nonogamer9-youtube.itch.io/chicken-gun-nintendo-switch-port"
+  ],
+  "author": "nonogamer9",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.9.0 (per GameBrew)",
+  "port": {
+    "pid": "p00885",
+    "url": "https://nonogamer9-youtube.itch.io/chicken-gun-nintendo-switch-port",
+    "host": "itch.io",
+    "version": "v1.9.0",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.9.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/chicken_gun",
+    "nro_name": "chicken_gun.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://nonogamer9-youtube.itch.io/chicken-gun-nintendo-switch-port)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

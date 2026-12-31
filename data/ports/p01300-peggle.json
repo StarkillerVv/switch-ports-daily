@@ -1,0 +1,50 @@
+{
+  "id": "port-peggle",
+  "title": "Peggle",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Puzzle",
+  "description": "Listed among the many XBLA/puzzle recomp titles.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-peggle.webp",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/peggle1-nx"
+  ],
+  "author": "ChanseyIsTheBest",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.3, 25 Nov 2026",
+  "first_release": "2026-10-21",
+  "latest_release": "2026-11-25",
+  "stars": 9,
+  "port": {
+    "pid": "p01300",
+    "repo": "ChanseyIsTheBest/peggle1-nx",
+    "url": "https://github.com/ChanseyIsTheBest/peggle1-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.3",
+    "released": "2026-11-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/peggle1-nx",
+    "nro_name": "peggle1.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/peggle1-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

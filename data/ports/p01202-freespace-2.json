@@ -1,0 +1,49 @@
+{
+  "id": "port-freespace-2",
+  "title": "FreeSpace 2",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1999",
+  "genre": "Simulation",
+  "genre2": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-freespace-2.webp",
+  "updated": "2026-06-29",
+  "source_links": [
+    "https://github.com/NaGaa95/freespace2_nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "FreeSpace 2 Open",
+  "switch_release": "v1.0.1, 28 Jun 2026",
+  "first_release": "2026-06-28",
+  "latest_release": "2026-06-29",
+  "stars": 5,
+  "port": {
+    "pid": "p01202",
+    "repo": "NaGaa95/freespace2_nx",
+    "url": "https://github.com/NaGaa95/freespace2_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.1",
+    "released": "2026-06-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/freespace2_nx",
+    "nro_name": "freespace2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/freespace2_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-the-powder-toy",
+  "title": "The Powder Toy",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2008",
+  "genre": "Simulation",
+  "description": "Source port of the falling-sand physics sandbox. The release ships powder-nx_v1.0.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-powder-toy.webp",
+  "added": "2026-12-08",
+  "updated": "2019-09-25",
+  "source_links": [
+    "https://github.com/VelocityRa/powder-nx"
+  ],
+  "author": "VelocityRa (powder-nx)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v1.0, 15 Sep 2019",
+  "first_release": "2019-09-15",
+  "latest_release": "2019-09-15",
+  "stars": 15,
+  "port": {
+    "pid": "p01013",
+    "repo": "VelocityRa/powder-nx",
+    "url": "https://github.com/VelocityRa/powder-nx",
+    "host": "github",
+    "author": "VelocityRa",
+    "version": "v1.0",
+    "released": "2019-09-15",
+    "is_main": true,
+    "asset_hint": "powder-nx_v1.0.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/powder-nx",
+    "nro_name": "powder-nx_v1.0.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (VelocityRa/powder-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

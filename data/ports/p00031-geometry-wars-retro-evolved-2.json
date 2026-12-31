@@ -1,0 +1,37 @@
+{
+  "id": "port-geometry-wars-retro-evolved-2",
+  "title": "Geometry Wars: Retro Evolved 2",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Shooter",
+  "genre2": "Action",
+  "playable": true,
+  "description": "A native Switch build of the XBLA twin-stick shooter, forked from techknight/geow2. Per the README all six modes, the front end and local multiplayer up to 4 players play exactly as the console version, at 60 fps, 720p handheld and 1080p docked. The zip holds the prebuilt NRO; a bundled PC tool extracts the data folder from your own XBLA copy. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-geometry-wars-retro-evolved-2.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Theonesabove/geow2-switch"
+  ],
+  "author": "Theonesabove (geow2-switch)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "switch-1.0.0, 30 Dec 2026, Playable; the release ships geow2-switch-1.0.0.zip with the prebuilt NRO, the data folder is built on PC from your own XBLA copy",
+  "first_release": "2026-12-30",
+  "latest_release": "2026-12-30",
+  "stars": 2,
+  "port": {
+    "pid": "p00031",
+    "repo": "Theonesabove/geow2-switch",
+    "url": "https://github.com/Theonesabove/geow2-switch",
+    "host": "github",
+    "author": "Theonesabove",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release switch-1.0.0 ships a prebuilt NRO package; all six modes, the front end and local multiplayer up to 4 players play as the console version at 60 fps per the README"
+  }
+}

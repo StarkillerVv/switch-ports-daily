@@ -1,0 +1,52 @@
+{
+  "id": "port-humbug",
+  "title": "Humbug",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2020",
+  "genre": "Puzzle",
+  "description": "Switch wrapper for the sliding puzzle game Humbug. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-humbug.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-06",
+  "source_links": [
+    "https://github.com/Zumoly/Humbug-NX"
+  ],
+  "author": "Zumoly (Humbug-NX)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 6 Nov 2026",
+  "first_release": "2026-11-06",
+  "latest_release": "2026-11-06",
+  "stars": 2,
+  "port": {
+    "pid": "p00950",
+    "repo": "Zumoly/Humbug-NX",
+    "url": "https://github.com/Zumoly/Humbug-NX",
+    "host": "github",
+    "author": "Zumoly",
+    "version": "v0.1.0",
+    "released": "2026-11-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "tested on a Switch and works on Atmosphere with sphaira"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Humbug-NX",
+    "nro_name": "humbug_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Zumoly/Humbug-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Zumoly/Humbug-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

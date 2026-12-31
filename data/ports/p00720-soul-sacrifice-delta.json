@@ -1,0 +1,39 @@
+{
+  "id": "port-soul-sacrifice-delta",
+  "title": "Soul Sacrifice Delta",
+  "group": "Sony / PlayStation",
+  "console": "vita",
+  "original": "PS Vita, 2014",
+  "genre": "Action",
+  "genre2": "RPG",
+  "description": "A native Switch 1 static recompilation of the Vita action RPG, drawn with deko3d at 60 fps, 720p handheld and 1080p docked, with a bilingual on-screen menu. The README carries real console captures of the title screen and the in-game menus. Your own Vita copy (PCSD00079) is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-soul-sacrifice-delta.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/Solari0225/SoulSacrificeDelta-Switch"
+  ],
+  "author": "Solari0225 (SoulSacrificeDelta-Switch)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.4.3, 26 Dec 2026, Playable, Build it yourself; the release ships the cross-platform Builder Kit, which builds the game from your own Vita copy",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-26",
+  "stars": 1,
+  "port": {
+    "pid": "p00720",
+    "repo": "Solari0225/SoulSacrificeDelta-Switch",
+    "url": "https://github.com/Solari0225/SoulSacrificeDelta-Switch",
+    "host": "github",
+    "author": "Solari0225",
+    "version": "v1.4.3",
+    "released": "2026-12-26",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4.3, Playable"
+  }
+}

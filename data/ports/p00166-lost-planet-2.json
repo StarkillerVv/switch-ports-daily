@@ -1,0 +1,50 @@
+{
+  "id": "port-lost-planet-2",
+  "title": "Lost Planet 2",
+  "group": "Capcom",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Shooter",
+  "description": "Xbox 360 static recompilation. Campaign chapter 1 has been played to the end on Switch; later parts are untested. Your own Xbox 360 copy is required. V1.0.2 (21 Dec 2026) is the first public release; a full playthrough has not been verified, so the completable flag is not set. Update, v1.2.2 (29 Dec 2026): fixes two-Switch room joins (both players need v1.2.2, a full join is not yet confirmed end to end) and a crash on opening the game without internet, tested on Switch.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lost-planet-2.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/ramonDias07/LP2-nx"
+  ],
+  "author": "ramonDias07 (LP2-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.2.2, 29 Dec 2026",
+  "first_release": "2026-12-21",
+  "latest_release": "2026-12-29",
+  "stars": 3,
+  "port": {
+    "pid": "p00166",
+    "repo": "ramonDias07/LP2-nx",
+    "url": "https://github.com/ramonDias07/LP2-nx",
+    "host": "github",
+    "author": "ramonDias07",
+    "version": "v1.2.2",
+    "released": "2026-12-29",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/LP2-nx",
+    "nro_name": "LP2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ramonDias07/LP2-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

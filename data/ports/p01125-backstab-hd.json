@@ -1,0 +1,51 @@
+{
+  "id": "port-backstab-hd",
+  "title": "Backstab HD",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2011",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Android-.so loader (AArch32), unverified / WIP: no releases yet; its README claims 1080p/30 FPS and full controller support, status experimental.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-backstab-hd.webp",
+  "added": "2026-12-08",
+  "updated": "2026-11-20",
+  "source_links": [
+    "https://github.com/LeventeHogger/backstab-nx"
+  ],
+  "author": "LeventeHogger (backstab-nx)",
+  "status_full": "WIP",
+  "status_note": "unverified",
+  "method": "Android-.so loader",
+  "switch_release": "WIP, Nov 2026, source-build only, no releases yet",
+  "first_release": "2026-11-18",
+  "stars": 2,
+  "port": {
+    "pid": "p01125",
+    "repo": "LeventeHogger/backstab-nx",
+    "url": "https://github.com/LeventeHogger/backstab-nx",
+    "host": "github",
+    "author": "LeventeHogger",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Not playable on Switch yet: the repo has no releases at all, and its README status table says playable only in the Eden emulator with real Switch hardware still untested (last commit 20 Nov 2026)."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/backstab",
+    "nro_name": "backstab-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (LeventeHogger/backstab-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/LeventeHogger/backstab-nx). Folder corrected sdmc:/switch/backstab-nx -> sdmc:/switch/backstab."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

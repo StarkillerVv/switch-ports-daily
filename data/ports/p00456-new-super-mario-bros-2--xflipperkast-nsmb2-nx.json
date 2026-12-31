@@ -1,0 +1,33 @@
+{
+  "id": "port-new-super-mario-bros-2",
+  "title": "New Super Mario Bros. 2",
+  "group": "Nintendo",
+  "console": "3ds",
+  "original": "Nintendo 3DS, 2012",
+  "genre": "Platformer",
+  "description": "A native Switch recompilation of the 3DS platformer. The v0.1.1 release ships nsmb2.nro as a loose asset next to the desktop builds. Per the README it runs at a locked native 60 fps at 1080p docked and 720p handheld on stock clocks via deko3d, with the full game, 2 player co-op and Coin Rush; those are author claims for now. Repo starred. Update, v0.1.2 (30 Dec 2026): two quick bumps the same day the port was listed (v0.1.1, then v0.1.2), each shipping nsmb2.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-new-super-mario-bros-2.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/starboard-nx/nsmb2-switch",
+    "https://github.com/xflipperkast/nsmb2_nx"
+  ],
+  "author": "starboard-nx (nsmb2-switch)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.2, 30 Dec 2026, Early; the release ships nsmb2.nro alongside the desktop builds, your own decrypted 3DS dump is required",
+  "first_release": "2026-12-30",
+  "latest_release": "2026-12-30",
+  "stars": 6,
+  "port": {
+    "pid": "p00456",
+    "repo": "xflipperkast/nsmb2_nx",
+    "url": "https://github.com/xflipperkast/nsmb2_nx",
+    "host": "github",
+    "author": "xflipperkast",
+    "label": "WIP",
+    "asset_hint": "nsmb2.nro",
+    "format": "build"
+  }
+}

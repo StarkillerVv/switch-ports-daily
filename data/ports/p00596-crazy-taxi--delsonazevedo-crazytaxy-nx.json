@@ -1,0 +1,32 @@
+{
+  "id": "port-crazy-taxi",
+  "title": "Crazy Taxi",
+  "group": "Sega",
+  "console": "dreamcast android",
+  "original": "Dreamcast",
+  "genre": "Racing",
+  "description": "V0.5.0 (prerelease), 4 Nov 2026, release ships CTDC-nx-0.5.0.zip. A native static recompilation of the Dreamcast original with the original soundtrack, not the mobile one: per its README, Arcade and Original modes play start to finish at 60 fps, at about 90% speed in the busiest scenes at stock clocks.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crazy-taxi.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/FurryLilManChild/CTDC-nx",
+    "https://github.com/delsonazevedo/crazytaxy_nx"
+  ],
+  "author": "FurryLilManChild (CTDC-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.0, 4 Nov 2026, release ships CTDC-nx-0.5.0.zip",
+  "first_release": "2026-11-04",
+  "latest_release": "2026-11-04",
+  "stars": 24,
+  "port": {
+    "pid": "p00596",
+    "repo": "delsonazevedo/crazytaxy_nx",
+    "url": "https://github.com/delsonazevedo/crazytaxy_nx",
+    "host": "github",
+    "author": "delsonazevedo",
+    "version": "v1.0.0",
+    "label": "Released",
+    "released": "2026-07-01"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "port-command-and-conquer-red-alert-3",
+  "title": "Command & Conquer: Red Alert 3",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Strategy",
+  "description": "A static recompilation of the Xbox 360 version of Red Alert 3 (ReXGlue, deko3d). The recompilation only matches the German 360 disc, so that version is required for the game data. The author reports the tutorial and skirmish playable at 30 FPS at stock clocks, 720p in handheld and 1080p docked in the latest test build. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-command-and-conquer-red-alert-3.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/Fishnoop/ra3-nx"
+  ],
+  "author": "Fishnoop (ra3-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.1, 25 Dec 2026, a source release with no assets (v1.0.1, 24 Dec 2026 shipped a prebuilt ra3-nx.nro)",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-25",
+  "stars": 2,
+  "port": {
+    "pid": "p00209",
+    "repo": "Fishnoop/ra3-nx",
+    "url": "https://github.com/Fishnoop/ra3-nx",
+    "host": "github",
+    "author": "Fishnoop",
+    "version": "v1.0.1",
+    "released": "2026-12-25",
+    "is_main": true,
+    "asset_hint": "ra3-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ra3-nx",
+    "nro_name": "ra3-nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Fishnoop/ra3-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

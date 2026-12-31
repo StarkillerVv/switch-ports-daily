@@ -1,0 +1,31 @@
+{
+  "id": "port-jewel-thief",
+  "title": "Jewel Thief",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2021",
+  "genre": "Puzzle",
+  "description": "SwitchGDX port of the LibGDX remake of Paul Ligeski's 1991 Jewel Thief; GameBrew-hosted download; ships an NRO.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jewel-thief.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/Jewel_Thief_Switch"
+  ],
+  "author": "TheLogicMaster",
+  "status_full": "Released",
+  "method": "SwitchGDX port",
+  "switch_release": "v2.0, 19 Jun 2022",
+  "port": {
+    "pid": "p00958",
+    "url": "https://www.gamebrew.org/wiki/Jewel_Thief_Switch",
+    "host": "gamebrew",
+    "version": "v2.0",
+    "released": "2022-06-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.0, Released"
+  }
+}

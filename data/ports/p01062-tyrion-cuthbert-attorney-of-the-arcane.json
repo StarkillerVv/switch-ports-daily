@@ -1,0 +1,46 @@
+{
+  "id": "port-tyrion-cuthbert-attorney-of-the-arcane",
+  "title": "Tyrion Cuthbert: Attorney of the Arcane",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2023",
+  "genre": "Visual Novel",
+  "genre2": "Adventure",
+  "description": "A Switch homebrew wrapper for the Unity (IL2CPP) game. Its README states it is not yet playable: black screen, crash on load. No releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tyrion-cuthbert-attorney-of-the-arcane.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/sukalibur9/aota_nx"
+  ],
+  "author": "sukalibur9 (aota_nx)",
+  "status_full": "WIP",
+  "method": "Homebrew wrapper · Unity (IL2CPP)",
+  "switch_release": "WIP, not yet playable (black screen, crash on load), no releases",
+  "stars": 2,
+  "port": {
+    "pid": "p01062",
+    "repo": "sukalibur9/aota_nx",
+    "url": "https://github.com/sukalibur9/aota_nx",
+    "host": "github",
+    "author": "sukalibur9",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "README says it cannot be played yet, with a black screen and a crash on load"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/aota_nx",
+    "nro_name": "aota_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (sukalibur9/aota_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

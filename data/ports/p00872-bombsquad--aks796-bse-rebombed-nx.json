@@ -1,0 +1,33 @@
+{
+  "id": "port-bombsquad",
+  "title": "BombSquad",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2014",
+  "genre": "Action",
+  "playable": true,
+  "description": "Switch loader for Eric Froemling's party game of mini games and bomb throwing. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bombsquad.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-07",
+  "source_links": [
+    "https://github.com/aks796/bombsquad_nx",
+    "https://github.com/aks796/bse_rebombed_nx"
+  ],
+  "author": "aks796 (bombsquad_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 7 Sep 2026",
+  "first_release": "2026-09-07",
+  "latest_release": "2026-09-07",
+  "stars": 8,
+  "port": {
+    "pid": "p00872",
+    "repo": "aks796/bse_rebombed_nx",
+    "url": "https://github.com/aks796/bse_rebombed_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.0",
+    "released": "2026-09-07"
+  }
+}

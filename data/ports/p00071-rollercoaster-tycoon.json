@@ -1,0 +1,36 @@
+{
+  "id": "port-rollercoaster-tycoon",
+  "title": "RollerCoaster Tycoon",
+  "group": "Atari",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Simulation",
+  "description": "A static recompilation of the original Xbox game with xboxrecomp. The repo carries the Switch build scripts and a Switch README documenting the build with devkitA64, libnx and switch-sdl2, and the release notes report verification on real Switch hardware with gameplay screenshots and no oracle divergences. Your own Xbox disc is required. A different game from RollerCoaster Tycoon 2, which is also in the catalogue. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rollercoaster-tycoon.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/victorgrodriguesm7/rct1-sw"
+  ],
+  "author": "victorgrodriguesm7 (rct1-sw)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.8.1, 29 Dec 2026, Early, Build it yourself; the release is source only, you build the NRO or NSP from your own Xbox disc",
+  "first_release": "2026-12-27",
+  "latest_release": "2026-12-29",
+  "stars": 2,
+  "port": {
+    "pid": "p00071",
+    "repo": "victorgrodriguesm7/rct1-sw",
+    "url": "https://github.com/victorgrodriguesm7/rct1-sw",
+    "host": "github",
+    "author": "victorgrodriguesm7",
+    "version": "v0.8.1",
+    "released": "2026-12-29",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Verified on real Switch hardware with gameplay screenshots, no frame rate or completable claim yet"
+  }
+}

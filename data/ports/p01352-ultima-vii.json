@@ -1,0 +1,49 @@
+{
+  "id": "port-ultima-vii",
+  "title": "Ultima VII",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1992",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ultima-vii.webp",
+  "updated": "2020-11-23",
+  "source_links": [
+    "https://github.com/capsterx-switch/exult"
+  ],
+  "author": "capsterx",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Exult engine",
+  "switch_release": "r1.5, 23 Nov 2020",
+  "first_release": "2020-11-15",
+  "latest_release": "2020-11-23",
+  "stars": 2,
+  "port": {
+    "pid": "p01352",
+    "repo": "capsterx-switch/exult",
+    "url": "https://github.com/capsterx-switch/exult",
+    "host": "github",
+    "author": "capsterx-switch",
+    "released": "2020-11-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/exult",
+    "nro_name": "exult.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (capsterx-switch/exult)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

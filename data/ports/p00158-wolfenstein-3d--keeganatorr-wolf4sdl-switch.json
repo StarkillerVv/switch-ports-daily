@@ -1,0 +1,30 @@
+{
+  "id": "port-wolfenstein-3d",
+  "title": "Wolfenstein 3D",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1992",
+  "genre": "Shooter",
+  "description": "Released, Wolf4SDL updated for modern devkitPro/SDL2; the release ships Wolf4SDL.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wolfenstein-3d.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Thorhax/Wolf4SDL-NX-Modern",
+    "https://github.com/keeganatorr/Wolf4SDL-Switch"
+  ],
+  "author": "Thorhax",
+  "status_full": "Released",
+  "method": "Wolf4SDL-NX-Modern",
+  "switch_release": "v2.2-nx, 8 Sep 2026",
+  "first_release": "2018-08-19",
+  "stars": 12,
+  "port": {
+    "pid": "p00158",
+    "repo": "keeganatorr/Wolf4SDL-Switch",
+    "url": "https://github.com/keeganatorr/Wolf4SDL-Switch",
+    "host": "github",
+    "author": "keeganatorr",
+    "version": "v1.0-beta",
+    "released": "2018-08-19"
+  }
+}

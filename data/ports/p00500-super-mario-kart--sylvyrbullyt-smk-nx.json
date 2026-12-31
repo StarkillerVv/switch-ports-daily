@@ -1,0 +1,35 @@
+{
+  "id": "port-super-mario-kart",
+  "title": "Super Mario Kart",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES, 1992",
+  "genre": "Racing",
+  "multiplayer": "local",
+  "description": "Native libnx port with true 16:9 widescreen, a locked 60 FPS, 2-player split-screen and save states. Needs your own SNES ROM.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-kart.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/Niecks90/supermk-nx",
+    "https://github.com/sylvyrbullyt/smk-nx"
+  ],
+  "author": "Niecks90 (supermk-nx)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.2.1, 13 Dec 2026, release ships smk-nx.nro",
+  "first_release": "2026-11-29",
+  "latest_release": "2026-12-13",
+  "stars": 4,
+  "port": {
+    "pid": "p00500",
+    "repo": "sylvyrbullyt/smk-nx",
+    "url": "https://github.com/sylvyrbullyt/smk-nx",
+    "host": "github",
+    "author": "sylvyrbullyt",
+    "version": "v1.0.0",
+    "label": "Playable",
+    "released": "2026-11-26",
+    "asset_hint": "smk.nro"
+  }
+}

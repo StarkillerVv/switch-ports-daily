@@ -1,0 +1,82 @@
+{
+  "id": "port-pure",
+  "title": "Pure",
+  "group": "Disney / LucasArts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Racing",
+  "description": "Work in progress port of Disney's ATV racer Pure; the release ships pure.nro. Own copy of the Xbox 360 game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pure.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/cznn999/pure-nx"
+  ],
+  "author": "cznn999 (pure-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.25, 12 Nov 2026",
+  "first_release": "2026-11-11",
+  "latest_release": "2026-11-12",
+  "stars": 8,
+  "port": {
+    "pid": "p00185",
+    "repo": "cznn999/pure-nx",
+    "url": "https://github.com/cznn999/pure-nx",
+    "host": "github",
+    "author": "cznn999",
+    "version": "v0.25",
+    "released": "2026-11-12",
+    "is_main": true,
+    "asset_hint": "pure.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "full races run, 25 to 30 FPS overclocked and slower at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pure-nx",
+    "nro_name": "pure.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cznn999/pure-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/cznn999/pure-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Pure (USA, Europe) (En,Fr,De,Es,It,Nl).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-ultimate-marvel-vs-capcom-3",
+  "title": "Ultimate Marvel vs. Capcom 3",
+  "group": "Capcom",
+  "console": "pc ps3 xbox360",
+  "original": "PC/Steam (orig. PS3/Xbox 360, 2011)",
+  "genre": "Fighting",
+  "playable": true,
+  "description": "Ships split 7z packages carrying the NRO and shaders. Its author tested on a Switch Lite and reports it runs at about 60 FPS most of the time, with a recommended-settings section for performance. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ultimate-marvel-vs-capcom-3.webp",
+  "added": "2026-11-23",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/woerldonz-pixel/UMVC3_NX",
+    "https://github.com/banid0y/umvc3-switch"
+  ],
+  "author": "woerldonz-pixel (UMVC3_NX, by Pixel1243)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Port",
+  "switch_release": "release 1.5, 13 Dec 2026, split 7z assets carry the NRO and shaders",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-12-13",
+  "stars": 41,
+  "port": {
+    "pid": "p00180",
+    "repo": "woerldonz-pixel/UMVC3_NX",
+    "url": "https://github.com/woerldonz-pixel/UMVC3_NX",
+    "host": "github",
+    "author": "woerldonz-pixel",
+    "released": "2026-12-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/umvc3-switch",
+    "nro_name": "umvc3-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (banid0y/umvc3-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

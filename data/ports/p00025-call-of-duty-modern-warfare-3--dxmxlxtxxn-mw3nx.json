@@ -1,0 +1,34 @@
+{
+  "id": "port-call-of-duty-modern-warfare-3",
+  "title": "Call of Duty: Modern Warfare 3",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "mw3-nx v1.0.2, 25 Dec 2026, ReXGlue static recompilation of the Xbox 360 version (TU24) with deko3d: singleplayer and Special Ops, plus offline multiplayer with Bot Warfare. Per its README, performance is typically 30-60 FPS on the Very Low preset, with heavy outdoor firefights benefiting from a 30 or 40 fps VSync cap. The release ships mw3-nx-v1.0.2.zip. Requires your own Xbox 360 copy + Title Update 24 (TU24).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-modern-warfare-3.webp",
+  "added": "2026-12-02",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/BanhMi93P/mw3-nx",
+    "https://github.com/dxmxlxtxxn/mw3nx"
+  ],
+  "author": "BanhMi93P (mw3-nx); second port dxmxlxtxxn (mw3nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.2, 25 Dec 2026; second port v0.2.1, 8 Dec 2026",
+  "first_release": "2026-12-01",
+  "latest_release": "2026-12-30",
+  "stars": 26,
+  "port": {
+    "pid": "p00025",
+    "repo": "dxmxlxtxxn/mw3nx",
+    "url": "https://github.com/dxmxlxtxxn/mw3nx",
+    "host": "github",
+    "author": "dxmxlxtxxn",
+    "version": "v0.2.3",
+    "label": "Early",
+    "released": "2026-12-30"
+  }
+}

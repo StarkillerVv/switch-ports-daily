@@ -1,0 +1,27 @@
+{
+  "id": "port-blood",
+  "title": "Blood",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "description": "WIP\n\nAlso listed WIP in GameBrew, no completable build verified.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-blood.webp",
+  "source_links": [
+    "https://github.com/alexart878/jfblood-switch"
+  ],
+  "author": "Jan200101",
+  "status_full": "WIP",
+  "method": "NXBlood (NBlood)",
+  "switch_release": "WIP, 5 Jun 2019",
+  "port": {
+    "pid": "p01139",
+    "released": "2019-06-05",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "The linked jfblood-switch repo's README is still the NBlood-Amiga text, with no releases and no statement that the Switch build runs, so the evidence is genuinely thin."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "port-earn-to-die",
+  "title": "Earn to Die",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android/Flash, 2012",
+  "genre": "Racing",
+  "description": "Android port of the first Earn to Die, the zombie-apocalypse driving game; Earn to Die 2 has its own entry below. The release is named v1.0.3; it is listed as Early pending a clear playability claim. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-earn-to-die.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/xflipperkast/earntodie_nx"
+  ],
+  "author": "xflipperkast (earntodie_nx)",
+  "status_full": "Early",
+  "method": "Android port",
+  "switch_release": "v1.0.3, 11 Nov 2026, release ships earntodie_nx.nro",
+  "first_release": "2026-11-11",
+  "latest_release": "2026-11-11",
+  "stars": 2,
+  "port": {
+    "pid": "p00910",
+    "repo": "xflipperkast/earntodie_nx",
+    "url": "https://github.com/xflipperkast/earntodie_nx",
+    "host": "github",
+    "author": "xflipperkast",
+    "released": "2026-11-11",
+    "is_main": true,
+    "asset_hint": "earntodie_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the only release note says v1.0.0 was too buggy and was skipped, and the README mixes in Earn to Die 2 build steps, so the repo gives no clear claim that the shipped v1.0.3 NRO actually plays."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/earntodie_nx",
+    "nro_name": "earntodie_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/earntodie_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xflipperkast/earntodie_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

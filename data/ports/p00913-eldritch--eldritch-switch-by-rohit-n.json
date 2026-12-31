@@ -1,0 +1,30 @@
+{
+  "id": "port-eldritch",
+  "title": "Eldritch",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2013",
+  "genre": "Action",
+  "genre2": "Horror",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-eldritch.webp",
+  "updated": "2022-01-29",
+  "source_links": [
+    "https://github.com/usineur/Eldritch",
+    "https://www.gamebrew.org/wiki/Eldritch_Switch_by_rohit-n"
+  ],
+  "author": "usineur",
+  "status_full": "Early",
+  "method": "Eldritch Reanimated",
+  "switch_release": "2019–2020",
+  "first_release": "2019-12-15",
+  "latest_release": "2019-12-15",
+  "stars": 11,
+  "port": {
+    "pid": "p00913",
+    "url": "https://www.gamebrew.org/wiki/Eldritch_Switch_by_rohit-n",
+    "host": "gamebrew",
+    "author": "rohit-n",
+    "version": "v0.0.1",
+    "released": "2020-03-29"
+  }
+}

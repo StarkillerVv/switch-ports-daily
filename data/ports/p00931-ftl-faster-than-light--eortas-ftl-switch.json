@@ -1,0 +1,30 @@
+{
+  "id": "port-ftl-faster-than-light",
+  "title": "FTL: Faster Than Light",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "genre2": "Simulation",
+  "playable": true,
+  "description": "iPad ARM64 host [AR].\n\nThaolia (FasterThanLight-nx), v1.0, 1 Dec 2026, a native Switch port of Project Wormhole, the open-source FTL engine (Kotlin transpiled to C++ with Clearwing VM); playable per the author; needs the ftl.dat from your own copy of the latest FTL version.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ftl-faster-than-light.webp",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/Thaolia/FasterThanLight-nx",
+    "https://github.com/eortas/FTL_switch"
+  ],
+  "status_full": "Released",
+  "method": "Android loader",
+  "first_release": "2026-12-01",
+  "latest_release": "2026-12-01",
+  "stars": 12,
+  "port": {
+    "pid": "p00931",
+    "repo": "eortas/FTL_switch",
+    "url": "https://github.com/eortas/FTL_switch",
+    "host": "github",
+    "author": "eortas",
+    "label": "WIP"
+  }
+}

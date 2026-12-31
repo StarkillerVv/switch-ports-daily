@@ -1,0 +1,51 @@
+{
+  "id": "port-phigros",
+  "title": "Phigros",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Rhythm",
+  "description": "Pigeon Games' free rhythm game, famous for its tilting, sliding judgement lines. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-phigros.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/phigros_nx",
+    "https://github.com/6eone6/phigros_nx_cn"
+  ],
+  "author": "ChanseyIsTheBest (phigros_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.3, 20 Aug 2026",
+  "first_release": "2026-08-13",
+  "latest_release": "2026-08-20",
+  "stars": 22,
+  "port": {
+    "pid": "p01005",
+    "repo": "ChanseyIsTheBest/phigros_nx",
+    "url": "https://github.com/ChanseyIsTheBest/phigros_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.3",
+    "released": "2026-08-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/phigros_nx",
+    "nro_name": "phigros_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/phigros_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

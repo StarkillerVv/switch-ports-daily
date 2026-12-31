@@ -1,0 +1,50 @@
+{
+  "id": "port-bejeweled-3",
+  "title": "Bejeweled 3",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Puzzle",
+  "description": "Listed among the many XBLA/puzzle recomp titles.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bejeweled-3.webp",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/bejeweled3-nx"
+  ],
+  "author": "ChanseyIsTheBest",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.2, 25 Nov 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-11-25",
+  "stars": 8,
+  "port": {
+    "pid": "p01132",
+    "repo": "ChanseyIsTheBest/bejeweled3-nx",
+    "url": "https://github.com/ChanseyIsTheBest/bejeweled3-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.2",
+    "released": "2026-11-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/bejeweled3-nx",
+    "nro_name": "bejeweled3.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/bejeweled3-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

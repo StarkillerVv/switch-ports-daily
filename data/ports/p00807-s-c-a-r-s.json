@@ -1,0 +1,34 @@
+{
+  "id": "port-s-c-a-r-s",
+  "title": "S.C.A.R.S.",
+  "group": "Ubisoft",
+  "console": "n64",
+  "original": "N64, 1998",
+  "genre": "Racing",
+  "description": "N64 static recomp source; build-switch.sh produces the Switch .nro (devkitA64, libnx, NXVK), with docs/SWITCH.md.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-s-c-a-r-s.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/vamidi/scars-n64recomp"
+  ],
+  "author": "vamidi (scars-n64recomp)",
+  "status_full": "WIP",
+  "method": "Static recompilation · N64Recomp",
+  "switch_release": "WIP, no release yet",
+  "first_release": "2026-11-25",
+  "stars": 3,
+  "port": {
+    "pid": "p00807",
+    "repo": "vamidi/scars-n64recomp",
+    "url": "https://github.com/vamidi/scars-n64recomp",
+    "host": "github",
+    "author": "vamidi",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed for Switch playability: evidence is thin because the README only claims playability on PC, while the Switch build is shown booting headless under the Eden emulator with the RT64/NXVK path and all console behaviour still pending hardware validation, and there is no release."
+  }
+}

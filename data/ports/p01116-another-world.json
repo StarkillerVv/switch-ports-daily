@@ -1,0 +1,47 @@
+{
+  "id": "port-another-world",
+  "title": "Another World",
+  "group": "Other publishers",
+  "console": "amiga pc",
+  "original": "Amiga/PC, 1991–95",
+  "genre": "Adventure",
+  "description": "Engine reimplementation (RAW).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-another-world.webp",
+  "updated": "2022-03-28",
+  "source_links": [
+    "https://github.com/usineur/rawgl"
+  ],
+  "author": "usineur / Cpasjuste et al.",
+  "status_full": "Released",
+  "method": "Engine reimplementation",
+  "switch_release": "2018–2021",
+  "first_release": "2018-05-27",
+  "latest_release": "2018-09-21",
+  "stars": 14,
+  "port": {
+    "pid": "p01116",
+    "repo": "usineur/rawgl",
+    "url": "https://github.com/usineur/rawgl",
+    "host": "github",
+    "author": "usineur",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rawgl",
+    "nro_name": "rawgl.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (usineur/rawgl)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

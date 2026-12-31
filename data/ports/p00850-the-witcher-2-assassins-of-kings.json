@@ -1,0 +1,81 @@
+{
+  "id": "port-the-witcher-2-assassins-of-kings",
+  "title": "The Witcher 2: Assassins of Kings",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Early. tw2de_nx: tutorial, prologue and start of Act 1 tested per its README, at 30 FPS at stock clocks in the tutorial. witcher2nx: build 0.1.32 reached the tutorial in an emulator build; its hardware figures come from an overclocked 8 GB-modded OLED, treat with caution; Disc 2 unsupported. The witcher2nx repository has since been deleted, so that port can no longer be verified. SwitchPorts catch-up (rows added 16 Nov 2026), each verified against its own repo. Update, 0.4.0 (30 Dec 2026): native audio functions, a bone pose and skinning rewrite, and more optimisation passes; still Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-witcher-2-assassins-of-kings.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/recomp-nx/tw2de_nx",
+    "https://github.com/v1ab1/witcher2nx"
+  ],
+  "author": "recomp-nx (tw2de_nx) and v1ab1 (witcher2nx), two separate Switch builds",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "0.4.0, 30 Dec 2026, Early",
+  "first_release": "2026-11-15",
+  "latest_release": "2026-12-30",
+  "stars": 24,
+  "port": {
+    "pid": "p00850",
+    "repo": "recomp-nx/tw2de_nx",
+    "url": "https://github.com/recomp-nx/tw2de_nx",
+    "host": "github",
+    "author": "recomp-nx",
+    "version": "0.4.0",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README says the game was confirmed fully playable, tutorial to start of Act 1 tested"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tw2de_nx",
+    "nro_name": "tw2de_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (recomp-nx/tw2de_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/recomp-nx/tw2de_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Witcher 2, The - Assassins of Kings - Enhanced Edition (USA) (En,Fr,Es) (Silver Box).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

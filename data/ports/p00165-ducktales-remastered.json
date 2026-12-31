@@ -1,0 +1,49 @@
+{
+  "id": "port-ducktales-remastered",
+  "title": "DuckTales Remastered",
+  "group": "Capcom",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ducktales-remastered.webp",
+  "updated": "2026-10-03",
+  "source_links": [
+    "https://github.com/Thorhax/Ducktales-NX"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v1.3.0, 3 Oct 2026",
+  "first_release": "2026-10-02",
+  "latest_release": "2026-10-03",
+  "stars": 6,
+  "port": {
+    "pid": "p00165",
+    "repo": "Thorhax/Ducktales-NX",
+    "url": "https://github.com/Thorhax/Ducktales-NX",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v1.3.0",
+    "released": "2026-10-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Ducktales-NX",
+    "nro_name": "ducktales_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/Ducktales-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/Ducktales-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

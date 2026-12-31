@@ -1,0 +1,48 @@
+{
+  "id": "port-genshin-impact",
+  "title": "Genshin Impact",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2020",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "An experimental wrapper that runs the Android client natively on Switch. It is verified on real hardware to reach the account login screen, and blocked after that by the game’s anti-cheat, so it is not a playable port. Build instructions are in the README, and there are no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-genshin-impact.webp",
+  "added": "2026-12-10",
+  "updated": "2026-09-29",
+  "source_links": [
+    "https://github.com/BanhMi93P/genshinimpact_nx"
+  ],
+  "author": "BanhMi93P (genshinimpact_nx)",
+  "status_full": "WIP",
+  "method": "Android wrapper",
+  "switch_release": "WIP, reaches the login screen on hardware, blocked by anti-cheat, no releases",
+  "first_release": "2026-12-08",
+  "stars": 2,
+  "port": {
+    "pid": "p01211",
+    "repo": "BanhMi93P/genshinimpact_nx",
+    "url": "https://github.com/BanhMi93P/genshinimpact_nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "reaches the login screen only and is blocked by anti-cheat after that"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/genshinimpact_nx",
+    "nro_name": "genshinimpact_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (BanhMi93P/genshinimpact_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

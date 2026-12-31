@@ -1,0 +1,51 @@
+{
+  "id": "port-crazy-taxi",
+  "title": "Crazy Taxi",
+  "group": "Sega",
+  "console": "dreamcast android",
+  "original": "Dreamcast",
+  "genre": "Racing",
+  "description": "V0.5.0 (prerelease), 4 Nov 2026, release ships CTDC-nx-0.5.0.zip. A native static recompilation of the Dreamcast original with the original soundtrack, not the mobile one: per its README, Arcade and Original modes play start to finish at 60 fps, at about 90% speed in the busiest scenes at stock clocks.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crazy-taxi.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/FurryLilManChild/CTDC-nx",
+    "https://github.com/delsonazevedo/crazytaxy_nx"
+  ],
+  "author": "FurryLilManChild (CTDC-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.0, 4 Nov 2026, release ships CTDC-nx-0.5.0.zip",
+  "first_release": "2026-11-04",
+  "latest_release": "2026-11-04",
+  "stars": 24,
+  "port": {
+    "pid": "p00595",
+    "repo": "FurryLilManChild/CTDC-nx",
+    "url": "https://github.com/FurryLilManChild/CTDC-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.0",
+    "released": "2026-11-04",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "New main FurryLilManChild/CTDC-nx v0.5.0, 4 Nov 2026, Dreamcast original plays start to finish at 60 FPS per the release notes"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/crazytaxi",
+    "nro_name": "crazytaxi_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/delsonazevedo/crazytaxy_nx). Folder corrected sdmc:/switch/crazytaxy_nx -> sdmc:/switch/crazytaxi."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

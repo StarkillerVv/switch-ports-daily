@@ -1,0 +1,50 @@
+{
+  "id": "port-ys-chronicles-1",
+  "title": "Ys Chronicles 1",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "RPG",
+  "genre2": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ys-chronicles-1.webp",
+  "updated": "2026-07-29",
+  "source_links": [
+    "https://github.com/DI4VOLO-dev/ys1x_nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 64-bit",
+  "switch_release": "v0.2, 29 Jul 2026",
+  "first_release": "2026-07-24",
+  "latest_release": "2026-07-29",
+  "stars": 7,
+  "port": {
+    "pid": "p01364",
+    "repo": "DI4VOLO-dev/ys1x_nx",
+    "url": "https://github.com/DI4VOLO-dev/ys1x_nx",
+    "host": "github",
+    "author": "DI4VOLO-dev",
+    "version": "v0.2",
+    "released": "2026-07-29",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "README known issues describe regular play with only minor input and font quirks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ys1x",
+    "nro_name": "ys1x_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (DI4VOLO-dev/ys1x_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/DI4VOLO-dev/ys1x_nx). Folder corrected sdmc:/switch/ys1x_nx -> sdmc:/switch/ys1x."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

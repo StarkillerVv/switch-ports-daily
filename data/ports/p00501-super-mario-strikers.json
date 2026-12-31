@@ -1,0 +1,62 @@
+{
+  "id": "port-super-mario-strikers",
+  "title": "Super Mario Strikers",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "Sports",
+  "multiplayer": "online",
+  "description": "Decomp port with rollback LAN/online (Switch↔PC desync noted [AR]).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-strikers.webp",
+  "updated": "2026-12-06",
+  "source_links": [
+    "https://github.com/new-coke/strikers"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Decompilation",
+  "switch_release": "new-coke/strikers v2.0.0, 9 Nov 2026",
+  "first_release": "2026-09-13",
+  "latest_release": "2026-11-09",
+  "stars": 451,
+  "port": {
+    "pid": "p00501",
+    "repo": "new-coke/strikers",
+    "url": "https://github.com/new-coke/strikers",
+    "host": "github",
+    "author": "new-coke",
+    "version": "v2.0.0",
+    "released": "2026-11-09",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/strikers",
+    "nro_name": "strikers.nro",
+    "required_files": [
+      "sdmc:/switch/strikers/G4QE01.iso"
+    ],
+    "required_identity": "G4QE01,G4QP01,G4QJ01",
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso",
+      ".gcm",
+      ".ciso",
+      ".rvz"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Super Mario Strikers (G4QE01/G4QP01/G4QJ01) .iso/.ciso in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

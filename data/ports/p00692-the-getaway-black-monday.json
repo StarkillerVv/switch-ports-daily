@@ -1,0 +1,36 @@
+{
+  "id": "port-the-getaway-black-monday",
+  "title": "The Getaway: Black Monday",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2004",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "A static recompilation of London Studio’s open-world London crime game for PS2, built to a Switch NRO from your own copy with the included kit. The gpu-15 build measures the night driving scene at 43 to 61 fps on a real Switch, and gpu-15.1 (26 Dec 2026) fixes the stop at the start of the first mission. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-getaway-black-monday.webp",
+  "added": "2026-12-25",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/VadimVF2312/getaway-black-monday-nx"
+  ],
+  "author": "VadimVF2312 (getaway-black-monday-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 25 Dec 2026, Early, Build it yourself; source and build kit only; the gpu-15 build measures night driving at 43 to 61 fps on console and gpu-15.1 (26 Dec 2026) fixes the stop at the start of the first mission",
+  "stars": 1,
+  "port": {
+    "pid": "p00692",
+    "repo": "VadimVF2312/getaway-black-monday-nx",
+    "url": "https://github.com/VadimVF2312/getaway-black-monday-nx",
+    "host": "github",
+    "author": "VadimVF2312",
+    "released": "2026-12-25",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Runs in gameplay on Switch: README build gpu-15 measures the night driving scene at 43 to 61 fps on console, and gpu-15.1 (2026-12-26) fixes the stop at the start of the first mission."
+  }
+}

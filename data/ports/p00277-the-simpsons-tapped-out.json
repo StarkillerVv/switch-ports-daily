@@ -1,0 +1,55 @@
+{
+  "id": "port-the-simpsons-tapped-out",
+  "title": "The Simpsons: Tapped Out",
+  "group": "Electronic Arts",
+  "console": "android",
+  "original": "Android",
+  "genre": "Simulation",
+  "genre2": "Strategy",
+  "description": "Native Android arm64 engine loader. Tested on a Switch OLED per its README, boot, town, touch/controller input, sound and saving all work, at 50–60 FPS handheld. Fully offline; video cutscenes are skipped. Needs your own APK (4.70.6 tested).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-simpsons-tapped-out.webp",
+  "added": "2026-11-21",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/neverlless/tsto-nx"
+  ],
+  "author": "neverlless (tsto-nx)",
+  "status_full": "Early",
+  "method": "Android engine loader · arm64",
+  "switch_release": "v0.1.0, 21 Nov 2026, release ships tsto-nx.nro",
+  "first_release": "2026-11-21",
+  "latest_release": "2026-11-21",
+  "stars": 5,
+  "port": {
+    "pid": "p00277",
+    "repo": "neverlless/tsto-nx",
+    "url": "https://github.com/neverlless/tsto-nx",
+    "host": "github",
+    "author": "neverlless",
+    "version": "v0.1.0",
+    "released": "2026-11-21",
+    "is_main": true,
+    "asset_hint": "tsto-nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "tested on a Switch OLED, boot, town, input, sound and saving all work at 50 to 60 FPS handheld"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tsto-nx",
+    "nro_name": "tsto-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (neverlless/tsto-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/neverlless/tsto-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

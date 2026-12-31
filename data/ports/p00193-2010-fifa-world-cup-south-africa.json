@@ -1,0 +1,45 @@
+{
+  "id": "port-2010-fifa-world-cup-south-africa",
+  "title": "2010 FIFA World Cup South Africa",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Sports",
+  "description": "Native Switch port of the Xbox 360 game via static recompilation, started 16 Dec 2026. The README milestone table has milestone 0 (repository base) done and milestone 1 (clean code generation) in progress, with milestones 2 to 9 pending, so there is no buildable game yet. No game files are included; a build will need your own legal disc copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-2010-fifa-world-cup-south-africa.webp",
+  "added": "2026-12-16",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/MisterARP/JabulaniNX"
+  ],
+  "author": "MisterARP (JabulaniNX)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "WIP, no releases yet; milestone 1 of 9 in progress, no buildable game yet",
+  "stars": 4,
+  "port": {
+    "pid": "p00193",
+    "repo": "MisterARP/JabulaniNX",
+    "url": "https://github.com/MisterARP/JabulaniNX",
+    "host": "github",
+    "author": "MisterARP",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README Beta 1 (25 Dec 2026) reports menus, walk-outs and matches running on a real Switch at stock clocks, averaging 54.3 FPS in matches on a Switch OLED in handheld mode."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/JabulaniNX",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/MisterARP/JabulaniNX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

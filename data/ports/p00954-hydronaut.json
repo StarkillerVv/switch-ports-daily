@@ -1,0 +1,31 @@
+{
+  "id": "port-hydronaut",
+  "title": "Hydronaut",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2017",
+  "genre": "Adventure",
+  "description": "GameMakerBuilder port of TERA14's Ludum Dare 40 game; GameBrew-hosted download.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hydronaut.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/Hydronaut_Switch"
+  ],
+  "author": "Markus95",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "v1.0, 13 Aug 2021",
+  "port": {
+    "pid": "p00954",
+    "url": "https://www.gamebrew.org/wiki/Hydronaut_Switch",
+    "host": "gamebrew",
+    "version": "v1.0",
+    "released": "2021-08-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  }
+}

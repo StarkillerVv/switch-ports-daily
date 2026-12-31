@@ -1,0 +1,49 @@
+{
+  "id": "port-spider-man-edge-of-time",
+  "title": "Spider-Man: Edge of Time",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Action",
+  "description": "Static PowerPC to AArch64 recompilation (ReXGlue, Plume/deko3d renderer). The README reports 25 to 30 FPS verified on a Switch Lite at 720p with the recommended overclock, dropping to about 15 to 17 FPS at stock handheld clocks in heavy scenes; overclock strongly recommended. Needs your own Xbox 360 copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spider-man-edge-of-time.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/boraeskicioglu/edge_of_time_nx"
+  ],
+  "author": "boraeskicioglu (edge_of_time_nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.0, 14 Dec 2026, release ships Spider-Man-Edge-of-Time-NX-v1.0.0-Switch.zip",
+  "first_release": "2026-12-14",
+  "latest_release": "2026-12-14",
+  "stars": 7,
+  "port": {
+    "pid": "p00049",
+    "repo": "boraeskicioglu/edge_of_time_nx",
+    "url": "https://github.com/boraeskicioglu/edge_of_time_nx",
+    "host": "github",
+    "author": "boraeskicioglu",
+    "version": "v1.0.0",
+    "released": "2026-12-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/edge_of_time_nx",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/boraeskicioglu/edge_of_time_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

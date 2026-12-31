@@ -1,0 +1,34 @@
+{
+  "id": "port-psychonauts",
+  "title": "Psychonauts",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2005",
+  "genre": "Platformer",
+  "genre2": "Adventure",
+  "description": "Static recompilation / native port. Needs your own Windows Steam copy of the game. Per its README, busy areas can drop below 30 FPS. A v0.5.9-test3 prerelease ran on 12 Dec 2026 before the v0.5.9 full release shipped on 14 Dec.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-psychonauts.webp",
+  "added": "2026-11-29",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/Ligux01/Psychonauts-nx",
+    "https://github.com/i3sey/PsychoSW"
+  ],
+  "author": "Ligux01 (Psychonauts-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation / native port",
+  "switch_release": "v0.5.9, 14 Dec 2026, release ships psychonauts-nx.nro",
+  "first_release": "2026-11-24",
+  "latest_release": "2026-12-14",
+  "stars": 17,
+  "port": {
+    "pid": "p01313",
+    "repo": "i3sey/PsychoSW",
+    "url": "https://github.com/i3sey/PsychoSW",
+    "host": "github",
+    "author": "i3sey",
+    "version": "v0.2.0",
+    "released": "2026-11-26",
+    "asset_hint": "Psychonauts.nro"
+  }
+}

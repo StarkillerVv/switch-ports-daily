@@ -1,0 +1,74 @@
+{
+  "id": "port-dantes-inferno",
+  "title": "Dante's Inferno",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dantes-inferno.webp",
+  "updated": "2026-11-06",
+  "source_links": [
+    "https://github.com/VasilkovND/dantes-inferno-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "Nov 2026",
+  "first_release": "2026-11-06",
+  "stars": 17,
+  "port": {
+    "pid": "p00210",
+    "repo": "VasilkovND/dantes-inferno-nx",
+    "url": "https://github.com/VasilkovND/dantes-inferno-nx",
+    "host": "github",
+    "author": "VasilkovND",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dantes-inferno-nx",
+    "nro_name": "dantes-inferno-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (VasilkovND/dantes-inferno-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/VasilkovND/dantes-inferno-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Dante's Inferno (USA, Europe) (En,Fr,Es).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

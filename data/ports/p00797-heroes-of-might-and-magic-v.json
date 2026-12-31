@@ -1,0 +1,56 @@
+{
+  "id": "port-heroes-of-might-and-magic-v",
+  "title": "Heroes of Might and Magic V",
+  "group": "Ubisoft",
+  "console": "pc",
+  "original": "PC, 2005",
+  "genre": "Strategy",
+  "genre2": "RPG",
+  "multiplayer": "lan",
+  "description": "Based on the pc_decomp_homm5 decompilation: the x86 code is recompiled to ARM with OpenGL ES rendering. You supply your own HoMM V 1.6 game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-of-might-and-magic-v.webp",
+  "added": "2026-12-05",
+  "updated": "2026-12-05",
+  "source_links": [
+    "https://github.com/davidka2261-ai/heroes5-switch"
+  ],
+  "author": "davidka2261-ai (heroes5-switch)",
+  "status_full": "Released",
+  "method": "Decompilation port",
+  "switch_release": "v1.0.0, 5 Dec 2026, release ships heroes5.nro",
+  "first_release": "2026-12-05",
+  "latest_release": "2026-12-05",
+  "stars": 4,
+  "port": {
+    "pid": "p00797",
+    "repo": "davidka2261-ai/heroes5-switch",
+    "url": "https://github.com/davidka2261-ai/heroes5-switch",
+    "host": "github",
+    "author": "davidka2261-ai",
+    "version": "v1.0.0",
+    "released": "2026-12-05",
+    "is_main": true,
+    "asset_hint": "heroes5.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/heroes5",
+    "nro_name": "heroes5.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (davidka2261-ai/heroes5-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/davidka2261-ai/heroes5-switch). Folder corrected sdmc:/switch/heroes5-switch -> sdmc:/switch/heroes5."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

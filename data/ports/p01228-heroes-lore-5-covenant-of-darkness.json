@@ -1,0 +1,54 @@
+{
+  "id": "port-heroes-lore-5-covenant-of-darkness",
+  "title": "Heroes Lore 5: Covenant of Darkness",
+  "group": "Other publishers",
+  "console": "mobile",
+  "original": "Mobile",
+  "genre": "RPG",
+  "description": "Static recompilation of the mobile action RPG. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-lore-5-covenant-of-darkness.webp",
+  "added": "2026-12-12",
+  "updated": "2026-10-21",
+  "source_links": [
+    "https://github.com/davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp"
+  ],
+  "author": "davidkalil10 (Heroes-Lore-5-Covenant-of-Darkness-Recomp)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.6, 21 Oct 2026, release ships heroes_lore_5.nro",
+  "first_release": "2026-10-20",
+  "latest_release": "2026-10-21",
+  "stars": 8,
+  "port": {
+    "pid": "p01228",
+    "repo": "davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
+    "url": "https://github.com/davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
+    "host": "github",
+    "author": "davidkalil10",
+    "version": "v1.1.6",
+    "released": "2026-10-21",
+    "is_main": true,
+    "asset_hint": "heroes_lore_5.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.6, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/heroes_lore_5",
+    "nro_name": "heroes_lore_5.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp). Folder corrected sdmc:/switch/Heroes-Lore-5-Covenant-of-Darkness-Recomp -> sdmc:/switch/heroes_lore_5."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

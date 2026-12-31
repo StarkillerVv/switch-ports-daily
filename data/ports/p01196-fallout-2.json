@@ -1,0 +1,48 @@
+{
+  "id": "port-fallout-2",
+  "title": "Fallout 2",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fallout-2.webp",
+  "updated": "2026-05-21",
+  "source_links": [
+    "https://github.com/ryandeering/fallout2-ce-switch"
+  ],
+  "author": "ryandeering",
+  "status_full": "Released",
+  "method": "Fallout 2 CE",
+  "switch_release": "v1.1.0/v1.1.1, Aug 2024 / May 2026",
+  "first_release": "2024-08-04",
+  "latest_release": "2026-05-21",
+  "stars": 41,
+  "port": {
+    "pid": "p01196",
+    "repo": "ryandeering/fallout2-ce-switch",
+    "url": "https://github.com/ryandeering/fallout2-ce-switch",
+    "host": "github",
+    "author": "ryandeering",
+    "version": "v1.1.1",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fallout2-ce-switch",
+    "nro_name": "fallout2-ce.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ryandeering/fallout2-ce-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

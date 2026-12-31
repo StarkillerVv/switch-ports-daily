@@ -1,0 +1,29 @@
+{
+  "id": "port-the-eye-of-typhoon",
+  "title": "The Eye Of Typhoon",
+  "group": "Other publishers",
+  "console": "neogeo",
+  "original": "Neo Geo, 1996",
+  "genre": "Fighting",
+  "description": "A reimplementation of the Neo Geo fighting game (the Tsunami edition, also known as Saiki), with move lists for its 12 characters. The Switch build is distributed through itch.io rather than a GitHub repo: download it there and place the NRO in the /switch folder. No Switch performance or playthrough report yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-eye-of-typhoon.webp",
+  "added": "2026-12-29",
+  "source_links": [
+    "https://ozzyouzo.itch.io/teot"
+  ],
+  "author": "ozzyOuzo",
+  "status_full": "Early",
+  "method": "Reimplementation",
+  "switch_release": "Beta, 6 Jul 2022, Early; the Switch build is an NRO distributed through the author itch.io page, placed in the /switch folder",
+  "port": {
+    "pid": "p01193",
+    "url": "https://ozzyouzo.itch.io/teot",
+    "host": "itch.io",
+    "author": "ozzyOuzo",
+    "released": "2022-07-06",
+    "is_main": true
+  },
+  "files": {
+    "hub_note": "Beta Switch build distributed through itch.io as an NRO for the /switch folder; a full fighting reimplementation with move lists for 12 characters, no Switch performance report yet"
+  }
+}

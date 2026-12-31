@@ -1,0 +1,26 @@
+{
+  "id": "port-starcraft-64",
+  "title": "StarCraft 64",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-starcraft-64.webp",
+  "source_links": [
+    "https://github.com/zqzhuhai-commits/StarCraft-switch",
+    "https://github.com/TheGabr0-AI/StarCraft64-NX"
+  ],
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.5.0",
+  "first_release": "2026-11-05",
+  "port": {
+    "pid": "p00482",
+    "version": "v1.5.0",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "The v1.5.0 line is sourced from SwitchPorts; no repo linked on the card carries it, so the main port build is unverified"
+  }
+}

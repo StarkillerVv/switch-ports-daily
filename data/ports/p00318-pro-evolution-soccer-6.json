@@ -1,0 +1,48 @@
+{
+  "id": "port-pro-evolution-soccer-6",
+  "title": "Pro Evolution Soccer 6",
+  "group": "Konami",
+  "console": "psp",
+  "original": "PSP, 2006",
+  "genre": "Sports",
+  "description": "Static recompilation (deko3d). Needs your own PSP ISO (ULES00476).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pro-evolution-soccer-6.webp",
+  "added": "2026-12-08",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/PES6-NX",
+    "https://github.com/minhthien711/PES6-NX"
+  ],
+  "author": "alexyt2021es (PES6-NX, GitLab)",
+  "status_full": "Released",
+  "method": "Static recompilation · deko3d",
+  "switch_release": "v1.0, 1 Dec 2026, GitLab package ships pes6-nx.nro",
+  "port": {
+    "pid": "p00318",
+    "url": "https://gitlab.com/alexyt2021es/PES6-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es",
+    "version": "v1.0",
+    "released": "2026-12-01",
+    "is_main": true,
+    "asset_hint": "pes6-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pro_evolution_soccer_6",
+    "nro_name": "pro_evolution_soccer_6.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://gitlab.com/alexyt2021es/PES6-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

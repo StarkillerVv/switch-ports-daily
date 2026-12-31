@@ -1,0 +1,34 @@
+{
+  "id": "port-pro-evolution-soccer-2013",
+  "title": "Pro Evolution Soccer 2013",
+  "group": "Konami",
+  "console": "pc",
+  "original": "PC, 2012",
+  "genre": "Sports",
+  "description": "Switch port of the PC version of PES 2013 running through FEX; the release ships pes13-fex.nro and an NSP. Own copy of the PC game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pro-evolution-soccer-2013.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/Ibnuard/pes13_nx",
+    "https://github.com/Erikssen04/pes13-nx"
+  ],
+  "author": "Ibnuard (pes13_nx)",
+  "status_full": "Early",
+  "method": "PC port · FEX",
+  "switch_release": "v0.4.2, 12 Oct 2026",
+  "first_release": "2026-09-30",
+  "latest_release": "2026-10-12",
+  "stars": 29,
+  "port": {
+    "pid": "p00321",
+    "repo": "Erikssen04/pes13-nx",
+    "url": "https://github.com/Erikssen04/pes13-nx",
+    "host": "github",
+    "author": "Erikssen04",
+    "version": "v1.0.2",
+    "label": "Released",
+    "released": "2026-12-16",
+    "format": "build"
+  }
+}

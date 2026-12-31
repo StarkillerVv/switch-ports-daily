@@ -1,0 +1,76 @@
+{
+  "id": "port-shadow-of-the-colossus",
+  "title": "Shadow of the Colossus",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2005",
+  "genre": "Adventure",
+  "genre2": "Open World",
+  "description": "Native recompilation port. Your own NTSC-U disc (SCUS-97472) required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shadow-of-the-colossus.webp",
+  "added": "2026-11-22",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/lemasterxar5/celosia-nx"
+  ],
+  "author": "lemasterxar5 (celosia-nx)",
+  "status_full": "Released",
+  "method": "Native recompilation",
+  "switch_release": "v0.5.0, 14 Dec 2026, released via its web installer, which builds a ZIP that always includes celosia_nx.nro",
+  "first_release": "2026-11-15",
+  "stars": 52,
+  "port": {
+    "pid": "p00717",
+    "repo": "lemasterxar5/celosia-nx",
+    "url": "https://github.com/lemasterxar5/celosia-nx",
+    "host": "github",
+    "author": "lemasterxar5",
+    "version": "v0.5.0",
+    "released": "2026-12-14",
+    "is_main": true,
+    "asset_hint": "celosia_nx.nro",
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v0.5.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/celosia_nx",
+    "nro_name": "celosia-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (lemasterxar5/celosia-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/lemasterxar5/celosia-nx). Folder corrected sdmc:/switch/celosia-nx -> sdmc:/switch/celosia_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

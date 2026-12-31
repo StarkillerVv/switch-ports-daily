@@ -1,0 +1,54 @@
+{
+  "id": "port-james-camerons-avatar",
+  "title": "James Cameron's Avatar",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android (Gameloft)",
+  "genre": "Action",
+  "description": "Android loader / native AArch32 wrapper, runs the 32-bit Android build's libavatar.so natively. Your own APK + data required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-james-camerons-avatar.webp",
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "source_links": [
+    "https://github.com/iqbalriz/avatar_nx"
+  ],
+  "author": "iqbalriz (avatar_nx)",
+  "status_full": "Early",
+  "method": "Android loader · native AArch32 wrapper",
+  "switch_release": "v0.1.0, 27 Nov 2026, release ships avatar_nx.nro",
+  "first_release": "2026-11-27",
+  "latest_release": "2026-11-27",
+  "stars": 3,
+  "port": {
+    "pid": "p01240",
+    "repo": "iqbalriz/avatar_nx",
+    "url": "https://github.com/iqbalriz/avatar_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-11-27",
+    "is_main": true,
+    "asset_hint": "avatar_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs at full native speed with graphics, sound, saves and touch and controller support"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/avatar_nx",
+    "nro_name": "avatar_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/avatar_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/avatar_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

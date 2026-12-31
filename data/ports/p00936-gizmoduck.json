@@ -1,0 +1,54 @@
+{
+  "id": "port-gizmoduck",
+  "title": "Gizmoduck",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2024",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Switch wrapper for the Android platformer Gizmoduck, a DuckTales inspired fan favourite built in Godot. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gizmoduck.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/Thorhax/Gizmoduck-NX-Modern",
+    "https://github.com/sklart/gizmoduck-switch"
+  ],
+  "author": "Thorhax (Gizmoduck-NX-Modern)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.1.8, 16 Sep 2026",
+  "first_release": "2026-09-16",
+  "latest_release": "2026-09-16",
+  "stars": 6,
+  "port": {
+    "pid": "p00936",
+    "repo": "Thorhax/Gizmoduck-NX-Modern",
+    "url": "https://github.com/Thorhax/Gizmoduck-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v1.1.8",
+    "released": "2026-09-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.8, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gizmoduck",
+    "nro_name": "gizmoduck_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/Gizmoduck-NX-Modern).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/Gizmoduck-NX-Modern). Folder corrected sdmc:/switch/Gizmoduck-NX-Modern -> sdmc:/switch/gizmoduck."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "port-3d-ultra-cool-pool",
+  "title": "3D Ultra Cool Pool",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1999",
+  "genre": "Sports",
+  "genre2": "Simulation",
+  "description": "A native Switch port of the Sierra and Dynamix pool game via static x86 to C++17 recompilation with SDL2 HLE. The release ships a prebuilt coolpool_nx.nro; install it under sdmc:/switch/coolpool/ with your own PC game files. The README shows screenshots from hardware, fullscreen 720p in handheld and 1080p docked, with full controls and touchscreen support. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-3d-ultra-cool-pool.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Bonanno1234/CoolPool-NX"
+  ],
+  "author": "Bonanno1234 (CoolPool-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.5, 28 Dec 2026, Playable; the release ships coolpool_nx.nro",
+  "first_release": "2026-12-28",
+  "latest_release": "2026-12-28",
+  "stars": 1,
+  "port": {
+    "pid": "p01083",
+    "repo": "Bonanno1234/CoolPool-NX",
+    "url": "https://github.com/Bonanno1234/CoolPool-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v1.0.5",
+    "released": "2026-12-28",
+    "is_main": true,
+    "asset_hint": "coolpool_nx.nro"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "v1.0.5 ships a prebuilt NRO with screenshots from hardware, fullscreen 720p handheld and 1080p docked; no completion or performance report yet"
+  }
+}

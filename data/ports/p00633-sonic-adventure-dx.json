@@ -1,0 +1,52 @@
+{
+  "id": "port-sonic-adventure-dx",
+  "title": "Sonic Adventure DX",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC, Steam version used",
+  "genre": "Platformer",
+  "description": "Runs using the Steam version of Sonic Adventure DX with BetterSADX. You supply your own game files. A separate entry from Sonic Adventure (Dreamcast) above.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-adventure-dx.webp",
+  "added": "2026-12-04",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/woerldonz-pixel/SonicADVDXNX"
+  ],
+  "author": "woerldonz-pixel (Pixel1243) (SonicADVDXNX)",
+  "status_full": "Released",
+  "method": "PC port · BetterSADX",
+  "switch_release": "v1.0, 3 Dec 2026, release ships SADX-NX.7z containing sadx.nro",
+  "first_release": "2026-12-03",
+  "latest_release": "2026-12-03",
+  "stars": 6,
+  "port": {
+    "pid": "p00633",
+    "repo": "woerldonz-pixel/SonicADVDXNX",
+    "url": "https://github.com/woerldonz-pixel/SonicADVDXNX",
+    "host": "github",
+    "author": "woerldonz-pixel",
+    "version": "v1.0",
+    "released": "2026-12-03",
+    "is_main": true,
+    "asset_hint": "sadx.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SonicADVDXNX",
+    "nro_name": "SonicADVDXNX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (woerldonz-pixel/SonicADVDXNX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

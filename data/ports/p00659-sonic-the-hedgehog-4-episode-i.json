@@ -1,0 +1,75 @@
+{
+  "id": "port-sonic-the-hedgehog-4-episode-i",
+  "title": "Sonic the Hedgehog 4: Episode I",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360 XBLA, 2010",
+  "genre": "Platformer",
+  "description": "Static recompilation, early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-the-hedgehog-4-episode-i.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/FurryLilManChild/S4ep1-nx"
+  ],
+  "author": "FurryLilManChild (S4ep1-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0, 21 Nov 2026",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-11-21",
+  "stars": 6,
+  "port": {
+    "pid": "p00659",
+    "repo": "FurryLilManChild/S4ep1-nx",
+    "url": "https://github.com/FurryLilManChild/S4ep1-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v1.0",
+    "released": "2026-11-21",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/S4ep1-nx",
+    "nro_name": "s4ep1.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/S4ep1-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/S4ep1-nx). NRO name corrected S4ep1-nx.nro -> s4ep1.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

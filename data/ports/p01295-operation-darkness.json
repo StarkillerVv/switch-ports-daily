@@ -1,0 +1,81 @@
+{
+  "id": "port-operation-darkness",
+  "title": "Operation Darkness",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Strategy",
+  "genre2": "RPG",
+  "description": "Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-operation-darkness.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/liartes/operation-darkness-nx"
+  ],
+  "author": "liartes",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.0, 13 Nov 2026",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-11-13",
+  "stars": 3,
+  "port": {
+    "pid": "p01295",
+    "repo": "liartes/operation-darkness-nx",
+    "url": "https://github.com/liartes/operation-darkness-nx",
+    "host": "github",
+    "author": "liartes",
+    "version": "v1.0.0",
+    "released": "2026-11-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/operation-darkness-nx",
+    "nro_name": "operation-darkness-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (liartes/operation-darkness-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/liartes/operation-darkness-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Operation Darkness (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

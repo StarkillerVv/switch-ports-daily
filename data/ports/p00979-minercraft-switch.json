@@ -1,0 +1,46 @@
+{
+  "id": "port-minercraft-switch",
+  "title": "MinerCraft Switch",
+  "group": "Indie / Self-published",
+  "console": "psp",
+  "original": "PSP (homebrew)",
+  "genre": "Simulation",
+  "description": "A Switch homebrew port (libnx, OpenGL) of the PSP homebrew game MinerCraft. Builds come from CI artifacts only and were failing. No releases and no hardware report.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minercraft-switch.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-29",
+  "source_links": [
+    "https://github.com/cagatay179/minercraft-switch1"
+  ],
+  "author": "cagatay179 (minercraft-switch1)",
+  "status_full": "WIP",
+  "method": "Homebrew port · libnx",
+  "switch_release": "WIP, CI artifact builds only and failing, no releases, no hardware report",
+  "first_release": "2026-11-29",
+  "stars": 2,
+  "port": {
+    "pid": "p00979",
+    "repo": "cagatay179/minercraft-switch1",
+    "url": "https://github.com/cagatay179/minercraft-switch1",
+    "host": "github",
+    "author": "cagatay179",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "Unassessed: there are no releases and no hardware report; the README offers only GitHub Actions artifact builds, and all repo commits date from a single day, 2026-11-29."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/minercraft-switch1",
+    "nro_name": "minercraft-switch1.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (cagatay179/minercraft-switch1)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "port-wave-race-64",
+  "title": "Wave Race 64",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wave-race-64.webp",
+  "updated": "2026-10-17",
+  "source_links": [
+    "https://github.com/DomazinUS/RaceWave46-Switch",
+    "https://github.com/1weell/racewave46-switch"
+  ],
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "RaceWave46-Switch RC7, 17 Oct 2026",
+  "first_release": "2026-09-30",
+  "latest_release": "2026-10-17",
+  "stars": 13,
+  "port": {
+    "pid": "p00518",
+    "repo": "1weell/racewave46-switch",
+    "url": "https://github.com/1weell/racewave46-switch",
+    "host": "github",
+    "author": "1weell",
+    "asset_hint": "WaveRace64Recompiled.nro"
+  }
+}

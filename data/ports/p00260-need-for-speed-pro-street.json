@@ -1,0 +1,82 @@
+{
+  "id": "port-need-for-speed-pro-street",
+  "title": "Need for Speed: Pro Street",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Racing",
+  "description": "ReXGlue static recompilation with DXVK; the v1.0.0 full release (release name \"Full release and DLC support\") shipped on 14 Dec 2026 and ships a prebuilt nfsps.nro. Its README reports about 29 FPS average. Needs your own Xbox 360 ISO (USA/EUR).\n\nEarlier project, nfsprostreet-nx (Kaays): an earlier project whose repository has since been deleted. github.com/Kaays/nfsprostreet-nx",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-pro-street.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Kaays/nfsprostreet-nx",
+    "https://github.com/Wivi2013/prostreet-nx"
+  ],
+  "author": "Wivi2013 (prostreet-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "Release5 (v1.3.0, the Mr Worldwide update), 28 Dec 2026, release ships nfsps.nro in four regional builds and nfsps.toml, adding support for all four game discs and a new language option; the release notes route new installs through the porter's installer page and keep DLC support",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-28",
+  "stars": 18,
+  "port": {
+    "pid": "p00260",
+    "repo": "Wivi2013/prostreet-nx",
+    "url": "https://github.com/Wivi2013/prostreet-nx",
+    "host": "github",
+    "author": "Wivi2013",
+    "released": "2026-12-28",
+    "is_main": true,
+    "asset_hint": "nfsps.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/prostreet-nx",
+    "nro_name": "nfsps.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Wivi2013/prostreet-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Wivi2013/prostreet-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Need for Speed - ProStreet (USA) (En,Es).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

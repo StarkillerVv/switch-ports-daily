@@ -1,0 +1,36 @@
+{
+  "id": "port-j-stars-victory-vs-plus",
+  "title": "J-Stars Victory Vs+",
+  "group": "Bandai Namco",
+  "console": "ps4",
+  "original": "PlayStation 4, 2015",
+  "genre": "Fighting",
+  "description": "The Shonen Jump crossover fighter, translated ahead of time from its PS4 x86-64 code to Switch ARM with deko3d video, not an emulator. Per the README, menus, fights, character select and adventure mode work on console with sound and voices, at 25 to 30 fps in 720p handheld with dips to about 20 fps in heavy scenes; no online mode. Tested on one console and not played from start to finish. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-j-stars-victory-vs-plus.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/Ezerkk/Victory-NX"
+  ],
+  "author": "Ezerkk (Victory-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "1.0-beta, 29 Dec 2026, Early, Build it yourself; the prerelease ships no assets, the repo builder builds your copy from your own PS4 dump (CUSA01593, update 1.02)",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 1,
+  "port": {
+    "pid": "p00096",
+    "repo": "Ezerkk/Victory-NX",
+    "url": "https://github.com/Ezerkk/Victory-NX",
+    "host": "github",
+    "author": "Ezerkk",
+    "version": "1.0-beta",
+    "released": "2026-12-29",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Prerelease 1.0-beta, no assets; fights run 25 to 30 fps at 720p handheld with dips to about 20 fps in heavy scenes per the README, tested on one console, not played start to finish"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "port-nights-into-dreams",
+  "title": "NiGHTS into Dreams…",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA)",
+  "genre": "Action",
+  "description": "Static recompilation (ReXGlue, reNut renderer on deko3d); 60 fps by default. Needs your own XBLA package + title update, the web installer builds the package.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nights-into-dreams.webp",
+  "added": "2026-11-23",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/nights-nx"
+  ],
+  "author": "ChanseyIsTheBest (nights-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.3, 23 Nov 2026, release ships nights-nx.nro",
+  "first_release": "2026-10-29",
+  "latest_release": "2026-11-23",
+  "stars": 13,
+  "port": {
+    "pid": "p00611",
+    "repo": "ChanseyIsTheBest/nights-nx",
+    "url": "https://github.com/ChanseyIsTheBest/nights-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.3",
+    "released": "2026-11-23",
+    "is_main": true,
+    "asset_hint": "nights-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nights-nx",
+    "nro_name": "nights-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/nights-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

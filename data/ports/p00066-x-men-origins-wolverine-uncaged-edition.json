@@ -1,0 +1,81 @@
+{
+  "id": "port-x-men-origins-wolverine-uncaged-edition",
+  "title": "X-Men Origins: Wolverine – Uncaged Edition",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Action",
+  "playable": true,
+  "description": "Static recompilation (ReXGlue, deko3d, gears2-nx app layer). v1.1, 22 Dec 2026, following v1.0 (build 0.1.39) of 1 Dec 2026, tested on a physical Switch, with a PGO + LTO-optimised build (average 28.9 → 29.8 FPS in the author's tests over 0.1.34s). The author has said the “final version” wording on 0.1.34s was a mistake: from v1.0 on, updates are mainly bug fixes.\n\nEarlier builds (to v0.1.16, 22 Nov 2026) were source-only WIP and reached gameplay on real hardware at 15–28 FPS with image defects; the author reported the first level playable in build 0.1.27 (25 Nov 2026) ahead of this release.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-x-men-origins-wolverine-uncaged-edition.webp",
+  "added": "2026-11-23",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/ramonDias07/XMOW-nx"
+  ],
+  "author": "ramonDias07 (XMOW-nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.1, 22 Dec 2026, release ships XMOW-nx-v1.1.zip + installer",
+  "first_release": "2026-11-22",
+  "latest_release": "2026-12-22",
+  "stars": 14,
+  "port": {
+    "pid": "p00066",
+    "repo": "ramonDias07/XMOW-nx",
+    "url": "https://github.com/ramonDias07/XMOW-nx",
+    "host": "github",
+    "author": "ramonDias07",
+    "version": "v1.1",
+    "released": "2026-12-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/XMOW",
+    "nro_name": "XMOW-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ramonDias07/XMOW-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ramonDias07/XMOW-nx). Folder corrected sdmc:/switch/XMOW-nx -> sdmc:/switch/XMOW."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "X-Men Origins - Wolverine - Uncaged Edition (USA, Europe) (En,Fr,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

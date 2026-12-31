@@ -1,0 +1,81 @@
+{
+  "id": "port-gears-of-war",
+  "title": "Gears of War",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2006",
+  "genre": "Shooter",
+  "description": "Static recompilation (ReXGlue, reNut/deko3d). Targets 30 FPS at stock clocks, 720p. Needs your own Xbox 360 copy (TU5).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gears-of-war.webp",
+  "added": "2026-11-28",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/StevensND/Gears-NX"
+  ],
+  "author": "StevensND (Gears-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.1, 2 Dec 2026, release ships gears-nx.nro",
+  "first_release": "2026-11-28",
+  "latest_release": "2026-12-02",
+  "stars": 36,
+  "port": {
+    "pid": "p00359",
+    "repo": "StevensND/Gears-NX",
+    "url": "https://github.com/StevensND/Gears-NX",
+    "host": "github",
+    "author": "StevensND",
+    "version": "v1.0.1",
+    "released": "2026-12-02",
+    "is_main": true,
+    "asset_hint": "gears-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Gears-NX",
+    "nro_name": "gears-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (StevensND/Gears-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/StevensND/Gears-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Gears of War (USA, Europe) (En,Fr,De,Es,It,Zh,Ko).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

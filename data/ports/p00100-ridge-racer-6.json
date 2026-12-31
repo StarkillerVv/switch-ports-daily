@@ -1,0 +1,52 @@
+{
+  "id": "port-ridge-racer-6",
+  "title": "Ridge Racer 6",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360, 2005",
+  "genre": "Racing",
+  "description": "Static recompilation (ReXGlue, deko3d/reNut). Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ridge-racer-6.webp",
+  "added": "2026-11-23",
+  "updated": "2026-12-02",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/rr6-nx"
+  ],
+  "author": "ChanseyIsTheBest (rr6-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.3.1, 2 Dec 2026, release ships rr6-nx.nro, and a web installer builds the package from your own Xbox 360 disc",
+  "first_release": "2026-11-10",
+  "latest_release": "2026-12-02",
+  "stars": 17,
+  "port": {
+    "pid": "p00100",
+    "repo": "ChanseyIsTheBest/rr6-nx",
+    "url": "https://github.com/ChanseyIsTheBest/rr6-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.3.1",
+    "released": "2026-12-02",
+    "is_main": true,
+    "asset_hint": "rr6-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rr6-nx",
+    "nro_name": "rr6-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/rr6-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

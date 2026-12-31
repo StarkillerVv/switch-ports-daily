@@ -1,0 +1,53 @@
+{
+  "id": "port-knuckles-chaotix",
+  "title": "Knuckles’ Chaotix",
+  "group": "Sega",
+  "console": "genesis",
+  "original": "Sega 32X, 1995",
+  "genre": "Platformer",
+  "description": "release ships ChaotixRecompiled.nro; boots to the title screen, and menus, character select and the stage hall work; levels are playable with sound and true widescreen · own legally obtained ROM (Japan/USA) required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-knuckles-chaotix.webp",
+  "added": "2026-12-01",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/Thorhax/ChaotixRecompiled"
+  ],
+  "author": "Thorhax (ChaotixRecompiled)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.4, 8 Dec 2026",
+  "first_release": "2026-10-01",
+  "latest_release": "2026-12-08",
+  "stars": 2,
+  "port": {
+    "pid": "p00610",
+    "repo": "Thorhax/ChaotixRecompiled",
+    "url": "https://github.com/Thorhax/ChaotixRecompiled",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v1.0.4",
+    "released": "2026-12-08",
+    "is_main": true,
+    "asset_hint": "ChaotixRecompiled.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ChaotixRecompiled",
+    "nro_name": "ChaotixRecompiled.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/ChaotixRecompiled)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

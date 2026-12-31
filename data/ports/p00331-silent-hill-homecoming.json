@@ -1,0 +1,80 @@
+{
+  "id": "port-silent-hill-homecoming",
+  "title": "Silent Hill Homecoming",
+  "group": "Konami",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Horror",
+  "genre2": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-silent-hill-homecoming.webp",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/gerisson1996/SHH-NX-PORT"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "shh-nx-port v1.1, 13 Nov 2026, ships shh.nro",
+  "first_release": "2026-10-30",
+  "latest_release": "2026-11-13",
+  "stars": 11,
+  "port": {
+    "pid": "p00331",
+    "repo": "gerisson1996/SHH-NX-PORT",
+    "url": "https://github.com/gerisson1996/SHH-NX-PORT",
+    "host": "github",
+    "author": "gerisson1996",
+    "version": "v1.1",
+    "released": "2026-11-13",
+    "is_main": true,
+    "asset_hint": "shh.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/shh-nx",
+    "nro_name": "shh.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (gerisson1996/shh-nx-port).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/gerisson1996/SHH-NX-PORT). Folder corrected sdmc:/switch/shh-nx-port -> sdmc:/switch/shh-nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Silent Hill - Homecoming (USA) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

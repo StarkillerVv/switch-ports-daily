@@ -1,0 +1,35 @@
+{
+  "id": "port-aquaria",
+  "title": "Aquaria",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2007",
+  "genre": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-aquaria.webp",
+  "updated": "2021-01-15",
+  "source_links": [
+    "https://github.com/dimag0g/Aquaria"
+  ],
+  "author": "dimag0g",
+  "status_full": "Early",
+  "method": "Aquaria open-source",
+  "switch_release": "v0.3.0, 27 Dec 2020",
+  "first_release": "2020-11-28",
+  "latest_release": "2020-12-26",
+  "stars": 9,
+  "port": {
+    "pid": "p00859",
+    "repo": "dimag0g/Aquaria",
+    "url": "https://github.com/dimag0g/Aquaria",
+    "host": "github",
+    "author": "dimag0g",
+    "version": "v0.3.0",
+    "released": "2020-12-27",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, release described as a playable version"
+  }
+}

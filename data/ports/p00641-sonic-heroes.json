@@ -1,0 +1,80 @@
+{
+  "id": "port-sonic-heroes",
+  "title": "Sonic Heroes",
+  "group": "Sega",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Platformer",
+  "description": "Static recomp, early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-heroes.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-28",
+  "source_links": [
+    "https://github.com/FurryLilManChild/sheroes-nx",
+    "https://github.com/teclilla18/sonic-heroes-recomp"
+  ],
+  "author": "FurryLilManChild (sheroes-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.0, 14 Nov 2026",
+  "first_release": "2026-10-27",
+  "latest_release": "2026-11-14",
+  "stars": 41,
+  "port": {
+    "pid": "p00641",
+    "repo": "FurryLilManChild/sheroes-nx",
+    "url": "https://github.com/FurryLilManChild/sheroes-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.0",
+    "released": "2026-11-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Boots and plays menus, movies and the first stage on Switch, reaching 55-60 fps with CPU boost per the README; release sheroes-nx-0.5.0 ships a Switch zip."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sheroes",
+    "nro_name": "sheroes-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/sheroes-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/sheroes-nx). Folder corrected sdmc:/switch/sheroes-nx -> sdmc:/switch/sheroes."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Sonic Heroes (USA) (En,Ja,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

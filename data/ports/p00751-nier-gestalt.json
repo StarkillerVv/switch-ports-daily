@@ -1,0 +1,82 @@
+{
+  "id": "port-nier-gestalt",
+  "title": "NieR Gestalt",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Static recompilation (ReXGlue, Vulkan renderer). The author reports the whole game starts, plays, saves and loads at 30 FPS at stock clocks in handheld on a Switch OLED; tested through roughly the first fifth of a playthrough (prologue to the Aerie) with no softlock or crash. Later areas, docked mode and DLC in play are untested.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nier-gestalt.webp",
+  "added": "2026-11-25",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/LoLrD/nier-nx"
+  ],
+  "author": "LoLrD (nier-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.4, 15 Dec 2026, release ships nier-nx.nro",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-15",
+  "stars": 19,
+  "port": {
+    "pid": "p00751",
+    "repo": "LoLrD/nier-nx",
+    "url": "https://github.com/LoLrD/nier-nx",
+    "host": "github",
+    "author": "LoLrD",
+    "version": "v1.0.4",
+    "released": "2026-12-15",
+    "is_main": true,
+    "asset_hint": "nier-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nier-nx",
+    "nro_name": "nier-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (LoLrD/nier-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/LoLrD/nier-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "NieR Gestalt (Japan).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

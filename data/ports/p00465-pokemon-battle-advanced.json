@@ -1,0 +1,50 @@
+{
+  "id": "port-pokemon-battle-advanced",
+  "title": "Pokemon Battle Advanced",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC (fan game)",
+  "genre": "RPG",
+  "description": "Godot fan game port. Its README says it boots and runs on a real Switch at about 21 fps; you build the NRO and PCK from your own copy. The cover image is a gameplay screenshot, as the game has no box art.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-battle-advanced.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-15",
+  "source_links": [
+    "https://github.com/High-Or/pba-switch-port"
+  ],
+  "author": "High-Or (pba-switch-port)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Godot fan game port",
+  "switch_release": "No release, source-build only",
+  "first_release": "2026-12-09",
+  "stars": 2,
+  "port": {
+    "pid": "p00465",
+    "repo": "High-Or/pba-switch-port",
+    "url": "https://github.com/High-Or/pba-switch-port",
+    "host": "github",
+    "author": "High-Or",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README states the game already boots and runs on a real Switch at about 21 fps; source-build of the NRO and PCK from your own copy."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/PokemonBattleAdvanced",
+    "nro_name": "PokemonBattleAdvanced.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (High-Or/pba-switch-port).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/High-Or/pba-switch-port). Folder corrected sdmc:/switch/pba-switch-port -> sdmc:/switch/PokemonBattleAdvanced. NRO name corrected pba-switch-port.nro -> PokemonBattleAdvanced.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

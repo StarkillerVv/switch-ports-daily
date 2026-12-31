@@ -1,0 +1,51 @@
+{
+  "id": "port-driver-2",
+  "title": "Driver 2",
+  "group": "Atari",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Racing",
+  "genre2": "Open World",
+  "description": "A Switch port of Driver 2 (REDriver2). Its first release v1.0.0 (28 Dec 2026) ships REDriverNX-v1.0.zip. No playability report yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-driver-2.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Dex793/REDriver2NX",
+    "https://github.com/jamyaro/REDRIVER2-switch"
+  ],
+  "status_full": "Released",
+  "method": "Recomp / source port",
+  "switch_release": "REDriver2NX v1.0.0, 28 Dec 2026",
+  "first_release": "2026-06-08",
+  "latest_release": "2026-12-28",
+  "stars": 16,
+  "port": {
+    "pid": "p00067",
+    "repo": "Dex793/REDriver2NX",
+    "url": "https://github.com/Dex793/REDriver2NX",
+    "host": "github",
+    "author": "Dex793",
+    "version": "v1.0.0",
+    "label": "Playable",
+    "released": "2026-12-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "New main Dex793/REDriver2NX v1.0.0, 28 Dec 2026, documented 29 FPS while driving"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/REDRIVER2-switch",
+    "nro_name": "REDRIVER2-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (jamyaro/REDRIVER2-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

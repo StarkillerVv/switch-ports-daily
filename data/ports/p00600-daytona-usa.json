@@ -1,0 +1,72 @@
+{
+  "id": "port-daytona-usa",
+  "title": "Daytona USA",
+  "group": "Sega",
+  "console": "arcade",
+  "original": "Arcade",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-daytona-usa.webp",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/Thorhax/Daytona-NX-Modern"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation",
+  "switch_release": "Daytona-NX-Modern v1.2.0, 11 Nov 2026",
+  "first_release": "2026-10-03",
+  "latest_release": "2026-11-11",
+  "stars": 9,
+  "port": {
+    "pid": "p00600",
+    "repo": "Thorhax/Daytona-NX-Modern",
+    "url": "https://github.com/Thorhax/Daytona-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v1.2.0",
+    "released": "2026-11-11",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/daytona",
+    "nro_name": "daytona.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/Daytona-NX-Modern).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/Daytona-NX-Modern). Folder corrected sdmc:/switch/Daytona-NX-Modern -> sdmc:/switch/daytona."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

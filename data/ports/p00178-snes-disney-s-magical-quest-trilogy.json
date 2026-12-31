@@ -1,0 +1,49 @@
+{
+  "id": "port-snes-disney-s-magical-quest-trilogy",
+  "title": "SNES, Disney's Magical Quest Trilogy",
+  "group": "Capcom",
+  "console": "snes",
+  "original": "SNES, 1992–95",
+  "genre": "Platformer",
+  "description": "GitHub scrub find, in none of the master catalogues",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-snes-disney-s-magical-quest-trilogy.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/simplePsyduck/MagicalQuestTrilogy-NX"
+  ],
+  "author": "simplePsyduck",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "beta-v1, 17 Nov 2026",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-17",
+  "stars": 3,
+  "port": {
+    "pid": "p00178",
+    "repo": "simplePsyduck/MagicalQuestTrilogy-NX",
+    "url": "https://github.com/simplePsyduck/MagicalQuestTrilogy-NX",
+    "host": "github",
+    "author": "simplePsyduck",
+    "released": "2026-11-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "first game is completely playable from beginning to end with widescreen"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MagicalQuestTrilogy-NX",
+    "nro_name": "MagicalQuest_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/MagicalQuestTrilogy-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

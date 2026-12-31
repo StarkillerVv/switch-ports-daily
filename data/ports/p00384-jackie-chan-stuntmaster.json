@@ -1,0 +1,50 @@
+{
+  "id": "port-jackie-chan-stuntmaster",
+  "title": "Jackie Chan Stuntmaster",
+  "group": "Midway",
+  "console": "ps1",
+  "original": "PlayStation, 2000",
+  "genre": "Action",
+  "playable": true,
+  "description": "Static recompilation of the PS1 beat 'em up Jackie Chan Stuntmaster. Own copy of the PlayStation game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jackie-chan-stuntmaster.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-31",
+  "source_links": [
+    "https://github.com/CostelaCNX/ReChan-Switch"
+  ],
+  "author": "CostelaCNX (ReChan-Switch)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1-switch.1, 31 Aug 2026",
+  "first_release": "2026-08-31",
+  "latest_release": "2026-08-31",
+  "stars": 11,
+  "port": {
+    "pid": "p00384",
+    "repo": "CostelaCNX/ReChan-Switch",
+    "url": "https://github.com/CostelaCNX/ReChan-Switch",
+    "host": "github",
+    "author": "CostelaCNX",
+    "version": "v1.0.1-switch.1",
+    "released": "2026-08-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1-switch.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ReChan-Switch",
+    "nro_name": "ReChan-Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (CostelaCNX/ReChan-Switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

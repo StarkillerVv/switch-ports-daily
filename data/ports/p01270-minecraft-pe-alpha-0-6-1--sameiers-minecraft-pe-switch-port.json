@@ -1,0 +1,33 @@
+{
+  "id": "port-minecraft-pe-alpha-0-6-1",
+  "title": "Minecraft PE (MCPE Alpha 0.6.1)",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2013",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "description": "Native port of Minecraft Pocket Edition Alpha 0.6.1; the v1.0.0 release ships minecraftcpp.nro and an NSP, install and play. (A later v0.8.4 prerelease exists on the repo; the headline stays on the v1.0.0 full release.)",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minecraft-pe-alpha-0-6-1.webp",
+  "added": "2026-12-15",
+  "updated": "2026-06-03",
+  "source_links": [
+    "https://github.com/efimandreev0/minecraftpe-nx-ctr",
+    "https://github.com/SaMeiers/Minecraft-Pe-Switch-Port"
+  ],
+  "author": "efimandreev0 (minecraftpe-nx-ctr)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 12 Mar 2026",
+  "first_release": "2026-03-12",
+  "latest_release": "2026-03-12",
+  "stars": 114,
+  "port": {
+    "pid": "p01270",
+    "repo": "SaMeiers/Minecraft-Pe-Switch-Port",
+    "url": "https://github.com/SaMeiers/Minecraft-Pe-Switch-Port",
+    "host": "github",
+    "author": "SaMeiers",
+    "label": "Early",
+    "released": "2026-03-14"
+  }
+}

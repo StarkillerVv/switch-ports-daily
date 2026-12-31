@@ -1,0 +1,48 @@
+{
+  "id": "port-half-life",
+  "title": "Half-Life",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "Xash3D, HL/BS/OpFor libraries merged upstream, automatic builds.\n\nAdditional effort, unverified: an early independent Xash3D Switch effort, xash3d-switch by legofan623 (2018–2019), exists but has no releases and no verified Switch build, listed here as unverified only. github.com/legofan623/xash3d-switch",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-half-life.webp",
+  "updated": "2019-12-04",
+  "source_links": [
+    "https://github.com/legofan623/xash3d-switch",
+    "https://github.com/fgsfdsfgs/xash3d-fwgs"
+  ],
+  "author": "FWGS team / fgsfdsfgs",
+  "status_full": "Released",
+  "method": "Source port · Xash3D",
+  "switch_release": "2019–2026",
+  "first_release": "2018-09-19",
+  "port": {
+    "pid": "p01213",
+    "repo": "fgsfdsfgs/xash3d-fwgs",
+    "url": "https://github.com/fgsfdsfgs/xash3d-fwgs",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/xash3d-fwgs",
+    "nro_name": "xash3d-fwgs.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fgsfdsfgs/xash3d-fwgs)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

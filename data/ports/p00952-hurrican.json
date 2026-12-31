@@ -1,0 +1,49 @@
+{
+  "id": "port-hurrican",
+  "title": "Hurrican",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Platformer",
+  "genre2": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hurrican.webp",
+  "updated": "2024-01-30",
+  "source_links": [
+    "https://github.com/rsn8887/Hurrican"
+  ],
+  "author": "rsn8887",
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "switch_release": "2024",
+  "first_release": "2019-05-15",
+  "latest_release": "2024-01-30",
+  "stars": 9,
+  "port": {
+    "pid": "p00952",
+    "repo": "rsn8887/Hurrican",
+    "url": "https://github.com/rsn8887/Hurrican",
+    "host": "github",
+    "author": "rsn8887",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Hurrican",
+    "nro_name": "Hurrican.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rsn8887/Hurrican).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/rsn8887/Hurrican)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

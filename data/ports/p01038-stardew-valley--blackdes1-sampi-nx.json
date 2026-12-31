@@ -1,0 +1,34 @@
+{
+  "id": "port-stardew-valley",
+  "title": "Stardew Valley",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2016",
+  "genre": "Simulation",
+  "genre2": "RPG",
+  "description": "Port of the PC version, built on mono-nx with SMAPI mod support. Version 1.0.0 (16 Dec 2026) is the first full release: it ships SVPC-NX-1.0.0.zip with a launcher that patches the game on the device itself (a hybrid runtime, with Harmony mod support). No game files or SMAPI binaries are included; you supply your own PC copy of Stardew Valley. Update, v1.1.1 (30 Dec 2026): fixes white backgrounds on transparent textures; update through the in-app checker or by overwriting the SD files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-stardew-valley.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/zxkzxx/SVPC-NX",
+    "https://github.com/BlackDes1/SAMPI-NX"
+  ],
+  "author": "zxkzxx (SVPC-NX)",
+  "status_full": "Released",
+  "method": "Native port, mono-nx",
+  "switch_release": "v1.1.1, 30 Dec 2026, Playable",
+  "first_release": "2026-12-13",
+  "latest_release": "2026-12-30",
+  "stars": 18,
+  "port": {
+    "pid": "p01038",
+    "repo": "BlackDes1/SAMPI-NX",
+    "url": "https://github.com/BlackDes1/SAMPI-NX",
+    "host": "github",
+    "author": "BlackDes1",
+    "version": "v1.1",
+    "released": "2026-12-28",
+    "asset_hint": "smapi_nx.nro"
+  }
+}

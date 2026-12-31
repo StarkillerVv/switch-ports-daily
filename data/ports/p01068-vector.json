@@ -1,0 +1,54 @@
+{
+  "id": "port-vector",
+  "title": "Vector",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2012 (Nekki)",
+  "genre": "Platformer",
+  "description": "Loader for Nekki’s Android parkour game. Needs your own APK (Vector Full 1.5.0).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-vector.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-07",
+  "source_links": [
+    "https://github.com/harrysof/VectorNX"
+  ],
+  "author": "harrysof (VectorNX)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.7.0, 7 Dec 2026, release ships vector_nx.nro",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-07",
+  "stars": 3,
+  "port": {
+    "pid": "p01068",
+    "repo": "harrysof/VectorNX",
+    "url": "https://github.com/harrysof/VectorNX",
+    "host": "github",
+    "author": "harrysof",
+    "version": "v0.7.0",
+    "released": "2026-12-07",
+    "is_main": true,
+    "asset_hint": "vector_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "loader runs the game at a locked 60 fps and 960x540 is listed as the stable 60 setting"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/vector",
+    "nro_name": "vector_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (harrysof/VectorNX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/harrysof/VectorNX). Folder corrected sdmc:/switch/VectorNX -> sdmc:/switch/vector."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

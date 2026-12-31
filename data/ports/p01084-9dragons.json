@@ -1,0 +1,50 @@
+{
+  "id": "port-9dragons",
+  "title": "9Dragons (Cuu Long Tranh Ba)",
+  "group": "Other publishers",
+  "console": "pc android",
+  "original": "PC / Android MMO",
+  "genre": "RPG",
+  "description": "Offline single-player port of the martial-arts MMO: an Android-ARM64 runtime layer on libnx/deko3d runs the game against a local fake server, character creation, maps, combat, quests and saves all work locally. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-9dragons.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/BanhMi93P/9dragons-nx"
+  ],
+  "author": "BanhMi93P (9dragons-nx)",
+  "status_full": "Released",
+  "method": "Android runtime layer",
+  "switch_release": "v1.0.9, 24 Dec 2026, release ships 9dragons_nx_v1.0.9_base.zip plus pack zips",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-24",
+  "stars": 5,
+  "port": {
+    "pid": "p01084",
+    "repo": "BanhMi93P/9dragons-nx",
+    "url": "https://github.com/BanhMi93P/9dragons-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0.9",
+    "released": "2026-12-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.9, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/9dragons-nx",
+    "nro_name": "9dragons-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (BanhMi93P/9dragons-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

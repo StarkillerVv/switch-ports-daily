@@ -1,0 +1,55 @@
+{
+  "id": "port-gangstar-west-coast-hustle",
+  "title": "Gangstar: West Coast Hustle",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "Early port of Gameloft's open-world Gangstar game, by the author of the Gangstar: Miami Vindication port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gangstar-west-coast-hustle.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/iqbalriz/gangstarwch_nx"
+  ],
+  "author": "iqbalriz (gangstarwch_nx)",
+  "status_full": "Early",
+  "method": "Android port",
+  "switch_release": "v0.1.0, 8 Dec 2026, release ships gangstarwch_nx.nro",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-08",
+  "stars": 2,
+  "port": {
+    "pid": "p01209",
+    "repo": "iqbalriz/gangstarwch_nx",
+    "url": "https://github.com/iqbalriz/gangstarwch_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-12-08",
+    "is_main": true,
+    "asset_hint": "gangstarwch_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs natively at 60 fps with saves and sound"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gangstarwch_nx",
+    "nro_name": "gangstarwch_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/gangstarwch_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/gangstarwch_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

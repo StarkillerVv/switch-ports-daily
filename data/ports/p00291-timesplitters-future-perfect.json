@@ -1,0 +1,78 @@
+{
+  "id": "port-timesplitters-future-perfect",
+  "title": "TimeSplitters: Future Perfect",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Shooter",
+  "multiplayer": "local",
+  "description": "Native recompilation tested on a real Switch in handheld mode: boot, menus and saves work, Arcade mode runs up to 60 fps and Story mode at about 40–60 fps, and sound, movies and gyro aim work. The from-scratch build path has not yet been re-run end to end.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-timesplitters-future-perfect.webp",
+  "added": "2026-12-06",
+  "updated": "2026-12-09",
+  "source_links": [
+    "https://github.com/Zumoly/tsfp-xbox-nx"
+  ],
+  "author": "Zumoly (tsfp-xbox-nx)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Native recompilation",
+  "switch_release": "WIP, source-build only, Dec 2026; build from your own European Xbox disc",
+  "first_release": "2026-12-06",
+  "stars": 6,
+  "port": {
+    "pid": "p00291",
+    "repo": "Zumoly/tsfp-xbox-nx",
+    "url": "https://github.com/Zumoly/tsfp-xbox-nx",
+    "host": "github",
+    "author": "Zumoly",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Arcade plays up to 60 fps and Story mode at about 40 to 60 fps on real hardware"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tsfpx",
+    "nro_name": "tsfp-xbox-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Zumoly/tsfp-xbox-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Zumoly/tsfp-xbox-nx). Folder corrected sdmc:/switch/tsfp-xbox-nx -> sdmc:/switch/tsfpx."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "TimeSplitters - Future Perfect (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

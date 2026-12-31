@@ -1,0 +1,47 @@
+{
+  "id": "port-omikron-the-nomad-soul",
+  "title": "Omikron: The Nomad Soul",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1999",
+  "genre": "Adventure",
+  "genre2": "Action",
+  "description": "Engine port with a real Switch backend; the author's docs record the full engine compiling 168 of 168 files under devkitA64/libnx and linking to omk.nro, launched from sdmc:/switch/omk/; nothing has run on console yet per the author.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-omikron-the-nomad-soul.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/sosso33/omikron-tns-omk-engine"
+  ],
+  "author": "sosso33 (omikron-tns-omk-engine)",
+  "status_full": "WIP",
+  "method": "Engine port",
+  "switch_release": "WIP, no release yet",
+  "first_release": "2026-09-03",
+  "stars": 18,
+  "port": {
+    "pid": "p01293",
+    "repo": "sosso33/omikron-tns-omk-engine",
+    "url": "https://github.com/sosso33/omikron-tns-omk-engine",
+    "host": "github",
+    "author": "sosso33",
+    "is_main": true,
+    "asset_hint": "omk.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "The engine links to omk.nro under devkitA64, but the author's own docs record that nothing has run on console yet; no release."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/omk",
+    "nro_name": "omk.nro",
+    "confidence": "medium",
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "catalogue_description_sdmc_path"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "port-driver-2",
+  "title": "Driver 2",
+  "group": "Atari",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Racing",
+  "genre2": "Open World",
+  "description": "A Switch port of Driver 2 (REDriver2). Its first release v1.0.0 (28 Dec 2026) ships REDriverNX-v1.0.zip. No playability report yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-driver-2.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Dex793/REDriver2NX",
+    "https://github.com/jamyaro/REDRIVER2-switch"
+  ],
+  "status_full": "Released",
+  "method": "Recomp / source port",
+  "switch_release": "REDriver2NX v1.0.0, 28 Dec 2026",
+  "first_release": "2026-06-08",
+  "latest_release": "2026-12-28",
+  "stars": 16,
+  "port": {
+    "pid": "p00068",
+    "repo": "jamyaro/REDRIVER2-switch",
+    "url": "https://github.com/jamyaro/REDRIVER2-switch",
+    "host": "github",
+    "author": "jamyaro",
+    "version": "v0.1.0",
+    "label": "Early",
+    "released": "2026-06-08"
+  }
+}

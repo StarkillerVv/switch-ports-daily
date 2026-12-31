@@ -1,0 +1,78 @@
+{
+  "id": "port-wii-new-super-mario-bros-wii",
+  "title": "Wii, New Super Mario Bros. Wii",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii, 2006",
+  "genre": "Platformer",
+  "multiplayer": "local",
+  "description": "Static recompilation to build yourself (nsmbw-switch, by schuler-ph; fork of WitherBlitz's multiplayer NSMB Wii recompilation), v0.4.2, 3 Dec 2026, still source-only with no prebuilt .nro; build it yourself from your own USA SMNE01 rev 1 disc. Local co-op up to 4 players, 59–60 FPS docked with CPU at 1785 MHz per its release notes.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wii-new-super-mario-bros-wii.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/schuler-ph/nsmbw-switch",
+    "https://github.com/leleletus/nsmbw-switch-port",
+    "https://github.com/ShubhxYT/nsmbw-native",
+    "https://github.com/timschneeb/nsmbw-nx"
+  ],
+  "author": "schuler-ph",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.4.2, 3 Dec 2026",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-12-03",
+  "stars": 58,
+  "port": {
+    "pid": "p00524",
+    "repo": "schuler-ph/nsmbw-switch",
+    "url": "https://github.com/schuler-ph/nsmbw-switch",
+    "host": "github",
+    "author": "schuler-ph",
+    "version": "v0.4.2",
+    "released": "2026-12-03",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "59 to 60 fps at near full game speed in measured levels docked, per the README performance section"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nsmbw",
+    "nro_name": "nsmbw-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (schuler-ph/nsmbw-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/schuler-ph/nsmbw-switch). Folder corrected sdmc:/switch/nsmbw-switch -> sdmc:/switch/nsmbw."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

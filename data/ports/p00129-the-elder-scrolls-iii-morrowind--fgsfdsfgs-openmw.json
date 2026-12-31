@@ -1,0 +1,33 @@
+{
+  "id": "port-the-elder-scrolls-iii-morrowind",
+  "title": "The Elder Scrolls III: Morrowind",
+  "group": "Bethesda / id Software",
+  "console": "pc xbox",
+  "original": "PC/Xbox, 2002",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "description": "OpenMW port for Switch built on OpenMW 0.52.0, six major engine versions newer than the 0.46.0 base of the older Switch port below. Per the upstream engine documentation, the main quests of Morrowind, Tribunal and Bloodmoon are completable. Own copy of the game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-elder-scrolls-iii-morrowind.webp",
+  "updated": "2026-10-15",
+  "source_links": [
+    "https://github.com/seamusduncmcgrath/openmw-nx",
+    "https://github.com/fgsfdsfgs/openmw"
+  ],
+  "author": "seamusduncmcgrath (openmw-nx)",
+  "status_full": "Released",
+  "method": "OpenMW",
+  "switch_release": "v1.0.0, 15 Oct 2026, release ships openmw-switch-2026-10-14.zip",
+  "first_release": "2019-06-06",
+  "latest_release": "2026-10-15",
+  "stars": 73,
+  "port": {
+    "pid": "p00129",
+    "repo": "fgsfdsfgs/openmw",
+    "url": "https://github.com/fgsfdsfgs/openmw",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "version": "v0.46.0-nx4",
+    "label": "Early",
+    "released": "2026-08-16"
+  }
+}

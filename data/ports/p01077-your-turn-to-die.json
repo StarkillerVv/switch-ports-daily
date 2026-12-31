@@ -1,0 +1,76 @@
+{
+  "id": "port-your-turn-to-die",
+  "title": "Your Turn to Die",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (RPG Maker MV)",
+  "genre": "Adventure",
+  "genre2": "Horror",
+  "playable": true,
+  "description": "playable",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-your-turn-to-die.webp",
+  "added": "2026-11-17",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/sukalibur9/yttd-nx"
+  ],
+  "author": "sukalibur9 (yttd-nx)",
+  "status_full": "Released",
+  "method": "Nx.js loader port",
+  "switch_release": "v1.0.8, 19 Dec 2026",
+  "first_release": "2026-10-31",
+  "latest_release": "2026-12-19",
+  "stars": 5,
+  "port": {
+    "pid": "p01077",
+    "repo": "sukalibur9/yttd-nx",
+    "url": "https://github.com/sukalibur9/yttd-nx",
+    "host": "github",
+    "author": "sukalibur9",
+    "version": "v1.0.8",
+    "released": "2026-12-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.8, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/yourturntodie",
+    "nro_name": "your-turn-to-die.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sukalibur9/yttd-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sukalibur9/yttd-nx). Folder corrected sdmc:/switch/yttd-nx -> sdmc:/switch/yourturntodie."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

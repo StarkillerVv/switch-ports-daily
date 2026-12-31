@@ -1,0 +1,30 @@
+{
+  "id": "port-crash-twinsanity",
+  "title": "Crash Twinsanity",
+  "group": "Other publishers",
+  "console": "ps2",
+  "original": "PS2, 2004",
+  "genre": "Platformer",
+  "description": "Early. Needs your own PAL disc image (SLES-52568); optional custom texture pack. Found by the 8 Dec 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crash-twinsanity.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/dampestwriter/reNsanity",
+    "https://github.com/ELBURRITOCALIENT/TwinsanityEvolved-Switch"
+  ],
+  "author": "dampestwriter (reNsanity)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Decompilation-based port · twinsanity-reversed + NativeEE",
+  "switch_release": "Source-build only, repo published 8 Dec 2026; build.sh produces reNsanity.nro",
+  "first_release": "2026-12-08",
+  "stars": 4,
+  "port": {
+    "pid": "p01162",
+    "repo": "ELBURRITOCALIENT/TwinsanityEvolved-Switch",
+    "url": "https://github.com/ELBURRITOCALIENT/TwinsanityEvolved-Switch",
+    "host": "github",
+    "author": "ELBURRITOCALIENT"
+  }
+}

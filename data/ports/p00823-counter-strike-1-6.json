@@ -1,0 +1,47 @@
+{
+  "id": "port-counter-strike-1-6",
+  "title": "Counter-Strike 1.6",
+  "group": "Valve",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "description": "A client .so exists in distributions and NSP forwarders circulate, but thread reports were flaky, best described as playable via Xash3D with caveats.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-counter-strike-1-6.webp",
+  "updated": "2023-06-25",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/xash3d-fwgs"
+  ],
+  "author": "FWGS team / fgsfdsfgs",
+  "status_full": "Released",
+  "method": "Source port · Xash3D",
+  "switch_release": "2019–2026",
+  "first_release": "2021-01-10",
+  "latest_release": "2023-06-25",
+  "stars": 15,
+  "port": {
+    "pid": "p00823",
+    "repo": "fgsfdsfgs/xash3d-fwgs",
+    "url": "https://github.com/fgsfdsfgs/xash3d-fwgs",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/xash3d-fwgs",
+    "nro_name": "xash3d-fwgs.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fgsfdsfgs/xash3d-fwgs)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

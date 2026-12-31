@@ -1,0 +1,36 @@
+{
+  "id": "port-tony-hawks-pro-skater-4",
+  "title": "Tony Hawk's Pro Skater 4",
+  "group": "Activision",
+  "console": "xbox",
+  "original": "Xbox, 2002",
+  "genre": "Sports",
+  "description": "An experimental Switch port that translates the original Xbox version of Tony Hawk's Pro Skater 4 into C++ and renders it with deko3d. Source only: the v0.1 release contains no NRO, the build guide builds it locally from your own Xbox copy, and Switch frame rates are unverified per the README. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tony-hawks-pro-skater-4.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Horraizer/th4_switch"
+  ],
+  "author": "Horraizer (th4_switch)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "v0.1, 30 Dec 2026, WIP, Build it yourself; the release contains no NRO or game files, you build locally with your own extracted Xbox copy",
+  "first_release": "2026-12-30",
+  "latest_release": "2026-12-30",
+  "stars": 0,
+  "port": {
+    "pid": "p01378",
+    "repo": "Horraizer/th4_switch",
+    "url": "https://github.com/Horraizer/th4_switch",
+    "host": "github",
+    "author": "Horraizer",
+    "version": "v0.1",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Source only v0.1, no NRO in the release; Switch frame rates are unverified per the README"
+  }
+}

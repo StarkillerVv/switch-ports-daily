@@ -1,0 +1,47 @@
+{
+  "id": "port-helltaker",
+  "title": "Helltaker",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-helltaker.webp",
+  "updated": "2020-07-08",
+  "source_links": [
+    "https://github.com/D3fau4/Helltaker-switch"
+  ],
+  "author": "D3fau4",
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "switch_release": "v1.0.3, 8 Jul 2020, NSP release",
+  "first_release": "2020-06-21",
+  "latest_release": "2020-07-08",
+  "stars": 85,
+  "port": {
+    "pid": "p00945",
+    "repo": "D3fau4/Helltaker-switch",
+    "url": "https://github.com/D3fau4/Helltaker-switch",
+    "host": "github",
+    "author": "D3fau4",
+    "version": "v1.0.3",
+    "released": "2020-07-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Helltaker-switch",
+    "nro_name": "Helltaker-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (D3fau4/Helltaker-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

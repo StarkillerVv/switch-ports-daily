@@ -1,0 +1,33 @@
+{
+  "id": "port-modern-combat-3",
+  "title": "Modern Combat 3",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "Full release shipping mc3_nx.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-modern-combat-3.webp",
+  "updated": "2026-10-28",
+  "source_links": [
+    "https://github.com/Kaays/mc3_nx",
+    "https://github.com/zqzhuhai-commits/Modern-Combat-3-switch"
+  ],
+  "author": "Kaays (mc3_nx)",
+  "status_full": "Released",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v1.0.1, 28 Oct 2026",
+  "first_release": "2026-10-26",
+  "latest_release": "2026-10-28",
+  "stars": 7,
+  "port": {
+    "pid": "p01275",
+    "repo": "zqzhuhai-commits/Modern-Combat-3-switch",
+    "url": "https://github.com/zqzhuhai-commits/Modern-Combat-3-switch",
+    "host": "github",
+    "author": "zqzhuhai-commits",
+    "version": "v0.1.1-mc3",
+    "label": "Early",
+    "released": "2026-10-22"
+  }
+}

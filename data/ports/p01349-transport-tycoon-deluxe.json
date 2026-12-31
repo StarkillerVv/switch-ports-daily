@@ -1,0 +1,46 @@
+{
+  "id": "port-transport-tycoon-deluxe",
+  "title": "Transport Tycoon Deluxe",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1995",
+  "genre": "Simulation",
+  "genre2": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-transport-tycoon-deluxe.webp",
+  "source_links": [
+    "https://github.com/rsn8887/OpenTTD"
+  ],
+  "author": "rsn8887",
+  "status_full": "Released",
+  "method": "OpenTTD",
+  "switch_release": "v1.07, 8 May 2021",
+  "first_release": "2019-03-04",
+  "port": {
+    "pid": "p01349",
+    "repo": "rsn8887/OpenTTD",
+    "url": "https://github.com/rsn8887/OpenTTD",
+    "host": "github",
+    "author": "rsn8887",
+    "version": "v1.07",
+    "released": "2021-05-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.07, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenTTD",
+    "nro_name": "OpenTTD.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rsn8887/OpenTTD)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

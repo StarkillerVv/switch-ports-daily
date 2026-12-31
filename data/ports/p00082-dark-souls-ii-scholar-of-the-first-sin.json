@@ -1,0 +1,86 @@
+{
+  "id": "port-dark-souls-ii-scholar-of-the-first-sin",
+  "title": "Dark Souls II: Scholar of the First Sin",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "A ReXGlue + reNut/deko3d static recompilation of the Xbox 360 version; the release ZIP installs sdmc:/switch/ds2-nx/ds2.nro. Your own two-disc Xbox 360 Scholar of the First Sin copy is required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dark-souls-ii-scholar-of-the-first-sin.webp",
+  "updated": "2026-12-11",
+  "source_links": [
+    "https://github.com/liartes/ds2-nx",
+    "https://github.com/hazevauks/MajulaRecomp",
+    "https://github.com/KostinKD/ds2scholar-nx",
+    "https://github.com/XDASCATX/DS2_switch"
+  ],
+  "author": "XDASCATX",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.0.7, 11 Dec 2026",
+  "first_release": "2026-12-04",
+  "latest_release": "2026-12-11",
+  "stars": 46,
+  "port": {
+    "pid": "p00082",
+    "repo": "liartes/ds2-nx",
+    "url": "https://github.com/liartes/ds2-nx",
+    "host": "github",
+    "author": "liartes",
+    "version": "v0.0.7",
+    "released": "2026-12-11",
+    "is_main": true,
+    "asset_hint": "ds2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "holds a stable 30 fps in handheld, tested intensively, with the game and its three DLCs"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ds2-nx",
+    "nro_name": "ds2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (liartes/ds2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/liartes/ds2-nx). NRO name corrected ds2-nx.nro -> ds2.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "catalogue_description_sdmc_path",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Dark Souls II - Scholar of the First Sin (USA, Europe) (En,Fr,Es,Pt) (Disc 1).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-ufc-undisputed-3",
+  "title": "UFC Undisputed 3",
+  "group": "THQ / THQ Nordic",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Sports",
+  "genre2": "Fighting",
+  "description": "Static recompilation (ReXGlue) with deko3d. The release is an update for existing installs, there is no complete first-time bundle yet; you supply your own Xbox 360 copy and locally generated shader libraries. Fighter selection and rendered fights work at roughly 35–41 FPS in combat; a consistent 60 FPS has not been achieved.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ufc-undisputed-3.webp",
+  "added": "2026-12-05",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/Biancato-Diego/Undisputed3-NX"
+  ],
+  "author": "Diego Biancato (Undisputed3-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.171.0 (prerelease), 13 Dec 2026, release ships ufc3-runtime.nro",
+  "first_release": "2026-12-05",
+  "latest_release": "2026-12-13",
+  "stars": 6,
+  "port": {
+    "pid": "p00779",
+    "repo": "Biancato-Diego/Undisputed3-NX",
+    "url": "https://github.com/Biancato-Diego/Undisputed3-NX",
+    "host": "github",
+    "author": "Diego Biancato",
+    "version": "v0.171.0",
+    "released": "2026-12-13",
+    "is_main": true,
+    "asset_hint": "ufc3-runtime.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "fighter selection and rendered fights work at about 35 to 41 fps and Career Mode is playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Undisputed3-NX",
+    "nro_name": "ufc3-runtime.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Biancato-Diego/Undisputed3-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

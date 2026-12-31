@@ -1,0 +1,51 @@
+{
+  "id": "port-wii-sports-resort",
+  "title": "Wii Sports Resort",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii, 2009",
+  "genre": "Sports",
+  "description": "Static recompilation sharing the Wii Sports card's project and web installer, which builds both games from your own American SP2E01 disc image. The README says the game runs, with slowdowns at stock clocks, Mii avatar corruption, and memory growth over long sessions.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wii-sports-resort.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/youlaX/sports-collection-nx"
+  ],
+  "author": "youlaX (sports-collection-nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "First release v1.5.0, 26 Dec 2026, Playable, Installer; the release ships wiisports-launcher.nro, and the web installer builds the game from your own disc",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-26",
+  "stars": 27,
+  "port": {
+    "pid": "p00520",
+    "repo": "youlaX/sports-collection-nx",
+    "url": "https://github.com/youlaX/sports-collection-nx",
+    "host": "github",
+    "author": "youlaX",
+    "version": "v1.5.0",
+    "released": "2026-12-26",
+    "is_main": true,
+    "asset_hint": "wiisports-launcher.nro",
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README tested sports list covers Resort sports such as swordplay and basketball at full speed on real hardware"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sports-collection-nx",
+    "nro_name": "wiisportsresort.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

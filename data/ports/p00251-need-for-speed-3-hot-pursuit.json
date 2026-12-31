@@ -1,0 +1,55 @@
+{
+  "id": "port-need-for-speed-3-hot-pursuit",
+  "title": "Need for Speed III: Hot Pursuit",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Racing",
+  "description": "Static recompilation (nfs-recompiled) of the PC original, part of the HotPursuitNX project, the same prerelease ships nfs3hp.nro alongside the NFS II build. Needs your own PC copy of the game. Submitted by a catalogue reader (issue #7).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-3-hot-pursuit.webp",
+  "added": "2026-12-10",
+  "updated": "2026-10-01",
+  "source_links": [
+    "https://github.com/PalindromicBreadLoaf/HotPursuitNX"
+  ],
+  "author": "PalindromicBreadLoaf (HotPursuitNX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1-nx-pr1, 18 Sep 2026, prerelease ships nfs3hp.nro",
+  "first_release": "2026-09-18",
+  "latest_release": "2026-09-18",
+  "stars": 9,
+  "port": {
+    "pid": "p00251",
+    "repo": "PalindromicBreadLoaf/HotPursuitNX",
+    "url": "https://github.com/PalindromicBreadLoaf/HotPursuitNX",
+    "host": "github",
+    "author": "PalindromicBreadLoaf",
+    "version": "v1.0.1-nx",
+    "released": "2026-09-18",
+    "is_main": true,
+    "asset_hint": "nfs3hp.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "The same v1.0.1-nx prerelease ships nfs3hp.nro alongside the NFS II build, with release notes saying everything should be working."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nfs3hp",
+    "nro_name": "nfs3hp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (PalindromicBreadLoaf/HotPursuitNX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/PalindromicBreadLoaf/HotPursuitNX). Folder corrected sdmc:/switch/HotPursuitNX -> sdmc:/switch/nfs3hp. NRO name corrected nfs2se.nro -> nfs3hp.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

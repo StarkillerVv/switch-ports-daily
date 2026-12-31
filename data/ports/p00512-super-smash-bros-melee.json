@@ -1,0 +1,65 @@
+{
+  "id": "port-super-smash-bros-melee",
+  "title": "Super Smash Bros. Melee",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "Fighting",
+  "multiplayer": "local",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-smash-bros-melee.webp",
+  "updated": "2026-12-15",
+  "source_links": [
+    "https://github.com/KawaiiBunga/Melee-NX",
+    "https://github.com/rkoh46/Melee-NX-NetPlay"
+  ],
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "Melee-NX 0.2.5-beta, 7 Oct 2026, pre-release, ships melee-nx.nro",
+  "first_release": "2026-09-19",
+  "latest_release": "2026-10-07",
+  "stars": 33,
+  "port": {
+    "pid": "p00512",
+    "repo": "KawaiiBunga/Melee-NX",
+    "url": "https://github.com/KawaiiBunga/Melee-NX",
+    "host": "github",
+    "author": "KawaiiBunga",
+    "version": "v0.2.5-beta",
+    "released": "2026-10-07",
+    "is_main": true,
+    "asset_hint": "melee-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early beta: v0.2.5-beta ships melee-nx.nro with shader loading, stability and performance work on top of 0.2.0's controller support; CPU overclock is recommended for best performance."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/melee_nx",
+    "nro_name": "melee.nro",
+    "required_files": [
+      "sdmc:/switch/melee_nx/GALE01.iso"
+    ],
+    "required_identity": "GALE01",
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso",
+      ".gcm",
+      ".ciso",
+      ".rvz"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Super Smash Bros. Melee (GALE01) .iso in sdmc:/switch/RecompNX/roms/ and press X",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/KawaiiBunga/Melee-NX). NRO name corrected melee-nx.nro -> melee.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "port-soulcalibur-ii",
+  "title": "Soulcalibur II",
+  "group": "Bandai Namco",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Fighting",
+  "multiplayer": "local",
+  "description": "Early/playable, 720p 16:9. GitHub scrub find. A second build alongside it: markaurel13/soulcalibur2-nx release 0.5.0, 20 Nov 2026 (ships soulcalibur2.nro), with all three console guest fighters (Spawn, Link, Heihachi); the GBAtemp thread reports it 100% functional at 60 FPS.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-soulcalibur-ii.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/markaurel13/soulcalibur2-nx",
+    "https://github.com/toniisound/sc2-nx"
+  ],
+  "author": "toniisound (sc2-nx) · markaurel13 (soulcalibur2-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.4.0, 14 Nov 2026 · markaurel13 release 0.5.0, 20 Nov 2026",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-11-20",
+  "stars": 26,
+  "port": {
+    "pid": "p00104",
+    "repo": "toniisound/sc2-nx",
+    "url": "https://github.com/toniisound/sc2-nx",
+    "host": "github",
+    "author": "toniisound",
+    "label": null
+  }
+}

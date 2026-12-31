@@ -1,0 +1,78 @@
+{
+  "id": "port-tom-clancys-rainbow-six-vegas",
+  "title": "Tom Clancy’s Rainbow Six: Vegas",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2006",
+  "genre": "Shooter",
+  "description": "Static recompilation of the Xbox 360 version of Ubisoft’s tactical shooter. Needs your own copy of the game; no game files are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tom-clancys-rainbow-six-vegas.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-11",
+  "source_links": [
+    "https://github.com/ipungsx/TCRSVx360-Port-Switch"
+  ],
+  "author": "ipungsx (TCRSVx360-Port-Switch)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "0.1.4, 11 Dec 2026, release ships r6v-nx-v0.1.4-switch.zip",
+  "first_release": "2026-12-10",
+  "latest_release": "2026-12-11",
+  "stars": 3,
+  "port": {
+    "pid": "p00818",
+    "repo": "ipungsx/TCRSVx360-Port-Switch",
+    "url": "https://github.com/ipungsx/TCRSVx360-Port-Switch",
+    "host": "github",
+    "author": "ipungsx",
+    "version": "v0.1.4",
+    "released": "2026-12-11",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README shows Mission 1 gameplay running on Switch hardware and releases fix gameplay issues"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/r6v-nx",
+    "nro_name": "TCRSVx360-Port-Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ipungsx/TCRSVx360-Port-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ipungsx/TCRSVx360-Port-Switch). Folder corrected sdmc:/switch/TCRSVx360-Port-Switch -> sdmc:/switch/r6v-nx."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Tom Clancy's Rainbow Six - Vegas (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

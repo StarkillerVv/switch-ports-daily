@@ -1,0 +1,73 @@
+{
+  "id": "port-shin-megami-tensei-persona",
+  "title": "Shin Megami Tensei: Persona",
+  "group": "Other publishers",
+  "console": "psp",
+  "original": "PSP",
+  "genre": "RPG",
+  "description": "Tested on Switch hardware with smooth gameplay and smooth audio/video in the opening movie before the main menu; full-game completion is unverified.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shin-megami-tensei-persona.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/Sezero75/persona-psp-switch-port"
+  ],
+  "author": "Sezero75 (persona-psp-switch-port)",
+  "status_full": "Early",
+  "method": "Native recompilation · Nakagawa Recomp",
+  "switch_release": "Builder v0.1.6, 21 Nov 2026, the Windows builder builds the Switch package from your own Persona PSP US Undub ISO (ULUS10432 v1.00)",
+  "first_release": "2026-11-21",
+  "latest_release": "2026-11-21",
+  "stars": 3,
+  "port": {
+    "pid": "p01326",
+    "repo": "Sezero75/persona-psp-switch-port",
+    "url": "https://github.com/Sezero75/persona-psp-switch-port",
+    "host": "github",
+    "author": "Sezero75",
+    "version": "v0.1.6",
+    "released": "2026-11-21",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Smooth gameplay and audio and video verified only in the opening movie before the main menu, full game unverified"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/persona-runtime",
+    "nro_name": "Persona.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Sezero75/persona-psp-switch-port).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Sezero75/persona-psp-switch-port). Folder corrected sdmc:/switch/persona-psp-switch-port -> sdmc:/switch/persona-runtime. NRO name corrected persona-psp-switch-port.nro -> Persona.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

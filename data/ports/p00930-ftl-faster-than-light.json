@@ -1,0 +1,52 @@
+{
+  "id": "port-ftl-faster-than-light",
+  "title": "FTL: Faster Than Light",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "genre2": "Simulation",
+  "playable": true,
+  "description": "iPad ARM64 host [AR].\n\nThaolia (FasterThanLight-nx), v1.0, 1 Dec 2026, a native Switch port of Project Wormhole, the open-source FTL engine (Kotlin transpiled to C++ with Clearwing VM); playable per the author; needs the ftl.dat from your own copy of the latest FTL version.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ftl-faster-than-light.webp",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/Thaolia/FasterThanLight-nx",
+    "https://github.com/eortas/FTL_switch"
+  ],
+  "status_full": "Released",
+  "method": "Android loader",
+  "first_release": "2026-12-01",
+  "latest_release": "2026-12-01",
+  "stars": 12,
+  "port": {
+    "pid": "p00930",
+    "repo": "Thaolia/FasterThanLight-nx",
+    "url": "https://github.com/Thaolia/FasterThanLight-nx",
+    "host": "github",
+    "author": "Thaolia",
+    "version": "v1.0",
+    "released": "2026-12-01",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wormhole",
+    "nro_name": "FasterThanLight-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thaolia/FasterThanLight-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thaolia/FasterThanLight-nx). Folder corrected sdmc:/switch/FasterThanLight-nx -> sdmc:/switch/wormhole."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

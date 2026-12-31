@@ -1,0 +1,50 @@
+{
+  "id": "port-lost-planet-3",
+  "title": "Lost Planet 3",
+  "group": "Capcom",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Shooter",
+  "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). Now released: v0.1 was the first release, v0.2 was a stability update, v0.3 followed on 9 Dec 2026, and v0.4 on 13 Dec 2026. V0.5 (20 Dec 2026) turns dynamic resolution (540p to 720p) on by default, adds resolution options and upscalers, gyro aiming and a new PGO training profile. The opening missions play through to the Diaz cave area (later missions untested), at mostly 30 FPS handheld at the 30 FPS cap, dipping to about 27 FPS in heavy scenes. Saving, loading and checkpoint restart work, with no crashes in the last test sessions, and audio is OK, a big step from the 25 Nov WIP test (4–15 FPS, freezes).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lost-planet-3.webp",
+  "added": "2026-11-25",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/ramonDias07/LP3-nx"
+  ],
+  "author": "ramonDias07 (LP3-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.5, 20 Dec 2026, release ships lp3-nx-v0.5.zip, plus an installer that builds the game files from your own Xbox 360 disc",
+  "first_release": "2026-11-25",
+  "latest_release": "2026-12-20",
+  "stars": 8,
+  "port": {
+    "pid": "p00167",
+    "repo": "ramonDias07/LP3-nx",
+    "url": "https://github.com/ramonDias07/LP3-nx",
+    "host": "github",
+    "author": "ramonDias07",
+    "version": "v0.5",
+    "released": "2026-12-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "opening missions play at mostly 30 fps with saving and no crashes in recent test sessions"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/LP3-nx",
+    "nro_name": "lp3_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ramonDias07/LP3-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

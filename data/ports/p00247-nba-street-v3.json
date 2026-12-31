@@ -1,0 +1,85 @@
+{
+  "id": "port-nba-street-v3",
+  "title": "NBA Street V3",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Sports",
+  "multiplayer": "local",
+  "playable": true,
+  "description": "Static recompilation (xboxrecomp). The release ships STREETV3NX.nro; the README badges it playable, targeting 60 fps NTSC with widescreen and Switch controls. You supply your own NTSC Xbox copy through the project's web installer. GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nba-street-v3.webp",
+  "added": "2026-12-05",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/sBananz/nbastreet3"
+  ],
+  "author": "sBananz (nbastreet3)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · xboxrecomp",
+  "switch_release": "v1.0.0, 3 Dec 2026",
+  "first_release": "2026-12-03",
+  "latest_release": "2026-12-03",
+  "stars": 5,
+  "port": {
+    "pid": "p00247",
+    "repo": "sBananz/nbastreet3",
+    "url": "https://github.com/sBananz/nbastreet3",
+    "host": "github",
+    "author": "sBananz",
+    "version": "v1.0.0",
+    "released": "2026-12-03",
+    "is_main": true,
+    "asset_hint": "STREETV3NX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/streetv3nx",
+    "nro_name": "STREETV3NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sBananz/nbastreet3).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sBananz/nbastreet3). Folder corrected sdmc:/switch/nbastreet3 -> sdmc:/switch/streetv3nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "NBA Street V3 (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

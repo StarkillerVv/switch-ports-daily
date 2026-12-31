@@ -1,0 +1,51 @@
+{
+  "id": "port-sandboxels",
+  "title": "Sandboxels",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "Web, 2022",
+  "genre": "Simulation",
+  "description": "Port of R74n's falling-sand web game; the release ships sandboxels.nro; also listed on the HB App Store.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sandboxels.webp",
+  "added": "2026-12-15",
+  "updated": "2026-06-25",
+  "source_links": [
+    "https://github.com/souldbminerr/sandboxels-nx"
+  ],
+  "author": "souldbminerr (sandboxels-nx)",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "v1.0.0, 25 Jun 2026",
+  "first_release": "2026-06-25",
+  "latest_release": "2026-06-25",
+  "stars": 2,
+  "port": {
+    "pid": "p01023",
+    "repo": "souldbminerr/sandboxels-nx",
+    "url": "https://github.com/souldbminerr/sandboxels-nx",
+    "host": "github",
+    "author": "souldbminerr",
+    "version": "v1.0.0",
+    "released": "2026-06-25",
+    "is_main": true,
+    "asset_hint": "sandboxels.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sandboxels-nx",
+    "nro_name": "sandboxels.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

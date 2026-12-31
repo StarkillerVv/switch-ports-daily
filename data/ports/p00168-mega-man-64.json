@@ -1,0 +1,62 @@
+{
+  "id": "port-mega-man-64",
+  "title": "Mega Man 64",
+  "group": "Capcom",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Action",
+  "genre2": "RPG",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mega-man-64.webp",
+  "updated": "2026-10-22",
+  "source_links": [
+    "https://github.com/adumah/MegaMan64Recomp-NX"
+  ],
+  "author": "adumah (MegaMan64Recomp-NX)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "v0.9.1-nx, 22 Oct 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-10-22",
+  "stars": 7,
+  "port": {
+    "pid": "p00168",
+    "repo": "adumah/MegaMan64Recomp-NX",
+    "url": "https://github.com/adumah/MegaMan64Recomp-NX",
+    "host": "github",
+    "author": "adumah",
+    "version": "v0.9.1-nx",
+    "released": "2026-10-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs at its original 30 fps at standard clocks with no overclock"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MegaMan64Recompiled",
+    "nro_name": "MegaMan64Recompiled.nro",
+    "required_files": [
+      "sdmc:/switch/MegaMan64Recomp/baserom.us.z64"
+    ],
+    "required_identity": "3620674acb51e436d5150738ac1c0969",
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".z64",
+      ".v64",
+      ".n64"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Mega Man 64 (USA) ROM in sdmc:/switch/RecompNX/roms/ and press X",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/adumah/MegaMan64Recomp-NX). Folder corrected sdmc:/switch/MegaMan64Recomp -> sdmc:/switch/MegaMan64Recompiled."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

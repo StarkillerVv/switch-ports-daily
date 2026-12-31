@@ -1,0 +1,53 @@
+{
+  "id": "port-atomic-bomberman",
+  "title": "Atomic Bomberman",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Action",
+  "playable": true,
+  "description": "Native Switch port of the 1997 PC Bomberman, with the classic arena battles. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-atomic-bomberman.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/rashevskyv/atomic-bomberman"
+  ],
+  "author": "rashevskyv (atomic-bomberman)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.8, 31 Oct 2026",
+  "first_release": "2026-10-24",
+  "latest_release": "2026-10-31",
+  "stars": 10,
+  "port": {
+    "pid": "p01124",
+    "repo": "rashevskyv/atomic-bomberman",
+    "url": "https://github.com/rashevskyv/atomic-bomberman",
+    "host": "github",
+    "author": "rashevskyv",
+    "version": "v1.0.8",
+    "released": "2026-10-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.8, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/atomic-bomberman",
+    "nro_name": "atomic-bomberman.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rashevskyv/atomic-bomberman).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/rashevskyv/atomic-bomberman)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

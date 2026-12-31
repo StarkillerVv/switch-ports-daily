@@ -1,0 +1,39 @@
+{
+  "id": "port-classicube",
+  "title": "ClassiCube",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Simulation",
+  "genre2": "Adventure",
+  "description": "A from-scratch C client for Minecraft Classic that has become its own standalone game with its own servers. The upstream repository carries the Switch target in-tree. GameBrew warns the Switch port is early alpha with possible crashes.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-classicube.webp",
+  "added": "2026-12-13",
+  "updated": "2026-11-19",
+  "source_links": [
+    "https://github.com/ClassiCube/ClassiCube",
+    "https://www.gamebrew.org/wiki/ClassiCube_Switch"
+  ],
+  "author": "UnknownShadow200 (ClassiCube)",
+  "status_full": "Released",
+  "method": "Native port, from-scratch client",
+  "switch_release": "v1.4.0, 18 Nov 2026, Switch build hosted on GameBrew",
+  "first_release": "2014-12-17",
+  "latest_release": "2026-11-18",
+  "stars": 2125,
+  "port": {
+    "pid": "p00892",
+    "repo": "ClassiCube/ClassiCube",
+    "url": "https://github.com/ClassiCube/ClassiCube",
+    "host": "github",
+    "author": "UnknownShadow200",
+    "version": "v1.4.0",
+    "released": "2026-11-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4.0, Released"
+  }
+}

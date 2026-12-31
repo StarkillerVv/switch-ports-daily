@@ -1,0 +1,49 @@
+{
+  "id": "port-zeroranger",
+  "title": "ZeroRanger",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2018 (Green Orange)",
+  "genre": "Shooter",
+  "description": "Vertical shmup from 2018 by Green Orange. The port ships encrypted payloads: run the repo’s own decrypt script with your own ZeroRanger data.win (Steam or itch, version 29_09_2022_B) to produce the NSP. The author calls FIX-9 the final update and says it plays well.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zeroranger.webp",
+  "added": "2026-12-09",
+  "updated": "2024-05-31",
+  "source_links": [
+    "https://github.com/D-Official/ZeroRangerSwitch"
+  ],
+  "author": "D-Official (ZeroRangerSwitch)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "FIX-9, 31 May 2024",
+  "first_release": "2024-05-31",
+  "latest_release": "2024-05-31",
+  "stars": 8,
+  "port": {
+    "pid": "p01079",
+    "repo": "D-Official/ZeroRangerSwitch",
+    "url": "https://github.com/D-Official/ZeroRangerSwitch",
+    "host": "github",
+    "author": "D-Official",
+    "released": "2024-05-31",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ZeroRangerSwitch",
+    "nro_name": "ZeroRangerSwitch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (D-Official/ZeroRangerSwitch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

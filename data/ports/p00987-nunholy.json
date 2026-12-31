@@ -1,0 +1,32 @@
+{
+  "id": "port-nunholy",
+  "title": "Nunholy",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2025",
+  "genre": "Action",
+  "description": "An unofficial native Switch port of the Unity vampire hunting roguelike. No release is published: the port runs as a homebrew NRO via nx-unity and is built with devkitPro and libnx from your own Steam copy. The README carries menu and tutorial gameplay screenshots from the Switch port. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nunholy.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/dxmxlxtxxn/nunholy-switch"
+  ],
+  "author": "dxmxlxtxxn (nunholy-switch)",
+  "status_full": "WIP",
+  "method": "Source port",
+  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; a native NRO via nx-unity, built from your own Steam copy (app 2854740)",
+  "stars": 2,
+  "port": {
+    "pid": "p00987",
+    "repo": "dxmxlxtxxn/nunholy-switch",
+    "url": "https://github.com/dxmxlxtxxn/nunholy-switch",
+    "host": "github",
+    "author": "dxmxlxtxxn",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "No releases; native NRO via nx-unity from the reader own Steam copy, menu and tutorial gameplay screenshots from the Switch port in the README, no completable or performance claim"
+  }
+}

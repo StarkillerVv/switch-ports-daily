@@ -1,0 +1,53 @@
+{
+  "id": "port-command-and-conquer-red-alert-2",
+  "title": "Command & Conquer: Red Alert 2",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Strategy",
+  "description": "Engine port. Needs your own PC game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-command-and-conquer-red-alert-2.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/Thorhax/ra2-engine-switch",
+    "https://github.com/falk/redalert2-modern-nx"
+  ],
+  "author": "Thorhax (ra2-engine-switch)",
+  "status_full": "Released",
+  "method": "Engine port",
+  "switch_release": "v1.4.3, 11 Nov 2026, release ships Switch zips",
+  "first_release": "2026-11-01",
+  "latest_release": "2026-11-11",
+  "stars": 7,
+  "port": {
+    "pid": "p00207",
+    "repo": "Thorhax/ra2-engine-switch",
+    "url": "https://github.com/Thorhax/ra2-engine-switch",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v1.4.3",
+    "released": "2026-11-11",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ra2engine",
+    "nro_name": "ra2-engine-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Thorhax/ra2-engine-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/ra2-engine-switch). Folder corrected sdmc:/switch/ra2-engine-switch -> sdmc:/switch/ra2engine."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

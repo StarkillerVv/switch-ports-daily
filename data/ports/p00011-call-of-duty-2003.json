@@ -1,0 +1,53 @@
+{
+  "id": "port-call-of-duty-2003",
+  "title": "Call of Duty (2003)",
+  "group": "Activision",
+  "console": "pc",
+  "original": "PC, 2003",
+  "genre": "Shooter",
+  "description": "Native Switch port of the single player campaigns of Call of Duty (2003) and its expansion United Offensive, built on the cod-vita static recompilation. The release ships cod1.nro and cod1uo.nro. Own copies of the PC games (Steam versions) required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-2003.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/cznn999/cod-nx"
+  ],
+  "author": "cznn999 (cod-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.40/0.30, 2 Nov 2026",
+  "first_release": "2026-10-27",
+  "latest_release": "2026-11-02",
+  "stars": 17,
+  "port": {
+    "pid": "p00011",
+    "repo": "cznn999/cod-nx",
+    "url": "https://github.com/cznn999/cod-nx",
+    "host": "github",
+    "author": "cznn999",
+    "version": "v0.40",
+    "released": "2026-11-02",
+    "is_main": true,
+    "asset_hint": "cod1.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, runs on real hardware with menus, missions and saves"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cod-nx",
+    "nro_name": "cod1.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cznn999/cod-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

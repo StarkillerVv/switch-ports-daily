@@ -1,0 +1,51 @@
+{
+  "id": "port-sonic-robo-blast-2",
+  "title": "Sonic Robo Blast 2",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC fangame (Doom Legacy)",
+  "genre": "Platformer",
+  "multiplayer": "online",
+  "description": "Source port of the Doom Legacy fangame.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-robo-blast-2.webp",
+  "updated": "2023-09-09",
+  "source_links": [
+    "https://github.com/P-AS/srb2-switch"
+  ],
+  "author": "SRB2 team; Switch carstene1ns/heyjoeway/Craftyawesome",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Source port",
+  "switch_release": "SRB2 v2.2.15 r4, 23 Mar 2026",
+  "first_release": "2023-09-02",
+  "latest_release": "2023-09-09",
+  "stars": 4,
+  "port": {
+    "pid": "p00652",
+    "repo": "P-AS/srb2-switch",
+    "url": "https://github.com/P-AS/srb2-switch",
+    "host": "github",
+    "author": "P-AS",
+    "version": "v2.2.15",
+    "released": "2026-03-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.2.15, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/srb2-switch",
+    "nro_name": "srb2-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (P-AS/srb2-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

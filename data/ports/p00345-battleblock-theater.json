@@ -1,0 +1,73 @@
+{
+  "id": "port-battleblock-theater",
+  "title": "BattleBlock Theater",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Platformer",
+  "description": "Work in progress static recompilation of The Behemoth's co-op platformer. Own copy of the Xbox 360 game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-battleblock-theater.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-22",
+  "source_links": [
+    "https://github.com/andresarevalo1/BattleBlockRecomp-NX"
+  ],
+  "author": "andresarevalo1 (BattleBlockRecomp-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2.0, 22 Oct 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-10-22",
+  "stars": 9,
+  "port": {
+    "pid": "p00345",
+    "repo": "andresarevalo1/BattleBlockRecomp-NX",
+    "url": "https://github.com/andresarevalo1/BattleBlockRecomp-NX",
+    "host": "github",
+    "author": "andresarevalo1",
+    "version": "v0.2.0",
+    "released": "2026-10-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Evidence is thin on gameplay: release v0.2.0 ships the NRO and installer, and the README Estado section confirms full boot, the intro with sound and reaching the title screen on a handheld Switch at 30 FPS output, but no level gameplay run is documented."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/battleblock_theater",
+    "nro_name": "battleblock_theater.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (andresarevalo1/BattleBlockRecomp-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/andresarevalo1/BattleBlockRecomp-NX). Folder corrected sdmc:/switch/BattleBlockRecomp-NX -> sdmc:/switch/battleblock_theater."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

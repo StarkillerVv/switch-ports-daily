@@ -1,0 +1,53 @@
+{
+  "id": "port-dr-robotniks-ring-racers",
+  "title": "Dr. Robotnik's Ring Racers",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC fangame (Doom Legacy)",
+  "genre": "Racing",
+  "multiplayer": "online",
+  "description": "The SRB2 Kart successor, listed with the SRB2 family source ports.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dr-robotniks-ring-racers.webp",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/Craftyawesome/RingRacers-Switch"
+  ],
+  "author": "SRB2 team; Switch carstene1ns/heyjoeway/Craftyawesome",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Source port",
+  "switch_release": "RingRacers-Switch v2.4-r2, 15 Nov 2025, ships RingRacers.nro",
+  "first_release": "2024-06-13",
+  "latest_release": "2025-11-15",
+  "stars": 13,
+  "port": {
+    "pid": "p00601",
+    "repo": "Craftyawesome/RingRacers-Switch",
+    "url": "https://github.com/Craftyawesome/RingRacers-Switch",
+    "host": "github",
+    "author": "Craftyawesome",
+    "version": "v2.4-r2",
+    "released": "2025-11-15",
+    "is_main": true,
+    "asset_hint": "RingRacers.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.4-r2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/RingRacers-Switch",
+    "nro_name": "RingRacers.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Craftyawesome/RingRacers-Switch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

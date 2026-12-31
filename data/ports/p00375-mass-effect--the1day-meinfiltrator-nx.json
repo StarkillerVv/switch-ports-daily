@@ -1,0 +1,31 @@
+{
+  "id": "port-mass-effect",
+  "title": "Mass Effect",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "RPG",
+  "genre2": "Shooter",
+  "description": "Slow startup, fps dips, black title planet [AR]. Mass Effect 2 is pre-release (§12).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect.webp",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/nebadasSwifty/masseffect-nx",
+    "https://github.com/The1Day/meinfiltrator_nx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.3.0, 10 Dec 2026, release ships masseffect-nx.nro (Switch 1 build)",
+  "first_release": "2026-10-04",
+  "latest_release": "2026-12-10",
+  "stars": 58,
+  "port": {
+    "pid": "p00375",
+    "repo": "The1Day/meinfiltrator_nx",
+    "url": "https://github.com/The1Day/meinfiltrator_nx",
+    "host": "github",
+    "author": "The1Day",
+    "version": "v0.1.2.1",
+    "released": "2026-12-19"
+  }
+}

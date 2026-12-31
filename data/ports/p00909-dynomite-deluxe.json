@@ -1,0 +1,37 @@
+{
+  "id": "port-dynomite-deluxe",
+  "title": "Dynomite! Deluxe",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Puzzle",
+  "description": "A native port of PopCap's arcade puzzle shooter: a dinosaur launches coloured eggs to match three of a kind and clear the board before the eggs reach the line. The release ships the SD package zip, a standalone NSP and a Vietnamese language pack; your own PC game files are required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dynomite-deluxe.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/Bonanno1234/Dynomite-NX"
+  ],
+  "author": "Bonanno1234 (Dynomite-NX)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0, 24 Dec 2026, Playable; release ships Dynomite-NX-v1.0-EN-GitHubRelease.zip plus a standalone NSP",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 2,
+  "port": {
+    "pid": "p00909",
+    "repo": "Bonanno1234/Dynomite-NX",
+    "url": "https://github.com/Bonanno1234/Dynomite-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v1.0",
+    "released": "2026-12-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  }
+}

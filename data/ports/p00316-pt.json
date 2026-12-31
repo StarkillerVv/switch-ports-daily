@@ -1,0 +1,48 @@
+{
+  "id": "port-pt",
+  "title": "P.T.",
+  "group": "Konami",
+  "console": "ps4",
+  "original": "PS4, 2014",
+  "genre": "Horror",
+  "description": "Listed under PS4 as pt-nx v1.0.2. Update, v1.1.0 (30 Dec 2026): the third stable release removes freezes at loop doors and cutscene starts, with faster lights, shadows and mirror, and the default GPU clock lowered to 921 MHz.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pt.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/r4lix/pt-nx"
+  ],
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.0, 30 Dec 2026, Playable",
+  "first_release": "2026-10-08",
+  "latest_release": "2026-12-30",
+  "stars": 13,
+  "port": {
+    "pid": "p00316",
+    "repo": "r4lix/pt-nx",
+    "url": "https://github.com/r4lix/pt-nx",
+    "host": "github",
+    "author": "r4lix",
+    "version": "v1.1.0",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pt-nx",
+    "nro_name": "pt-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (r4lix/pt-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

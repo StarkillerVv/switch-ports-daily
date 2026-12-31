@@ -1,0 +1,37 @@
+{
+  "id": "port-alien-shooter-2-reloaded",
+  "title": "Alien Shooter 2: Reloaded",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2009",
+  "genre": "Shooter",
+  "genre2": "Action",
+  "description": "A native ARM64 static recompilation of the Sigma Team isometric shooter. Extract the switch folder to the SD root and add your own PC game files to sdmc:/switch/alienshooter2/gamedata/, then launch in full RAM mode. Per the release notes, menus run at 59 to 60 fps and active gameplay at 40 to 47 fps on hardware, with twin stick controls and touchscreen support. A different game from Alien Shooter, which is also in the catalogue. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-alien-shooter-2-reloaded.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/Bonanno1234/AlienShooter2-NX"
+  ],
+  "author": "Bonanno1234 (AlienShooter2-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 29 Dec 2026, Playable; the release ships AlienShooter2_Switch_v1.0.0.zip",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 1,
+  "port": {
+    "pid": "p00858",
+    "repo": "Bonanno1234/AlienShooter2-NX",
+    "url": "https://github.com/Bonanno1234/AlienShooter2-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v1.0.0",
+    "released": "2026-12-29",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0; the release notes claim 59 to 60 fps in menus and 40 to 47 fps in active gameplay on hardware, twin stick controls and touchscreen"
+  }
+}

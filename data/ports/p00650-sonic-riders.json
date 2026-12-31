@@ -1,0 +1,50 @@
+{
+  "id": "port-sonic-riders",
+  "title": "Sonic Riders",
+  "group": "Sega",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "Racing",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-riders.webp",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/teclilla18/sonic-riders-recomp"
+  ],
+  "author": "teclilla18 (sonic-riders-recomp · RidersRebuilt)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "RidersRebuilt v0.16.7, 29 Dec 2026, release ships SonicRiders-Switch-Setup-v0.16.7.zip",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-12-29",
+  "stars": 131,
+  "port": {
+    "pid": "p00650",
+    "repo": "teclilla18/sonic-riders-recomp",
+    "url": "https://github.com/teclilla18/sonic-riders-recomp",
+    "host": "github",
+    "author": "teclilla18",
+    "version": "v0.16.7",
+    "released": "2026-12-29",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable status badge and online races on Switch run at 55 to 60 FPS"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonic-riders-recomp",
+    "nro_name": "sonic-riders-recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (teclilla18/sonic-riders-recomp)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

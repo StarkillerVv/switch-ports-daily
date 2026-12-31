@@ -1,0 +1,79 @@
+{
+  "id": "port-castlevania-curse-of-darkness",
+  "title": "Castlevania: Curse of Darkness",
+  "group": "Konami",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Action",
+  "genre2": "RPG",
+  "description": "Native port of the Xbox version made with xboxrecomp static recompilation. A prerelease test build, played for about the first half hour at a steady 60 fps per its README; later areas untested.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-curse-of-darkness.webp",
+  "updated": "2026-11-03",
+  "source_links": [
+    "https://github.com/FurryLilManChild/cod-nx"
+  ],
+  "author": "FurryLilManChild (cod-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "CoD-nx-0.5.0, 3 Nov 2026",
+  "first_release": "2026-11-03",
+  "latest_release": "2026-11-03",
+  "stars": 9,
+  "port": {
+    "pid": "p00295",
+    "repo": "FurryLilManChild/cod-nx",
+    "url": "https://github.com/FurryLilManChild/cod-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.0",
+    "released": "2026-11-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "played the first half hour at a steady 60 fps, later areas untested"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/codx",
+    "nro_name": "codx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/cod-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/cod-nx). Folder corrected sdmc:/switch/cod-nx -> sdmc:/switch/codx. NRO name corrected cod-nx.nro -> codx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Castlevania - Curse of Darkness (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

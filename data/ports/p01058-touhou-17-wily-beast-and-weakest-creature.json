@@ -1,0 +1,54 @@
+{
+  "id": "port-touhou-17-wily-beast-and-weakest-creature",
+  "title": "Touhou 17: Wily Beast and Weakest Creature",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2019",
+  "genre": "Shooter",
+  "description": "The full game, 6 stages plus Extra, endings and replays. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-touhou-17-wily-beast-and-weakest-creature.webp",
+  "added": "2026-11-25",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/saekaze/th17-switch"
+  ],
+  "author": "saekaze (th17-switch)",
+  "status_full": "Released",
+  "method": "Recomp / source port",
+  "switch_release": "v1.00b-r1, 24 Nov 2026, release ships touhou17.nro",
+  "first_release": "2026-11-24",
+  "latest_release": "2026-11-24",
+  "stars": 4,
+  "port": {
+    "pid": "p01058",
+    "repo": "saekaze/th17-switch",
+    "url": "https://github.com/saekaze/th17-switch",
+    "host": "github",
+    "author": "saekaze",
+    "version": "v1.00",
+    "released": "2026-11-24",
+    "is_main": true,
+    "asset_hint": "touhou17.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.00, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/touhou/touhou17",
+    "nro_name": "touhou17.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (saekaze/th17-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/saekaze/th17-switch). Folder corrected sdmc:/switch/th17-switch -> sdmc:/switch/touhou/touhou17."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

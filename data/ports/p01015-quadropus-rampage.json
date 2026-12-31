@@ -1,0 +1,52 @@
+{
+  "id": "port-quadropus-rampage",
+  "title": "Quadropus Rampage",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android / iOS, 2013",
+  "genre": "Action",
+  "description": "Android loader wrapper on the android32 runtime; it loads the game from your own APK of Quadropus Rampage 100.0.28. The author calls it an early release and links a completion doc listing what is done and what is not. Install via a sphaira forwarder.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quadropus-rampage.webp",
+  "added": "2026-12-14",
+  "updated": "2026-11-02",
+  "source_links": [
+    "https://github.com/hazevauks/quadropusrampage_nx"
+  ],
+  "author": "hazevauks (quadropusrampage_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 2 Nov 2026, release ships quadropusrampage_nx.nro",
+  "first_release": "2026-11-02",
+  "latest_release": "2026-11-02",
+  "stars": 2,
+  "port": {
+    "pid": "p01015",
+    "repo": "hazevauks/quadropusrampage_nx",
+    "url": "https://github.com/hazevauks/quadropusrampage_nx",
+    "host": "github",
+    "author": "hazevauks",
+    "version": "v0.1.0",
+    "released": "2026-11-02",
+    "is_main": true,
+    "asset_hint": "quadropusrampage_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "tested on hardware, runs from own APK with sound and gamepad play"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/quadropusrampage_nx",
+    "nro_name": "quadropusrampage_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/hazevauks/quadropusrampage_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

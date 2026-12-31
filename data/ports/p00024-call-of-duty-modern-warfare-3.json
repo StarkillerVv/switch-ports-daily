@@ -1,0 +1,82 @@
+{
+  "id": "port-call-of-duty-modern-warfare-3",
+  "title": "Call of Duty: Modern Warfare 3",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "mw3-nx v1.0.2, 25 Dec 2026, ReXGlue static recompilation of the Xbox 360 version (TU24) with deko3d: singleplayer and Special Ops, plus offline multiplayer with Bot Warfare. Per its README, performance is typically 30-60 FPS on the Very Low preset, with heavy outdoor firefights benefiting from a 30 or 40 fps VSync cap. The release ships mw3-nx-v1.0.2.zip. Requires your own Xbox 360 copy + Title Update 24 (TU24).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-modern-warfare-3.webp",
+  "added": "2026-12-02",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/BanhMi93P/mw3-nx",
+    "https://github.com/dxmxlxtxxn/mw3nx"
+  ],
+  "author": "BanhMi93P (mw3-nx); second port dxmxlxtxxn (mw3nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.2, 25 Dec 2026; second port v0.2.1, 8 Dec 2026",
+  "first_release": "2026-12-01",
+  "latest_release": "2026-12-30",
+  "stars": 26,
+  "port": {
+    "pid": "p00024",
+    "repo": "BanhMi93P/mw3-nx",
+    "url": "https://github.com/BanhMi93P/mw3-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0.2",
+    "released": "2026-12-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mw3-nx",
+    "nro_name": "COD_MW3.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (BanhMi93P/mw3-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/mw3-nx). NRO name corrected mw3-nx.nro -> COD_MW3.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Call of Duty - Modern Warfare 3 (USA, Europe).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

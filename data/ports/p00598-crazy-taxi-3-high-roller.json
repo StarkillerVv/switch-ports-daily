@@ -1,0 +1,37 @@
+{
+  "id": "port-crazy-taxi-3-high-roller",
+  "title": "Crazy Taxi 3: High Roller",
+  "group": "Sega",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Racing",
+  "description": "Static recomp, early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crazy-taxi-3-high-roller.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/FurryLilManChild/CT3-nx"
+  ],
+  "author": "FurryLilManChild (CT3-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.0, 16 Nov 2026",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-11-16",
+  "stars": 5,
+  "port": {
+    "pid": "p00598",
+    "repo": "FurryLilManChild/CT3-nx",
+    "url": "https://github.com/FurryLilManChild/CT3-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.0",
+    "released": "2026-11-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "all three cities play from start to finish, mostly 60 fps at stock clocks with dips into the 50s"
+  }
+}

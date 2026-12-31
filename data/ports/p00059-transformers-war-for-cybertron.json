@@ -1,0 +1,80 @@
+{
+  "id": "port-transformers-war-for-cybertron",
+  "title": "Transformers: War for Cybertron",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Shooter",
+  "description": "Playable on Switch and close to the original per its README, with issues remaining: some effects/shaders missing (objects can disappear), occasional freezes, campaign not yet tested in full. About 28.5 FPS average in the author's build-55 test session on an overclocked Switch (CPU 2397 MHz / GPU 768 MHz / RAM 2500 MHz); CPU-limited. Developed with AI assistance, per the repo.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-transformers-war-for-cybertron.webp",
+  "added": "2026-11-20",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/Aspirata/transformers-war-for-cybertron-nx"
+  ],
+  "author": "Aspirata (transformers-war-for-cybertron-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "build-101, 17 Dec 2026, source-build only (no prebuilt NRO; you build it from your own Xbox 360 copy with the ReXGlue SDK)",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-12-17",
+  "stars": 6,
+  "port": {
+    "pid": "p00059",
+    "repo": "Aspirata/transformers-war-for-cybertron-nx",
+    "url": "https://github.com/Aspirata/transformers-war-for-cybertron-nx",
+    "host": "github",
+    "author": "Aspirata",
+    "version": "build-101",
+    "released": "2026-12-17",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release build-101, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wfc",
+    "nro_name": "wfc.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Aspirata/transformers-war-for-cybertron-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Aspirata/transformers-war-for-cybertron-nx). Folder corrected sdmc:/switch/transformers-war-for-cybertron-nx -> sdmc:/switch/wfc. NRO name corrected transformers-war-for-cybertron-nx.nro -> wfc.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Transformers - War for Cybertron (USA) (En,Fr).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

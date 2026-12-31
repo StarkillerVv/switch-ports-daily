@@ -1,0 +1,46 @@
+{
+  "id": "port-bermuda-syndrome",
+  "title": "Bermuda Syndrome",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bermuda-syndrome.webp",
+  "updated": "2023-02-19",
+  "source_links": [
+    "https://github.com/usineur/bermuda"
+  ],
+  "author": "usineur",
+  "status_full": "Released",
+  "method": "Engine rewrite",
+  "switch_release": "2018",
+  "first_release": "2018-09-28",
+  "latest_release": "2018-09-28",
+  "stars": 17,
+  "port": {
+    "pid": "p01137",
+    "repo": "usineur/bermuda",
+    "url": "https://github.com/usineur/bermuda",
+    "host": "github",
+    "author": "usineur",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/bermuda",
+    "nro_name": "bs.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (usineur/bermuda)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

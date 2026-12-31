@@ -1,0 +1,73 @@
+{
+  "id": "port-tekken-tag-tournament-2",
+  "title": "Tekken Tag Tournament 2",
+  "group": "Bandai Namco",
+  "console": "wiiu",
+  "original": "Wii U",
+  "genre": "Fighting",
+  "description": "Static recompilation. Its 1.0.0 tag (11 Dec 2026) carries no release assets, so no downloadable Switch build is proven; source-build only.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tekken-tag-tournament-2.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-15",
+  "source_links": [
+    "https://github.com/Erikssen04/ttt2-nx"
+  ],
+  "author": "Erikssen04 (ttt2-nx)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Static recompilation",
+  "switch_release": "1.1.0 tag, 15 Dec 2026, source only, no prebuilt NRO, source-build only",
+  "first_release": "2026-12-06",
+  "stars": 17,
+  "port": {
+    "pid": "p00109",
+    "repo": "Erikssen04/ttt2-nx",
+    "url": "https://github.com/Erikssen04/ttt2-nx",
+    "host": "github",
+    "author": "Erikssen04",
+    "version": "1.1.0",
+    "released": "2026-12-15",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: source-build only, no downloadable Switch build is proven, so playability is unassessed"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ttt2-nx",
+    "nro_name": "ttt2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Erikssen04/ttt2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Erikssen04/ttt2-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

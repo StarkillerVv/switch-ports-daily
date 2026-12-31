@@ -1,0 +1,48 @@
+{
+  "id": "port-eldritch",
+  "title": "Eldritch",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2013",
+  "genre": "Action",
+  "genre2": "Horror",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-eldritch.webp",
+  "updated": "2022-01-29",
+  "source_links": [
+    "https://github.com/usineur/Eldritch",
+    "https://www.gamebrew.org/wiki/Eldritch_Switch_by_rohit-n"
+  ],
+  "author": "usineur",
+  "status_full": "Early",
+  "method": "Eldritch Reanimated",
+  "switch_release": "2019–2020",
+  "first_release": "2019-12-15",
+  "latest_release": "2019-12-15",
+  "stars": 11,
+  "port": {
+    "pid": "p00912",
+    "repo": "usineur/Eldritch",
+    "url": "https://github.com/usineur/Eldritch",
+    "host": "github",
+    "author": "usineur",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "usineur's release 406 ships Eldritch.nro, and the GameBrew page for the rohit-n build notes the game is playable despite weak dungeon performance."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Eldritch",
+    "nro_name": "Eldritch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (usineur/Eldritch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

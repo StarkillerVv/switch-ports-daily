@@ -1,0 +1,42 @@
+{
+  "id": "port-ultra-street-fighter-iv",
+  "title": "Ultra Street Fighter IV",
+  "group": "Capcom",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Fighting",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ultra-street-fighter-iv.webp",
+  "source_links": [
+    "https://github.com/Thorhax/usf4-nx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.8.1",
+  "port": {
+    "pid": "p00182",
+    "repo": "Thorhax/usf4-nx",
+    "url": "https://github.com/Thorhax/usf4-nx",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v0.8.1",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README says fights hold 60 fps at 720p, measured on a real console"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/usf4-nx",
+    "nro_name": "usf4.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/usf4-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-clannad",
+  "title": "CLANNAD",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC (visual novel)",
+  "genre": "Visual Novel",
+  "description": "Fan remake of the CLANNAD visual novel with redrawn art, built natively for Switch. The latest release tag is switch-fixed32, which is not a 1.0 version tag, so the port is labelled Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-clannad.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/niceboat0/CLANNAD-remake-Switch"
+  ],
+  "author": "niceboat0 (CLANNAD-remake-Switch)",
+  "status_full": "Early",
+  "method": "Fan remake",
+  "switch_release": "v2.2.0-switch.20261217, 16 Dec 2026, release ships CLANNAD.nsp and the CLANNAD data zips",
+  "first_release": "2026-12-03",
+  "latest_release": "2026-12-16",
+  "stars": 4,
+  "port": {
+    "pid": "p01150",
+    "repo": "niceboat0/CLANNAD-remake-Switch",
+    "url": "https://github.com/niceboat0/CLANNAD-remake-Switch",
+    "host": "github",
+    "author": "niceboat0",
+    "version": "v2.2.0-switch.20261217, 16 Dec 2026",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Switch version tested on real hardware with measured startup times, working saves, BGM and full game menus"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/CLANNAD-remake-Switch",
+    "nro_name": "clannad-remake.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (niceboat0/CLANNAD-remake-Switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "port-hogs-of-war",
+  "title": "Hogs of War",
+  "group": "Other publishers",
+  "console": "ps1",
+  "original": "PS1, 2000",
+  "genre": "Strategy",
+  "description": "Static recompilation of the PS1 game, built on psxrecomp. Source only, with no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hogs-of-war.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/rashevskyv/hogs-of-war-switch"
+  ],
+  "author": "rashevskyv (hogs-of-war-switch)",
+  "status_full": "WIP",
+  "method": "Static recompilation · psxrecomp",
+  "switch_release": "WIP, source only, no releases",
+  "first_release": "2026-11-23",
+  "stars": 2,
+  "port": {
+    "pid": "p01233",
+    "repo": "rashevskyv/hogs-of-war-switch",
+    "url": "https://github.com/rashevskyv/hogs-of-war-switch",
+    "host": "github",
+    "author": "rashevskyv",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "stated playable and runs on Switch hardware"
+  }
+}

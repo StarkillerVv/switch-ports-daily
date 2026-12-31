@@ -1,0 +1,54 @@
+{
+  "id": "port-call-of-duty-modern-warfare-2",
+  "title": "Call of Duty: Modern Warfare 2",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Shooter",
+  "multiplayer": "lan",
+  "playable": true,
+  "description": "mw2nx v1.0.3, 29 Nov 2026, static recompilation of the Xbox 360 version. The release ships a ready NSP plus a setup tool that builds the game files from your own Xbox 360 disc + Title Update 6. Campaign, Special Ops and Multiplayer; the campaign was played through on hardware per its README.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-modern-warfare-2.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/kyokoxdev/mw2nx",
+    "https://github.com/GreenieSparkles/COD6-NX",
+    "https://github.com/kyokoxdev/iw4L-nx"
+  ],
+  "author": "kyokoxdev (mw2nx); second port GreenieSparkles (COD6-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.3, 29 Nov 2026; second port v325, 3 Nov 2026",
+  "first_release": "2026-11-03",
+  "latest_release": "2026-11-29",
+  "stars": 54,
+  "port": {
+    "pid": "p00021",
+    "repo": "kyokoxdev/mw2nx",
+    "url": "https://github.com/kyokoxdev/mw2nx",
+    "host": "github",
+    "author": "kyokoxdev",
+    "version": "v1.0.3",
+    "released": "2026-11-29",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mw2nx",
+    "nro_name": "mw2nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (kyokoxdev/mw2nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "port-need-for-speed-most-wanted-2005",
+  "title": "Need for Speed: Most Wanted (2005)",
+  "group": "Electronic Arts",
+  "console": "xbox xbox360",
+  "original": "Xbox / Xbox 360",
+  "genre": "Racing",
+  "genre2": "Open World",
+  "description": "Distinct from the 2012 Android loader port, which has its own card in this section.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-most-wanted-2005.webp",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/StevensND/nfsmw-nx",
+    "https://github.com/ip-xc/razor-nx"
+  ],
+  "author": "StevensND",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v2.0.4, 29 Dec 2026, release ships nfsmw-nx.nro; a companion web installer can also build the SD package from your own disc",
+  "first_release": "2026-09-27",
+  "latest_release": "2026-12-29",
+  "stars": 312,
+  "port": {
+    "pid": "p01383",
+    "repo": "ip-xc/razor-nx",
+    "url": "https://github.com/ip-xc/razor-nx",
+    "host": "github",
+    "author": "ip-xc",
+    "version": "v0.1",
+    "label": "Early",
+    "released": "2026-12-30",
+    "format": "build"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "port-alien-shooter",
+  "title": "Alien Shooter",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2003",
+  "genre": "Shooter",
+  "description": "A 1:1 x86-32 static recompilation of Sigma Team's isometric shooter (Alien Shooter v1.2), rendered with deko3d at 1280x720. Needs your own PC copy, no game files are included. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-alien-shooter.webp",
+  "added": "2026-12-22",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/BanhMi93P/alien-shooter-nx",
+    "https://github.com/Bonanno1234/AlienShooter-NX"
+  ],
+  "author": "BanhMi93P (alien-shooter-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0, 22 Dec 2026, Playable; release ships alien_shooter-nx-v1.0.zip and alien_shooter-nx.nro",
+  "first_release": "2026-12-22",
+  "latest_release": "2026-12-23",
+  "stars": 5,
+  "port": {
+    "pid": "p00857",
+    "repo": "Bonanno1234/AlienShooter-NX",
+    "url": "https://github.com/Bonanno1234/AlienShooter-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v1.0.0",
+    "released": "2026-12-23",
+    "asset_hint": "AlienShooter.nro"
+  }
+}

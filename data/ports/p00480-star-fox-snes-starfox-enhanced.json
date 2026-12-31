@@ -1,0 +1,49 @@
+{
+  "id": "port-star-fox-snes-starfox-enhanced",
+  "title": "Star Fox (SNES), Starfox Enhanced",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES, 1993",
+  "genre": "Shooter",
+  "description": "early version number Update, v0.0.9 (30 Dec 2026): ships the Switch homebrew zip.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-fox-snes-starfox-enhanced.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/kandowontu2/starfox-enhanced"
+  ],
+  "author": "kandowontu2",
+  "status_full": "Early",
+  "method": "Source port / enhancement",
+  "switch_release": "v0.0.9, 30 Dec 2026, Early",
+  "first_release": "2026-09-29",
+  "latest_release": "2026-12-30",
+  "stars": 175,
+  "port": {
+    "pid": "p00480",
+    "repo": "kandowontu2/starfox-enhanced",
+    "url": "https://github.com/kandowontu2/starfox-enhanced",
+    "host": "github",
+    "author": "kandowontu2",
+    "version": "v0.0.9",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early: v0.0.8.8.3 release ships a Switch homebrew package with the full Original and Star Fox EX campaigns, widescreen and 60 FPS presentation options."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/starfox-enhanced",
+    "nro_name": "starfox-enhanced.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (kandowontu2/starfox-enhanced)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

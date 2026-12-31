@@ -1,0 +1,49 @@
+{
+  "id": "port-prince-of-persia",
+  "title": "Prince of Persia",
+  "group": "Other publishers",
+  "console": "apple2 pc",
+  "original": "Apple II/PC, 1989",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prince-of-persia.webp",
+  "updated": "2019-10-13",
+  "source_links": [
+    "https://github.com/usineur/SDLPoP"
+  ],
+  "author": "usineur",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "SDLPoP",
+  "switch_release": "v1.3, 13 Oct 2019",
+  "first_release": "2018-05-13",
+  "latest_release": "2019-10-13",
+  "stars": 53,
+  "port": {
+    "pid": "p01307",
+    "repo": "usineur/SDLPoP",
+    "url": "https://github.com/usineur/SDLPoP",
+    "host": "github",
+    "author": "usineur",
+    "version": "v1.3",
+    "released": "2019-10-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SDLPoP",
+    "nro_name": "SDLPoP.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (usineur/SDLPoP)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

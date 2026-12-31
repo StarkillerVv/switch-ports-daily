@@ -1,0 +1,79 @@
+{
+  "id": "port-afro-samurai",
+  "title": "Afro Samurai",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Action",
+  "description": "Static recompilation (ReXGlue, reNut/deko3d). A browser installer builds the package from your own European Xbox 360 disc ISO; native 720p with a 30 FPS cap at stock clocks.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-afro-samurai.webp",
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "source_links": [
+    "https://github.com/BWDB07/afro-nx"
+  ],
+  "author": "BWDB07 (afro-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue / reNut / deko3d",
+  "switch_release": "v0.1.2, 27 Nov 2026",
+  "first_release": "2026-11-27",
+  "latest_release": "2026-11-27",
+  "stars": 6,
+  "port": {
+    "pid": "p00079",
+    "repo": "BWDB07/afro-nx",
+    "url": "https://github.com/BWDB07/afro-nx",
+    "host": "github",
+    "author": "BWDB07",
+    "version": "v0.1.2",
+    "released": "2026-11-27",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Release v0.1.2 (27 Nov 2026) fixes the browser installer, which builds the package from your own European disc; v0.1.0 runs native 720p with a 30 FPS cap at stock clocks."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/afro-nx",
+    "nro_name": "afro-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (BWDB07/afro-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BWDB07/afro-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Afro Samurai (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

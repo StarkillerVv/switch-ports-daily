@@ -1,0 +1,53 @@
+{
+  "id": "port-scarface-the-world-is-yours",
+  "title": "Scarface: The World Is Yours",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox, 2006",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Static recompilation of the original Xbox version (default.xbe recompiled to an AArch64 NRO, libnx, NVK / Vulkan), based on the scarface-recomp project. The v0.1.0 release (16 Dec 2026) ships a real Switch NRO, about 35 MB. You supply your own legal Xbox copy; the PS2, PC and Xbox 360 versions do not work.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-scarface-the-world-is-yours.webp",
+  "added": "2026-12-16",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/VadimVF2312/scarface-nx"
+  ],
+  "author": "VadimVF2312 (scarface-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 16 Dec 2026, Early; the release ships scarfacenx.nro",
+  "first_release": "2026-12-16",
+  "latest_release": "2026-12-16",
+  "stars": 2,
+  "port": {
+    "pid": "p01321",
+    "repo": "VadimVF2312/scarface-nx",
+    "url": "https://github.com/VadimVF2312/scarface-nx",
+    "host": "github",
+    "author": "VadimVF2312",
+    "version": "v0.1.0",
+    "released": "2026-12-16",
+    "is_main": true,
+    "asset_hint": "scarfacenx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "plays on Switch, cutscenes 25 to 30 FPS with drops in the streets"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/scarfacenx",
+    "nro_name": "scarfacenx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/VadimVF2312/scarface-nx). Folder corrected sdmc:/switch/scarface-nx -> sdmc:/switch/scarfacenx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-resident-evil-outbreak",
+  "title": "Resident Evil Outbreak",
+  "group": "Capcom",
+  "console": "ps2",
+  "original": "PS2, 2003",
+  "genre": "Horror",
+  "genre2": "Action",
+  "multiplayer": "online",
+  "description": "Native recompilation port (deko3d). Runs at about 30 FPS in most areas at stock clocks in handheld mode. Needs your own NTSC-U copy (SLUS-20765). Online play works in the UP TOWN mode, up to 4 players over the internet, rooms picked from a list.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-resident-evil-outbreak.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/REO-NX"
+  ],
+  "author": "alexyt2021es (REO-NX)",
+  "status_full": "Released",
+  "method": "Native recompilation · deko3d",
+  "switch_release": "v1.0.1, 1 Dec 2026, GitLab release",
+  "first_release": "2026-11-27",
+  "port": {
+    "pid": "p00177",
+    "url": "https://gitlab.com/alexyt2021es/REO-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es",
+    "version": "v1.0.1",
+    "released": "2026-12-01",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/resident_evil_outbreak",
+    "nro_name": "resident_evil_outbreak.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://gitlab.com/alexyt2021es/REO-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

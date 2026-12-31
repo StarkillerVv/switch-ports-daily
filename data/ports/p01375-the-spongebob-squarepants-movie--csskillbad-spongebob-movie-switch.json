@@ -1,0 +1,30 @@
+{
+  "id": "port-the-spongebob-squarepants-movie",
+  "title": "The SpongeBob SquarePants Movie",
+  "group": "What the research could not verify",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "Platformer",
+  "description": "TSSM Dehydrated: an actively released port that ships a Switch NRO in every release, most recently v0.9.10 on 12 Dec 2026. Per its README it targets the Xbox version's extras (glow, spotlights, crowds, water, the 30 fps levels). Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-spongebob-squarepants-movie.webp",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/aidp2/tssm-ports",
+    "https://github.com/csskillbad/Spongebob_movie-switch"
+  ],
+  "author": "aidp2 (tssm-ports)",
+  "status_full": "Early",
+  "switch_release": "v0.9.10, 12 Dec 2026, release ships TSSM-Dehydrated-0.9.10-Switch.nro",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-12-12",
+  "stars": 32,
+  "port": {
+    "pid": "p01375",
+    "repo": "csskillbad/Spongebob_movie-switch",
+    "url": "https://github.com/csskillbad/Spongebob_movie-switch",
+    "host": "github",
+    "author": "csskillbad",
+    "version": "v1.0.0",
+    "label": "Unverified"
+  }
+}

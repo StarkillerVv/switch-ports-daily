@@ -1,0 +1,59 @@
+{
+  "id": "port-touhou-series",
+  "title": "Touhou 6/7/7.5/8/9/10/11/12/14/15/16",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "description": "Every game in the set has its own port by saekaze, each shipping its own NRO: Touhou 7 (th07-switch) v1.00b-r5, 30 Sep 2026; Touhou 7.5 (th075-switch) v1.11-r1, 17 Oct 2026; Touhou 8 (th08-switch) v1.00d-r4, 30 Sep 2026; Touhou 9 (th09-switch) v1.50a-r2, 30 Sep 2026; Touhou 10 (th10-switch) v1.00a-r7, 15 Nov 2026; Touhou 11 (th11-switch) v1.00a-r3, 30 Sep 2026; Touhou 12 (th12-switch) v1.00b-r2, 25 Oct 2026; Touhou 14 (th14-switch) v1.00b-r1, 11 Dec 2026; Touhou 15 (th15-switch) v1.00b-r3, 13 Oct 2026; Touhou 16: Hidden Star in Four Seasons (th16-switch) v1.00a-r1, 25 Dec 2026, Playable, the whole game in (all 6 stages and Extra, Practice, Spell Practice and replays), ships touhou16.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-touhou-series.webp",
+  "source_links": [
+    "https://github.com/saekaze/th06-switch",
+    "https://github.com/saekaze/th07-switch",
+    "https://github.com/saekaze/th075-switch",
+    "https://github.com/saekaze/th08-switch",
+    "https://github.com/saekaze/th09-switch",
+    "https://github.com/saekaze/th10-switch",
+    "https://github.com/saekaze/th11-switch",
+    "https://github.com/saekaze/th12-switch",
+    "https://github.com/saekaze/th14-switch",
+    "https://github.com/saekaze/th15-switch",
+    "https://github.com/saekaze/th16-switch"
+  ],
+  "status_full": "Released",
+  "method": "Recomp / source port",
+  "switch_release": "saekaze series; latest th14-switch v1.00b-r1, 11 Dec 2026",
+  "port": {
+    "pid": "p01057",
+    "repo": "saekaze/th06-switch",
+    "url": "https://github.com/saekaze/th06-switch",
+    "host": "github",
+    "author": "saekaze",
+    "version": "v1.02h-r2",
+    "released": "2026-09-30",
+    "is_main": true,
+    "asset_hint": "touhou16.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.00, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/touhou/touhou6",
+    "nro_name": "touhou6.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (saekaze/th06-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/saekaze/th06-switch). Folder corrected sdmc:/switch/th06-switch -> sdmc:/switch/touhou/touhou6."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

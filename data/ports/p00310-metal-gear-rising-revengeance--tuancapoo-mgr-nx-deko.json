@@ -1,0 +1,33 @@
+{
+  "id": "port-metal-gear-rising-revengeance",
+  "title": "Metal Gear Rising: Revengeance",
+  "group": "Konami",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "description": "The first full v1.0 release (not prerelease-flagged), based on tuancapoo's mgr-nx-deko (deko3d); the release ships Mgrr-nx.nro and is billed as full DLC and Title Update 4 support, and a web installer builds the package from your own Xbox 360 copy. Playable at 30 FPS on stock clocks per its README.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-rising-revengeance.webp",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/Spawnn-7/Mgrr-nx",
+    "https://github.com/malinkin-s/mgrr-nx",
+    "https://github.com/tuancapoo/mgr-nx-deko"
+  ],
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0, 14 Dec 2026",
+  "first_release": "2026-11-27",
+  "latest_release": "2026-12-14",
+  "stars": 82,
+  "port": {
+    "pid": "p00310",
+    "repo": "tuancapoo/mgr-nx-deko",
+    "url": "https://github.com/tuancapoo/mgr-nx-deko",
+    "host": "github",
+    "author": "tuancapoo",
+    "version": "v0.2.2",
+    "label": "Early",
+    "released": "2026-10-23",
+    "asset_hint": "mgr.nro"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "port-alien-vs-predator-gold",
+  "title": "Alien vs Predator Gold",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-alien-vs-predator-gold.webp",
+  "updated": "2026-09-13",
+  "source_links": [
+    "https://github.com/retronx-team/Alien-vs.-Predator-Gold-Switch",
+    "https://github.com/Thorhax/AvP-Gold-NX-Modern"
+  ],
+  "author": "m4xw (retronx-team)",
+  "status_full": "Early",
+  "method": "AvP Gold Switch Edition",
+  "switch_release": "v0.0.3, 3 Mar 2019",
+  "first_release": "2019-03-03",
+  "latest_release": "2019-03-03",
+  "stars": 27,
+  "port": {
+    "pid": "p01088",
+    "repo": "Thorhax/AvP-Gold-NX-Modern",
+    "url": "https://github.com/Thorhax/AvP-Gold-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "released": "2026-09-13"
+  }
+}

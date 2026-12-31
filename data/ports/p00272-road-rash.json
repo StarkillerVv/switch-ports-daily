@@ -1,0 +1,49 @@
+{
+  "id": "port-road-rash",
+  "title": "Road Rash",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Racing",
+  "multiplayer": "local",
+  "description": "Includes a 4-player local splitscreen mode. GitHub scrub find, in none of the master catalogues",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-road-rash.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/DevCrashDay/road-rash-nx"
+  ],
+  "author": "DevCrashDay",
+  "status_full": "Released",
+  "method": "Web NRO builder port",
+  "switch_release": "Nov 2026",
+  "first_release": "2026-11-13",
+  "stars": 5,
+  "port": {
+    "pid": "p00272",
+    "repo": "DevCrashDay/road-rash-nx",
+    "url": "https://github.com/DevCrashDay/road-rash-nx",
+    "host": "github",
+    "author": "DevCrashDay",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/road-rash-nx",
+    "nro_name": "roadrash_base.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (DevCrashDay/road-rash-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "port-pro-evolution-soccer-2013",
+  "title": "Pro Evolution Soccer 2013",
+  "group": "Konami",
+  "console": "pc",
+  "original": "PC, 2012",
+  "genre": "Sports",
+  "description": "Switch port of the PC version of PES 2013 running through FEX; the release ships pes13-fex.nro and an NSP. Own copy of the PC game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pro-evolution-soccer-2013.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/Ibnuard/pes13_nx",
+    "https://github.com/Erikssen04/pes13-nx"
+  ],
+  "author": "Ibnuard (pes13_nx)",
+  "status_full": "Early",
+  "method": "PC port · FEX",
+  "switch_release": "v0.4.2, 12 Oct 2026",
+  "first_release": "2026-09-30",
+  "latest_release": "2026-10-12",
+  "stars": 29,
+  "port": {
+    "pid": "p00320",
+    "repo": "Ibnuard/pes13_nx",
+    "url": "https://github.com/Ibnuard/pes13_nx",
+    "host": "github",
+    "author": "Ibnuard",
+    "version": "v0.4.2",
+    "released": "2026-10-12",
+    "is_main": true,
+    "asset_hint": "pes13-fex.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Erikssen04 v1.0.2 release notes 60 fps in-match at stock clocks with full saves, audio and video; Ibnuard's FEX build also ships a full SD package at v0.4.2."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pes13-fex",
+    "nro_name": "pes13-fex.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Ibnuard/pes13_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Ibnuard/pes13_nx). Folder corrected sdmc:/switch/pes13_nx -> sdmc:/switch/pes13-fex."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

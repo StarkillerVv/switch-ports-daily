@@ -1,0 +1,34 @@
+{
+  "id": "port-uncharted-drakes-fortune",
+  "title": "Uncharted: Drake's Fortune",
+  "group": "Sony / PlayStation",
+  "console": "ps4",
+  "original": "PlayStation 4, 2015",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A recompilation of the PS4 Nathan Drake Collection version for Switch, delivered as a web installer: you supply your own PS4 .pkg collection and install a forwarder for switch/uncharted/uncharted.nro. Per the README this is an alpha, a first playable version: it boots and plays on a real Switch with sound, from the start of the game, at 540p handheld, with known issues listed. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-uncharted-drakes-fortune.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/davidwstt/Uncharted-recomp"
+  ],
+  "author": "davidwstt (Uncharted-recomp)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 30 Dec 2026, WIP, Installer; the web installer installs the port from your own PS4 .pkg collection",
+  "stars": 1,
+  "port": {
+    "pid": "p00723",
+    "repo": "davidwstt/Uncharted-recomp",
+    "url": "https://github.com/davidwstt/Uncharted-recomp",
+    "host": "github",
+    "author": "davidwstt",
+    "is_main": true,
+    "asset_hint": "uncharted.nro",
+    "format": "installer"
+  },
+  "files": {
+    "hub_note": "No GitHub releases; the web installer repo documents a first playable version that boots and plays on a real Switch with sound at 540p handheld, alpha, known issues listed"
+  }
+}

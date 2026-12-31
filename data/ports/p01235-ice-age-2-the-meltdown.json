@@ -1,0 +1,37 @@
+{
+  "id": "port-ice-age-2-the-meltdown",
+  "title": "Ice Age 2: The Meltdown",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Platformer",
+  "description": "Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ice-age-2-the-meltdown.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-02",
+  "source_links": [
+    "https://github.com/Meluxz/iceage2-sw"
+  ],
+  "author": "Meluxz (iceage2-sw)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.3.2, 2 Nov 2026",
+  "first_release": "2026-10-29",
+  "latest_release": "2026-11-02",
+  "stars": 6,
+  "port": {
+    "pid": "p01235",
+    "repo": "Meluxz/iceage2-sw",
+    "url": "https://github.com/Meluxz/iceage2-sw",
+    "host": "github",
+    "author": "Meluxz",
+    "version": "v0.3.2",
+    "released": "2026-11-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "whole game runs at 30 fps with menus, movies, levels and saves"
+  }
+}

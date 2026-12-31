@@ -1,0 +1,49 @@
+{
+  "id": "port-dark-riddle",
+  "title": "Dark Riddle",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android (Unity)",
+  "genre": "Horror",
+  "description": "Native C++ reimplementation of the Android Unity game, build it yourself from the repo. Repo renamed 17 Nov 2026 from darkriddle-native-port to neighbors-dark-riddle. GitHub scrub find, in none of SwitchPorts, GameBrew or AllRecomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dark-riddle.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/DevZer0D4Y/neighbors-dark-riddle"
+  ],
+  "author": "DevZer0D4Y (neighbors-dark-riddle)",
+  "status_full": "Released",
+  "status_note": "source-build",
+  "method": "Native C++ reimplementation",
+  "switch_release": "Source-build, 17 Nov 2026",
+  "first_release": "2026-11-17",
+  "stars": 2,
+  "port": {
+    "pid": "p00901",
+    "repo": "DevZer0D4Y/neighbors-dark-riddle",
+    "url": "https://github.com/DevZer0D4Y/neighbors-dark-riddle",
+    "host": "github",
+    "author": "DevZer0D4Y",
+    "released": "2026-11-17",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/neighbors-dark-riddle",
+    "nro_name": "neighbors-dark-riddle.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (DevZer0D4Y/neighbors-dark-riddle)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

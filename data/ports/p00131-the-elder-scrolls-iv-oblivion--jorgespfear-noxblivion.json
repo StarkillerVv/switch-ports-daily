@@ -1,0 +1,35 @@
+{
+  "id": "port-the-elder-scrolls-iv-oblivion",
+  "title": "The Elder Scrolls IV: Oblivion",
+  "group": "Bethesda / id Software",
+  "console": "xbox360",
+  "original": "Xbox 360, 2006",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). The installer builds the port on your PC from your own original single-disc Xbox 360 copy (title ID 425307D1).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-elder-scrolls-iv-oblivion.webp",
+  "added": "2026-12-03",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/nxoblivion/NXOblivion",
+    "https://github.com/jorgespfear/NoXblivion",
+    "https://github.com/new-coke/viblivion"
+  ],
+  "author": "nxoblivion (NXOblivion)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1.23, 20 Nov 2026",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-20",
+  "stars": 136,
+  "port": {
+    "pid": "p00131",
+    "repo": "jorgespfear/NoXblivion",
+    "url": "https://github.com/jorgespfear/NoXblivion",
+    "host": "github",
+    "author": "jorgespfear",
+    "version": "v1.4.1",
+    "label": "WIP",
+    "released": "2026-12-26"
+  }
+}

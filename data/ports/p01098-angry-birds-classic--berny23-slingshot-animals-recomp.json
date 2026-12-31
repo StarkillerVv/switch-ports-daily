@@ -1,0 +1,29 @@
+{
+  "id": "port-angry-birds-classic",
+  "title": "Angry Birds Classic",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-classic.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/angrybirdsclassic_nx",
+    "https://github.com/Berny23/slingshot-animals-recomp"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "64-bit Android wave",
+  "first_release": "2026-07-07",
+  "latest_release": "2026-12-28",
+  "stars": 123,
+  "port": {
+    "pid": "p01098",
+    "repo": "Berny23/slingshot-animals-recomp",
+    "url": "https://github.com/Berny23/slingshot-animals-recomp",
+    "host": "github",
+    "author": "Berny23",
+    "version": "v1.3.9",
+    "released": "2026-12-28"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "port-kane-and-lynch-dead-men",
+  "title": "Kane & Lynch: Dead Men",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Shooter",
+  "multiplayer": "lan local",
+  "description": "Static recompilation (ReXGlue, Renut renderer on deko3d). The release ships kanelynch-nx.nro; a web installer builds the package from your own Xbox 360 disc plus Title Update #2. Campaign, split-screen co-op and Fragile Alliance via System Link; 720p, up to 60 FPS.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kane-and-lynch-dead-men.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/iqbalriz/kanelynch-nx"
+  ],
+  "author": "iqbalriz (kanelynch-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.2, 23 Dec 2026, release ships kanelynch-nx.nro",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-23",
+  "stars": 6,
+  "port": {
+    "pid": "p00746",
+    "repo": "iqbalriz/kanelynch-nx",
+    "url": "https://github.com/iqbalriz/kanelynch-nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v1.0.2",
+    "released": "2026-12-23",
+    "is_main": true,
+    "asset_hint": "kanelynch-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/kanelynch-nx",
+    "nro_name": "kanelynch-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/kanelynch-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

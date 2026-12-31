@@ -1,0 +1,51 @@
+{
+  "id": "port-cut-the-rope-experiments",
+  "title": "Cut the Rope: Experiments",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "description": "Listed among the other major Android loaders.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cut-the-rope-experiments.webp",
+  "updated": "2026-08-19",
+  "source_links": [
+    "https://github.com/1timewire1/ctr_experiments_nx"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 19 Aug 2026",
+  "first_release": "2026-08-19",
+  "latest_release": "2026-08-19",
+  "stars": 5,
+  "port": {
+    "pid": "p00898",
+    "repo": "1timewire1/ctr_experiments_nx",
+    "url": "https://github.com/1timewire1/ctr_experiments_nx",
+    "host": "github",
+    "author": "1timewire1",
+    "version": "v1.0.0",
+    "released": "2026-08-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ctr_experiments_nx",
+    "nro_name": "ctr_experiments_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (1timewire1/ctr_experiments_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/1timewire1/ctr_experiments_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

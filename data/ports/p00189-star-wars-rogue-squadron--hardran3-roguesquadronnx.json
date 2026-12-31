@@ -1,0 +1,30 @@
+{
+  "id": "port-star-wars-rogue-squadron",
+  "title": "Star Wars: Rogue Squadron",
+  "group": "Disney / LucasArts",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-wars-rogue-squadron.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/FurryLilManChild/rs64-nx",
+    "https://github.com/hardran3/roguesquadronNX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Recompilation",
+  "switch_release": "v1.0.1, 19 Nov 2026",
+  "first_release": "2026-10-26",
+  "latest_release": "2026-11-19",
+  "stars": 7,
+  "port": {
+    "pid": "p00189",
+    "repo": "hardran3/roguesquadronNX",
+    "url": "https://github.com/hardran3/roguesquadronNX",
+    "host": "github",
+    "author": "hardran3",
+    "label": "Early",
+    "released": "2026-12-24"
+  }
+}

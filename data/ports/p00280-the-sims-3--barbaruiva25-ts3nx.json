@@ -1,0 +1,33 @@
+{
+  "id": "port-the-sims-3",
+  "title": "The Sims 3",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "description": "Playable since the v2.0 full release (25 Dec 2026, not a prerelease, ships a prebuilt NRO; the release note says it needs less overclock than before). Needs your own USA/Europe Xbox 360 disc (media ID 21CDDF46) plus Title Update 1; overclock strongly recommended. Found by the 15 Nov 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-sims-3.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/Zumoly/sims3-nx",
+    "https://github.com/barbaruiva25/TS3NX"
+  ],
+  "author": "Zumoly (Sims3-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue / deko3d",
+  "switch_release": "v2.0, 25 Dec 2026, Playable; the release ships sims3_ult3_fast.nro (v0.1.1, 16 Nov 2026 before it)",
+  "first_release": "2026-11-15",
+  "latest_release": "2026-12-25",
+  "stars": 21,
+  "port": {
+    "pid": "p00280",
+    "repo": "barbaruiva25/TS3NX",
+    "url": "https://github.com/barbaruiva25/TS3NX",
+    "host": "github",
+    "author": "barbaruiva25",
+    "label": "WIP",
+    "format": "build"
+  }
+}

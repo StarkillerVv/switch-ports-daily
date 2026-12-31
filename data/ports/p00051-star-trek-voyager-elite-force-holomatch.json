@@ -1,0 +1,50 @@
+{
+  "id": "port-star-trek-voyager-elite-force-holomatch",
+  "title": "Star Trek Voyager: Elite Force Holomatch",
+  "group": "Activision",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-trek-voyager-elite-force-holomatch.webp",
+  "updated": "2026-11-15",
+  "source_links": [
+    "https://github.com/faithvoid/VoyagerNX"
+  ],
+  "author": "faithvoid",
+  "status_full": "Early",
+  "method": "VoyagerNX (lilium-voyager/ioquake3 fork)",
+  "switch_release": "v0.8.5.1, 28 Jun 2023",
+  "first_release": "2021-10-06",
+  "latest_release": "2023-06-28",
+  "stars": 8,
+  "port": {
+    "pid": "p00051",
+    "repo": "faithvoid/VoyagerNX",
+    "url": "https://github.com/faithvoid/VoyagerNX",
+    "host": "github",
+    "author": "faithvoid",
+    "version": "v0.8.5.1",
+    "released": "2023-06-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "matches run on Switch with controller and keyboard plus mouse support, with known solo and sleep bugs listed"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/VoyagerNX",
+    "nro_name": "VoyagerNX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cyberiainteraktiv/VoyagerNX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

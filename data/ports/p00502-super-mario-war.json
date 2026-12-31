@@ -1,0 +1,53 @@
+{
+  "id": "port-super-mario-war",
+  "title": "Super Mario War",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC fangame",
+  "genre": "Platformer",
+  "description": "The headline is the v2.0.0-nx5 line, which belongs to p-sam's supermariowar-nx port and its retronx-team continuation, not to brendongl.\n\nReleased, the release ships smw-2.0.0-nx5.zip; continues the p-sam line under a new owner.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-war.webp",
+  "added": "2026-11-15",
+  "updated": "2026-01-13",
+  "source_links": [
+    "https://github.com/retronx-team/supermariowar-nx",
+    "https://github.com/brendongl/supermariowar-nx",
+    "https://github.com/p-sam/supermariowar-nx"
+  ],
+  "author": "retronx-team (supermariowar-nx), continuing the p-sam line",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v2.0.0-nx5, 13 Jan 2026",
+  "first_release": "2019-02-05",
+  "latest_release": "2026-01-13",
+  "stars": 69,
+  "port": {
+    "pid": "p00502",
+    "repo": "retronx-team/supermariowar-nx",
+    "url": "https://github.com/retronx-team/supermariowar-nx",
+    "host": "github",
+    "author": "retronx-team",
+    "version": "v2.0.0-nx5",
+    "released": "2026-01-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.0.0-nx5, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/supermariowar-nx",
+    "nro_name": "supermariowar-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (retronx-team/supermariowar-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

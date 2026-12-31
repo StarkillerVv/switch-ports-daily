@@ -1,0 +1,51 @@
+{
+  "id": "port-friday-night-funkin-switch-funkin",
+  "title": "Friday Night Funkin', Switch Funkin'",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC open-source",
+  "genre": "Rhythm",
+  "description": "Psych Engine 1.0.4 running natively on Switch via lime-switch/libnx. Also on the HB App Store. A separate variant, the Rewritten and V-Slice ports have their own cards.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-friday-night-funkin-switch-funkin.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/Slushi-Github/Switch-Funkin"
+  ],
+  "author": "Slushi-Github (Switch-Funkin)",
+  "status_full": "Released",
+  "method": "Psych Engine port",
+  "switch_release": "2.0.1, 21 Dec 2026, release ships SwitchFunkin.nro.zip",
+  "first_release": "2026-01-29",
+  "latest_release": "2026-12-21",
+  "stars": 29,
+  "port": {
+    "pid": "p00929",
+    "repo": "Slushi-Github/Switch-Funkin",
+    "url": "https://github.com/Slushi-Github/Switch-Funkin",
+    "host": "github",
+    "author": "Slushi-Github",
+    "version": "2.0.1",
+    "released": "2026-12-21",
+    "is_main": true,
+    "asset_hint": "SwitchFunkin.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 2.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Switch-Funkin",
+    "nro_name": "Switch-Funkin.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Slushi-Github/Switch-Funkin)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "port-soda-dungeon-2",
+  "title": "Soda Dungeon 2",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2020",
+  "genre": "RPG",
+  "description": "Android wrapper running the original Android ARM64 build. Per its README it is playable on an OLED Switch, handheld and docked, though testing is not finished; offline only. Needs your own Google Play copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-soda-dungeon-2.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/LaLemniscata/sd2-nx"
+  ],
+  "author": "LaLemniscata (sd2-nx)",
+  "status_full": "Early",
+  "method": "Android wrapper",
+  "switch_release": "v0.1.0-test, 4 Nov 2026 (pre-release)",
+  "first_release": "2026-11-04",
+  "latest_release": "2026-11-04",
+  "stars": 2,
+  "port": {
+    "pid": "p01331",
+    "repo": "LaLemniscata/sd2-nx",
+    "url": "https://github.com/LaLemniscata/sd2-nx",
+    "host": "github",
+    "author": "LaLemniscata",
+    "version": "v0.1.0-test",
+    "released": "2026-11-04",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable on an OLED Switch, handheld and docked"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sd2-nx",
+    "nro_name": "sd2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (LaLemniscata/sd2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/LaLemniscata/sd2-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

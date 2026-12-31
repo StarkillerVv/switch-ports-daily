@@ -1,0 +1,82 @@
+{
+  "id": "port-dragon-ball-raging-blast-2",
+  "title": "Dragon Ball: Raging Blast 2",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Fighting",
+  "description": "The release is an installer (rb2-switch-installer-v0.2.0.zip) that builds rb2.nro from your own Xbox 360 Europe copy. The maintainer reports it boots, with menus and fights working, menus at 60 fps, fights at about 44–56 fps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-raging-blast-2.webp",
+  "added": "2026-11-23",
+  "updated": "2026-11-02",
+  "source_links": [
+    "https://github.com/brickyup/raging-blast-2-switch"
+  ],
+  "author": "brickyup (raging-blast-2-switch)",
+  "status_full": "Early",
+  "method": "Static recompilation · Vulkan",
+  "switch_release": "v0.2.0, 2 Nov 2026",
+  "first_release": "2026-11-02",
+  "latest_release": "2026-11-02",
+  "stars": 6,
+  "port": {
+    "pid": "p00094",
+    "repo": "brickyup/raging-blast-2-switch",
+    "url": "https://github.com/brickyup/raging-blast-2-switch",
+    "host": "github",
+    "author": "brickyup",
+    "version": "v0.2.0",
+    "released": "2026-11-02",
+    "is_main": true,
+    "asset_hint": "rb2.nro",
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots with menus and fights working, menus at 60 fps and fights usually at 44 to 56 fps"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rb2-nx",
+    "nro_name": "rb2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (brickyup/raging-blast-2-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/brickyup/raging-blast-2-switch). Folder corrected sdmc:/switch/raging-blast-2-switch -> sdmc:/switch/rb2-nx. NRO name corrected raging-blast-2-switch.nro -> rb2.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Dragon Ball - Raging Blast 2 (USA) (Rev 1).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

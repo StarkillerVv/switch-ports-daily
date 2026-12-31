@@ -1,0 +1,34 @@
+{
+  "id": "port-god-of-war-ii",
+  "title": "God of War II",
+  "group": "Sony / PlayStation",
+  "console": "vita ps2",
+  "original": "PS Vita, 2014 (orig. PS2, 2007)",
+  "genre": "Action",
+  "playable": true,
+  "description": "The second game in the gow-collection-nx set, one launcher NRO covers both games; see the God of War card for the shared details.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-god-of-war-ii.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/gerisson1996/gow-collection-nx",
+    "https://github.com/Waffle565/God-Of-War-II-Native-Port"
+  ],
+  "author": "gerisson1996 (gow-collection-nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · vitaRT",
+  "switch_release": "1.4, 23 Nov 2026, release ships gow-nx.zip",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-23",
+  "stars": 100,
+  "port": {
+    "pid": "p00696",
+    "repo": "Waffle565/God-Of-War-II-Native-Port",
+    "url": "https://github.com/Waffle565/God-Of-War-II-Native-Port",
+    "host": "github",
+    "author": "Waffle565",
+    "label": "WIP",
+    "format": "build"
+  }
+}

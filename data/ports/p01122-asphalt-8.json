@@ -1,0 +1,47 @@
+{
+  "id": "port-asphalt-8",
+  "title": "Asphalt 8",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-asphalt-8.webp",
+  "updated": "2026-10-01",
+  "source_links": [
+    "https://github.com/aks796/a8retry_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 32-bit",
+  "switch_release": "32-bit Android wave, Sep–Oct 2026",
+  "first_release": "2026-09-30",
+  "latest_release": "2026-10-01",
+  "stars": 8,
+  "port": {
+    "pid": "p01122",
+    "repo": "aks796/a8retry_nx",
+    "url": "https://github.com/aks796/a8retry_nx",
+    "host": "github",
+    "author": "aks796",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/a8retry_nx",
+    "nro_name": "a8retry_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/a8retry_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/a8retry_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

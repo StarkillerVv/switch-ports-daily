@@ -1,0 +1,32 @@
+{
+  "id": "port-torchlight",
+  "title": "Torchlight",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA)",
+  "genre": "RPG",
+  "genre2": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-torchlight.webp",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/liartes/torchlight-nx",
+    "https://github.com/GreenSwampDweller/torchlight-rekindled"
+  ],
+  "author": "liartes",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.7, 23 Dec 2026",
+  "first_release": "2026-10-03",
+  "latest_release": "2026-12-23",
+  "stars": 8,
+  "port": {
+    "pid": "p00383",
+    "repo": "GreenSwampDweller/torchlight-rekindled",
+    "url": "https://github.com/GreenSwampDweller/torchlight-rekindled",
+    "host": "github",
+    "author": "GreenSwampDweller",
+    "version": "v1.2.1",
+    "released": "2026-12-08"
+  }
+}

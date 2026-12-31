@@ -1,0 +1,77 @@
+{
+  "id": "port-mystical-ninja-starring-goemon",
+  "title": "N64, Mystical Ninja Starring Goemon",
+  "group": "Konami",
+  "console": "n64",
+  "original": "Nintendo 64",
+  "genre": "Adventure",
+  "description": "Static recompilation (N64Recomp / N64ModernRuntime, GLideN64/Mesa OpenGL). Needs your own USA NTSC-U ROM (.z64); install to sdmc:/switch/goemon64recomp-nx/ and launch via title override.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mystical-ninja-starring-goemon.webp",
+  "added": "2026-11-23",
+  "updated": "2026-12-06",
+  "source_links": [
+    "https://github.com/guiwege/goemon64recomp-nx"
+  ],
+  "author": "guiwege (goemon64recomp-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · N64Recomp",
+  "switch_release": "v1.3.1-alpha.1, 5 Dec 2026, release ships goemon64recomp-nx.nro",
+  "first_release": "2026-11-23",
+  "latest_release": "2026-12-05",
+  "stars": 2,
+  "port": {
+    "pid": "p00315",
+    "repo": "guiwege/goemon64recomp-nx",
+    "url": "https://github.com/guiwege/goemon64recomp-nx",
+    "host": "github",
+    "author": "guiwege",
+    "version": "v1.3.1-alpha.1",
+    "released": "2026-12-05",
+    "is_main": true,
+    "asset_hint": "goemon64recomp-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "game runs very well on Switch, better than original N64 hardware per author"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/goemon64recomp-nx",
+    "nro_name": "goemon64recomp-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (guiwege/goemon64recomp-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/guiwege/goemon64recomp-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_sdmc_path",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "port-splinter-cell-pandora-tomorrow",
+  "title": "Splinter Cell: Pandora Tomorrow",
+  "group": "Ubisoft",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Action",
+  "description": "Menus and the first missions are playable on hardware; later missions are untested.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-pandora-tomorrow.webp",
+  "added": "2026-11-22",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/itouchdennis/scpt-nx"
+  ],
+  "author": "itouchdennis (scpt-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · Vulkan (NVK)",
+  "switch_release": "v0.4.7, 22 Dec 2026, source-build only: no prebuilt NRO by design (a built NRO contains recompiled game code); you build your own NRO from your own copy with the included Docker builder",
+  "first_release": "2026-11-21",
+  "latest_release": "2026-12-22",
+  "stars": 8,
+  "port": {
+    "pid": "p00814",
+    "repo": "itouchdennis/scpt-nx",
+    "url": "https://github.com/itouchdennis/scpt-nx",
+    "host": "github",
+    "author": "itouchdennis",
+    "version": "v0.4.7",
+    "released": "2026-12-22",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "menus and the first mission play on Switch with sound, speech and lighting"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/scpt",
+    "nro_name": "scpt.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (itouchdennis/scpt-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/itouchdennis/scpt-nx). Folder corrected sdmc:/switch/scpt-nx -> sdmc:/switch/scpt. NRO name corrected scpt-nx.nro -> scpt.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Tom Clancy's Splinter Cell - Pandora Tomorrow (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

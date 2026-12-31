@@ -1,0 +1,33 @@
+{
+  "id": "port-zuma",
+  "title": "Zuma",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Puzzle",
+  "description": "Listed among the many XBLA/puzzle recomp titles.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zuma.webp",
+  "updated": "2026-11-28",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/zuma-nx",
+    "https://github.com/SebastianArevalo94/CircleShoot-NX"
+  ],
+  "author": "ChanseyIsTheBest",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.2, 25 Nov 2026",
+  "first_release": "2026-10-28",
+  "latest_release": "2026-11-25",
+  "stars": 6,
+  "port": {
+    "pid": "p01371",
+    "repo": "SebastianArevalo94/CircleShoot-NX",
+    "url": "https://github.com/SebastianArevalo94/CircleShoot-NX",
+    "host": "github",
+    "author": "SebastianArevalo94",
+    "version": "v1.1.0",
+    "released": "2026-11-28",
+    "asset_hint": "zuma-switch.nro"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "port-gizmoduck",
+  "title": "Gizmoduck",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2024",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Switch wrapper for the Android platformer Gizmoduck, a DuckTales inspired fan favourite built in Godot. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gizmoduck.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/Thorhax/Gizmoduck-NX-Modern",
+    "https://github.com/sklart/gizmoduck-switch"
+  ],
+  "author": "Thorhax (Gizmoduck-NX-Modern)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.1.8, 16 Sep 2026",
+  "first_release": "2026-09-16",
+  "latest_release": "2026-09-16",
+  "stars": 6,
+  "port": {
+    "pid": "p00937",
+    "repo": "sklart/gizmoduck-switch",
+    "url": "https://github.com/sklart/gizmoduck-switch",
+    "host": "github",
+    "author": "sklart",
+    "label": "WIP"
+  }
+}

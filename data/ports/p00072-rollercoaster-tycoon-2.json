@@ -1,0 +1,50 @@
+{
+  "id": "port-rollercoaster-tycoon-2",
+  "title": "RollerCoaster Tycoon 2",
+  "group": "Atari",
+  "console": "pc",
+  "original": "PC, 2002",
+  "genre": "Simulation",
+  "genre2": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rollercoaster-tycoon-2.webp",
+  "updated": "2026-11-14",
+  "source_links": [
+    "https://github.com/rsn8887/OpenRCT2",
+    "https://github.com/Wander-Eule/OpenRCT2-Switch"
+  ],
+  "author": "rsn8887",
+  "status_full": "Early",
+  "method": "OpenRCT2",
+  "switch_release": "v1.07-switch, 14 Nov 2026; new build Wander-Eule Sep 2026",
+  "first_release": "2019-05-06",
+  "latest_release": "2026-11-14",
+  "stars": 48,
+  "port": {
+    "pid": "p00072",
+    "repo": "rsn8887/OpenRCT2",
+    "url": "https://github.com/rsn8887/OpenRCT2",
+    "host": "github",
+    "author": "rsn8887",
+    "version": "v1.07-switch",
+    "released": "2026-11-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Prerelease v1.07-switch, Early"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenRCT2",
+    "nro_name": "OpenRCT2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rsn8887/OpenRCT2)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

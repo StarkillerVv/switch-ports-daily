@@ -1,0 +1,36 @@
+{
+  "id": "port-sonic-nexus",
+  "title": "Sonic Nexus",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC fangame, 2008",
+  "genre": "Platformer",
+  "description": "A Switch port of the full decompilation of Sonic Nexus, the 2008 Retro-Sonic Engine fangame by Taxman, built on HeyJoeWay's CD Switch port as a baseline. Extract the release zip to the SD card root and copy your own game assets to /switch/nexus2008/, then launch it through the homebrew menu with full RAM access. GameBrew's changelog calls v1.1 stable and good enough for a release. The cover image is the port's own icon. Found on GameBrew by the evening audit and verified this run. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-nexus.webp",
+  "added": "2026-12-28",
+  "updated": "2026-01-15",
+  "source_links": [
+    "https://github.com/LittlePlanetCD/RSDKv2-Decompilation-Switch"
+  ],
+  "author": "LittlePlanetCD (RSDKv2-Decompilation-Switch)",
+  "status_full": "Playable",
+  "method": "Decompilation",
+  "switch_release": "v1.1, 23 Jan 2022, Playable; the release ships artifact.zip",
+  "first_release": "2022-01-23",
+  "latest_release": "2022-01-23",
+  "stars": 4,
+  "port": {
+    "pid": "p00646",
+    "repo": "LittlePlanetCD/RSDKv2-Decompilation-Switch",
+    "url": "https://github.com/LittlePlanetCD/RSDKv2-Decompilation-Switch",
+    "host": "github",
+    "author": "LittlePlanetCD",
+    "version": "v1.1",
+    "released": "2022-01-23",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1; GameBrew calls it stable and good enough for a release"
+  }
+}

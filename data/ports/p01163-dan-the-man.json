@@ -1,0 +1,49 @@
+{
+  "id": "port-dan-the-man",
+  "title": "Dan the Man",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dan-the-man.webp",
+  "updated": "2026-10-09",
+  "source_links": [
+    "https://github.com/hazevauks/dantheman_nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v0.2.0, 9 Oct 2026",
+  "first_release": "2026-10-04",
+  "latest_release": "2026-10-09",
+  "stars": 3,
+  "port": {
+    "pid": "p01163",
+    "repo": "hazevauks/dantheman_nx",
+    "url": "https://github.com/hazevauks/dantheman_nx",
+    "host": "github",
+    "author": "hazevauks",
+    "version": "v0.2.0",
+    "released": "2026-10-09",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "runs from the APK at 60 fps with sound, saves and a clean exit"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dantheman_nx",
+    "nro_name": "dantheman_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (hazevauks/dantheman_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/hazevauks/dantheman_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

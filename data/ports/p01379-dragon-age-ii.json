@@ -1,0 +1,37 @@
+{
+  "id": "port-dragon-age-ii",
+  "title": "Dragon Age II",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "RPG",
+  "description": "Dragon Age II (Xbox 360) statically recompiled for Switch, from the author of the Dragon Age: Origins port. The first release contains no game and no da2.nro: you build both on your own computer from your own Xbox 360 copy and title update. Early work in progress. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-age-ii.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/Chazq2023/DAO2-NX"
+  ],
+  "author": "Chazq2023 (DAO2-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 29 Dec 2026, Early, Build it yourself; the release ships a forwarder NSP only, the NRO is built from your own Xbox 360 copy (media ID 14F3A730) and its title update",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 1,
+  "port": {
+    "pid": "p01379",
+    "repo": "Chazq2023/DAO2-NX",
+    "url": "https://github.com/Chazq2023/DAO2-NX",
+    "host": "github",
+    "author": "Chazq2023",
+    "version": "v0.1.0",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "da2.nro",
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "First release v0.1.0 ships only a forwarder; there is no da2.nro to download, the game is built from the reader own Xbox 360 copy, early work in progress"
+  }
+}

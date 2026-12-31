@@ -1,0 +1,54 @@
+{
+  "id": "port-destinia",
+  "title": "Destinia",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2011 (GAMEVIL)",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "GAMEVIL’s 2011 Android action RPG. A clean-room port, the ARMv5 engine runs through an interpreter with HLE, hardware-tested at 60 FPS. You supply your own DESTINIA_v1_06.apk.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-destinia.webp",
+  "added": "2026-12-09",
+  "updated": "2026-10-25",
+  "source_links": [
+    "https://github.com/malinkin-s/destinia-nx"
+  ],
+  "author": "malinkin-s (destinia-nx)",
+  "status_full": "Released",
+  "method": "Clean-room port",
+  "switch_release": "v1.0.0, 25 Oct 2026, release ships NRO, NSP and NSZ",
+  "first_release": "2026-10-25",
+  "latest_release": "2026-10-25",
+  "stars": 4,
+  "port": {
+    "pid": "p01176",
+    "repo": "malinkin-s/destinia-nx",
+    "url": "https://github.com/malinkin-s/destinia-nx",
+    "host": "github",
+    "author": "malinkin-s",
+    "version": "v1.0.0",
+    "released": "2026-10-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/destinia",
+    "nro_name": "destinia.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (malinkin-s/destinia-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/malinkin-s/destinia-nx). Folder corrected sdmc:/switch/destinia-nx -> sdmc:/switch/destinia."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

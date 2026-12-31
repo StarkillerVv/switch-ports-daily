@@ -1,0 +1,49 @@
+{
+  "id": "port-project-zomboid",
+  "title": "Project Zomboid",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-project-zomboid.webp",
+  "updated": "2026-10-29",
+  "source_links": [
+    "https://github.com/etonedemid/zomboid-switch"
+  ],
+  "author": "etonedemid (zomboid-switch)",
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "v0.5, 29 Oct 2026, Rust-engine recreation",
+  "first_release": "2026-10-16",
+  "latest_release": "2026-10-29",
+  "stars": 68,
+  "port": {
+    "pid": "p01014",
+    "repo": "etonedemid/zomboid-switch",
+    "url": "https://github.com/etonedemid/zomboid-switch",
+    "host": "github",
+    "author": "etonedemid",
+    "version": "v0.5",
+    "released": "2026-10-29",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "in game screenshots and release notes fixing gameplay menus, treatments and per save zombie population show the game running and being played"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/zomboid-switch",
+    "nro_name": "pz41.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (etonedemid/zomboid-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

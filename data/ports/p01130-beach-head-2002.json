@@ -1,0 +1,37 @@
+{
+  "id": "port-beach-head-2002",
+  "title": "Beach Head 2002",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Shooter",
+  "description": "A native port of Digital Fusion's PC turret shooter: you man a beach defence gun against waves of aircraft, ships and landing troops. Written in C++20 with OpenGL ES 2.0 and libnx, and tested on real hardware per its GBAtemp release thread. The release zip carries the NRO and an NSP; your own PC game files are required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beach-head-2002.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/Bonanno1234/BH2002-NX"
+  ],
+  "author": "Bonanno1234 (BH2002-NX)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0, 24 Dec 2026, Playable; release ships BH2002-NX-v1.0-EN-GitHubRelease.zip",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 2,
+  "port": {
+    "pid": "p01130",
+    "repo": "Bonanno1234/BH2002-NX",
+    "url": "https://github.com/Bonanno1234/BH2002-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v1.0",
+    "released": "2026-12-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  }
+}

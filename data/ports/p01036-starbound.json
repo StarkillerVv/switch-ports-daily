@@ -1,0 +1,50 @@
+{
+  "id": "port-starbound",
+  "title": "Starbound",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2016",
+  "genre": "Adventure",
+  "description": "OpenStarbound, the open source reimplementation of Starbound, with a Switch build (the release ships a Switch NRO next to the mobile builds). Own copy of Starbound required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-starbound.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-02",
+  "source_links": [
+    "https://github.com/RohanBhattacharyya/oSBM"
+  ],
+  "author": "RohanBhattacharyya (oSBM)",
+  "status_full": "Released",
+  "method": "Engine reimplementation · OpenStarbound",
+  "switch_release": "v1.1, 24 Jul 2026",
+  "first_release": "2026-05-11",
+  "latest_release": "2026-07-24",
+  "stars": 122,
+  "port": {
+    "pid": "p01036",
+    "repo": "RohanBhattacharyya/oSBM",
+    "url": "https://github.com/RohanBhattacharyya/oSBM",
+    "host": "github",
+    "author": "RohanBhattacharyya",
+    "version": "v1.1",
+    "released": "2026-07-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/oSBM",
+    "nro_name": "oSBM-1.1-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (RohanBhattacharyya/oSBM)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-cloverpit",
+  "title": "CloverPit",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2025",
+  "genre": "Horror",
+  "playable": true,
+  "description": "Switch port of the roguelike slot machine horror game CloverPit. Own copy of the game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cloverpit.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-06",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/cloverpit_nx"
+  ],
+  "author": "ChanseyIsTheBest (cloverpit_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 24 Jul 2026",
+  "first_release": "2026-07-24",
+  "latest_release": "2026-07-24",
+  "stars": 4,
+  "port": {
+    "pid": "p00893",
+    "repo": "ChanseyIsTheBest/cloverpit_nx",
+    "url": "https://github.com/ChanseyIsTheBest/cloverpit_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-07-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cloverpit",
+    "nro_name": "cloverpit_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/cloverpit_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/cloverpit_nx). Folder corrected sdmc:/switch/cloverpit_nx -> sdmc:/switch/cloverpit."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

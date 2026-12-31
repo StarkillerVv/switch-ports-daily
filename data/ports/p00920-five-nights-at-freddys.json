@@ -1,0 +1,35 @@
+{
+  "id": "port-five-nights-at-freddys",
+  "title": "Five Nights at Freddy's",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2014",
+  "genre": "Horror",
+  "description": "A from-scratch reimplementation of the 2014 original written in C with a custom engine, using libnx and devkitPro. The README documents the complete game mechanics: the 5 main nights, the camera system, independent animatronic AI, the power system, an audio engine, a save system and native Switch controls, with screenshots. There is no prebuilt build; you compile it yourself with devkitPro. A different game from the catalogued Five Nights in Anime v5. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-five-nights-at-freddys.webp",
+  "added": "2026-12-26",
+  "updated": "2026-10-13",
+  "source_links": [
+    "https://github.com/PAMABA261/fnaf_switch"
+  ],
+  "author": "PAMABA261 (fnaf_switch)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "No releases yet, WIP, Build it yourself; buildable source with Switch build instructions, make produces fnaf_switch.nro",
+  "stars": 2,
+  "port": {
+    "pid": "p00920",
+    "repo": "PAMABA261/fnaf_switch",
+    "url": "https://github.com/PAMABA261/fnaf_switch",
+    "host": "github",
+    "author": "PAMABA261",
+    "released": "2026-12-26",
+    "is_main": true,
+    "asset_hint": "fnaf_switch.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "Unassessed: README claims and screenshots only, no release and no documented hardware test"
+  }
+}

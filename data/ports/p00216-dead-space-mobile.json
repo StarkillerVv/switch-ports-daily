@@ -1,0 +1,49 @@
+{
+  "id": "port-dead-space-mobile",
+  "title": "Dead Space (mobile)",
+  "group": "Electronic Arts",
+  "console": "android",
+  "original": "Android",
+  "genre": "Horror",
+  "genre2": "Shooter",
+  "description": "Mobile “Sabotage” version.\n\nThe zqzhuhai-commits (DeadSpace-Switch) builds are diagnostic test builds (latest game build v0.3.8 test NSP, prerelease, 22 Oct 2026) and, per its README, not a playable full version.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-space-mobile.webp",
+  "updated": "2026-10-27",
+  "source_links": [
+    "https://github.com/zqzhuhai-commits/DeadSpace-Switch",
+    "https://github.com/hazevauks/deadspace_nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 32-bit",
+  "switch_release": "32-bit Android wave, Sep–Oct 2026",
+  "first_release": "2026-10-20",
+  "latest_release": "2026-10-22",
+  "stars": 7,
+  "port": {
+    "pid": "p00216",
+    "repo": "zqzhuhai-commits/DeadSpace-Switch",
+    "url": "https://github.com/zqzhuhai-commits/DeadSpace-Switch",
+    "host": "github",
+    "author": "zqzhuhai-commits",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Early diagnostic test builds only, not a playable full version"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/deadspacemobile",
+    "nro_name": "DeadSpace-Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (zqzhuhai-commits/DeadSpace-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/zqzhuhai-commits/DeadSpace-Switch). Folder corrected sdmc:/switch/DeadSpace-Switch -> sdmc:/switch/deadspacemobile."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-harry-potter-and-the-philosophers-stone",
+  "title": "Harry Potter and the Philosopher's Stone",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Adventure",
+  "genre2": "Action",
+  "description": "A port of Flipendo, the open-source engine for KnowWonder's Harry Potter PC games, running on SurrealEngine. The README calls the build a playable homebrew binary: the full HP1 dialogue clip plays through its last frame and each map's ambient sounds load with the map. The same author's second-game port targets Switch 2 and is out of scope here; this repo is Switch 1 only. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-harry-potter-and-the-philosophers-stone.webp",
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/cyberpunkych/hp1-nx"
+  ],
+  "author": "cyberpunkych (hp1-nx)",
+  "status_full": "Released",
+  "method": "Engine port · Flipendo",
+  "switch_release": "v1.0.2, 25 Dec 2026, Playable; the release ships a prebuilt Flipendo-Switch.nro, you add your own PC game folder",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-25",
+  "stars": 1,
+  "port": {
+    "pid": "p00233",
+    "repo": "cyberpunkych/hp1-nx",
+    "url": "https://github.com/cyberpunkych/hp1-nx",
+    "host": "github",
+    "author": "cyberpunkych",
+    "version": "v1.0.2",
+    "released": "2026-12-25",
+    "is_main": true,
+    "asset_hint": "Flipendo-Switch.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/hp1-nx",
+    "nro_name": "Flipendo-Switch.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

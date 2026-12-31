@@ -1,0 +1,36 @@
+{
+  "id": "port-brazilian-drug-dealer-3",
+  "title": "Brazilian Drug Dealer 3",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2025",
+  "genre": "Shooter",
+  "description": "A Switch reimplementation of the PC shooter, built with libnx. Per the repo, about 99 percent of the game is reimplemented. The first public releases landed on 27 Dec 2026: v1.0.0 and then v1.1.0, each shipping a prebuilt bdd3-nx.nro. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-brazilian-drug-dealer-3.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/Bizzerowasnotavailable/bdd3-nx"
+  ],
+  "author": "Bizzerowasnotavailable (bdd3-nx)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "v1.1.0, 27 Dec 2026, Playable; the release ships a prebuilt bdd3-nx.nro",
+  "latest_release": "2026-12-27",
+  "stars": 3,
+  "port": {
+    "pid": "p00874",
+    "repo": "Bizzerowasnotavailable/bdd3-nx",
+    "url": "https://github.com/Bizzerowasnotavailable/bdd3-nx",
+    "host": "github",
+    "author": "Bizzerowasnotavailable",
+    "version": "v1.1.0",
+    "released": "2026-12-27",
+    "is_main": true,
+    "asset_hint": "bdd3-nx.nro"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Playable, release ships a prebuilt bdd3-nx.nro"
+  }
+}

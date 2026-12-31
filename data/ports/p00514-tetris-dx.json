@@ -1,0 +1,82 @@
+{
+  "id": "port-tetris-dx",
+  "title": "Tetris DX",
+  "group": "Nintendo",
+  "console": "gbc",
+  "original": "Game Boy Color, 1998",
+  "genre": "Puzzle",
+  "description": "Static recompilation of the Game Boy Color code to native ARM64 for Switch, explicitly not emulation. Needs your own ROM; the README lists the verified ROM hashes.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tetris-dx.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-06",
+  "source_links": [
+    "https://github.com/samuelcaldas/tetris-dx-switch-recomp"
+  ],
+  "author": "samuelcaldas (tetris-dx-switch-recomp)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 6 Dec 2026 (pre-release), release ships tetrisdx.nro",
+  "first_release": "2026-12-06",
+  "latest_release": "2026-12-06",
+  "stars": 2,
+  "port": {
+    "pid": "p00514",
+    "repo": "samuelcaldas/tetris-dx-switch-recomp",
+    "url": "https://github.com/samuelcaldas/tetris-dx-switch-recomp",
+    "host": "github",
+    "author": "samuelcaldas",
+    "version": "v0.1.0",
+    "released": "2026-12-06",
+    "is_main": true,
+    "asset_hint": "tetrisdx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the v0.1.0 prerelease README states the NRO boots and runs in Ryujinx, but the title screen, gameplay, input and saving are not yet confirmed on real hardware."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tetrisdx",
+    "nro_name": "tetrisdx.nro",
+    "required_files": [
+      "sdmc:/switch/tetrisdx/Tetris DX (World) (SGB Enhanced) (GB Compatible).gbc"
+    ],
+    "required_identity": "65973d7a1446346294f8ca9d2d1b7e66",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (samuelcaldas/tetris-dx-switch-recomp).",
+      "Install layout corrected 2026-12-27 from the port author's README and the NRO's own embedded strings: both name sdmc:/switch/tetrisdx/ (the NRO prints 'Place your Tetris DX .gbc next to the NRO as: sdmc:/switch/tetrisdx/%s' and reads the ROM only there). The RecompNX catalog folder tetris-dx-switch-recomp is not read by the NRO. The ROM is verified by the NRO at boot: exact name in required_files, 524288 bytes, MD5 65973d7a1446346294f8ca9d2d1b7e66, SHA-256 d349dc93423c6abcd775d3b6a8797df715a44a42ec837afb21bf17ae43b40a9e."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tetrisdx_nro_embedded_path",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [
+      "Tetris DX (World) (SGB Enhanced) (GB Compatible).gbc"
+    ],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

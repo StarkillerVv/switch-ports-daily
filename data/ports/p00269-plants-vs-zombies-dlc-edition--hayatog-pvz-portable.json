@@ -1,0 +1,34 @@
+{
+  "id": "port-plants-vs-zombies-dlc-edition",
+  "title": "Plants vs. Zombies: DLC Edition",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC fan-made edition",
+  "genre": "Strategy",
+  "description": "release includes the Switch zip",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-plants-vs-zombies-dlc-edition.webp",
+  "added": "2026-11-18",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/aks796/pvzdlc_nx",
+    "https://github.com/HayatoG/PvZ-Portable",
+    "https://github.com/ChanseyIsTheBest/pvz_ultimate_nx"
+  ],
+  "author": "aks796 (pvzdlc_nx)",
+  "status_full": "Early",
+  "method": "Port",
+  "switch_release": "Beta 2.5.3, 23 Nov 2026",
+  "first_release": "2026-11-18",
+  "latest_release": "2026-11-23",
+  "stars": 35,
+  "port": {
+    "pid": "p00269",
+    "repo": "HayatoG/PvZ-Portable",
+    "url": "https://github.com/HayatoG/PvZ-Portable",
+    "host": "github",
+    "author": "HayatoG",
+    "version": "v2026.07.02",
+    "label": "Released",
+    "released": "2026-07-03"
+  }
+}

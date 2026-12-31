@@ -1,0 +1,53 @@
+{
+  "id": "port-zelda-majora-s-mask-2-ship-2-harkinian",
+  "title": "Zelda: Majora's Mask, 2 Ship 2 Harkinian",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 2000",
+  "genre": "Adventure",
+  "description": "own US ROM",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-majora-s-mask-2-ship-2-harkinian.webp",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/Desperadas-G/2ship2harkinian-Switch-PAL",
+    "https://github.com/Dima353/2ship2harkinian-Switch-rus",
+    "https://github.com/reflex909/2ship2harkinian-switch",
+    "https://github.com/GustavoHenriqueRocha/MM3D-Switch",
+    "https://github.com/YoshiCrystal9/2ship2harkinian-Switch"
+  ],
+  "author": "2ship2harkinian",
+  "status_full": "Released",
+  "method": "Decompilation",
+  "switch_release": "v1.0.2 27 Oct 2026; v5.0.1 Sep 2026",
+  "first_release": "2026-10-25",
+  "latest_release": "2026-10-27",
+  "stars": 113,
+  "port": {
+    "pid": "p00533",
+    "repo": "Desperadas-G/2ship2harkinian-Switch-PAL",
+    "url": "https://github.com/Desperadas-G/2ship2harkinian-Switch-PAL",
+    "host": "github",
+    "author": "Desperadas-G",
+    "version": "v1.0.2",
+    "released": "2026-10-27",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v3.0.2-NX, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/2ship2harkinian-Switch-PAL",
+    "nro_name": "2ship.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Desperadas-G/2ship2harkinian-Switch-PAL)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

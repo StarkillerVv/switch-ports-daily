@@ -1,0 +1,77 @@
+{
+  "id": "port-mass-effect-2",
+  "title": "Mass Effect 2",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360 (TU2)",
+  "genre": "RPG",
+  "genre2": "Shooter",
+  "description": "Mass Effect 2 (Xbox 360, TU2) statically recompiled (ReXGlue) with a native deko3d renderer. Per its README it runs on real Switch hardware, median ~29.4 FPS on the fidelity profile in overclocked logs, Nov 2026. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-2.webp",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/VibePorter/Lazarus"
+  ],
+  "author": "VibePorter (Lazarus)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "ReXGlue recomp · Xbox 360",
+  "switch_release": "WIP, source-build only, no releases",
+  "first_release": "2026-11-04",
+  "stars": 39,
+  "port": {
+    "pid": "p00240",
+    "repo": "VibePorter/Lazarus",
+    "url": "https://github.com/VibePorter/Lazarus",
+    "host": "github",
+    "author": "VibePorter",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README states it runs on a real Switch, with the catalogue-recorded median of about 29.4 FPS on the fidelity profile; heavy hubs and big fights can drop into the high teens or low 20s, and the NRO is built from your own TU2 copy."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/me2-deko",
+    "nro_name": "Lazarus.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (VibePorter/Lazarus).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/VibePorter/Lazarus). Folder corrected sdmc:/switch/Lazarus -> sdmc:/switch/me2-deko."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Mass Effect 2 (USA, Europe) (En,Es) (Disc 1).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

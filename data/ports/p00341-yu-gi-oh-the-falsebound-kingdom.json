@@ -1,0 +1,35 @@
+{
+  "id": "port-yu-gi-oh-the-falsebound-kingdom",
+  "title": "Yu-Gi-Oh! The Falsebound Kingdom",
+  "group": "Konami",
+  "console": "gamecube",
+  "original": "GameCube, 2003",
+  "genre": "RPG",
+  "genre2": "Strategy",
+  "description": "A native Switch port of the GameCube game: its PowerPC code is translated to C and compiled for ARM64, with deko3d graphics. The author documents menus, War Campaign and Challenge battles running on Switch V1 and OLED at the game target of 30 FPS, with real memory card saves and .gci import and export; the whole story from start to finish is not verified. There is no ready NRO, since it would contain the game code. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-yu-gi-oh-the-falsebound-kingdom.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/bgabrielescobar/fbk-nx"
+  ],
+  "author": "bgabrielescobar (fbk-nx)",
+  "status_full": "WIP",
+  "method": "Recompilation",
+  "switch_release": "WIP, Build it yourself; no releases yet, build from your own USA revision 0 GameCube dump",
+  "stars": 2,
+  "port": {
+    "pid": "p00341",
+    "repo": "bgabrielescobar/fbk-nx",
+    "url": "https://github.com/bgabrielescobar/fbk-nx",
+    "host": "github",
+    "author": "bgabrielescobar",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README says menus, War Campaign and Challenge battles run at the 30 fps target on Switch V1 and OLED"
+  }
+}

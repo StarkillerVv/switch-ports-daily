@@ -1,0 +1,30 @@
+{
+  "id": "port-mario-party-3",
+  "title": "Mario Party 3",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "Nintendo 64, 2000",
+  "genre": "Puzzle",
+  "description": "A static recompilation of Mario Party 3 for Switch, drawn by RT64 on NVK Vulkan, from the same author as the Mario Party 1 and 2 ports. No release is published yet: you build starroll3.nro yourself from your own USA ROM with devkitPro. Per the README the port was play-tested on real hardware and supports up to 4 players and GameCube controllers, with no Switch completion report yet. The StarRollTrilogy-NX bundle below also covers this game. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-party-3.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/Yirr777/StarRoll3-NX",
+    "https://github.com/Yirr777/StarRollTrilogy-NX"
+  ],
+  "author": "Yirr777 (StarRoll3-NX)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; switch/build.sh builds starroll3.nro from your own USA ROM",
+  "stars": 2,
+  "port": {
+    "pid": "p00438",
+    "repo": "Yirr777/StarRollTrilogy-NX",
+    "url": "https://github.com/Yirr777/StarRollTrilogy-NX",
+    "host": "github",
+    "author": "Yirr777",
+    "asset_hint": "starrolltrilogy.nro",
+    "format": "build"
+  }
+}

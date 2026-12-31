@@ -1,0 +1,32 @@
+{
+  "id": "port-call-of-duty-black-ops-zombies",
+  "title": "Call of Duty: Black Ops Zombies",
+  "group": "Activision",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "description": "Android loader port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops-zombies.webp",
+  "updated": "2026-09-30",
+  "source_links": [
+    "https://github.com/r4lix/codboz-nx",
+    "https://github.com/seamusduncmcgrath/cod-boz-arm64-nx",
+    "https://github.com/zqzhuhai-commits/Call-of-Duty-Zombies-Switch"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v1.0.0, 28 Sep 2026, ships codboz.nro",
+  "first_release": "2026-09-28",
+  "latest_release": "2026-09-28",
+  "stars": 25,
+  "port": {
+    "pid": "p00019",
+    "repo": "seamusduncmcgrath/cod-boz-arm64-nx",
+    "url": "https://github.com/seamusduncmcgrath/cod-boz-arm64-nx",
+    "host": "github",
+    "author": "seamusduncmcgrath",
+    "version": "v1.0.0",
+    "released": "2026-10-08"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "port-warcraft-i",
+  "title": "Warcraft I",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-warcraft-i.webp",
+  "updated": "2026-09-30",
+  "source_links": [
+    "https://github.com/Thorhax/War1gus-NX-Modern"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Recomp / source port",
+  "switch_release": "War1gus-NX-Modern v3.3.3-NX, 14 Sep 2026",
+  "first_release": "2026-09-14",
+  "latest_release": "2026-09-14",
+  "stars": 4,
+  "port": {
+    "pid": "p01356",
+    "repo": "Thorhax/War1gus-NX-Modern",
+    "url": "https://github.com/Thorhax/War1gus-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v3.3.3-NX",
+    "released": "2026-09-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v3.3.3-NX, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/war1gus",
+    "nro_name": "war1gus.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/War1gus-NX-Modern).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/War1gus-NX-Modern). Folder corrected sdmc:/switch/War1gus-NX-Modern -> sdmc:/switch/war1gus."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

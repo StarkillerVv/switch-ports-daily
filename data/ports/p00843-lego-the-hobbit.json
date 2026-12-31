@@ -1,0 +1,49 @@
+{
+  "id": "port-lego-the-hobbit",
+  "title": "LEGO The Hobbit",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "Unfinished native port of Traveller’s Tales’ LEGO The Hobbit on the renut base. No game files included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-the-hobbit.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/LaLemniscata/hobbit-nx"
+  ],
+  "author": "LaLemniscata (hobbit-nx)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "Source only, no releases yet, repo created 12 Dec 2026",
+  "first_release": "2026-12-12",
+  "stars": 2,
+  "port": {
+    "pid": "p00843",
+    "repo": "LaLemniscata/hobbit-nx",
+    "url": "https://github.com/LaLemniscata/hobbit-nx",
+    "host": "github",
+    "author": "LaLemniscata",
+    "released": "2026-12-12",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "README states the port is no longer worked on as of 12 Dec 2026 and its top blocker is a crash after about 4.5 minutes of play from a game heap out-of-memory, with the last build never run on a console."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/katamari-nx",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/LaLemniscata/hobbit-nx). Folder corrected sdmc:/switch/hobbit-nx -> sdmc:/switch/katamari-nx."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

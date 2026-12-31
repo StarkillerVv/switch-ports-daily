@@ -1,0 +1,51 @@
+{
+  "id": "port-the-lost-vikings-2",
+  "title": "The Lost Vikings 2",
+  "group": "Other publishers",
+  "console": "snes",
+  "original": "SNES, 1997",
+  "genre": "Puzzle",
+  "genre2": "Platformer",
+  "description": "A Switch engine reimplementation (C, SDL2 plus libnx) of the SNES puzzle platformer, using the SNES version as its visual source and the DOS version for music, voice, effects and FMV. Per its status document the engine compiles to lost-vikings-2-nx.nro and runs the 47 SNES levels with one controllable viking; enemies, items, HUD and tile attribute collision are still pending. Source build only, no public build yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-lost-vikings-2.webp",
+  "added": "2026-12-21",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/alguembarbudo/lost-vikings-2-nx"
+  ],
+  "author": "alguembarbudo (lost-vikings-2-nx)",
+  "status_full": "WIP",
+  "method": "Source port",
+  "switch_release": "WIP, source build only, no releases yet",
+  "stars": 1,
+  "port": {
+    "pid": "p01250",
+    "repo": "alguembarbudo/lost-vikings-2-nx",
+    "url": "https://github.com/alguembarbudo/lost-vikings-2-nx",
+    "host": "github",
+    "author": "alguembarbudo",
+    "is_main": true,
+    "asset_hint": "lost-vikings-2-nx.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Not playable yet: its own status document says the engine runs the 47 SNES levels with only one controllable viking, with enemies, items, HUD and tile collision still pending, and there is no public build."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lost-vikings-2-nx",
+    "nro_name": "lost-vikings-2-nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/alguembarbudo/lost-vikings-2-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

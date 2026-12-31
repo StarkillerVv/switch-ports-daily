@@ -1,0 +1,33 @@
+{
+  "id": "port-metal-arms-glitch-in-the-system",
+  "title": "Metal Arms: Glitch in the System",
+  "group": "Other publishers",
+  "console": "gamecube",
+  "original": "GameCube, 2003",
+  "genre": "Shooter",
+  "description": "An announced static recompilation project for Switch, from the author of the Scrapland recomp. Listed at the unverified, in-development level only: its README states plainly that it is pre-development and infrastructure only, with no game code, no NRO, no playable build and no device validation yet, and the original platform base has not been selected. The goals list native ARM64 and deko3d on Switch 1 with a 60 fps target, not yet demonstrated. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-arms-glitch-in-the-system.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/vault-boy-13/metalcomp-nx"
+  ],
+  "author": "vault-boy-13 (metalcomp-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; pre-development, the original platform base is not selected yet",
+  "stars": 1,
+  "port": {
+    "pid": "p01260",
+    "repo": "vault-boy-13/metalcomp-nx",
+    "url": "https://github.com/vault-boy-13/metalcomp-nx",
+    "host": "github",
+    "author": "vault-boy-13",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_worthy": "not-worthy",
+    "hub_note": "Pre-development and infrastructure only per its own README: no game code, no NRO, no playable build and no device validation yet"
+  }
+}

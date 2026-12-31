@@ -1,0 +1,33 @@
+{
+  "id": "port-the-amazing-spider-man-2",
+  "title": "The Amazing Spider-Man 2",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "A static recompilation of the Xbox 360 version with ReXGlue and the reNut deko3d renderer, by the author of the catalogued re_tasm-nx port of the first game. Its v1.0.0 release ships re_tasm2-nx.nro and covers the whole game, the story, the open city and the DLC suits, tested on a retail Switch OLED at stock clocks at about 28 to 30 fps in the open city. Your own Xbox 360 disc is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-amazing-spider-man-2.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/daitama/re_tasm2-nx",
+    "https://github.com/boraeskicioglu/tasm2_nx"
+  ],
+  "author": "daitama (re_tasm2-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 26 Dec 2026",
+  "first_release": "2026-10-06",
+  "latest_release": "2026-12-26",
+  "stars": 18,
+  "port": {
+    "pid": "p01094",
+    "repo": "boraeskicioglu/tasm2_nx",
+    "url": "https://github.com/boraeskicioglu/tasm2_nx",
+    "host": "github",
+    "author": "boraeskicioglu",
+    "version": "v1.0.0",
+    "released": "2026-10-06",
+    "asset_hint": "tasm2_nx.nro"
+  }
+}

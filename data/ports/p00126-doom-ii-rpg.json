@@ -1,0 +1,50 @@
+{
+  "id": "port-doom-ii-rpg",
+  "title": "Doom II RPG",
+  "group": "Bethesda / id Software",
+  "console": "mobile",
+  "original": "Mobile, 2009",
+  "genre": "RPG",
+  "description": "A Switch port of the GEC reverse engineering of id Software’s mobile Doom II RPG, built with SDL2, from the same author as the Wolfenstein RPG port. Release 1.0 ships the NRO and a data files archive. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom-ii-rpg.webp",
+  "added": "2026-12-24",
+  "updated": "2026-01-08",
+  "source_links": [
+    "https://github.com/efimandreev0/DoomIIRPG-RE-NSLite"
+  ],
+  "author": "efimandreev0 (DoomIIRPG-RE-NSLite)",
+  "status_full": "Playable",
+  "method": "Reverse engineering · GEC",
+  "switch_release": "Release 1.0, 8 Jan 2026, ships DoomIIRPG.nro plus a data files archive",
+  "first_release": "2026-01-03",
+  "latest_release": "2026-01-08",
+  "stars": 3,
+  "port": {
+    "pid": "p00126",
+    "repo": "efimandreev0/DoomIIRPG-RE-NSLite",
+    "url": "https://github.com/efimandreev0/DoomIIRPG-RE-NSLite",
+    "host": "github",
+    "author": "efimandreev0",
+    "version": "1.0",
+    "released": "2026-01-08",
+    "is_main": true,
+    "asset_hint": "DoomIIRPG.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.0, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/DoomIIRPG-RE-NSLite",
+    "nro_name": "DoomIIRPG.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-woody-woodpecker-escape-from-buzz-buzzard-park",
+  "title": "Woody Woodpecker: Escape from Buzz Buzzard Park",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Platformer",
+  "description": "engine reimplementation (WoodyRE, GPLv3), experimental Switch build (woodyre.nro), v1.0.12; requires your own PC CD. Catch-up addition: pre-existing AllRecomps entry (profile verified 27 October 2026), absent from the catalogue until now, not a new release",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-woody-woodpecker-escape-from-buzz-buzzard-park.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/jjmhalew/WoodyRE"
+  ],
+  "author": "jjmhalew",
+  "status_full": "Released",
+  "method": "Source port",
+  "first_release": "2026-10-03",
+  "latest_release": "2026-11-05",
+  "stars": 42,
+  "port": {
+    "pid": "p01360",
+    "repo": "jjmhalew/WoodyRE",
+    "url": "https://github.com/jjmhalew/WoodyRE",
+    "host": "github",
+    "author": "jjmhalew",
+    "version": "v1.0.12",
+    "released": "2026-11-05",
+    "is_main": true,
+    "asset_hint": "woodyre.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/WoodyRE",
+    "nro_name": "WoodyRE.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (jjmhalew/WoodyRE).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/jjmhalew/WoodyRE)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

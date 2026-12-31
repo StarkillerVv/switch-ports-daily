@@ -1,0 +1,73 @@
+{
+  "id": "port-cataclysm-dark-days-ahead",
+  "title": "Cataclysm: Dark Days Ahead",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "description": "Native Switch port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cataclysm-dark-days-ahead.webp",
+  "updated": "2026-10-22",
+  "source_links": [
+    "https://github.com/H-Wenfeng/CDDAforSwitch"
+  ],
+  "author": "H-Wenfeng (CDDAforSwitch)",
+  "status_full": "Early",
+  "method": "Classic-era port",
+  "switch_release": "v0.1.1, 22 Oct 2026",
+  "first_release": "2026-10-21",
+  "latest_release": "2026-10-22",
+  "stars": 6,
+  "port": {
+    "pid": "p00883",
+    "repo": "H-Wenfeng/CDDAforSwitch",
+    "url": "https://github.com/H-Wenfeng/CDDAforSwitch",
+    "host": "github",
+    "author": "H-Wenfeng",
+    "version": "v0.1.1",
+    "released": "2026-10-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "v0.1.1 release ships CDDAforSwitch-v0.1.1.zip; it is a save-reliability patch on the working native port, with full controls and install docs."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/CDDAforSwitch",
+    "nro_name": "CDDAforSwitch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (H-Wenfeng/CDDAforSwitch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/H-Wenfeng/CDDAforSwitch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

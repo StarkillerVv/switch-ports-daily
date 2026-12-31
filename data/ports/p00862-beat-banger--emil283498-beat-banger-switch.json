@@ -1,0 +1,34 @@
+{
+  "id": "port-beat-banger",
+  "title": "Beat Banger",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Rhythm",
+  "description": "Fan-made from-scratch reimplementation, still pre-alpha: the engine, song playback, title/level/difficulty/options screens, lives, pause and results all work; story cutscenes and the remaining screens are still to come. Runs at 720p on stock clocks. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beat-banger.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-09",
+  "source_links": [
+    "https://github.com/Bizzerowasnotavailable/beatbanger-nx",
+    "https://github.com/Emil283498/beat-banger-switch"
+  ],
+  "author": "Bizzerowasnotavailable (beatbanger-nx)",
+  "status_full": "Released",
+  "status_note": "pre-alpha",
+  "method": "Fan-made reimplementation",
+  "switch_release": "v7.7.0, 9 Dec 2026, release ships beatbanger-nx.nro",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-09",
+  "stars": 9,
+  "port": {
+    "pid": "p00862",
+    "repo": "Emil283498/beat-banger-switch",
+    "url": "https://github.com/Emil283498/beat-banger-switch",
+    "host": "github",
+    "author": "Emil283498",
+    "version": "v1.1",
+    "label": "Early",
+    "released": "2026-12-26"
+  }
+}

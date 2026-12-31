@@ -1,0 +1,50 @@
+{
+  "id": "port-scp-containment-breach",
+  "title": "SCP: Containment Breach",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2012",
+  "genre": "Horror",
+  "description": "Early Switch port of the free horror game SCP: Containment Breach (Ultimate Edition rework). Free game; own files from the PC release.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-scp-containment-breach.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-06",
+  "source_links": [
+    "https://github.com/r4lix/scpcb-nx"
+  ],
+  "author": "r4lix (scpcb-nx)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.2.0-ue22-pre1, 6 Oct 2026, prerelease",
+  "first_release": "2026-10-02",
+  "latest_release": "2026-10-06",
+  "stars": 2,
+  "port": {
+    "pid": "p01024",
+    "repo": "r4lix/scpcb-nx",
+    "url": "https://github.com/r4lix/scpcb-nx",
+    "host": "github",
+    "author": "r4lix",
+    "version": "v0.2.0-ue22-pre1",
+    "released": "2026-10-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Prereleases ship scpcb.nro builds for both the vanilla game (v0.1.0) and the Ultimate Edition Reborn port (v0.2.0), with active fix commits in Oct 2026."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/scpcb-nx",
+    "nro_name": "scpcb-ue.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (r4lix/scpcb-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "port-diablo",
+  "title": "Diablo",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "RPG",
+  "genre2": "Action",
+  "multiplayer": "online",
+  "description": "DevilutionX (from Devilution reverse-engineering); first Switch build lantus 2019. The Hellfire expansion has its own card.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-diablo.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/diasurgical/DevilutionX",
+    "https://github.com/dxmxlxtxxn/damnationx-nx",
+    "https://github.com/Thorhax/DevilutionX-NX-Modern",
+    "https://github.com/lantus/devilution-nx"
+  ],
+  "author": "diasurgical (DevilutionX)",
+  "status_full": "Released",
+  "method": "Source port · DevilutionX",
+  "switch_release": "DevilutionX v1.5.5, 30 Oct 2025",
+  "first_release": "2019-07-01",
+  "latest_release": "2025-10-30",
+  "stars": 891,
+  "port": {
+    "pid": "p01181",
+    "repo": "lantus/devilution-nx",
+    "url": "https://github.com/lantus/devilution-nx",
+    "host": "github",
+    "author": "lantus",
+    "version": "v0.95",
+    "label": "Early",
+    "released": "2019-07-15",
+    "asset_hint": "diablo-nx.nro"
+  }
+}

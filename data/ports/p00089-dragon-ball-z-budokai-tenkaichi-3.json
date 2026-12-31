@@ -1,0 +1,44 @@
+{
+  "id": "port-dragon-ball-z-budokai-tenkaichi-3",
+  "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+  "group": "Bandai Namco",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Fighting",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-budokai-tenkaichi-3.webp",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/DBT-NX"
+  ],
+  "author": "alexyt2021es (DBT-NX, GitLab)",
+  "status_full": "Released",
+  "method": "Recompilation / adaptation",
+  "switch_release": "v2.2.2, 4 Dec 2026, DBT-NX by alexyt2021es, GitLab release",
+  "first_release": "2026-10-15",
+  "port": {
+    "pid": "p00089",
+    "url": "https://gitlab.com/alexyt2021es/DBT-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es",
+    "version": "v2.2.2",
+    "released": "2026-12-04",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.2.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dragon_ball_z_budokai_tenkaichi_3",
+    "nro_name": "dragon_ball_z_budokai_tenkaichi_3.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://gitlab.com/alexyt2021es/DBT-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

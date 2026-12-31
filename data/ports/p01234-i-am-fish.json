@@ -1,0 +1,35 @@
+{
+  "id": "port-i-am-fish",
+  "title": "I Am Fish",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2021",
+  "genre": "Adventure",
+  "description": "Porting and recompilation project for the Unity physics adventure I Am Fish, targeting Android first and Nintendo Switch (.nro, devkitA64 / libnx); the repo carries a switch/ directory and a Docker Switch toolchain validated with a headless Ryujinx harness. No produced NRO is published yet. You supply your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-i-am-fish.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-15",
+  "source_links": [
+    "https://github.com/samuelcaldas/iamfish-recomp"
+  ],
+  "author": "samuelcaldas (iamfish-recomp)",
+  "status_full": "WIP",
+  "method": "Recompilation project",
+  "switch_release": "No release yet, source and toolchain only",
+  "first_release": "2026-12-08",
+  "stars": 2,
+  "port": {
+    "pid": "p01234",
+    "repo": "samuelcaldas/iamfish-recomp",
+    "url": "https://github.com/samuelcaldas/iamfish-recomp",
+    "host": "github",
+    "author": "samuelcaldas",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "No NRO is published and the Switch target is only validated in a Ryujinx emulator harness, with Android the primary target; nothing runnable on a real Switch."
+  }
+}

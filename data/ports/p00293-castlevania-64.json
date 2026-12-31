@@ -1,0 +1,37 @@
+{
+  "id": "port-castlevania-64",
+  "title": "Castlevania 64",
+  "group": "Konami",
+  "console": "n64",
+  "original": "Nintendo 64, 1999",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of Castlevania for Nintendo 64 (N64Recomp), separate from the same author’s Legacy of Darkness port. The test release ships a ready Switch build; your own USA v1.0 ROM of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-64.webp",
+  "added": "2026-12-24",
+  "updated": "2026-10-27",
+  "source_links": [
+    "https://github.com/FurryLilManChild/cv64-nx"
+  ],
+  "author": "FurryLilManChild (cv64-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · N64Recomp",
+  "switch_release": "Early; the test release ships cv64-nx-switch-test1.zip, your own USA v1.0 ROM is required",
+  "first_release": "2026-10-25",
+  "latest_release": "2026-10-27",
+  "stars": 2,
+  "port": {
+    "pid": "p00293",
+    "repo": "FurryLilManChild/cv64-nx",
+    "url": "https://github.com/FurryLilManChild/cv64-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "released": "2026-10-27",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs at full speed with sound and saves on a V1 Switch"
+  }
+}

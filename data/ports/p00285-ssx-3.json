@@ -1,0 +1,83 @@
+{
+  "id": "port-ssx-3",
+  "title": "SSX 3",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Sports",
+  "genre2": "Racing",
+  "description": "Native port. Races run at 30 FPS and menus at 60 FPS at stock clocks. Needs your own PAL Xbox copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ssx-3.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-05",
+  "source_links": [
+    "https://github.com/sBananz/SSX3NX",
+    "https://github.com/falk/ssx3-nx"
+  ],
+  "author": "sBananz (SSX3NX)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.2.2, 5 Dec 2026, release ships SSX3NX.nro",
+  "first_release": "2026-11-25",
+  "latest_release": "2026-12-05",
+  "stars": 10,
+  "port": {
+    "pid": "p00285",
+    "repo": "sBananz/SSX3NX",
+    "url": "https://github.com/sBananz/SSX3NX",
+    "host": "github",
+    "author": "sBananz",
+    "version": "v1.2.2",
+    "released": "2026-12-05",
+    "is_main": true,
+    "asset_hint": "SSX3NX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SSX3NX",
+    "nro_name": "SSX3NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sBananz/SSX3NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sBananz/SSX3NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "SSX 3 (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

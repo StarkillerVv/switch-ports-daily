@@ -1,0 +1,49 @@
+{
+  "id": "port-tmnt-turtles-in-time-re-shelled",
+  "title": "TMNT: Turtles in Time Re-Shelled",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA), 2009",
+  "genre": "Action",
+  "description": "Early build, barely tested, the full game runs at about 30 FPS at 720p, handheld and docked, dropping to about 25 FPS with roughly 5 enemies on screen. Needs your own Xbox 360 game files. Update, switch-v0.1.3 (30 Dec 2026): ships the Switch NRO (build 0.177).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tmnt-turtles-in-time-re-shelled.webp",
+  "added": "2026-11-20",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/rashevskyv/tmnt-turtles-in-time-reshelled-recompiled"
+  ],
+  "author": "rashevskyv, based on saulob's PC port",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue / deko3d",
+  "switch_release": "switch-v0.1.3, 30 Dec 2026, Early",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-12-30",
+  "stars": 2,
+  "port": {
+    "pid": "p00815",
+    "repo": "rashevskyv/tmnt-turtles-in-time-reshelled-recompiled",
+    "url": "https://github.com/rashevskyv/tmnt-turtles-in-time-reshelled-recompiled",
+    "host": "github",
+    "author": "rashevskyv",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "full game runs at about 30 fps at 720p, handheld and docked, per the card"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tmnt-turtles-in-time-reshelled-recompiled",
+    "nro_name": "TurtlesInTimeReshelled-switch-0.113.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rashevskyv/tmnt-turtles-in-time-reshelled-recompiled)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

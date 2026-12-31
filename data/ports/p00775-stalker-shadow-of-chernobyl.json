@@ -1,0 +1,36 @@
+{
+  "id": "port-stalker-shadow-of-chernobyl",
+  "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+  "group": "THQ / THQ Nordic",
+  "console": "pc",
+  "original": "PC, 2007",
+  "genre": "Shooter",
+  "genre2": "RPG",
+  "description": "OGSR-2 is a ground-up Vulkan rebuild of the X-Ray engine for PC, Nintendo Switch, Android and Linux, the successor of the OGSR engine. One codebase carries the Switch as a build target (an .nro built with devkitPro and Mesa NVK) with a built-in updater, but the author states the Switch port is not finished and there are no ready builds yet. You will need your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-stalker-shadow-of-chernobyl.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/babasha/OGSR-2"
+  ],
+  "author": "babasha (OGSR-2)",
+  "status_full": "WIP",
+  "method": "Engine port",
+  "switch_release": "No release yet, work in progress, Switch build target in development, repo created 13 Oct 2026",
+  "first_release": "2026-10-13",
+  "stars": 31,
+  "port": {
+    "pid": "p00775",
+    "repo": "babasha/OGSR-2",
+    "url": "https://github.com/babasha/OGSR-2",
+    "host": "github",
+    "author": "babasha",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "The author states the Switch port is not finished and there are no ready builds yet; the repo has no releases."
+  }
+}

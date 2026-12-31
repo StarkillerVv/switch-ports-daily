@@ -1,0 +1,34 @@
+{
+  "id": "port-dragon-age-origins",
+  "title": "Dragon Age: Origins",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "RPG",
+  "description": "A static recompilation of the Xbox 360 release for Switch, built on ReXGlue with a native deko3d renderer. The repo packages the port source, build scripts and documentation only: no Xbox 360 game files are included, and the project compiles against your own copy of the game, its title update and add-on packages. No release and no playability report yet. Added from catalogue issue 21. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-age-origins.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/sirnosex/Dragon-Age-Origins---Switch-1-port",
+    "https://github.com/falk/dragon-age-origins-nx",
+    "https://github.com/Chazq2023/DAO-NX"
+  ],
+  "author": "sirnosex (Dragon-Age-Origins---Switch-1-port)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; source archive of a ReXGlue static recompilation with a deko3d renderer, the build product is an NRO",
+  "stars": 8,
+  "port": {
+    "pid": "p00220",
+    "repo": "sirnosex/Dragon-Age-Origins---Switch-1-port",
+    "url": "https://github.com/sirnosex/Dragon-Age-Origins---Switch-1-port",
+    "host": "github",
+    "author": "sirnosex",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Source archive only, no release and no playability report yet"
+  }
+}

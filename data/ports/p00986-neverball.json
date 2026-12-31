@@ -1,0 +1,43 @@
+{
+  "id": "port-neverball",
+  "title": "Neverball",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-neverball.webp",
+  "updated": "2025-11-12",
+  "source_links": [
+    "https://github.com/carstene1ns/neverball"
+  ],
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "first_release": "2025-11-10",
+  "stars": 2,
+  "port": {
+    "pid": "p00986",
+    "repo": "carstene1ns/neverball",
+    "url": "https://github.com/carstene1ns/neverball",
+    "host": "github",
+    "author": "carstene1ns",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/neverball",
+    "nro_name": "neverball.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (carstene1ns/neverball)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

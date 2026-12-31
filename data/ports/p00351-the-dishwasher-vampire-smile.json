@@ -1,0 +1,51 @@
+{
+  "id": "port-the-dishwasher-vampire-smile",
+  "title": "The Dishwasher: Vampire Smile",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA), 2011",
+  "genre": "Action",
+  "description": "xna360-nx runs Xbox 360 XNA 3.1 games on Switch homebrew: the game's own .NET code runs on FNA and Mono, from your own Xbox 360 package. For The Dishwasher: Vampire Smile, copy dishwasher-nx.nro to sd:/switch/ and your own game package (title ID folder 58410A21) beside it; the first start prepares the game on the SD card. The repo states the game plays on hardware (personal build) and calls v0.1.0 a pre-release, so it is Early at most.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-dishwasher-vampire-smile.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/youlaX/xna360-nx"
+  ],
+  "author": "youlaX (xna360-nx)",
+  "status_full": "Early",
+  "method": "XNA runtime port · FNA/Mono",
+  "switch_release": "v0.1.0, 12 Dec 2026, Early; release ships dishwasher-nx.nro",
+  "first_release": "2026-12-12",
+  "latest_release": "2026-12-12",
+  "stars": 5,
+  "port": {
+    "pid": "p00351",
+    "repo": "youlaX/xna360-nx",
+    "url": "https://github.com/youlaX/xna360-nx",
+    "host": "github",
+    "author": "youlaX",
+    "version": "v0.1.0",
+    "released": "2026-12-12",
+    "is_main": true,
+    "asset_hint": "dishwasher-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "repo states the game plays on hardware, release v0.1.0 is a pre-release"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/xna360-nx",
+    "nro_name": "dishwasher-nx.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

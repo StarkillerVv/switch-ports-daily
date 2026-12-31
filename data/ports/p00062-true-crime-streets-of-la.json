@@ -1,0 +1,38 @@
+{
+  "id": "port-true-crime-streets-of-la",
+  "title": "True Crime: Streets of LA",
+  "group": "Activision",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "A Switch build of ReKANGED, the static recompilation of the Xbox original (x86 to AArch64, Vulkan). The Switch release documents the full NRO build from your own PAL Xbox disc with devkitPro; no game files and no ready NRO are distributed, and the author has not documented a play state on Switch yet, so the card stays WIP. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-true-crime-streets-of-la.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/VadimVF2312/ReKANGED"
+  ],
+  "author": "VadimVF2312 (ReKANGED)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "switch-port-v0.1, 24 Dec 2026, WIP, Build it yourself; the release carries the Switch NRO build instructions, no prebuilt binary",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 1,
+  "port": {
+    "pid": "p00062",
+    "repo": "VadimVF2312/ReKANGED",
+    "url": "https://github.com/VadimVF2312/ReKANGED",
+    "host": "github",
+    "author": "VadimVF2312",
+    "released": "2026-12-24",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Switch README says it reaches gameplay on console at only 8-14 fps in handheld, with the mission-load crash fix and renderer speedup built but not yet verified on console."
+  }
+}

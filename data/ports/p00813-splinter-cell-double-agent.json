@@ -1,0 +1,78 @@
+{
+  "id": "port-splinter-cell-double-agent",
+  "title": "Splinter Cell: Double Agent",
+  "group": "Ubisoft",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Action",
+  "description": "SP campaign tested on V1 Switch, light OC; co-op/versus/docked untested.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-double-agent.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/itouchdennis/scda-nx"
+  ],
+  "author": "itouchdennis (scda-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "scda-nx v0.5.1, 24 Dec 2026",
+  "first_release": "2026-10-30",
+  "latest_release": "2026-12-24",
+  "stars": 16,
+  "port": {
+    "pid": "p00813",
+    "repo": "itouchdennis/scda-nx",
+    "url": "https://github.com/itouchdennis/scda-nx",
+    "host": "github",
+    "author": "itouchdennis",
+    "version": "v0.5.1",
+    "released": "2026-12-24",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "single player campaign tested on a real V1 Switch, six missions played without a crash in the check build"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/scda",
+    "nro_name": "scda.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (itouchdennis/scda-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/itouchdennis/scda-nx). Folder corrected sdmc:/switch/scda-nx -> sdmc:/switch/scda. NRO name corrected scda-nx.nro -> scda.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Tom Clancy's Splinter Cell - Double Agent (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

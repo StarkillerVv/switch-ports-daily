@@ -1,0 +1,54 @@
+{
+  "id": "port-earn-to-die-2",
+  "title": "Earn to Die 2",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Racing",
+  "description": "Android port. You supply your own Earn to Die 2 (1.5.6) XAPK. Backlog find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-earn-to-die-2.webp",
+  "added": "2026-11-26",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/xflipperkast/earntodie2_nx"
+  ],
+  "author": "xFlippy (xflipperkast, earntodie2_nx)",
+  "status_full": "Released",
+  "method": "Android port",
+  "switch_release": "v1.0.0, 15 Oct 2026, release ships earntodie2_nx.nro",
+  "first_release": "2026-10-15",
+  "latest_release": "2026-10-15",
+  "stars": 3,
+  "port": {
+    "pid": "p00911",
+    "repo": "xflipperkast/earntodie2_nx",
+    "url": "https://github.com/xflipperkast/earntodie2_nx",
+    "host": "github",
+    "author": "xFlippy",
+    "version": "v1.0.0",
+    "released": "2026-10-15",
+    "is_main": true,
+    "asset_hint": "earntodie2_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/earntodie2_nx",
+    "nro_name": "earntodie2_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/earntodie2_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xflipperkast/earntodie2_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

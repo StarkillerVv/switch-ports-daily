@@ -1,0 +1,73 @@
+{
+  "id": "port-dead-or-alive-3",
+  "title": "Dead or Alive 3",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Fighting",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-or-alive-3.webp",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/toniisound/doa3-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "first_release": "2026-10-23",
+  "stars": 8,
+  "port": {
+    "pid": "p01167",
+    "repo": "toniisound/doa3-nx",
+    "url": "https://github.com/toniisound/doa3-nx",
+    "host": "github",
+    "author": "toniisound",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/doa3-nx",
+    "nro_name": "doa3-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (toniisound/doa3-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/toniisound/doa3-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Dead or Alive 3 (USA) (En,Ja).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

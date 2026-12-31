@@ -1,0 +1,38 @@
+{
+  "id": "port-zombie-shooter",
+  "title": "Zombie Shooter",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2007",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "A native Switch port of the Sigma Team top-down shooter, powered by OpenGromada and SDL3. The README documents the full campaign (levels 1 to 11), Survive and Gun Stand modes, RPG skill and weapon upgrades, right stick and touchscreen free aim, and stability fixes across all modes. You supply the data files from your own PC or Steam copy. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zombie-shooter.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/bonanno1234/zombieshooter-nx"
+  ],
+  "author": "bonanno1234 (zombieshooter-nx)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "v1.2.3, 26 Dec 2026, Playable; release ships the NRO and an installable NSP, native 720p",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-26",
+  "stars": 2,
+  "port": {
+    "pid": "p01368",
+    "repo": "bonanno1234/zombieshooter-nx",
+    "url": "https://github.com/bonanno1234/zombieshooter-nx",
+    "host": "github",
+    "author": "bonanno1234",
+    "version": "v1.2.3",
+    "released": "2026-12-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.3, Playable"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "port-final-fantasy-xiii",
+  "title": "Final Fantasy XIII",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "RPG",
+  "description": "Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-xiii.webp",
+  "added": "2026-11-17",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/recomp-nx/fnxf_xiii"
+  ],
+  "author": "recomp-nx (fnxf_xiii)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.2, 19 Dec 2026",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-12-19",
+  "stars": 31,
+  "port": {
+    "pid": "p00740",
+    "repo": "recomp-nx/fnxf_xiii",
+    "url": "https://github.com/recomp-nx/fnxf_xiii",
+    "host": "github",
+    "author": "recomp-nx",
+    "version": "v1.0.2",
+    "released": "2026-12-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fnxf_xiii",
+    "nro_name": "fnxf_xiii.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (recomp-nx/fnxf_xiii).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/recomp-nx/fnxf_xiii)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Final Fantasy XIII (USA, Europe) (En,Fr,De,Es,It) (Disc 1).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

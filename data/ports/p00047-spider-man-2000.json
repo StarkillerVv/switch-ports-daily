@@ -1,0 +1,37 @@
+{
+  "id": "port-spider-man-2000",
+  "title": "Spider-Man",
+  "group": "Activision",
+  "console": "dreamcast",
+  "original": "Dreamcast, 2001",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A native port of the Dreamcast version by static recompilation of your own disc, built on DreamBase-NX. Per its README the game plays on Switch from the start screen to late levels at the game own 30 fps at stock clocks, with an optional 60 fps at a higher GPU clock; a full playthrough is still under way, so completable is not established yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spider-man-2000.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/FurryLilManChild/SpidermanDC-NX"
+  ],
+  "author": "FurryLilManChild (SpidermanDC-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "1.0.0, 28 Dec 2026, Playable; the release ships SpidermanDC-nx-1.0.0-switch.zip",
+  "first_release": "2026-12-28",
+  "latest_release": "2026-12-28",
+  "stars": 1,
+  "port": {
+    "pid": "p00047",
+    "repo": "FurryLilManChild/SpidermanDC-NX",
+    "url": "https://github.com/FurryLilManChild/SpidermanDC-NX",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "1.0.0",
+    "released": "2026-12-28",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.0.0; the game plays from the start screen to late levels at the game own 30 fps at stock clocks, a full playthrough is still under way"
+  }
+}

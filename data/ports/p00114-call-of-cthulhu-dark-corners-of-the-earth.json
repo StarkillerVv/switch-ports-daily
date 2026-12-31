@@ -1,0 +1,35 @@
+{
+  "id": "port-call-of-cthulhu-dark-corners-of-the-earth",
+  "title": "Call of Cthulhu: Dark Corners of the Earth",
+  "group": "Bethesda / id Software",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "description": "A static recompilation of Headfirst’s Lovecraft horror adventure for the original Xbox. The Switch build boots; on-console play is not yet verified by the author. Build the NRO from your own copy with the included script. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-cthulhu-dark-corners-of-the-earth.webp",
+  "added": "2026-12-25",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/VadimVF2312/call-of-cthulhu-dcote-nx"
+  ],
+  "author": "VadimVF2312 (call-of-cthulhu-dcote-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 25 Dec 2026, Early, Build it yourself; build_nro.sh builds the NRO from your own Xbox copy",
+  "stars": 2,
+  "port": {
+    "pid": "p00114",
+    "repo": "VadimVF2312/call-of-cthulhu-dcote-nx",
+    "url": "https://github.com/VadimVF2312/call-of-cthulhu-dcote-nx",
+    "host": "github",
+    "author": "VadimVF2312",
+    "released": "2026-12-25",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Evidence is thin for Switch play: the README status table says only that it launches on a console, with speed, picture and the latest audio fixes not yet verified there, and there are no releases."
+  }
+}

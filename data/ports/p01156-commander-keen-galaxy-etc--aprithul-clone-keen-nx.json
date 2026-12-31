@@ -1,0 +1,30 @@
+{
+  "id": "port-commander-keen-galaxy-etc",
+  "title": "Commander Keen (Galaxy etc.)",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1991",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-commander-keen-galaxy-etc.webp",
+  "updated": "2020-07-12",
+  "source_links": [
+    "https://github.com/EliasOenal/Commander-Genius",
+    "https://github.com/aprithul/Clone-Keen-NX"
+  ],
+  "author": "Elias Oenal",
+  "status_full": "Released",
+  "method": "Commander Keen Switch (CloneKeen/Omnispeak line)",
+  "switch_release": "v3.3.0 May 2023; v3.6.0 Feb 2026",
+  "first_release": "2020-07-11",
+  "stars": 9,
+  "port": {
+    "pid": "p01156",
+    "repo": "aprithul/Clone-Keen-NX",
+    "url": "https://github.com/aprithul/Clone-Keen-NX",
+    "host": "github",
+    "author": "aprithul",
+    "version": "v0.1a",
+    "label": "Early",
+    "released": "2020-03-28"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-stone-story-rpg",
+  "title": "Stone Story RPG",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2019",
+  "genre": "RPG",
+  "playable": true,
+  "description": "Switch port of the ASCII art auto RPG Stone Story RPG. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-stone-story-rpg.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/xflipperkast/stonestory_nx"
+  ],
+  "author": "xflipperkast (stonestory_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 17 Oct 2026",
+  "first_release": "2026-10-17",
+  "latest_release": "2026-10-17",
+  "stars": 3,
+  "port": {
+    "pid": "p01042",
+    "repo": "xflipperkast/stonestory_nx",
+    "url": "https://github.com/xflipperkast/stonestory_nx",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.0.0",
+    "released": "2026-10-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/stonestory_nx",
+    "nro_name": "stonestory_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/stonestory_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xflipperkast/stonestory_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

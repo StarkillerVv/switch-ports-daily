@@ -1,0 +1,75 @@
+{
+  "id": "port-n64-super-smash-bros-smash-remix-battleship-remix",
+  "title": "N64, Super Smash Bros.: Smash Remix (BattleShip-Remix)",
+  "group": "Indie / Self-published",
+  "console": "n64",
+  "original": "N64 fan expansion (Smash Remix 2.0.1)",
+  "genre": "Fighting",
+  "multiplayer": "local",
+  "description": "a separate entry from the BattleShipNX port of the original game above · needs your own US Super Smash Bros. 64 ROM and the Smash Remix patch (desktop build generates the .o2r). Updated to v2.0.1-port.16, major fixes including backdrop-only matches, Charge Smashes, combo meter and about 150 parity fixes. GitHub scrub find, in none of the master catalogues Update, v2.0.1-port.20 (30 Dec 2026): settings persistence and Special Zoom crash fixes, then movable touch controls on Android.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-super-smash-bros-smash-remix-battleship-remix.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/lucasliet/BattleShip-remix"
+  ],
+  "author": "lucasliet",
+  "status_full": "Released",
+  "method": "Decomp port built on the BattleShip port",
+  "switch_release": "v2.0.1-port.20, 30 Dec 2026, Playable",
+  "first_release": "2026-11-06",
+  "latest_release": "2026-12-30",
+  "stars": 35,
+  "port": {
+    "pid": "p00984",
+    "repo": "lucasliet/BattleShip-remix",
+    "url": "https://github.com/lucasliet/BattleShip-remix",
+    "host": "github",
+    "author": "lucasliet",
+    "version": "v2.0.1-port.20",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.0.1-port.18, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/BattleShip-remix",
+    "nro_name": "BattleShip-Remix.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (lucasliet/BattleShip-remix).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/lucasliet/BattleShip-remix)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

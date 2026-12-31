@@ -1,0 +1,37 @@
+{
+  "id": "port-mario-teaches-typing",
+  "title": "Mario Teaches Typing",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC (MS-DOS), 1992",
+  "genre": "Simulation",
+  "description": "A native libnx reimplementation of the 1992 typing tutor, no DOSBox: all three original worlds recreated, plus the practice chalkboard, report card, options and a controller guide, at native 1280x720. Copy MarioTypingNX.nro to sdmc:/switch/MarioTypingNX/ with your own MS-DOS game files in its data folder. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-teaches-typing.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/Bonanno1234/Mario-Teaches-Typing-NX"
+  ],
+  "author": "Bonanno1234 (Mario-Teaches-Typing-NX)",
+  "status_full": "Playable",
+  "method": "Reimplementation",
+  "switch_release": "v4.4.5, 29 Dec 2026, Playable; the release ships MarioTypingNX-v4.4.5-Switch-Clean.zip",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 1,
+  "port": {
+    "pid": "p01257",
+    "repo": "Bonanno1234/Mario-Teaches-Typing-NX",
+    "url": "https://github.com/Bonanno1234/Mario-Teaches-Typing-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v4.4.5",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "MarioTypingNX.nro"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v4.4.5 ships the Switch zip; a complete native reimplementation, all 3 original worlds recreated, at native 1280x720"
+  }
+}

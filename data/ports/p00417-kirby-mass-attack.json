@@ -1,0 +1,46 @@
+{
+  "id": "port-kirby-mass-attack",
+  "title": "Kirby Mass Attack",
+  "group": "Nintendo",
+  "console": "ds",
+  "original": "Nintendo DS, 2011",
+  "genre": "Platformer",
+  "description": "Native Switch static recompilation of the DS game. Bring your own USA ROM. No releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kirby-mass-attack.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/xflipperkast/mass-attack-nx"
+  ],
+  "author": "xflipperkast (mass-attack-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "WIP, source-build only, no releases, USA ROM required",
+  "first_release": "2026-12-09",
+  "stars": 4,
+  "port": {
+    "pid": "p00417",
+    "repo": "xflipperkast/mass-attack-nx",
+    "url": "https://github.com/xflipperkast/mass-attack-nx",
+    "host": "github",
+    "author": "xflipperkast",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the repo's Playable 60 FPS badge and its releases cover the Windows, Linux, macOS and Android launchers, with no Switch release and no Switch hardware record in the repo."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mass-attack-nx",
+    "nro_name": "mass-attack-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (xflipperkast/mass-attack-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "port-manhunt",
+  "title": "Manhunt",
+  "group": "Rockstar Games",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Action",
+  "genre2": "Horror",
+  "description": "Experimental. The public browser installer builds the SD package (manhunt1-nx-v0.2.0.zip) from your own Xbox disc. Menu and the first mission work on a physical Switch per its README; later levels and saves are unverified. Manhunt 2 still has no Switch port, see §13.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-manhunt.webp",
+  "added": "2026-11-19",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/baezahuertaelias/manhunt1_nx",
+    "https://github.com/marmota94/manhunt1_nx"
+  ],
+  "author": "baezahuertaelias (manhunt1_nx); second port marmota94 (manhunt1_nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · xboxrecomp",
+  "switch_release": "v1.2.0, 2 Dec 2026",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-12-02",
+  "stars": 20,
+  "port": {
+    "pid": "p00575",
+    "repo": "marmota94/manhunt1_nx",
+    "url": "https://github.com/marmota94/manhunt1_nx",
+    "host": "github",
+    "author": "marmota94",
+    "version": "v1.2.0",
+    "released": "2026-12-02"
+  }
+}

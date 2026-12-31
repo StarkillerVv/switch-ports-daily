@@ -1,0 +1,52 @@
+{
+  "id": "port-lego-batman-2-dc-super-heroes",
+  "title": "LEGO Batman 2: DC Super Heroes",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Static recompilation. Needs your own Xbox 360 USA disc files. Tested on Switch Lite.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-batman-2-dc-super-heroes.webp",
+  "added": "2026-11-25",
+  "updated": "2026-11-25",
+  "source_links": [
+    "https://github.com/derzhivkurse/lego-batman2-nx"
+  ],
+  "author": "derzhivkurse (lego-batman2-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "“installer”, 24 Nov 2026, the release ZIP ships the game NRO plus an on-console installer",
+  "first_release": "2026-11-24",
+  "latest_release": "2026-11-24",
+  "stars": 7,
+  "port": {
+    "pid": "p00832",
+    "repo": "derzhivkurse/lego-batman2-nx",
+    "url": "https://github.com/derzhivkurse/lego-batman2-nx",
+    "host": "github",
+    "author": "derzhivkurse",
+    "released": "2026-11-24",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lego-batman-2-nx",
+    "nro_name": "lego-batman-2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (derzhivkurse/lego-batman-2-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

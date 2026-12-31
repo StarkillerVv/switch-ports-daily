@@ -1,0 +1,32 @@
+{
+  "id": "port-oni",
+  "title": "Oni",
+  "group": "Take-Two",
+  "console": "pc",
+  "original": "PC, 2001",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "description": "A built oni_nx.nro (5.7 MB) is committed in the repo tree with SD card install instructions.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-oni.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+    "https://github.com/DaemonArchangel/Konoko-NX"
+  ],
+  "author": "unsupported-transceiver",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "Built oni_nx.nro committed in the repo, no tagged release",
+  "first_release": "2026-12-12",
+  "stars": 5,
+  "port": {
+    "pid": "p00765",
+    "repo": "DaemonArchangel/Konoko-NX",
+    "url": "https://github.com/DaemonArchangel/Konoko-NX",
+    "host": "github",
+    "author": "DaemonArchangel",
+    "label": "WIP",
+    "format": "build"
+  }
+}

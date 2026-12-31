@@ -1,0 +1,57 @@
+{
+  "id": "port-castlevania-revamped",
+  "title": "Castlevania ReVamped (fan game)",
+  "group": "Konami",
+  "console": "pc",
+  "original": "PC (fan game), 2024",
+  "genre": "Platformer",
+  "genre2": "Action",
+  "playable": true,
+  "description": "A wrapper/port of Castlevania ReVamped, the free Lv.4 Games fan remake of Castlevania (NES), this is a port of the fan game, not of Konami's game, and no original game files are needed: the fan game is supplied in the release. The NRO wrapper runs the GameMaker YYC build at a smooth 60 FPS in most areas. The author completed a full playthrough on the v1.1.3 build.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-revamped.webp",
+  "added": "2026-12-10",
+  "updated": "2026-10-16",
+  "source_links": [
+    "https://github.com/bshurikan/cvrevamped_nx"
+  ],
+  "author": "bshurikan (cvrevamped_nx); fan game by Lv.4 Games",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android wrapper",
+  "switch_release": "v1.1.3, 15 Oct 2026, release zip contains cvrevamped_nx.nro, plus the patched game APK",
+  "first_release": "2026-09-02",
+  "latest_release": "2026-10-15",
+  "stars": 7,
+  "port": {
+    "pid": "p00294",
+    "repo": "bshurikan/cvrevamped_nx",
+    "url": "https://github.com/bshurikan/cvrevamped_nx",
+    "host": "github",
+    "author": "bshurikan",
+    "version": "v1.1.3",
+    "released": "2026-10-15",
+    "is_main": true,
+    "asset_hint": "cvrevamped_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cvrevamped_nx",
+    "nro_name": "cvrevamped_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (bshurikan/cvrevamped_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/bshurikan/cvrevamped_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

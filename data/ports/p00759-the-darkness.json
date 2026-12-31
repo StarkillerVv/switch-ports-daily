@@ -1,0 +1,48 @@
+{
+  "id": "port-the-darkness",
+  "title": "The Darkness",
+  "group": "Take-Two",
+  "console": "xbox360",
+  "original": "Xbox 360, 2007",
+  "genre": "Shooter",
+  "description": "Xbox 360 static recompilation, in pre-alpha. Menu and gameplay run with sound, but the game is not playable end to end yet. Your own Xbox 360 copy is required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-darkness.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/ramonDias07/TD-nx"
+  ],
+  "author": "ramonDias07 (TD-nx)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Static recompilation",
+  "switch_release": "No release yet, pre-alpha, source-build only",
+  "first_release": "2026-12-13",
+  "stars": 2,
+  "port": {
+    "pid": "p00759",
+    "repo": "ramonDias07/TD-nx",
+    "url": "https://github.com/ramonDias07/TD-nx",
+    "host": "github",
+    "author": "ramonDias07",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README (pre-alpha, no release yet) reports the game opens on Switch with menu and gameplay with sound, though it cannot yet be played end to end; last commit 13 Dec 2026."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/TD-nx",
+    "nro_name": "TD-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ramonDias07/TD-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

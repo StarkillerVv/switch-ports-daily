@@ -1,0 +1,79 @@
+{
+  "id": "port-just-cause-2",
+  "title": "Just Cause 2",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "Verified booting on real hardware, it reaches GPU init and runs 100 s crash-free, but graphics are not wired up yet, so it is not playable.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-just-cause-2.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-15",
+  "source_links": [
+    "https://github.com/Vasin228/jc2nx"
+  ],
+  "author": "Vasin228 (jc2nx)",
+  "status_full": "WIP",
+  "status_note": "source-build",
+  "method": "Static recompilation · ReXGlue / deko3d",
+  "switch_release": "WIP, source-build only, 30 Nov 2026",
+  "first_release": "2026-11-30",
+  "stars": 9,
+  "port": {
+    "pid": "p00745",
+    "repo": "Vasin228/jc2nx",
+    "url": "https://github.com/Vasin228/jc2nx",
+    "host": "github",
+    "author": "Vasin228",
+    "released": "2026-11-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README reports full 3D gameplay on hardware at about 25.5 to 26 FPS stock docked and 30 FPS overclocked, with zero crashes in a 4-minute heavy-combat run; project closed indefinitely and audio is currently silent."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/jc2",
+    "nro_name": "jc2nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Vasin228/jc2nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Vasin228/jc2nx). Folder corrected sdmc:/switch/jc2nx -> sdmc:/switch/jc2."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Just Cause 2 (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

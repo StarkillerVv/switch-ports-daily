@@ -1,0 +1,72 @@
+{
+  "id": "port-unreal-unreal-gold",
+  "title": "Unreal / Unreal Gold",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Shooter",
+  "multiplayer": "lan",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-unreal-unreal-gold.webp",
+  "updated": "2022-12-26",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/unreal_nx"
+  ],
+  "author": "fgsfdsfgs (unreal_nx)",
+  "status_full": "Released",
+  "method": "UnrealNX loader",
+  "switch_release": "r2, 26 Dec 2022",
+  "first_release": "2022-12-25",
+  "latest_release": "2022-12-26",
+  "stars": 14,
+  "port": {
+    "pid": "p01354",
+    "repo": "fgsfdsfgs/unreal_nx",
+    "url": "https://github.com/fgsfdsfgs/unreal_nx",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "released": "2022-12-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/unreal",
+    "nro_name": "unreal_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fgsfdsfgs/unreal_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/fgsfdsfgs/unreal_nx). Folder corrected sdmc:/switch/unreal_nx -> sdmc:/switch/unreal."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

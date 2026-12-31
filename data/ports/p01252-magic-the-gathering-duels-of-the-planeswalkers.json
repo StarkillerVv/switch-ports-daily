@@ -1,0 +1,75 @@
+{
+  "id": "port-magic-the-gathering-duels-of-the-planeswalkers",
+  "title": "Magic: The Gathering, Duels of the Planeswalkers",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA), 2009",
+  "genre": "Strategy",
+  "description": "Static recompilation (ReXGlue) of the Xbox 360 XBLA game. The release zip is source + installer: you build the NRO from your own Xbox 360 game, plus files from your own PC version. Hardware-tested from a clean clone per the author.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-magic-the-gathering-duels-of-the-planeswalkers.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-09",
+  "source_links": [
+    "https://github.com/IgnacioLeivaP/m09-nx"
+  ],
+  "author": "IgnacioLeivaP (m09-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.1.0, 9 Dec 2026, source + installer release; you build the NRO from your own game",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-12-09",
+  "stars": 2,
+  "port": {
+    "pid": "p01252",
+    "repo": "IgnacioLeivaP/m09-nx",
+    "url": "https://github.com/IgnacioLeivaP/m09-nx",
+    "host": "github",
+    "author": "IgnacioLeivaP",
+    "version": "v1.1.0",
+    "released": "2026-12-09",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mtg09",
+    "nro_name": "m09-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (IgnacioLeivaP/m09-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/IgnacioLeivaP/m09-nx). Folder corrected sdmc:/switch/m09-nx -> sdmc:/switch/mtg09."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

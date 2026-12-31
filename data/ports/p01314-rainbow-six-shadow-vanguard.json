@@ -1,0 +1,53 @@
+{
+  "id": "port-rainbow-six-shadow-vanguard",
+  "title": "Rainbow Six: Shadow Vanguard",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android (Xperia Play), 2011",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "Gameloft’s tactical shooter running its own 32-bit ARM engine natively via the android32 runtime and libnx32. Per its README it was played through on real hardware: boot, menus, missions, controls and audio all work at 60 fps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rainbow-six-shadow-vanguard.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx"
+  ],
+  "author": "mzy1996 (rainbowsix_shadow_vanguard_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.1, 8 Dec 2026, release ships the SD package zip; own Xperia Play 1.1.6 APK required",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-08",
+  "stars": 3,
+  "port": {
+    "pid": "p01314",
+    "repo": "mzy1996/rainbowsix_shadow_vanguard_nx",
+    "url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx",
+    "host": "github",
+    "author": "mzy1996",
+    "version": "v1.0.1",
+    "released": "2026-12-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rainbowsix_shadow_vanguard_nx",
+    "nro_name": "rainbowsix_shadow_vanguard_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (mzy1996/rainbowsix_shadow_vanguard_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

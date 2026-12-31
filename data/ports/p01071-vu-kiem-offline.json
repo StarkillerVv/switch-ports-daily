@@ -1,0 +1,54 @@
+{
+  "id": "port-vu-kiem-offline",
+  "title": "Vu Kiem Offline",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Offline Switch port of DB Game's Vietnamese martial arts RPG (Android arm64 v1.36). The Android client and a local server both run on the Switch over loopback, so the game plays fully offline, with SDL2 audio, full Vietnamese fonts, the on-screen keyboard and Switch controls, and the game's companion bot systems kept. The release ships vukiem_nx.nro with the base and data packages. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-vu-kiem-offline.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/BanhMi93P/vukiem-nx"
+  ],
+  "author": "BanhMi93P (vukiem-nx)",
+  "status_full": "Released",
+  "method": "Android runtime layer",
+  "switch_release": "v1.36, 23 Dec 2026, Playable; release ships vukiem_nx.nro plus base and data packages",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-23",
+  "stars": 4,
+  "port": {
+    "pid": "p01071",
+    "repo": "BanhMi93P/vukiem-nx",
+    "url": "https://github.com/BanhMi93P/vukiem-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.36",
+    "released": "2026-12-23",
+    "is_main": true,
+    "asset_hint": "vukiem_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.36, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/vukiem_nx",
+    "nro_name": "vukiem_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/vukiem-nx). Folder corrected sdmc:/switch/vukiem-nx -> sdmc:/switch/vukiem_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "port-outrun-2006-coast-2-coast",
+  "title": "OutRun 2006: Coast 2 Coast",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC, 2006",
+  "genre": "Racing",
+  "description": "Work in progress port of the PC version of OutRun 2006: Coast 2 Coast, rebuilt from the PC executable (the port reads the Steam version's game files); the release ships OutRun2006-Switch-0.9.zip. Own copy of the game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-outrun-2006-coast-2-coast.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/r4dius/outrun2-decomp"
+  ],
+  "author": "r4dius (outrun2-decomp)",
+  "status_full": "Early",
+  "method": "Decompilation port",
+  "switch_release": "v0.9, 1 Dec 2026",
+  "first_release": "2026-10-07",
+  "latest_release": "2026-12-01",
+  "stars": 88,
+  "port": {
+    "pid": "p00612",
+    "repo": "r4dius/outrun2-decomp",
+    "url": "https://github.com/r4dius/outrun2-decomp",
+    "host": "github",
+    "author": "r4dius",
+    "version": "v0.9",
+    "released": "2026-12-01",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Release 0.9 (2026-12-01) ships OutRun2006-Switch-0.9.zip, optimised for 1080p 60 Hz with reported bugs fixed."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/outrun2",
+    "nro_name": "outrun2-decomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (r4dius/outrun2-decomp).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/r4dius/outrun2-decomp). Folder corrected sdmc:/switch/outrun2-decomp -> sdmc:/switch/outrun2."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

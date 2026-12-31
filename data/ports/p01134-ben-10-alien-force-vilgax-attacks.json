@@ -1,0 +1,44 @@
+{
+  "id": "port-ben-10-alien-force-vilgax-attacks",
+  "title": "Ben 10 Alien Force: Vilgax Attacks",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Action",
+  "description": "Experimental ReXGlue recompilation, version 0.07 in source. There are no releases and no linked NRO has been produced yet; the author states it is not playable. Your own Xbox 360 copy is required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ben-10-alien-force-vilgax-attacks.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/jvsulista/Vilgax-NX"
+  ],
+  "author": "jvsulista (Vilgax-NX)",
+  "status_full": "WIP",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "No release yet, source only, repo created 14 Dec 2026",
+  "stars": 2,
+  "port": {
+    "pid": "p01134",
+    "repo": "jvsulista/Vilgax-NX",
+    "url": "https://github.com/jvsulista/Vilgax-NX",
+    "host": "github",
+    "author": "jvsulista",
+    "released": "2026-12-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "author states it is not playable and no build has been produced"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Vilgax-NX",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

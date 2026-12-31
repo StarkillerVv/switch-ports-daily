@@ -1,0 +1,34 @@
+{
+  "id": "port-metal-slug-5",
+  "title": "Metal Slug 5",
+  "group": "Other publishers",
+  "console": "neogeo",
+  "original": "Neo Geo, 2003",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "One of the seven games covered by the GunRun Switch bundle: the games are translated ahead of time to native ARM code and run through one launcher you build yourself from your own ROM sets (a Docker route builds gunrun.nro in about 20 minutes for all seven games, and a devkitPro route is documented too). Per the Switch README, measurements on a real Switch Lite show the early part of each game at 60.00 fps with no missed frames; long sessions and full completions are not documented. The bundle also covers Metal Slug 2 Turbo, a variant of Metal Slug 2, which is noted on that card and not counted as a separate game. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-slug-5.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/falk/gunrun-nx"
+  ],
+  "author": "falk (gunrun-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; one bundle with the other Metal Slug games, built from your own ROM sets",
+  "stars": 1,
+  "port": {
+    "pid": "p01265",
+    "repo": "falk/gunrun-nx",
+    "url": "https://github.com/falk/gunrun-nx",
+    "host": "github",
+    "author": "falk",
+    "is_main": true,
+    "asset_hint": "gunrun.nro",
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "No public build; the GunRun Switch bundle benchmarks the early part of this game at 60 fps on a real Switch Lite per its README, early parts only, no completion documented"
+  }
+}

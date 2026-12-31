@@ -1,0 +1,81 @@
+{
+  "id": "port-psi-ops-the-mindgate-conspiracy",
+  "title": "Psi-Ops: The Mindgate Conspiracy",
+  "group": "Midway",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Action",
+  "description": "Static recompilation of the Xbox game to native ARM64. The USA and Russian releases are supported; you need your own Xbox disc image, and the first launch compiles shaders.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-psi-ops-the-mindgate-conspiracy.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/ModSeS/Psi-Ops-Switch"
+  ],
+  "author": "ModSeS (Psi-Ops-Switch)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 8 Dec 2026, release ships PsiOps-Switch-v0.1.0.nro",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-08",
+  "stars": 4,
+  "port": {
+    "pid": "p00392",
+    "repo": "ModSeS/Psi-Ops-Switch",
+    "url": "https://github.com/ModSeS/Psi-Ops-Switch",
+    "host": "github",
+    "author": "ModSeS",
+    "version": "v0.1.0",
+    "released": "2026-12-08",
+    "is_main": true,
+    "asset_hint": "PsiOps-Switch-v0.1.0.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "native port uses dynamic resolution to hold 60 fps, with full launch and troubleshooting guidance"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/psiops",
+    "nro_name": "PsiOps-Switch-v0.1.0.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ModSeS/Psi-Ops-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ModSeS/Psi-Ops-Switch). Folder corrected sdmc:/switch/Psi-Ops-Switch -> sdmc:/switch/psiops."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Psi-Ops - The Mindgate Conspiracy (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

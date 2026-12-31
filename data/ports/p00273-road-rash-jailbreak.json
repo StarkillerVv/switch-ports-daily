@@ -1,0 +1,37 @@
+{
+  "id": "port-road-rash-jailbreak",
+  "title": "Road Rash: Jailbreak",
+  "group": "Electronic Arts",
+  "console": "ps1",
+  "original": "PlayStation, 2000",
+  "genre": "Racing",
+  "description": "Matching decompilation of the PS1 original (SLUS-01053) to C, with a native Switch port on PsyCross (SDL2) and a deko3d renderer. Races run at 60 fps per the README, at 720p handheld and 1080p docked, with widescreen and a settings menu. About 89 percent of the functions compile back byte-identical so far, and the game has not been played through to the end yet, so expect bugs. Your own disc image is required, no game assets are included. A different game from the 1996 Road Rash listed separately. GitHub scrub find, announced on GBAtemp the same day.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-road-rash-jailbreak.webp",
+  "added": "2026-12-18",
+  "updated": "2026-12-20",
+  "source_links": [
+    "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp"
+  ],
+  "author": "toxicUnicorn (roadrash-jailbreak-decomp)",
+  "status_full": "Early",
+  "method": "Decompilation",
+  "switch_release": "v0.6.1-beta, 20 Dec 2026, Early; the release ships RoadRashJailbreak-Switch-0.6.1-beta.zip",
+  "first_release": "2026-12-18",
+  "latest_release": "2026-12-20",
+  "stars": 14,
+  "port": {
+    "pid": "p00273",
+    "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
+    "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
+    "host": "github",
+    "author": "toxicUnicorn",
+    "version": "v0.6.1-beta",
+    "released": "2026-12-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "races run at 60 FPS and the game is likely completable"
+  }
+}

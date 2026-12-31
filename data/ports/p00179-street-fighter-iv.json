@@ -1,0 +1,83 @@
+{
+  "id": "port-street-fighter-iv",
+  "title": "Street Fighter IV",
+  "group": "Capcom",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Fighting",
+  "multiplayer": "local",
+  "description": "Static recompilation of the vanilla Xbox 360 game, a different game from Ultra Street Fighter IV, which keeps its own card in this catalogue. The release ships sf4-nx.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-street-fighter-iv.webp",
+  "added": "2026-12-08",
+  "updated": "2026-10-23",
+  "source_links": [
+    "https://github.com/jvankooo/sf4-nx"
+  ],
+  "author": "jvankooo (sf4-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 23 Oct 2026",
+  "first_release": "2026-10-23",
+  "latest_release": "2026-10-23",
+  "stars": 11,
+  "port": {
+    "pid": "p00179",
+    "repo": "jvankooo/sf4-nx",
+    "url": "https://github.com/jvankooo/sf4-nx",
+    "host": "github",
+    "author": "jvankooo",
+    "version": "v0.1.0",
+    "released": "2026-10-23",
+    "is_main": true,
+    "asset_hint": "sf4-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "full speed with a steady 30 fps picture and no slow motion"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sf4-nx",
+    "nro_name": "sf4-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (jvankooo/sf4-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/jvankooo/sf4-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Street Fighter IV (World) (En,Ja,Fr,De,Es,It,Ko).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

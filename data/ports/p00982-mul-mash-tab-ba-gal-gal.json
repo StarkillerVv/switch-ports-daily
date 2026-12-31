@@ -1,0 +1,53 @@
+{
+  "id": "port-mul-mash-tab-ba-gal-gal",
+  "title": "MUL.MASH.TAB.BA.GAL.GAL",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2017",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "Switch loader for the minimalist word and number puzzle game MUL.MASH.TAB.BA.GAL.GAL. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mul-mash-tab-ba-gal-gal.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-03",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/mulmash_nx"
+  ],
+  "author": "ChanseyIsTheBest (mulmash_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 3 Sep 2026",
+  "first_release": "2026-09-03",
+  "latest_release": "2026-09-03",
+  "stars": 2,
+  "port": {
+    "pid": "p00982",
+    "repo": "ChanseyIsTheBest/mulmash_nx",
+    "url": "https://github.com/ChanseyIsTheBest/mulmash_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-09-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mulmash",
+    "nro_name": "mulmash_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/mulmash_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/mulmash_nx). Folder corrected sdmc:/switch/mulmash_nx -> sdmc:/switch/mulmash."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

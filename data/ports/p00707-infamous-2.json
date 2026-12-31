@@ -1,0 +1,33 @@
+{
+  "id": "port-infamous-2",
+  "title": "inFAMOUS 2",
+  "group": "Sony / PlayStation",
+  "console": "ps3",
+  "original": "PS3, 2011",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "An experimental static recompilation of the PS3 game to a native Switch homebrew program, forked from SamiEnazi's infamous2-port with its own switch-nx branch, a Switch Horizon layer and build.sh instructions; your own PS3 copy is recompiled, no emulator runs on the console. Console tests so far run at about 7.85 base FPS, so this is early work with no public build yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-infamous-2.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/4evry1/infamous2-port-NX"
+  ],
+  "author": "4evry1 (infamous2-port-NX)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, WIP, Build it yourself; own switch-nx branch with build instructions",
+  "stars": 1,
+  "port": {
+    "pid": "p00707",
+    "repo": "4evry1/infamous2-port-NX",
+    "url": "https://github.com/4evry1/infamous2-port-NX",
+    "host": "github",
+    "author": "4evry1",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Experimental fork with its own Switch branch; console tests run at about 7.85 base FPS per the project notes, no releases yet"
+  }
+}

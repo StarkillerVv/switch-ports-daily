@@ -1,0 +1,31 @@
+{
+  "id": "port-oddworld-abes-oddysee",
+  "title": "Oddworld: Abe's Oddysee",
+  "group": "Other publishers",
+  "console": "ps1",
+  "original": "PS1, 1997",
+  "genre": "Platformer",
+  "genre2": "Adventure",
+  "description": "A Switch port of the PS1 game on the R.E.L.I.V.E. engine, released in its GBAtemp thread. The build is relive.nro, launched from the homebrew launcher, and needs your own PC copy of the game (the author used the Steam version); the thread also carries a PS1 to PC save converter. The author tested this game for the first 30 minutes without issues. Repo starred where a repo exists; this port is distributed through the thread.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-oddworld-abes-oddysee.webp",
+  "added": "2026-12-28",
+  "source_links": [
+    "https://gbatemp.net/threads/oddworld-abes-oddysee-exoddus-r-e-l-i-v-e-nintendo-switch-port-save-converter.687432/"
+  ],
+  "author": "zakupunk (R.E.L.I.V.E.)",
+  "status_full": "Early",
+  "method": "Engine reimplementation",
+  "switch_release": "Public build, 10 Dec 2026, Early; relive.nro ships in the GBAtemp release thread, no version number",
+  "port": {
+    "pid": "p01292",
+    "url": "https://gbatemp.net/threads/oddworld-abes-oddysee-exoddus-r-e-l-i-v-e-nintendo-switch-port-save-converter.687432/",
+    "host": "gbatemp",
+    "author": "zakupunk",
+    "released": "2026-12-10",
+    "is_main": true,
+    "asset_hint": "relive.nro"
+  },
+  "files": {
+    "hub_note": "Public NRO build; the author tested Oddysee for the first 30 minutes without issues, no completion report yet"
+  }
+}

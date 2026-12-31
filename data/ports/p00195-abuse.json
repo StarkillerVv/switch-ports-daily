@@ -1,0 +1,49 @@
+{
+  "id": "port-abuse",
+  "title": "Abuse",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Platformer",
+  "genre2": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-abuse.webp",
+  "updated": "2020-11-16",
+  "source_links": [
+    "https://github.com/capsterx-switch/abuse"
+  ],
+  "author": "capsterx",
+  "status_full": "Early",
+  "method": "Abuse-SDL",
+  "switch_release": "0.8r3, 14 Nov 2020",
+  "first_release": "2020-11-10",
+  "latest_release": "2020-11-14",
+  "stars": 4,
+  "port": {
+    "pid": "p00195",
+    "repo": "capsterx-switch/abuse",
+    "url": "https://github.com/capsterx-switch/abuse",
+    "host": "github",
+    "author": "capsterx-switch",
+    "version": "v0.8r3",
+    "released": "2020-11-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, working Switch release with controls and saves"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/abuse",
+    "nro_name": "abuse.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (capsterx-switch/abuse)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

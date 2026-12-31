@@ -1,0 +1,77 @@
+{
+  "id": "port-yu-gi-oh-forbidden-memories",
+  "title": "Yu-Gi-Oh! Forbidden Memories",
+  "group": "Konami",
+  "console": "ps1",
+  "original": "PlayStation, 1999",
+  "genre": "Strategy",
+  "description": "Switch build of the decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories, the PS1 card game. Own copy of the PlayStation game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-yu-gi-oh-forbidden-memories.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/Hellsing/yugiohfmr-nx",
+    "https://github.com/hitaloose/Yu-Gi-Oh-Forbidden-Memories-Recompiled"
+  ],
+  "author": "Hellsing (yugiohfmr-nx)",
+  "status_full": "Early",
+  "method": "Decompilation · recompilation",
+  "switch_release": "v0.3.1.2, 17 Dec 2026",
+  "first_release": "2026-12-02",
+  "latest_release": "2026-12-17",
+  "stars": 12,
+  "port": {
+    "pid": "p00339",
+    "repo": "Hellsing/yugiohfmr-nx",
+    "url": "https://github.com/Hellsing/yugiohfmr-nx",
+    "host": "github",
+    "author": "Hellsing",
+    "version": "v0.3.1.2",
+    "released": "2026-12-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README shows in-game duel screenshots and releases keep adding duel helper features"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/yugiohfmr-nx",
+    "nro_name": "yfm-redecomp-v0.3.1.1-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Hellsing/yugiohfmr-nx). Folder corrected sdmc:/switch/Forbidden-Memories-Recompiled-Switch-Enhanced -> sdmc:/switch/yugiohfmr-nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_title_match",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

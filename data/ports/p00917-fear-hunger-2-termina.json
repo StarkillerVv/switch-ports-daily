@@ -1,0 +1,36 @@
+{
+  "id": "port-fear-hunger-2-termina",
+  "title": "Fear & Hunger 2: Termina",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2022",
+  "genre": "RPG",
+  "description": "The sequel to Fear & Hunger, through fh2-nx from r4lix, the author of the Fear & Hunger Switch port. The repo is public but no build has been released yet. You will need your own PC copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fear-hunger-2-termina.webp",
+  "added": "2026-12-14",
+  "updated": "2026-11-04",
+  "source_links": [
+    "https://github.com/r4lix/fh2-nx"
+  ],
+  "author": "r4lix (fh2-nx)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "No release yet, work in progress, repo created 4 Nov 2026",
+  "first_release": "2026-11-04",
+  "stars": 4,
+  "port": {
+    "pid": "p00917",
+    "repo": "r4lix/fh2-nx",
+    "url": "https://github.com/r4lix/fh2-nx",
+    "host": "github",
+    "author": "r4lix",
+    "released": "2026-11-04",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "The fh2-nx repo is empty on GitHub (commits return HTTP 409) with no README, code or build, so nothing runnable exists."
+  }
+}

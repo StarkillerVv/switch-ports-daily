@@ -1,0 +1,34 @@
+{
+  "id": "port-undertale-yellow",
+  "title": "Undertale Yellow",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (fan game), 2023",
+  "genre": "RPG",
+  "playable": true,
+  "description": "Switch port of Undertale Yellow, the fan made Undertale prequel. The release ships an NSP. Free fan game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-undertale-yellow.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-10",
+  "source_links": [
+    "https://github.com/NalienDev/Undertale-Yellow-NX",
+    "https://github.com/sskyNS/Undertale-Yellow"
+  ],
+  "author": "NalienDev (Undertale-Yellow-NX)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0, 30 Aug 2026",
+  "first_release": "2026-08-30",
+  "latest_release": "2026-08-30",
+  "stars": 13,
+  "port": {
+    "pid": "p01064",
+    "repo": "sskyNS/Undertale-Yellow",
+    "url": "https://github.com/sskyNS/Undertale-Yellow",
+    "host": "github",
+    "author": "sskyNS",
+    "version": "v1.0.0",
+    "label": "WIP",
+    "released": "2025-03-18"
+  }
+}

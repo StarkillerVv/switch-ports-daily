@@ -1,0 +1,32 @@
+{
+  "id": "port-final-fantasy-iv-3d-remake",
+  "title": "Final Fantasy IV 3D Remake",
+  "group": "Square Enix",
+  "console": "android",
+  "original": "Android",
+  "genre": "RPG",
+  "description": "Android loader port, part of the Nov 2026 RPG / Square Enix wave.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-iv-3d-remake.webp",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/NaGaa95/ff4_3d_nx",
+    "https://github.com/GlitchedDeveloper/ff4_nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.5, 3 Dec 2026",
+  "first_release": "2026-06-19",
+  "latest_release": "2026-12-03",
+  "stars": 35,
+  "port": {
+    "pid": "p00735",
+    "repo": "GlitchedDeveloper/ff4_nx",
+    "url": "https://github.com/GlitchedDeveloper/ff4_nx",
+    "host": "github",
+    "author": "GlitchedDeveloper",
+    "version": "v1.0.4",
+    "released": "2026-07-24",
+    "asset_hint": "ff4.nro"
+  }
+}

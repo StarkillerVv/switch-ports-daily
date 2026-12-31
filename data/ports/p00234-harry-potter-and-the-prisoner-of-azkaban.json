@@ -1,0 +1,50 @@
+{
+  "id": "port-harry-potter-and-the-prisoner-of-azkaban",
+  "title": "Harry Potter and the Prisoner of Azkaban",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Adventure",
+  "description": "Experimental static recompilation of the PC game (Unreal Engine 2) to native Switch code. Per its README v0.1.0 runs on a real Switch: menus, levels, sound, music, Bink movies, 16:9 widescreen, gamepad controls and saves work; a full playthrough and exact FPS are not yet confirmed.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-harry-potter-and-the-prisoner-of-azkaban.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "source_links": [
+    "https://github.com/Ananasiy/HarryPotter3NX"
+  ],
+  "author": "Ananasiy (HarryPotter3NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 7 Dec 2026, source-build only, no prebuilt NRO; build from your own PC copy",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-07",
+  "stars": 4,
+  "port": {
+    "pid": "p00234",
+    "repo": "Ananasiy/HarryPotter3NX",
+    "url": "https://github.com/Ananasiy/HarryPotter3NX",
+    "host": "github",
+    "author": "Ananasiy",
+    "version": "v0.1.0",
+    "released": "2026-12-07",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "runs on a real Switch with menus, levels, sound, movies and saves working"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/HarryPotter3NX",
+    "nro_name": "HarryPotter3NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Ananasiy/HarryPotter3NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

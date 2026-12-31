@@ -1,0 +1,33 @@
+{
+  "id": "port-legend-of-sword-and-fairy",
+  "title": "Legend of Sword and Fairy",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "RPG",
+  "description": "PAL. Source-build only (2018), no release, the full SDLPAL source tree with a Switch Makefile and Switch build instructions in its README. Correction, 21 Dec 2026: the main repo has no releases at all, so the label is WIP, not Released, and the duplicate entry for this same repo below was merged into this main line.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-legend-of-sword-and-fairy.webp",
+  "updated": "2018-07-23",
+  "source_links": [
+    "https://github.com/SeekingFunChild/SDLPAL_SWITCH"
+  ],
+  "author": "SeekingFunChild",
+  "status_full": "WIP",
+  "method": "Classic-era port",
+  "switch_release": "WIP, source build only, no releases",
+  "first_release": "2018-06-04",
+  "stars": 8,
+  "port": {
+    "pid": "p01248",
+    "repo": "SeekingFunChild/SDLPAL_SWITCH",
+    "url": "https://github.com/SeekingFunChild/SDLPAL_SWITCH",
+    "host": "github",
+    "author": "SeekingFunChild",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "2018 source tree with a Switch Makefile but no releases and a README that only covers building; no playability evidence was ever published."
+  }
+}

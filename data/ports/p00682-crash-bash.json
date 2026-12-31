@@ -1,0 +1,35 @@
+{
+  "id": "port-crash-bash",
+  "title": "Crash Bash",
+  "group": "Sony / PlayStation",
+  "console": "ps1",
+  "original": "PlayStation, 2000",
+  "genre": "Platformer",
+  "description": "Native port of the PlayStation original with a deko3d renderer at 720p: 60 fps claimed, with a 30 fps option, 4:3 or 16:9, and an in-port menu. No game data is included, your own PS1 disc is required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crash-bash.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/CrashBash-NX"
+  ],
+  "author": "alexyt2021es (CrashBash-NX, on GitLab)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "CrashBash-NX 1.0, 14 Dec 2026, release ships CrashBash-NX-1.0.zip",
+  "first_release": "2026-12-14",
+  "latest_release": "2026-12-14",
+  "port": {
+    "pid": "p00682",
+    "url": "https://gitlab.com/alexyt2021es/CrashBash-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es",
+    "version": "v1.0",
+    "released": "2026-12-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Playable"
+  }
+}

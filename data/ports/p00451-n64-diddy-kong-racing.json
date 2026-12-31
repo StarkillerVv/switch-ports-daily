@@ -1,0 +1,73 @@
+{
+  "id": "port-n64-diddy-kong-racing",
+  "title": "N64, Diddy Kong Racing",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-diddy-kong-racing.webp",
+  "updated": "2026-08-12",
+  "source_links": [
+    "https://github.com/boraeskicioglu/goldenballoon_nx"
+  ],
+  "author": "boraeskicioglu",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Source port",
+  "switch_release": "Golden Balloon NX v1.2.1-nx, 12 Aug 2026, a source port of the Diddy Kong Racing decompilation",
+  "first_release": "2026-08-11",
+  "latest_release": "2026-08-12",
+  "stars": 19,
+  "port": {
+    "pid": "p00451",
+    "repo": "boraeskicioglu/goldenballoon_nx",
+    "url": "https://github.com/boraeskicioglu/goldenballoon_nx",
+    "host": "github",
+    "author": "boraeskicioglu",
+    "version": "v1.2.1-nx",
+    "released": "2026-08-12",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.1-nx, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/goldenballoon",
+    "nro_name": "goldenballoon.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (boraeskicioglu/goldenballoon_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/boraeskicioglu/goldenballoon_nx). Folder corrected sdmc:/switch/goldenballoon_nx -> sdmc:/switch/goldenballoon."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

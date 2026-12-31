@@ -1,0 +1,56 @@
+{
+  "id": "port-sonic-dream-team",
+  "title": "Sonic Dream Team",
+  "group": "Sega",
+  "console": "mobile",
+  "original": "Apple Arcade, 2023",
+  "genre": "Platformer",
+  "description": "Two independent ports of the Apple Arcade game. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-dream-team.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/Thorhax/SonicDreamTeam-NX",
+    "https://github.com/Kirbuzzz/SDT_NX",
+    "https://github.com/aks796/projectdream_nx"
+  ],
+  "author": "aks796 (projectdream_nx) · Thorhax (SonicDreamTeam-NX), two separate ports",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "aks796 v1.0.2, 23 Nov 2026 · Thorhax v1.10.3, 20 Nov 2026, release ships sdt_nx.nro",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-11-20",
+  "stars": 16,
+  "port": {
+    "pid": "p00638",
+    "repo": "Thorhax/SonicDreamTeam-NX",
+    "url": "https://github.com/Thorhax/SonicDreamTeam-NX",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.2",
+    "released": "2026-11-23",
+    "is_main": true,
+    "asset_hint": "sdt_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sdt",
+    "nro_name": "sdt_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/SonicDreamTeam-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/SonicDreamTeam-NX). Folder corrected sdmc:/switch/SonicDreamTeam-NX -> sdmc:/switch/sdt."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

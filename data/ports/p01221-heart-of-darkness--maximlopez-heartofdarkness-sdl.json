@@ -1,0 +1,32 @@
+{
+  "id": "port-heart-of-darkness",
+  "title": "Heart of Darkness",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heart-of-darkness.webp",
+  "updated": "2025-10-19",
+  "source_links": [
+    "https://github.com/usineur/hode",
+    "https://github.com/MaximLopez/HeartOfDarkness-SDL"
+  ],
+  "author": "usineur",
+  "status_full": "Released",
+  "method": "Engine rewrite · HODE",
+  "switch_release": "2020",
+  "first_release": "2019-10-27",
+  "latest_release": "2020-08-03",
+  "stars": 228,
+  "port": {
+    "pid": "p01221",
+    "repo": "MaximLopez/HeartOfDarkness-SDL",
+    "url": "https://github.com/MaximLopez/HeartOfDarkness-SDL",
+    "host": "github",
+    "author": "MaximLopez",
+    "version": "v0.2.9",
+    "label": "Early",
+    "released": "2020-08-03",
+    "asset_hint": "HeartOfDarkness_SDL.nro"
+  }
+}

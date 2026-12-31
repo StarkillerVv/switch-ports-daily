@@ -1,0 +1,47 @@
+{
+  "id": "port-sonic-the-hedgehog-2013",
+  "title": "Sonic the Hedgehog (2013)",
+  "group": "Sega",
+  "console": "mobile genesis",
+  "original": "Mobile/Retro Engine, 2013 (Genesis 1991)",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Decompilation (RSDKv4) · “playable, almost perfectly” (2021) · own Data.rsdk. The source repository has since been deleted.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-the-hedgehog-2013.webp",
+  "source_links": [
+    "https://github.com/heyjoeway/Sonic-1-2-2013-Decompilation"
+  ],
+  "author": "Rubberduckycooly (RSDKv4 decompilation); Switch fork heyjoeway",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Decompilation · RSDKv4",
+  "switch_release": "v1.3.0 Rev1, 7 Dec 2021",
+  "first_release": "2021-12-07",
+  "port": {
+    "pid": "p00666",
+    "repo": "heyjoeway/Sonic-1-2-2013-Decompilation",
+    "url": "https://github.com/heyjoeway/Sonic-1-2-2013-Decompilation",
+    "host": "github",
+    "author": "Rubberduckycooly",
+    "version": "v1.3.0",
+    "released": "2021-12-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Sonic-1-2-2013-Decompilation",
+    "nro_name": "Sonic-1-2-2013-Decompilation.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (heyjoeway/Sonic-1-2-2013-Decompilation)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

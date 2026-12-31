@@ -1,0 +1,50 @@
+{
+  "id": "port-super-mario-all-stars",
+  "title": "Super Mario All-Stars",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-all-stars.webp",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/simplepsyduck/supermarioallstars-nx"
+  ],
+  "author": "simplePsyduck (supermarioallstars-nx)",
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.1.2, 21 Nov 2026, release ships SuperMarioAllStars.nro",
+  "first_release": "2026-11-06",
+  "latest_release": "2026-11-21",
+  "stars": 13,
+  "port": {
+    "pid": "p00495",
+    "repo": "simplepsyduck/supermarioallstars-nx",
+    "url": "https://github.com/simplepsyduck/supermarioallstars-nx",
+    "host": "github",
+    "author": "simplePsyduck",
+    "version": "v1.1.2",
+    "released": "2026-11-21",
+    "is_main": true,
+    "asset_hint": "SuperMarioAllStars.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/supermarioallstars-nx",
+    "nro_name": "SuperMarioAllStars.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/supermarioallstars-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

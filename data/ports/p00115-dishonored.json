@@ -1,0 +1,77 @@
+{
+  "id": "port-dishonored",
+  "title": "Dishonored",
+  "group": "Bethesda / id Software",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dishonored.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/cznn999/dishonored-nx",
+    "https://github.com/VibePorter/Dunwall"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.50, 15 Nov 2026",
+  "first_release": "2026-11-15",
+  "latest_release": "2026-11-15",
+  "stars": 39,
+  "port": {
+    "pid": "p00115",
+    "repo": "cznn999/dishonored-nx",
+    "url": "https://github.com/cznn999/dishonored-nx",
+    "host": "github",
+    "author": "cznn999",
+    "version": "v0.50",
+    "released": "2026-11-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable, with menus, cutscenes, gameplay and saving tested, mostly 30 fps with an overclock and about 24 fps at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dishonored-nx",
+    "nro_name": "dishonored.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cznn999/dishonored-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/cznn999/dishonored-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Dishonored (USA) (En,Fr,Es).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

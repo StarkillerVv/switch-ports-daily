@@ -1,0 +1,73 @@
+{
+  "id": "port-super-stardust-delta",
+  "title": "Super Stardust Delta",
+  "group": "Sony / PlayStation",
+  "console": "vita",
+  "original": "PS Vita, 2012 (PCSA00006, US v1.00)",
+  "genre": "Shooter",
+  "description": "Twin-stick shooter port powered by the Nativ static recompiler and deko3d. Needs your own NoNpDrm dump of the US v1.00 game (PCSA00006) and your Switch prod.keys for the NSP packaging. v1 release (20 Nov 2026), still a source-build, untested by third parties at listing time.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-stardust-delta.webp",
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "source_links": [
+    "https://github.com/DevCrashDay/SuperStardustDeltaNX"
+  ],
+  "author": "DevCrashDay (SuperStardustDeltaNX)",
+  "status_full": "Released",
+  "status_note": "source-build",
+  "method": "Static recompilation · Nativ",
+  "switch_release": "v1, 20 Nov 2026, source-build only: its builder recompiles your own PCSA00006 copy locally into the NRO plus forwarder NSP; no prebuilt download",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-20",
+  "stars": 4,
+  "port": {
+    "pid": "p00721",
+    "repo": "DevCrashDay/SuperStardustDeltaNX",
+    "url": "https://github.com/DevCrashDay/SuperStardustDeltaNX",
+    "host": "github",
+    "author": "DevCrashDay",
+    "released": "2026-11-20",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the sole release v1 is a source-build release with no assets and was untested by third parties at listing"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SuperStardustDelta",
+    "nro_name": "SuperStardustDelta.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (DevCrashDay/SuperStardustDeltaNX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/DevCrashDay/SuperStardustDeltaNX). Folder corrected sdmc:/switch/SuperStardustDeltaNX -> sdmc:/switch/SuperStardustDelta. NRO name corrected SuperStardustDeltaNX.nro -> SuperStardustDelta.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

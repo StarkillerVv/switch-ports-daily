@@ -1,0 +1,49 @@
+{
+  "id": "port-captain-claw",
+  "title": "Captain Claw",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-captain-claw.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/djmuted/ClawSwitch",
+    "https://github.com/eHerbaciarz/reclaw-engine"
+  ],
+  "author": "djmuted",
+  "status_full": "Released",
+  "method": "OpenClaw / ClawSwitch",
+  "switch_release": "beta4, 12 Oct 2021",
+  "first_release": "2019-01-17",
+  "latest_release": "2026-12-26",
+  "stars": 43,
+  "port": {
+    "pid": "p01145",
+    "repo": "djmuted/ClawSwitch",
+    "url": "https://github.com/djmuted/ClawSwitch",
+    "host": "github",
+    "author": "djmuted",
+    "released": "2021-10-12",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ClawSwitch",
+    "nro_name": "ClawSwitch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (djmuted/ClawSwitch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

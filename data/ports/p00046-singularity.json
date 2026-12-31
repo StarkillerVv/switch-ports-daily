@@ -1,0 +1,74 @@
+{
+  "id": "port-singularity",
+  "title": "Singularity",
+  "group": "Activision",
+  "console": "xbox360",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "description": "Beta recomp by panalexeu; the GitHub releases so far (v1.0.1 and v1.0.0) ship no assets and no prebuilt Switch build.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-singularity.webp",
+  "updated": "2026-11-22",
+  "source_links": [
+    "https://github.com/panalexeu/singularity-nx"
+  ],
+  "status_full": "WIP",
+  "method": "ReXGlue recomp · Xbox 360",
+  "first_release": "2026-11-09",
+  "latest_release": "2026-11-22",
+  "stars": 10,
+  "port": {
+    "pid": "p00046",
+    "repo": "panalexeu/singularity-nx",
+    "url": "https://github.com/panalexeu/singularity-nx",
+    "host": "github",
+    "author": "panalexeu",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "complete game played from start to end on a Switch"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/singularity",
+    "nro_name": "singularity.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (panalexeu/singularity-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/panalexeu/singularity-nx). Folder corrected sdmc:/switch/singularity-nx -> sdmc:/switch/singularity. NRO name corrected singularity-nx.nro -> singularity.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Singularity (USA, Europe) (En,Fr,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

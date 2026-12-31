@@ -1,0 +1,53 @@
+{
+  "id": "port-wolfenstein-3d",
+  "title": "Wolfenstein 3D",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1992",
+  "genre": "Shooter",
+  "description": "Released, Wolf4SDL updated for modern devkitPro/SDL2; the release ships Wolf4SDL.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wolfenstein-3d.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Thorhax/Wolf4SDL-NX-Modern",
+    "https://github.com/keeganatorr/Wolf4SDL-Switch"
+  ],
+  "author": "Thorhax",
+  "status_full": "Released",
+  "method": "Wolf4SDL-NX-Modern",
+  "switch_release": "v2.2-nx, 8 Sep 2026",
+  "first_release": "2018-08-19",
+  "stars": 12,
+  "port": {
+    "pid": "p00157",
+    "repo": "Thorhax/Wolf4SDL-NX-Modern",
+    "url": "https://github.com/Thorhax/Wolf4SDL-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v2.2-nx",
+    "released": "2026-09-08",
+    "is_main": true,
+    "asset_hint": "Wolf4SDL.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "New main Thorhax/Wolf4SDL-NX-Modern v2.2-nx, 8 Sep 2026, ships Wolf4SDL.nro with fixed audio"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wolf4sdl",
+    "nro_name": "Wolf4SDL.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (keeganatorr/Wolf4SDL-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/keeganatorr/Wolf4SDL-Switch). Folder corrected sdmc:/switch/Wolf4SDL-Switch -> sdmc:/switch/wolf4sdl. NRO name corrected Wolf4SDL-Switch.nro -> Wolf4SDL.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

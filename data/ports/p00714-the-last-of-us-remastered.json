@@ -1,0 +1,40 @@
+{
+  "id": "port-the-last-of-us-remastered",
+  "title": "The Last of Us Remastered",
+  "group": "Sony / PlayStation",
+  "console": "ps4",
+  "original": "PS4, 2014",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "An unofficial native Switch port of the PS4 game by static recompilation, by LoLrD, the author of the catalogued gtav-nx project. Only the prologue and the beginning of Boston have been played on a real console so far, with crashes and slow moments expected; measured in handheld at stock clocks, the opening house at about 30 fps, Boston at about 25, and the heaviest city scene at about 20. Your own copy of the game is required. Repo starred. Update, v0.1.4 (30 Dec 2026): a tag-only release with no assets; still Early and build-only.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-last-of-us-remastered.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/LoLrD/tlou-nx",
+    "https://github.com/davidwstt/tlou-recomp"
+  ],
+  "author": "LoLrD (tlou-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.4, 30 Dec 2026, Early, Build it yourself",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-30",
+  "stars": 98,
+  "port": {
+    "pid": "p00714",
+    "repo": "LoLrD/tlou-nx",
+    "url": "https://github.com/LoLrD/tlou-nx",
+    "host": "github",
+    "author": "LoLrD",
+    "version": "v0.1.4",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early: the README calls it playable, not smooth, at 20 to 30 FPS in handheld at stock clocks, and the v0.1.4 release notes it runs on Switch 1 from the start of the game to the beginning of Boston."
+  }
+}

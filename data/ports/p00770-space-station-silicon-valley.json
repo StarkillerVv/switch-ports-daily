@@ -1,0 +1,76 @@
+{
+  "id": "port-space-station-silicon-valley",
+  "title": "Space Station Silicon Valley",
+  "group": "Take-Two",
+  "console": "n64",
+  "original": "Nintendo 64, 1998",
+  "genre": "Platformer",
+  "genre2": "Adventure",
+  "description": "Native Switch port built by recompiling the N64 game's code to ARM64, reusing SSSV_Recomp's output. The v1.0.0 release (20 Dec 2026) is the first public build: the Switch verifies your own US 1.0 ROM and prepares the game data on device, with music, sound effects and speech included. The release notes say a full playthrough has not been verified, so the completable flag is not set.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-space-station-silicon-valley.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/Hellsing/sssv-nx"
+  ],
+  "author": "Hellsing (sssv-nx)",
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.1.0, 22 Dec 2026, Playable; release ships sssv-nx-1.1.0.zip and sssv-nx.nro, bring your own US 1.0 N64 ROM",
+  "first_release": "2026-12-20",
+  "latest_release": "2026-12-22",
+  "stars": 2,
+  "port": {
+    "pid": "p00770",
+    "repo": "Hellsing/sssv-nx",
+    "url": "https://github.com/Hellsing/sssv-nx",
+    "host": "github",
+    "author": "Hellsing",
+    "version": "v1.1.0",
+    "released": "2026-12-22",
+    "is_main": true,
+    "asset_hint": "sssv-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sssv-game",
+    "nro_name": "sssv-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Hellsing/sssv-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Hellsing/sssv-nx). Folder corrected sdmc:/switch/sssv-nx -> sdmc:/switch/sssv-game."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

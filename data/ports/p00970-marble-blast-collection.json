@@ -1,0 +1,49 @@
+{
+  "id": "port-marble-blast-collection",
+  "title": "Marble Blast Collection",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Platformer",
+  "description": "Haxe source port collecting the Marble Blast games: roll the marble through the obstacle courses against the clock.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-marble-blast-collection.webp",
+  "added": "2026-12-09",
+  "updated": "2026-08-30",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/MBHaxe-Switch"
+  ],
+  "author": "ChanseyIsTheBest (MBHaxe-Switch)",
+  "status_full": "Released",
+  "method": "Source port · Haxe",
+  "switch_release": "v1.7.3s, 30 Aug 2026",
+  "first_release": "2026-08-30",
+  "latest_release": "2026-08-30",
+  "stars": 5,
+  "port": {
+    "pid": "p00970",
+    "repo": "ChanseyIsTheBest/MBHaxe-Switch",
+    "url": "https://github.com/ChanseyIsTheBest/MBHaxe-Switch",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.7.3s",
+    "released": "2026-08-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.7.3s, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MBHaxe-Switch",
+    "nro_name": "MBHaxe-Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ChanseyIsTheBest/MBHaxe-Switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

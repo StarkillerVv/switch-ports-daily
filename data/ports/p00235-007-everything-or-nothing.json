@@ -1,0 +1,36 @@
+{
+  "id": "port-007-everything-or-nothing",
+  "title": "James Bond 007: Everything or Nothing",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "description": "An ahead-of-time recompilation of the Xbox version of 007: Everything or Nothing to C++, with an OpenGL renderer, built on hk21x’s PC port. The author badges the project “early, playable”. No ready-made NRO ships by design; the README build and install sections produce it from your own Xbox copy. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-007-everything-or-nothing.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/thcolin/eon-nx"
+  ],
+  "author": "thcolin (eon-nx)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "Early, Build it yourself; no releases, build from your own Xbox copy",
+  "first_release": "2026-12-24",
+  "stars": 2,
+  "port": {
+    "pid": "p00235",
+    "repo": "thcolin/eon-nx",
+    "url": "https://github.com/thcolin/eon-nx",
+    "host": "github",
+    "author": "thcolin",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays well, 28 missions run at about 30 FPS"
+  }
+}

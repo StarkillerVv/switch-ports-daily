@@ -1,0 +1,55 @@
+{
+  "id": "port-valkyrie-profile-lenneth",
+  "title": "Valkyrie Profile: Lenneth",
+  "group": "Square Enix",
+  "console": "android",
+  "original": "Android",
+  "genre": "RPG",
+  "description": "Android loader port, installs vpl.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-valkyrie-profile-lenneth.webp",
+  "updated": "2026-07-25",
+  "source_links": [
+    "https://github.com/delsonazevedo/vpl_nx"
+  ],
+  "author": "delsonazevedo",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader",
+  "switch_release": "vpl_nx v1.0.0, 25 Jul 2026",
+  "first_release": "2026-07-25",
+  "latest_release": "2026-07-25",
+  "stars": 6,
+  "port": {
+    "pid": "p00758",
+    "repo": "delsonazevedo/vpl_nx",
+    "url": "https://github.com/delsonazevedo/vpl_nx",
+    "host": "github",
+    "author": "delsonazevedo",
+    "version": "v1.0.0",
+    "released": "2026-07-25",
+    "is_main": true,
+    "asset_hint": "vpl.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/vpl",
+    "nro_name": "vpl.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (delsonazevedo/vpl_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/delsonazevedo/vpl_nx). Folder corrected sdmc:/switch/vpl_nx -> sdmc:/switch/vpl."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

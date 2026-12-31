@@ -1,0 +1,37 @@
+{
+  "id": "port-uncharted-golden-abyss",
+  "title": "Uncharted: Golden Abyss",
+  "group": "Sony / PlayStation",
+  "console": "vita",
+  "original": "PlayStation Vita, 2011",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of the PS Vita Uncharted for Switch. No prebuilt NRO ships: the source builds from your own copy. Per the project, the prologue played on a real Mariko at 30 fps with no visual glitches, with menus, videos, sound and saves working, measured with a heavy overclock; the rest of the campaign is untested. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-uncharted-golden-abyss.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/guivillar/uncharted-golden-abyss-nx"
+  ],
+  "author": "guivillar (uncharted-golden-abyss-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "v0.13.0, 30 Dec 2026, WIP, Build it yourself; the release ships no assets, the source builds from your own PS Vita copy",
+  "first_release": "2026-12-30",
+  "latest_release": "2026-12-30",
+  "stars": 0,
+  "port": {
+    "pid": "p01390",
+    "repo": "guivillar/uncharted-golden-abyss-nx",
+    "url": "https://github.com/guivillar/uncharted-golden-abyss-nx",
+    "host": "github",
+    "author": "guivillar",
+    "version": "v0.13.0",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Source only v0.13.0, no prebuilt NRO; the prologue played on a real Mariko at 30 fps with menus, videos, sound and saves working, measured with a heavy overclock, the rest of the campaign untested"
+  }
+}

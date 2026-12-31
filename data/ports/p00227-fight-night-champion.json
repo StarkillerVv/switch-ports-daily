@@ -1,0 +1,79 @@
+{
+  "id": "port-fight-night-champion",
+  "title": "Fight Night Champion",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Sports",
+  "description": "Per its README it boots, menus work and full fights run at 30 FPS on hardware.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fight-night-champion.webp",
+  "added": "2026-11-29",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/berio23/FightingNX"
+  ],
+  "author": "berio23 (FightingNX)",
+  "status_full": "Released",
+  "status_note": "source-build",
+  "method": "Source-build · installer",
+  "switch_release": "No version tag, a one-click Windows installer builds the NRO from your own Xbox 360 dump",
+  "first_release": "2026-12-01",
+  "latest_release": "2026-12-02",
+  "stars": 13,
+  "port": {
+    "pid": "p00227",
+    "repo": "berio23/FightingNX",
+    "url": "https://github.com/berio23/FightingNX",
+    "host": "github",
+    "author": "berio23",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fnc-nx",
+    "nro_name": "fnc-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (berio23/FightingNX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/berio23/FightingNX). Folder corrected sdmc:/switch/FightingNX -> sdmc:/switch/fnc-nx. NRO name corrected fightingnx.nro -> fnc-nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Fight Night Champion (USA, Europe) (En,Fr,De).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-descent-ii",
+  "title": "Descent II",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "DXX Switch / DXX-Rebirth; Thorhax Modern builds.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-descent-ii.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/dimag0g/dxx-rebirth",
+    "https://github.com/Thorhax/Descent2-NX-Modern",
+    "https://github.com/ClusterM/dxx-rebirth-switch"
+  ],
+  "author": "multiple",
+  "status_full": "Released",
+  "method": "Source port · DXX",
+  "switch_release": "2018–2026",
+  "first_release": "2020-12-16",
+  "latest_release": "2026-12-26",
+  "stars": 15,
+  "port": {
+    "pid": "p01173",
+    "repo": "dimag0g/dxx-rebirth",
+    "url": "https://github.com/dimag0g/dxx-rebirth",
+    "host": "github",
+    "author": "dimag0g",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dxx-rebirth",
+    "nro_name": "dxx-rebirth.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (dimag0g/dxx-rebirth)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

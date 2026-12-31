@@ -1,0 +1,53 @@
+{
+  "id": "port-cars-fast-as-lightning",
+  "title": "Cars: Fast as Lightning",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2014",
+  "genre": "Racing",
+  "description": "An Android-loader port in the same class as the catalogued loader ports: it runs your own APK of Gameloft's Cars game on the android32 runtime as a 32-bit NRO under sphaira 1.1.3 or newer, the v0.1.0 release ships the prebuilt cars_nx.nro, so no build step is needed. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cars-fast-as-lightning.webp",
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/muhilhammau/Cars-Fast-nx"
+  ],
+  "author": "muhilhammau (Cars-Fast-nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 25 Dec 2026, Early; the release ships a prebuilt cars_nx.nro (the port was listed as WIP with no releases by the 17:00 scan; the release shipped later the same evening)",
+  "first_release": "2026-12-25",
+  "latest_release": "2026-12-25",
+  "stars": 2,
+  "port": {
+    "pid": "p01149",
+    "repo": "muhilhammau/Cars-Fast-nx",
+    "url": "https://github.com/muhilhammau/Cars-Fast-nx",
+    "host": "github",
+    "author": "muhilhammau",
+    "version": "v0.1.0",
+    "released": "2026-12-25",
+    "is_main": true,
+    "asset_hint": "cars_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early loader: v0.1.0 ships the prebuilt cars_nx.nro on the android32 runtime, and the README documents full gamepad and touch controls plus an update path from the earlier launcher version."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cars_nx",
+    "nro_name": "cars_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/muhilhammau/Cars-Fast-nx). Folder corrected sdmc:/switch/Cars-Fast-nx -> sdmc:/switch/cars_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

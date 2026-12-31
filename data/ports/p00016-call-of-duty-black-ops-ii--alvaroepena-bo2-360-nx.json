@@ -1,0 +1,33 @@
+{
+  "id": "port-call-of-duty-black-ops-ii",
+  "title": "Call of Duty: Black Ops II",
+  "group": "Activision",
+  "console": "xbox360 pc",
+  "original": "Xbox 360 / PC",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "PC decompilation port (Requiem) focused on Zombies and Multiplayer, with full mod support and an active online community; the campaign is not publicly available yet. V0.5.1 (21 Dec 2026) ships bo2requiem.zip for Switch 1; a separate Switch 2 package in the same release is out of scope here. Updated almost weekly; the author reports 60 FPS without overclock on Switch 1 since the last updates.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops-ii.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/HDErick/BO2-Requiem-NX",
+    "https://github.com/AlvaroEPena/bo2-360-nx",
+    "https://github.com/techjunky90/bo2-zm-nx"
+  ],
+  "status_full": "Early",
+  "method": "PC decompilation",
+  "switch_release": "0.5.2, 28 Dec 2026, Early; release ships bo2requiem.zip (Switch 1)",
+  "first_release": "2026-10-31",
+  "latest_release": "2026-12-28",
+  "stars": 258,
+  "port": {
+    "pid": "p00016",
+    "repo": "AlvaroEPena/bo2-360-nx",
+    "url": "https://github.com/AlvaroEPena/bo2-360-nx",
+    "host": "github",
+    "author": "AlvaroEPena",
+    "version": "v1.1.0",
+    "label": "Released",
+    "released": "2026-11-04"
+  }
+}

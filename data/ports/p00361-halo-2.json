@@ -1,0 +1,52 @@
+{
+  "id": "port-halo-2",
+  "title": "Halo 2",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Shooter",
+  "multiplayer": "local",
+  "description": "Static recompilation of the original Xbox Halo 2, built on dalves408's halo2-recomp and the xboxrecomp toolkit. Version v1.1.0 (22 Dec 2026) is a full release: no ready-made build is published on purpose, a finished build contains game code, so the setup builds your own from your own USA or Europe disc image with one command. The author reports the campaign played on a real Switch from the Armory through part of The Arbiter at 30 fps, with an experimental interpolated 60 fps mode when docked, 1080p docked and 720p handheld with dynamic resolution, true 16:9 widescreen, and working split-screen multiplayer and saves. Levels after The Arbiter are untested on Switch, and online play and System Link are not done yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-halo-2.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/dukeflywalker/h2nx"
+  ],
+  "author": "dukeflywalker (h2nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation · xboxrecomp",
+  "switch_release": "v1.1.0, 22 Dec 2026, full release; the release ships h2nx-setup.exe, an installer",
+  "first_release": "2026-12-12",
+  "latest_release": "2026-12-22",
+  "stars": 25,
+  "port": {
+    "pid": "p00361",
+    "repo": "dukeflywalker/h2nx",
+    "url": "https://github.com/dukeflywalker/h2nx",
+    "host": "github",
+    "author": "dukeflywalker",
+    "version": "v1.1.0",
+    "released": "2026-12-22",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/h2nx",
+    "nro_name": "h2nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (milkydino/h2nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

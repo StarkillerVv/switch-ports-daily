@@ -1,0 +1,76 @@
+{
+  "id": "port-splinter-cell-blacklist",
+  "title": "Splinter Cell: Blacklist",
+  "group": "Ubisoft",
+  "console": "wiiu",
+  "original": "Wii U, 2013",
+  "genre": "Action",
+  "description": "Work in progress, no explicit playability statement from the author yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-blacklist.webp",
+  "added": "2026-11-29",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/itouchdennis/scbl-nx"
+  ],
+  "author": "itouchdennis (scbl-nx)",
+  "status_full": "WIP",
+  "method": "Wii U port · source-build",
+  "switch_release": "v0.8.1, 23 Dec 2026, source-build (scbl.nro built from your own dump via Blacklist.rpx), plus installer releases",
+  "first_release": "2026-11-28",
+  "latest_release": "2026-12-23",
+  "stars": 9,
+  "port": {
+    "pid": "p00808",
+    "repo": "itouchdennis/scbl-nx",
+    "url": "https://github.com/itouchdennis/scbl-nx",
+    "host": "github",
+    "author": "itouchdennis",
+    "version": "v0.8.1",
+    "released": "2026-12-23",
+    "is_main": true,
+    "asset_hint": "scbl.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable frame rates with overclock, one mission part held 30 fps most of the time"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/scbl",
+    "nro_name": "scbl.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (itouchdennis/scbl-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/itouchdennis/scbl-nx). Folder corrected sdmc:/switch/scbl-nx -> sdmc:/switch/scbl. NRO name corrected scbl-nx.nro -> scbl.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

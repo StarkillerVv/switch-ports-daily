@@ -1,0 +1,52 @@
+{
+  "id": "port-world-of-demons",
+  "title": "World of Demons",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2021",
+  "genre": "Action",
+  "description": "Android wrapper port of the ink-wash action game by PlatinumGames, running on Unity and Vulkan. Your own copy of the game is required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-world-of-demons.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/BanhMi93P/wod-nx"
+  ],
+  "author": "BanhMi93P (wod-nx)",
+  "status_full": "Released",
+  "method": "Android wrapper, Unity / Vulkan",
+  "switch_release": "v1.0, 13 Dec 2026, release ships wod_nx-v1.0.zip and wod_nx.nro",
+  "first_release": "2026-12-13",
+  "latest_release": "2026-12-13",
+  "stars": 2,
+  "port": {
+    "pid": "p01361",
+    "repo": "BanhMi93P/wod-nx",
+    "url": "https://github.com/BanhMi93P/wod-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0",
+    "released": "2026-12-13",
+    "is_main": true,
+    "asset_hint": "wod_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wod_nx",
+    "nro_name": "wod_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/wod-nx). Folder corrected sdmc:/switch/wod-nx -> sdmc:/switch/wod_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

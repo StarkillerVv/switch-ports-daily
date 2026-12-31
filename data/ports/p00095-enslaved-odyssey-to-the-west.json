@@ -1,0 +1,46 @@
+{
+  "id": "port-enslaved-odyssey-to-the-west",
+  "title": "Enslaved: Odyssey to the West",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of Ninja Theory action adventure with ReXGlue and the reNut renderer on deko3d. The whole game code from title update 1 is included, plus the Pigsy Perfect 10 DLC: 30 fps in handheld mode measured on console in chapter 1 and in the DLC, with dynamic resolution. Chapters after the first and docked mode are not yet tested by the author. Your own copy of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-enslaved-odyssey-to-the-west.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/BlackDes1/Enslaved-NX"
+  ],
+  "author": "BlackDes1 (Enslaved-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "No GitHub releases yet, 26 Dec 2026, Early, Installer; the package is built from your own copy through the repo installer branch",
+  "stars": 4,
+  "port": {
+    "pid": "p00095",
+    "repo": "BlackDes1/Enslaved-NX",
+    "url": "https://github.com/BlackDes1/Enslaved-NX",
+    "host": "github",
+    "author": "BlackDes1",
+    "released": "2026-12-26",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "30 fps in handheld measured on a console in chapter 1 and in the Pigsy DLC, later chapters untested"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Enslaved-NX",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

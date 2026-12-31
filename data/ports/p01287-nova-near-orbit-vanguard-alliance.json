@@ -1,0 +1,52 @@
+{
+  "id": "port-nova-near-orbit-vanguard-alliance",
+  "title": "N.O.V.A., Near Orbit Vanguard Alliance",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2009",
+  "genre": "Shooter",
+  "description": "Android loader, the game’s own 32-bit engine on libnx32 + Mesa nouveau. Boots and plays on hardware per its README (main menu, audio and touch working, ~52 fps; one scaling fix noted as unverified by the author). Your own Android armeabi 4.0.5 files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nova-near-orbit-vanguard-alliance.webp",
+  "added": "2026-12-03",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/mzy1996/nova_nx"
+  ],
+  "author": "mzy1996 (nova_nx)",
+  "status_full": "Released",
+  "method": "Android loader · libnx32",
+  "switch_release": "v1.0.0, 3 Dec 2026, release ships nova_nx-1.0.0.zip",
+  "first_release": "2026-12-03",
+  "latest_release": "2026-12-03",
+  "stars": 2,
+  "port": {
+    "pid": "p01287",
+    "repo": "mzy1996/nova_nx",
+    "url": "https://github.com/mzy1996/nova_nx",
+    "host": "github",
+    "author": "mzy1996",
+    "version": "v1.0.0",
+    "released": "2026-12-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nova_nx",
+    "nro_name": "nova_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (mzy1996/nova_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/mzy1996/nova_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

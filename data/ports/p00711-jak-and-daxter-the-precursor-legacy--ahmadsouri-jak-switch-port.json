@@ -1,0 +1,35 @@
+{
+  "id": "port-jak-and-daxter-the-precursor-legacy",
+  "title": "Jak and Daxter: The Precursor Legacy",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Platformer",
+  "genre2": "Adventure",
+  "description": "Note on the fildicio releases: the v1.2.1 release (27 Dec 2026) carries jak1.nro, jak2.nro and jak3.nro plus the extractor archives. The same repo added Jak X: Combat Racing on 27 Dec 2026 (v1.0.1, its release carries jakx.nro). All three games bootable, native .nro, 540p/720p internal; NROs + extraction tools [AR]. (A native Jak port was long considered blocked because OpenGOAL targeted x86, not ARM, this is a separate adaptation, not upstream OpenGOAL.)",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jak-and-daxter-the-precursor-legacy.webp",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/fildicio/jak-project-nx",
+    "https://gbatemp.net/threads/opengoal-port-on-nintendo-switch.684945/",
+    "https://github.com/Ahmadsouri/jak-switch-port"
+  ],
+  "author": "fildicio (Jak Project Switch / OpenGOAL adaptation)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Recompilation / adaptation",
+  "switch_release": "v1.3.1, 29 Dec 2026",
+  "first_release": "2026-09-14",
+  "latest_release": "2026-12-29",
+  "stars": 46,
+  "port": {
+    "pid": "p00711",
+    "repo": "Ahmadsouri/jak-switch-port",
+    "url": "https://github.com/Ahmadsouri/jak-switch-port",
+    "host": "github",
+    "author": "Ahmadsouri",
+    "version": "v1.1.0",
+    "released": "2026-10-23",
+    "asset_hint": "gk.nro"
+  }
+}

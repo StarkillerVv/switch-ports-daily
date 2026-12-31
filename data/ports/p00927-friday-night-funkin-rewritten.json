@@ -1,0 +1,48 @@
+{
+  "id": "port-friday-night-funkin-rewritten",
+  "title": "Friday Night Funkin' Rewritten",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Rhythm",
+  "description": "LÖVE.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-friday-night-funkin-rewritten.webp",
+  "updated": "2024-09-29",
+  "source_links": [
+    "https://github.com/HTV04/funkin-rewritten"
+  ],
+  "status_full": "Early",
+  "method": "Classic-era port",
+  "switch_release": "v1.1.0 beta 2, 29 Sep 2024",
+  "first_release": "2021-07-22",
+  "latest_release": "2024-09-29",
+  "stars": 137,
+  "port": {
+    "pid": "p00927",
+    "repo": "HTV04/funkin-rewritten",
+    "url": "https://github.com/HTV04/funkin-rewritten",
+    "host": "github",
+    "author": "HTV04",
+    "version": "v1.1.0",
+    "released": "2024-09-29",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Switch build ships in releases with feature parity to the PC version"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/funkin-rewritten",
+    "nro_name": "funkin-rewritten.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (HTV04/funkin-rewritten)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

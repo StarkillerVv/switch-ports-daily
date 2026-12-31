@@ -1,0 +1,52 @@
+{
+  "id": "port-salamander-hd",
+  "title": "Salamander HD",
+  "group": "Konami",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "description": "Android 32-bit port of the Salamander HD shooter. Your own APK of the game is required. Per its README the game is playable start to finish on real hardware.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-salamander-hd.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/sodasoba1/salamander_nx"
+  ],
+  "author": "sodasoba1 (salamander_nx)",
+  "status_full": "Early",
+  "method": "Android port · 32-bit",
+  "switch_release": "v0.0.2, 13 Dec 2026, release ships salamander_nx.zip",
+  "first_release": "2026-12-13",
+  "latest_release": "2026-12-13",
+  "stars": 2,
+  "port": {
+    "pid": "p00324",
+    "repo": "sodasoba1/salamander_nx",
+    "url": "https://github.com/sodasoba1/salamander_nx",
+    "host": "github",
+    "author": "sodasoba1",
+    "version": "v0.0.2",
+    "released": "2026-12-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "playable start to finish on real hardware, a full game has been completed"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/salamander_nx",
+    "nro_name": "salamander_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sodasoba1/salamander_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sodasoba1/salamander_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

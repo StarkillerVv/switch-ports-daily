@@ -1,0 +1,51 @@
+{
+  "id": "port-the-simpsons-arcade",
+  "title": "The Simpsons (arcade)",
+  "group": "Konami",
+  "console": "arcade",
+  "original": "Arcade (Konami, 1991)",
+  "genre": "Action",
+  "multiplayer": "local",
+  "description": "Source port based on the decompilation: Switch package with two .nro files (Arcade Game and Mr. Plow Edition) and an NSP option; requires your own MAME ‘simpsons’ 4-player World set 1 ROM.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-simpsons-arcade.webp",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/cheviman/simpsons-port",
+    "https://github.com/Thorhax/Simpsons-NX-Modern"
+  ],
+  "author": "cheviman (simpsons-port)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v1.0.6, 12 Dec 2026, release ships simpsons-switch.zip",
+  "first_release": "2026-10-27",
+  "latest_release": "2026-12-12",
+  "stars": 191,
+  "port": {
+    "pid": "p00333",
+    "repo": "cheviman/simpsons-port",
+    "url": "https://github.com/cheviman/simpsons-port",
+    "host": "github",
+    "author": "cheviman",
+    "version": "v1.0.6",
+    "released": "2026-12-12",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.6, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/simpsons-port",
+    "nro_name": "simpsons-port.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (cheviman/simpsons-port)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

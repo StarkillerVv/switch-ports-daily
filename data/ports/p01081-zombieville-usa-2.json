@@ -1,0 +1,55 @@
+{
+  "id": "port-zombieville-usa-2",
+  "title": "Zombieville USA 2",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "description": "Android wrapper on the 32-bit android32 runtime. Needs your own APK (v1.6.1). Note: the repo README still carries a stale “not yet built or run” status line from before the release.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zombieville-usa-2.webp",
+  "added": "2026-11-21",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/simplePsyduck/ZombievilleUSA2_nx"
+  ],
+  "author": "simplePsyduck (ZombievilleUSA2_nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Android wrapper · android32 (32-bit)",
+  "switch_release": "v1.0, 21 Nov 2026, release ships zombievilleusa2_nx.nro",
+  "first_release": "2026-11-21",
+  "latest_release": "2026-11-21",
+  "stars": 2,
+  "port": {
+    "pid": "p01081",
+    "repo": "simplePsyduck/ZombievilleUSA2_nx",
+    "url": "https://github.com/simplePsyduck/ZombievilleUSA2_nx",
+    "host": "github",
+    "author": "simplePsyduck",
+    "version": "v1.0",
+    "released": "2026-11-21",
+    "is_main": true,
+    "asset_hint": "zombievilleusa2_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ZombievilleUSA2_nx",
+    "nro_name": "zombievilleusa2_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/ZombievilleUSA2_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/simplePsyduck/ZombievilleUSA2_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

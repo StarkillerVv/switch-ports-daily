@@ -1,0 +1,35 @@
+{
+  "id": "port-007-nightfire",
+  "title": "James Bond 007: Nightfire",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2002",
+  "genre": "Shooter",
+  "description": "An ahead-of-time recompilation of the Xbox version of 007: Nightfire to C++, with an OpenGL renderer, built on hk21x’s PC port work. The author badges the project “early, playable”, and a screenshot caption cites 24 FPS in The Exchange level. No ready-made NRO ships by design; you build it from your own Xbox copy. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-007-nightfire.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/thcolin/nightfire-nx"
+  ],
+  "author": "thcolin (nightfire-nx)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "Early, Build it yourself; no releases, build from your own Xbox copy",
+  "first_release": "2026-12-23",
+  "stars": 2,
+  "port": {
+    "pid": "p00237",
+    "repo": "thcolin/nightfire-nx",
+    "url": "https://github.com/thcolin/nightfire-nx",
+    "host": "github",
+    "author": "thcolin",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, first two missions played on the console"
+  }
+}

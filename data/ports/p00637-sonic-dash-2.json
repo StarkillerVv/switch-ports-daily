@@ -1,0 +1,50 @@
+{
+  "id": "port-sonic-dash-2",
+  "title": "Sonic Dash 2",
+  "group": "Sega",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "description": "Android loader port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-dash-2.webp",
+  "updated": "2026-09-22",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/sonicboomdash_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "v1.0.0, 22 Sep 2026; 64-bit Android wave",
+  "first_release": "2026-09-22",
+  "latest_release": "2026-09-22",
+  "stars": 2,
+  "port": {
+    "pid": "p00637",
+    "repo": "ChanseyIsTheBest/sonicboomdash_nx",
+    "url": "https://github.com/ChanseyIsTheBest/sonicboomdash_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-09-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonicboomdash",
+    "nro_name": "sonicboomdash.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/sonicboomdash_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/sonicboomdash_nx). Folder corrected sdmc:/switch/sonicboomdash_nx -> sdmc:/switch/sonicboomdash."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

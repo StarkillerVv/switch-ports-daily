@@ -1,0 +1,38 @@
+{
+  "id": "port-fable-the-lost-chapters",
+  "title": "Fable: The Lost Chapters",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "The original Xbox Fable statically recompiled into a native ARM64 Switch NRO, with a runtime standing in for the Xbox kernel and Direct3D 8 drawn with deko3d. Boot, intro, title menu, save loading, Oakvale and the pause menu work, measured on a real Switch in handheld mode at a steady 30 fps with the 30 fps setting. Other regions, fights and the whole story are not tested yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fable-the-lost-chapters.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/ip-xc/fable-nx"
+  ],
+  "author": "ip-xc (fable-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.4.2, 29 Dec 2026, Early, Build it yourself; the releases ship source zips only; the recompiled code is generated on your own PC from your own XBE",
+  "latest_release": "2026-12-28",
+  "stars": 10,
+  "port": {
+    "pid": "p00354",
+    "repo": "ip-xc/fable-nx",
+    "url": "https://github.com/ip-xc/fable-nx",
+    "host": "github",
+    "author": "ip-xc",
+    "version": "v0.4.2",
+    "released": "2026-12-29",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README status table confirms boot, intro, title menu, save loading, Oakvale and pause menu on a real Switch in handheld mode at a steady 30 fps with the 30 fps setting; v0.3 released 2026-12-28."
+  }
+}

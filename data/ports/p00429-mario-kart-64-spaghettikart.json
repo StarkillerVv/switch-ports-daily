@@ -1,0 +1,50 @@
+{
+  "id": "port-mario-kart-64-spaghettikart",
+  "title": "Mario Kart 64, SpaghettiKart",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 1996",
+  "genre": "Racing",
+  "multiplayer": "local",
+  "description": "US ROM only; track editor",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-kart-64-spaghettikart.webp",
+  "updated": "2026-10-22",
+  "source_links": [
+    "https://github.com/HarbourMasters/SpaghettiKart"
+  ],
+  "author": "Harbour Masters",
+  "status_full": "Early",
+  "method": "Decompilation (libultraship)",
+  "switch_release": "v0.9.9.1, 15 Nov 2025, the only release with a Switch build; the later v1.0.0 (Feb 2026) is PC only, no Switch asset",
+  "first_release": "2024-04-07",
+  "latest_release": "2025-11-15",
+  "stars": 2533,
+  "port": {
+    "pid": "p00429",
+    "repo": "HarbourMasters/SpaghettiKart",
+    "url": "https://github.com/HarbourMasters/SpaghettiKart",
+    "host": "github",
+    "author": "HarbourMasters",
+    "version": "v0.9.9.1",
+    "released": "2025-11-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable on Switch: the 0.9.9.1 release (2025-11-15) ships a dedicated Switch zip and the README gives Switch install steps; development is still active (commits to 2026-10-22)."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SpaghettiKart",
+    "nro_name": "SpaghettiKart.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (HarbourMasters/SpaghettiKart)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

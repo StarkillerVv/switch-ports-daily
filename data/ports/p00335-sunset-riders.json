@@ -1,0 +1,54 @@
+{
+  "id": "port-sunset-riders",
+  "title": "Sunset Riders",
+  "group": "Konami",
+  "console": "arcade",
+  "original": "Arcade, 1991",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "multiplayer": "lan",
+  "playable": true,
+  "description": "Native port built on the verified Sunset Riders decompilation, checked frame by frame against MAME. The Switch zip contains the Arcade version (1:1) and the Most Wanted Edition (home version with Bounty Hunt mode, boss rush, 4-player local network multiplayer and options). Needs your own MAME ssriders ROM set in /switch/ssriders/.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sunset-riders.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/cheviman/sunset-port"
+  ],
+  "author": "cheviman (sunset-port)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Native port · decompilation",
+  "switch_release": "v1.0.5, 14 Dec 2026, release ships ssriders-switch-arm64.zip",
+  "first_release": "2026-12-10",
+  "latest_release": "2026-12-14",
+  "stars": 46,
+  "port": {
+    "pid": "p00335",
+    "repo": "cheviman/sunset-port",
+    "url": "https://github.com/cheviman/sunset-port",
+    "host": "github",
+    "author": "cheviman",
+    "version": "v1.0.5",
+    "released": "2026-12-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.5, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sunset-port",
+    "nro_name": "sunset_port.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cheviman/sunset-port)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

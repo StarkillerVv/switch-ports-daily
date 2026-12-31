@@ -1,0 +1,39 @@
+{
+  "id": "port-prince-of-persia-the-two-thrones",
+  "title": "Prince of Persia: The Two Thrones",
+  "group": "Ubisoft",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of the original Xbox version, built on the reSOT and reWW work, from the author of the catalogued Sands of Time and Warrior Within ports. Per the release notes it runs at 720p and 60 fps in handheld mode at normal clocks, with the game own 16:9 widescreen and a settings menu; the first start prepares shaders, and docked mode has only been tested in an emulator so far. Your own Xbox disc image is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prince-of-persia-the-two-thrones.webp",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/barelyagamer/reT2T-Switch"
+  ],
+  "author": "barelyagamer (reT2T-Switch)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0, 29 Dec 2026, Playable, Installer; the release ships TwoThrones.nro, the author web installer builds the SD package from your own Xbox disc image",
+  "first_release": "2026-12-29",
+  "latest_release": "2026-12-29",
+  "stars": 2,
+  "port": {
+    "pid": "p00801",
+    "repo": "barelyagamer/reT2T-Switch",
+    "url": "https://github.com/barelyagamer/reT2T-Switch",
+    "host": "github",
+    "author": "barelyagamer",
+    "version": "v1.0",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "TwoThrones.nro",
+    "format": "installer"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0; the release notes claim 720p and 60 fps in handheld mode at normal clocks, docked mode tested in an emulator so far"
+  }
+}

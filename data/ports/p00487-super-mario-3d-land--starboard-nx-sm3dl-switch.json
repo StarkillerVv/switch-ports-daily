@@ -1,0 +1,37 @@
+{
+  "id": "port-super-mario-3d-land",
+  "title": "Super Mario 3D Land",
+  "group": "Nintendo",
+  "console": "3ds",
+  "original": "Nintendo 3DS, 2011",
+  "genre": "Platformer",
+  "multiplayer": "local",
+  "description": "Early static recompilation: it boots, the menus work, and the World 1 map and Worlds 1-1 and 1-2 play at full speed on real hardware. Needs your own cartridge dump.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-3d-land.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Thorhax/sm3dl-nx",
+    "https://github.com/HDErick/sm3dl-2P",
+    "https://github.com/starboard-nx/sm3dl-switch"
+  ],
+  "author": "Thorhax (sm3dl-nx)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1, 8 Dec 2026",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-12-30",
+  "stars": 59,
+  "port": {
+    "pid": "p00487",
+    "repo": "starboard-nx/sm3dl-switch",
+    "url": "https://github.com/starboard-nx/sm3dl-switch",
+    "host": "github",
+    "author": "starboard-nx",
+    "version": "v0.4.3",
+    "label": "Early",
+    "released": "2026-12-30",
+    "asset_hint": "sm3dl.nro"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "port-fable-ii",
+  "title": "Fable II",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "RPG",
+  "description": "Early static recompilation of Lionhead's Fable II. The prerelease builds ship a Switch package (Fable2_switch). Own copy of the Xbox 360 game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fable-ii.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/Ad0ky/Fable-2-Recomp"
+  ],
+  "author": "Ad0ky (Fable-2-Recomp)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.0.3 pre-alpha, 27 Nov 2026",
+  "first_release": "2026-11-23",
+  "latest_release": "2026-11-27",
+  "stars": 13,
+  "port": {
+    "pid": "p00353",
+    "repo": "Ad0ky/Fable-2-Recomp",
+    "url": "https://github.com/Ad0ky/Fable-2-Recomp",
+    "host": "github",
+    "author": "Ad0ky",
+    "version": "v0.0.3",
+    "released": "2026-11-27",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Prerelease v0.0.3 (27 Nov 2026) ships Fable2_switch; README says the prologue plays through to the end without crashing, at 30 FPS in menus and light areas and 14 to 21 FPS in busy areas at stock clocks."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fable2-nx",
+    "nro_name": "fable2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Ad0ky/Fable-2-Recomp).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Ad0ky/Fable-2-Recomp). Folder corrected sdmc:/switch/Fable-2-Recomp -> sdmc:/switch/fable2-nx. NRO name corrected Fable-2-Recomp.nro -> fable2-nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Fable II (USA, Europe) (Bonus Disc).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

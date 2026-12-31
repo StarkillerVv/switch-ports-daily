@@ -1,0 +1,55 @@
+{
+  "id": "port-call-of-duty-black-ops-zombies",
+  "title": "Call of Duty: Black Ops Zombies",
+  "group": "Activision",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "description": "Android loader port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops-zombies.webp",
+  "updated": "2026-09-30",
+  "source_links": [
+    "https://github.com/r4lix/codboz-nx",
+    "https://github.com/seamusduncmcgrath/cod-boz-arm64-nx",
+    "https://github.com/zqzhuhai-commits/Call-of-Duty-Zombies-Switch"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v1.0.0, 28 Sep 2026, ships codboz.nro",
+  "first_release": "2026-09-28",
+  "latest_release": "2026-09-28",
+  "stars": 25,
+  "port": {
+    "pid": "p00018",
+    "repo": "r4lix/codboz-nx",
+    "url": "https://github.com/r4lix/codboz-nx",
+    "host": "github",
+    "author": "r4lix",
+    "version": "v1.0.0",
+    "released": "2026-09-28",
+    "is_main": true,
+    "asset_hint": "codboz.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/boz",
+    "nro_name": "codboz.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (r4lix/codboz-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/r4lix/codboz-nx). Folder corrected sdmc:/switch/codboz-nx -> sdmc:/switch/boz."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

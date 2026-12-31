@@ -1,0 +1,73 @@
+{
+  "id": "port-shadow-the-hedgehog",
+  "title": "Shadow the Hedgehog",
+  "group": "Sega",
+  "console": "gamecube",
+  "original": "GameCube, 2005",
+  "genre": "Action",
+  "description": "Static recompilation, early. Needs your own GameCube game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shadow-the-hedgehog.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-20",
+  "source_links": [
+    "https://github.com/FurryLilManChild/Shadow-nx"
+  ],
+  "author": "FurryLilManChild (Shadow-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.0, 20 Nov 2026, release ships Shadow-nx-0.5.0-switch.zip",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-20",
+  "stars": 13,
+  "port": {
+    "pid": "p00624",
+    "repo": "FurryLilManChild/Shadow-nx",
+    "url": "https://github.com/FurryLilManChild/Shadow-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.0",
+    "released": "2026-11-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots, plays and saves at about 50 to 60 FPS, first three stages tested"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/shadow",
+    "nro_name": "shadow.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (FurryLilManChild/Shadow-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/Shadow-nx). Folder corrected sdmc:/switch/Shadow-nx -> sdmc:/switch/shadow. NRO name corrected Shadow-nx.nro -> shadow.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

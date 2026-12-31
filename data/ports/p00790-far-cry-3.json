@@ -1,0 +1,84 @@
+{
+  "id": "port-far-cry-3",
+  "title": "Far Cry 3",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Shooter",
+  "genre2": "Open World",
+  "description": "Static recompilation (ReXGlue, deko3d renderer). Screenshots captured on a real Switch. Needs your own Xbox 360 disc + title update. GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-far-cry-3.webp",
+  "added": "2026-11-23",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/plv890/F-Cry3-NX",
+    "https://github.com/markaurel13/farcry3-nx",
+    "https://github.com/barbaruiva25/fc3-nx"
+  ],
+  "author": "plv890 (F-Cry3-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.7, 24 Dec 2026 (first release v1.0.0, 22 Nov 2026, shipped F-Cry3-NX-v1.0.0.zip containing fc3.nro)",
+  "first_release": "2026-11-22",
+  "latest_release": "2026-12-24",
+  "stars": 49,
+  "port": {
+    "pid": "p00790",
+    "repo": "plv890/F-Cry3-NX",
+    "url": "https://github.com/plv890/F-Cry3-NX",
+    "host": "github",
+    "author": "plv890",
+    "version": "v1.7",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "fc3.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.7, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fc3-nx",
+    "nro_name": "f_cry3_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (plv890/F-Cry3-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/plv890/F-Cry3-NX). Folder corrected sdmc:/switch/F-Cry3-NX -> sdmc:/switch/fc3-nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Far Cry 3 (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

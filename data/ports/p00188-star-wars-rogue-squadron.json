@@ -1,0 +1,49 @@
+{
+  "id": "port-star-wars-rogue-squadron",
+  "title": "Star Wars: Rogue Squadron",
+  "group": "Disney / LucasArts",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-wars-rogue-squadron.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/FurryLilManChild/rs64-nx",
+    "https://github.com/hardran3/roguesquadronNX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Recompilation",
+  "switch_release": "v1.0.1, 19 Nov 2026",
+  "first_release": "2026-10-26",
+  "latest_release": "2026-11-19",
+  "stars": 7,
+  "port": {
+    "pid": "p00188",
+    "repo": "FurryLilManChild/rs64-nx",
+    "url": "https://github.com/FurryLilManChild/rs64-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v1.0.1",
+    "released": "2026-11-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rs64-nx",
+    "nro_name": "rs64-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/rs64-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

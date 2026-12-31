@@ -1,0 +1,32 @@
+{
+  "id": "port-sonic-dream-team",
+  "title": "Sonic Dream Team",
+  "group": "Sega",
+  "console": "mobile",
+  "original": "Apple Arcade, 2023",
+  "genre": "Platformer",
+  "description": "Two independent ports of the Apple Arcade game. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-dream-team.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/Thorhax/SonicDreamTeam-NX",
+    "https://github.com/Kirbuzzz/SDT_NX",
+    "https://github.com/aks796/projectdream_nx"
+  ],
+  "author": "aks796 (projectdream_nx) · Thorhax (SonicDreamTeam-NX), two separate ports",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "aks796 v1.0.2, 23 Nov 2026 · Thorhax v1.10.3, 20 Nov 2026, release ships sdt_nx.nro",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-11-20",
+  "stars": 16,
+  "port": {
+    "pid": "p00639",
+    "repo": "Kirbuzzz/SDT_NX",
+    "url": "https://github.com/Kirbuzzz/SDT_NX",
+    "host": "github",
+    "author": "Kirbuzzz",
+    "label": "WIP"
+  }
+}

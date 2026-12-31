@@ -1,0 +1,28 @@
+{
+  "id": "port-dishonored",
+  "title": "Dishonored",
+  "group": "Bethesda / id Software",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dishonored.webp",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/cznn999/dishonored-nx",
+    "https://github.com/VibePorter/Dunwall"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.50, 15 Nov 2026",
+  "first_release": "2026-11-15",
+  "latest_release": "2026-11-15",
+  "stars": 39,
+  "port": {
+    "pid": "p00116",
+    "repo": "VibePorter/Dunwall",
+    "url": "https://github.com/VibePorter/Dunwall",
+    "host": "github",
+    "author": "VibePorter",
+    "label": "WIP"
+  }
+}

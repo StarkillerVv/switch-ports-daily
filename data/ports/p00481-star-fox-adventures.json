@@ -1,0 +1,64 @@
+{
+  "id": "port-star-fox-adventures",
+  "title": "Star Fox Adventures",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube, 2002",
+  "genre": "Adventure",
+  "description": "Native port built on the Foxhollow PC port / SFA decompilation. Needs your own GameCube disc image.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-fox-adventures.webp",
+  "added": "2026-11-23",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/digdat0/sfa-nx"
+  ],
+  "author": "digdat0 (sfa-nx)",
+  "status_full": "Released",
+  "method": "Native port · SFA decompilation",
+  "switch_release": "v1.0.9, 17 Dec 2026, release ships SFA-NX.nro plus a shader pack",
+  "first_release": "2026-11-22",
+  "latest_release": "2026-12-17",
+  "stars": 16,
+  "port": {
+    "pid": "p00481",
+    "repo": "digdat0/sfa-nx",
+    "url": "https://github.com/digdat0/sfa-nx",
+    "host": "github",
+    "author": "digdat0",
+    "version": "v1.0.9",
+    "released": "2026-12-17",
+    "is_main": true,
+    "asset_hint": "SFA-NX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.9, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SFA-NX",
+    "nro_name": "SFA-NX.nro",
+    "required_files": [
+      "sdmc:/switch/SFA-NX/GSAE01.iso"
+    ],
+    "required_identity": "GSAE01,GSAP01,GSAJ01",
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso",
+      ".gcm",
+      ".ciso",
+      ".rvz"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Star Fox Adventures (GSAE01/GSAP01/GSAJ01) .iso or .rvz in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-metroid-prime-origins",
+  "title": "Metroid Prime Origins",
+  "group": "Nintendo",
+  "console": "android",
+  "original": "Android (fan game)",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "A 2D fan demake of Metroid Prime by Lv.4 Games, made with GameMaker for Android. The Switch port wraps the free fan-game APK (v1.1.2 or newer), and the project’s Switch Port Generator web app prepares the SD card files. The newest tag, v1.1.2d, ships no files, so v1.1.2c is the downloadable build.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metroid-prime-origins.webp",
+  "added": "2026-12-09",
+  "updated": "2026-10-16",
+  "source_links": [
+    "https://github.com/bshurikan/mpo_nx"
+  ],
+  "author": "bshurikan (mpo_nx)",
+  "status_full": "Released",
+  "method": "Android wrapper",
+  "switch_release": "v1.1.2c, 23 Sep 2026",
+  "first_release": "2026-08-22",
+  "latest_release": "2026-09-23",
+  "stars": 14,
+  "port": {
+    "pid": "p00444",
+    "repo": "bshurikan/mpo_nx",
+    "url": "https://github.com/bshurikan/mpo_nx",
+    "host": "github",
+    "author": "bshurikan",
+    "version": "v1.1.2",
+    "released": "2026-09-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mpo_nx",
+    "nro_name": "mpo_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (bshurikan/mpo_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/bshurikan/mpo_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

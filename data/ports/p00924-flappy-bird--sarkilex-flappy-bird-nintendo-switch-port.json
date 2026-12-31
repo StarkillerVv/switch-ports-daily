@@ -1,0 +1,34 @@
+{
+  "id": "port-flappy-bird",
+  "title": "Flappy Bird",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2013",
+  "genre": "Action",
+  "playable": true,
+  "description": "Switch loader for the one tap arcade game Flappy Bird. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-flappy-bird.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-29",
+  "source_links": [
+    "https://github.com/aks796/flappy_bird_nx",
+    "https://github.com/MrShurukan/flappy-bird-switch",
+    "https://github.com/Sarkilex/Flappy-Bird-Nintendo-Switch-port"
+  ],
+  "author": "aks796 (flappy_bird_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 29 Aug 2026",
+  "first_release": "2026-06-06",
+  "latest_release": "2026-08-29",
+  "stars": 6,
+  "port": {
+    "pid": "p00924",
+    "repo": "Sarkilex/Flappy-Bird-Nintendo-Switch-port",
+    "url": "https://github.com/Sarkilex/Flappy-Bird-Nintendo-Switch-port",
+    "host": "github",
+    "author": "Sarkilex",
+    "version": "v1.0",
+    "released": "2026-06-06"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-blur",
+  "title": "Blur",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Racing",
+  "description": "Plays on console at about 30 FPS at stock clocks per its release notes. Needs your own Xbox 360 game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-blur.webp",
+  "added": "2026-11-18",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/blur-nx",
+    "https://github.com/brendongl/blur-nx"
+  ],
+  "author": "ChanseyIsTheBest (blur-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.2, 26 Nov 2026, release ships blur-nx.nro",
+  "first_release": "2026-11-18",
+  "latest_release": "2026-12-21",
+  "stars": 43,
+  "port": {
+    "pid": "p00006",
+    "repo": "ChanseyIsTheBest/blur-nx",
+    "url": "https://github.com/ChanseyIsTheBest/blur-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.2",
+    "released": "2026-11-26",
+    "is_main": true,
+    "asset_hint": "blur-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/blur-nx",
+    "nro_name": "blur-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/blur-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

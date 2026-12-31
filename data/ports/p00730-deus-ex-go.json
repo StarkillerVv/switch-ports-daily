@@ -1,0 +1,48 @@
+{
+  "id": "port-deus-ex-go",
+  "title": "Deus Ex GO",
+  "group": "Square Enix",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-deus-ex-go.webp",
+  "updated": "2026-09-23",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/deusexgo_nx"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader · 64-bit",
+  "switch_release": "deusexgo_nx v1.0.2, 23 Sep 2026",
+  "first_release": "2026-08-02",
+  "latest_release": "2026-09-23",
+  "stars": 4,
+  "port": {
+    "pid": "p00730",
+    "repo": "ChanseyIsTheBest/deusexgo_nx",
+    "url": "https://github.com/ChanseyIsTheBest/deusexgo_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.2",
+    "released": "2026-09-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/deusexgo_nx",
+    "nro_name": "deusexgo_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/deusexgo_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

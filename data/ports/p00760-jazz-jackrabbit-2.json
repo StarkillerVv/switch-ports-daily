@@ -1,0 +1,50 @@
+{
+  "id": "port-jazz-jackrabbit-2",
+  "title": "Jazz Jackrabbit 2",
+  "group": "Take-Two",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Platformer",
+  "multiplayer": "online local",
+  "description": "Jazz 2 Resurrection. The v3.9.0 release (17 Oct 2026) ships Jazz2_3.9.0_Switch.zip. Correction, 21 Dec 2026: the Switch build belongs to this repo, deathkiller/jazz2; earlier versions of this card attributed it to jazz2-native, which has no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jazz-jackrabbit-2.webp",
+  "updated": "2026-10-17",
+  "source_links": [
+    "https://github.com/deathkiller/jazz2",
+    "https://github.com/deathkiller/jazz2-native"
+  ],
+  "author": "deathkiller",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Source port",
+  "switch_release": "v3.9.0, 17 Oct 2026",
+  "first_release": "2023-06-13",
+  "latest_release": "2026-10-17",
+  "stars": 1353,
+  "port": {
+    "pid": "p00760",
+    "author": "deathkiller",
+    "version": "v3.9.0",
+    "released": "2026-10-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v3.9.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/jazz2",
+    "nro_name": "jazz2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (deathkiller/jazz2)."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

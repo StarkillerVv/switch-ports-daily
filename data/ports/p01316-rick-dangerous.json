@@ -1,0 +1,37 @@
+{
+  "id": "port-rick-dangerous",
+  "title": "Rick Dangerous",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "Amiga, 1989",
+  "genre": "Platformer",
+  "description": "Port of xrick, the open-source Rick Dangerous clone; one GitHub release plus a GameBrew-hosted download zip.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rick-dangerous.webp",
+  "added": "2026-12-15",
+  "updated": "2019-08-27",
+  "source_links": [
+    "https://github.com/C0Ck3r/xrick"
+  ],
+  "author": "C0Ck3r (xrick)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.0.1, 26 Aug 2019",
+  "first_release": "2019-08-26",
+  "latest_release": "2019-08-26",
+  "stars": 5,
+  "port": {
+    "pid": "p01316",
+    "repo": "C0Ck3r/xrick",
+    "url": "https://github.com/C0Ck3r/xrick",
+    "host": "github",
+    "author": "C0Ck3r",
+    "version": "v0.0.1",
+    "released": "2019-08-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Release v0.0.1 (2019-08-26) ships the xrick Switch build with full gameplay instructions, plus a GameBrew-hosted download."
+  }
+}

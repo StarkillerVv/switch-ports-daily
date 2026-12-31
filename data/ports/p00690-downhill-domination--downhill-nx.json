@@ -1,0 +1,32 @@
+{
+  "id": "port-downhill-domination",
+  "title": "Downhill Domination",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2003",
+  "genre": "Racing",
+  "description": "Decompilation-based native port (Downhill Revived fork). Title, menus, whole races and memory-card saves work; races run at about 46–54 fps docked. Needs your own USA disc dump (SCUS-97177).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-downhill-domination.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/marmota94/downhill-revived",
+    "https://gitlab.com/alexyt2021es/Downhill-NX"
+  ],
+  "author": "marmota94 (downhill-revived)",
+  "status_full": "Early",
+  "method": "Native decompilation port",
+  "switch_release": "v0.8.10-switch.2, 24 Nov 2026, release ships downhill-revived.nro",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-24",
+  "stars": 5,
+  "port": {
+    "pid": "p00690",
+    "url": "https://gitlab.com/alexyt2021es/Downhill-NX",
+    "host": "gitlab",
+    "author": "Downhill-NX, GitLab",
+    "version": "v1.0",
+    "label": null,
+    "released": "2026-11-15"
+  }
+}

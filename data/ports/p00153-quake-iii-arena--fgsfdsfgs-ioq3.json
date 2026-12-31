@@ -1,0 +1,32 @@
+{
+  "id": "port-quake-iii-arena",
+  "title": "Quake III Arena",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1999",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "An ioquake3 port built on the ioq3 Switch port, adding gyro aiming, aim assist, touchscreen and Joy-Con pointer menus, damage rumble, split-screen for up to 4 players, an in-game map browser and crash fixes. Supports Team Arena, OpenArena and Urban Terror. Release ships ioquake3nx.zip; your own baseq3 pak0.pk3 is required. Repo starred. Update, v0.12.2 (30 Dec 2026): three 0.12.x bumps in one day, each shipping ioquake3nx.zip and a forwarder icon; install notes only, still Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quake-iii-arena.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/SixSilica/quake3-switch",
+    "https://github.com/fgsfdsfgs/ioq3"
+  ],
+  "author": "SixSilica",
+  "status_full": "Early",
+  "method": "quake3-switch",
+  "switch_release": "v0.12.2, 30 Dec 2026, Early",
+  "first_release": "2018-09-20",
+  "latest_release": "2026-12-30",
+  "stars": 29,
+  "port": {
+    "pid": "p00153",
+    "repo": "fgsfdsfgs/ioq3",
+    "url": "https://github.com/fgsfdsfgs/ioq3",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "version": "v0.3.0-nx",
+    "released": "2019-09-18"
+  }
+}

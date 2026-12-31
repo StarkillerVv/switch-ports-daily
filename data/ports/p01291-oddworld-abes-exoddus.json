@@ -1,0 +1,32 @@
+{
+  "id": "port-oddworld-abes-exoddus",
+  "title": "Oddworld: Abe's Exoddus",
+  "group": "Other publishers",
+  "console": "ps1",
+  "original": "PS1, 1998",
+  "genre": "Platformer",
+  "genre2": "Adventure",
+  "description": "A Switch port of the PS1 sequel on the R.E.L.I.V.E. engine, released in its GBAtemp thread as relive.nro. The author reports finishing this game on a Switch OLED, docked and handheld, with one crash that could not be reproduced. Your own PC copy of the game is required (the author used the Steam version). A different game from Oddworld: Abe's Oddysee, which is also in the catalogue.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-oddworld-abes-exoddus.webp",
+  "added": "2026-12-28",
+  "source_links": [
+    "https://gbatemp.net/threads/oddworld-abes-oddysee-exoddus-r-e-l-i-v-e-nintendo-switch-port-save-converter.687432/"
+  ],
+  "author": "zakupunk (R.E.L.I.V.E.)",
+  "status_full": "Early",
+  "method": "Engine reimplementation",
+  "switch_release": "Public build, 10 Dec 2026, Early; relive.nro ships in the GBAtemp release thread, no version number",
+  "port": {
+    "pid": "p01291",
+    "url": "https://gbatemp.net/threads/oddworld-abes-oddysee-exoddus-r-e-l-i-v-e-nintendo-switch-port-save-converter.687432/",
+    "host": "gbatemp",
+    "author": "zakupunk",
+    "released": "2026-12-10",
+    "is_main": true,
+    "asset_hint": "relive.nro"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "The author finished Exoddus on a Switch OLED, docked and handheld, with one crash that could not be reproduced"
+  }
+}

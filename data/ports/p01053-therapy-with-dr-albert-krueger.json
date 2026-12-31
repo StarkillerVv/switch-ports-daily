@@ -1,0 +1,32 @@
+{
+  "id": "port-therapy-with-dr-albert-krueger",
+  "title": "Therapy with Dr. Albert Krueger",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2021",
+  "genre": "Visual Novel",
+  "genre2": "Horror",
+  "description": "Ren'Py Switch port of dino999z's game; GameBrew-hosted download; your own game files plus the included convert.sh are required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-therapy-with-dr-albert-krueger.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/Therapy_with_Dr._Albert_Krueger_Switch"
+  ],
+  "author": "faithvoid",
+  "status_full": "Released",
+  "method": "Native port · Ren'Py runtime",
+  "switch_release": "v1.0, 12 Mar 2022",
+  "port": {
+    "pid": "p01053",
+    "url": "https://www.gamebrew.org/wiki/Therapy_with_Dr._Albert_Krueger_Switch",
+    "host": "gamebrew",
+    "version": "v1.0",
+    "released": "2022-03-12",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  }
+}

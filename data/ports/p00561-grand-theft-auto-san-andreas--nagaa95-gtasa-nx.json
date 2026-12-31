@@ -1,0 +1,32 @@
+{
+  "id": "port-grand-theft-auto-san-andreas",
+  "title": "Grand Theft Auto: San Andreas",
+  "group": "Rockstar Games",
+  "console": "ps2",
+  "original": "PS2, 2004, PC v1.0 used",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "v0.9.1, 29 Dec 2026 (Early), a native port of the PC v1.0 game (via sa_modern, libnx/GLES2). The v0.9.1 notes call it the last feature update before v1.0.0, with 85 shaders pre-made behind the loading screen to cut stutters. Per its README it boots and runs in-game/free-roam on real hardware at 46-60 FPS at stock clocks, with save/load still in testing. Update, v1.0.0-rc1 (30 Dec 2026, prerelease): a release candidate for community testing ahead of v1.0.0 stable, with atomic saves and recovery, a VSync toggle and upscaler modes; the port stays Early on the prerelease.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-grand-theft-auto-san-andreas.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Holymagi/CarlNX",
+    "https://github.com/NaGaa95/gtasa_nx"
+  ],
+  "author": "Holymagi (CarlNX)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v1.0.0-rc1, 30 Dec 2026, prerelease ships gta_sa.nro",
+  "first_release": "2026-07-01",
+  "stars": 85,
+  "port": {
+    "pid": "p00561",
+    "repo": "NaGaa95/gtasa_nx",
+    "url": "https://github.com/NaGaa95/gtasa_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.5",
+    "label": "Released",
+    "released": "2026-11-03"
+  }
+}

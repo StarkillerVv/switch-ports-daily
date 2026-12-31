@@ -1,0 +1,55 @@
+{
+  "id": "port-clanbomber-2",
+  "title": "ClanBomber 2",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Action",
+  "multiplayer": "local",
+  "description": "Bomberman-style party game, an SDL2 fork of the open-source GNU ClanBomber. Playable on real hardware and in emulators, with local multiplayer end to end and a map editor.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-clanbomber-2.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/Mayo0x0/Clanbomber2-Nintendo-Switch-Port"
+  ],
+  "author": "Mayo0x0 (Clanbomber2-Nintendo-Switch-Port)",
+  "status_full": "Released",
+  "method": "Source port · SDL2",
+  "switch_release": "v1.2, 13 Dec 2026, release ships clanbomber.nro",
+  "first_release": "2026-05-08",
+  "latest_release": "2026-12-13",
+  "stars": 6,
+  "port": {
+    "pid": "p00887",
+    "repo": "Mayo0x0/Clanbomber2-Nintendo-Switch-Port",
+    "url": "https://github.com/Mayo0x0/Clanbomber2-Nintendo-Switch-Port",
+    "host": "github",
+    "author": "Mayo0x0",
+    "version": "v1.2",
+    "released": "2026-12-13",
+    "is_main": true,
+    "asset_hint": "clanbomber.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/clanbomber",
+    "nro_name": "clanbomber.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Mayo0x0/Clanbomber2-Nintendo-Switch-Port).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Mayo0x0/Clanbomber2-Nintendo-Switch-Port). Folder corrected sdmc:/switch/Clanbomber2-Nintendo-Switch-Port -> sdmc:/switch/clanbomber."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

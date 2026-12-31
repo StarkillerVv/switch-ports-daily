@@ -1,0 +1,79 @@
+{
+  "id": "port-timesplitters-2",
+  "title": "TimeSplitters 2",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox, 2002",
+  "genre": "Shooter",
+  "description": "Static recompilation tested on a real Switch in handheld mode: boot, intro, menus, profiles and saves work, Arcade and Story modes play, and gyro aim works. A build-13 prerelease followed on 13 Dec 2026 with no assets; the headline is unchanged.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-timesplitters-2.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-13",
+  "source_links": [
+    "https://github.com/Zumoly/ts2-xbox-nx"
+  ],
+  "author": "Zumoly (ts2-xbox-nx)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Static recompilation",
+  "switch_release": "build-08, 8 Dec 2026, source-build only, no prebuilt assets; build via Docker from your own European Xbox disc",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-08",
+  "stars": 3,
+  "port": {
+    "pid": "p01342",
+    "repo": "Zumoly/ts2-xbox-nx",
+    "url": "https://github.com/Zumoly/ts2-xbox-nx",
+    "host": "github",
+    "author": "Zumoly",
+    "released": "2026-12-08",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "tested on a real Switch, boot and menus work and Arcade and Story modes play"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ts2x",
+    "nro_name": "ts2-xbox-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Zumoly/ts2-xbox-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Zumoly/ts2-xbox-nx). Folder corrected sdmc:/switch/ts2-xbox-nx -> sdmc:/switch/ts2x."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "TimeSplitters 2 (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

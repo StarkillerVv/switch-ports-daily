@@ -1,0 +1,42 @@
+{
+  "id": "port-terraria",
+  "title": "Terraria",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Adventure",
+  "genre2": "Open World",
+  "description": "Includes a mod loader (terrabuilder-nx).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-terraria.webp",
+  "source_links": [
+    "https://github.com/JohnUzoka/terrabuilder-nx"
+  ],
+  "status_full": "Released",
+  "method": "Recomp / source port",
+  "switch_release": "terrabuilder-nx, “released”",
+  "stars": 14,
+  "port": {
+    "pid": "p01051",
+    "repo": "JohnUzoka/terrabuilder-nx",
+    "url": "https://github.com/JohnUzoka/terrabuilder-nx",
+    "host": "github",
+    "author": "JohnUzoka",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: the repo releases are prerelease builder and toolchain packages only, no Switch game build release is verified"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/terrabuilder-nx",
+    "nro_name": "terrabuilder-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (JohnUzoka/terrabuilder-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

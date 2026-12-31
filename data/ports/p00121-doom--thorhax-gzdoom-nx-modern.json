@@ -1,0 +1,34 @@
+{
+  "id": "port-doom",
+  "title": "Doom",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1993",
+  "genre": "Shooter",
+  "description": "Chocolate Doom NX and kgDoom ports; the GZDoom port also covers it.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom.webp",
+  "updated": "2020-10-08",
+  "source_links": [
+    "https://github.com/lantus/chocolate-doom-nx",
+    "https://github.com/nicholemattera/Chocolate-Doom-NX",
+    "https://github.com/aarvsn/doom-nx",
+    "https://github.com/Thorhax/GZDoom-NX-2026",
+    "https://github.com/Thorhax/GZDoom-NX-Modern"
+  ],
+  "author": "lantus/MVG · fgsfdsfgs · Thorhax",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "2018–2026",
+  "first_release": "2018-06-10",
+  "latest_release": "2018-07-26",
+  "stars": 79,
+  "port": {
+    "pid": "p00121",
+    "repo": "Thorhax/GZDoom-NX-Modern",
+    "url": "https://github.com/Thorhax/GZDoom-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v4.14.2",
+    "released": "2026-09-11"
+  }
+}

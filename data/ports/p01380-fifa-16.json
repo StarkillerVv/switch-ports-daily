@@ -1,0 +1,36 @@
+{
+  "id": "port-fifa-16",
+  "title": "FIFA 16",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2015",
+  "genre": "Sports",
+  "description": "A native Switch port of FIFA 16 (deko3d). The first public beta plays 11v11 Kick-Off in handheld mode with no graphical glitches and 1,184 precompiled shader variants per the release notes; an overclock is recommended, and docked mode, multiplayer and Career Mode are untested so far. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fifa-16.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Spawnn-7/FIFA-16-nx"
+  ],
+  "author": "Spawnn-7 (FIFA-16-nx)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.2.0-beta, 30 Dec 2026, Early, Installer; the prerelease ships FIFA16-NX-v0.2.0-Switch.zip and a web installer that builds the package from your own Xbox 360 USA copy plus Title Update 2",
+  "first_release": "2026-12-30",
+  "latest_release": "2026-12-30",
+  "stars": 0,
+  "port": {
+    "pid": "p01380",
+    "repo": "Spawnn-7/FIFA-16-nx",
+    "url": "https://github.com/Spawnn-7/FIFA-16-nx",
+    "host": "github",
+    "author": "Spawnn-7",
+    "version": "v0.2.0-beta",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "hub_note": "Beta v0.2.0: playable 11v11 Kick-Off in handheld with no graphical glitches per the notes, but an overclock is recommended and docked, multiplayer and Career are untested"
+  }
+}

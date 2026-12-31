@@ -1,0 +1,31 @@
+{
+  "id": "port-adastra",
+  "title": "Adastra",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2020",
+  "genre": "Visual Novel",
+  "description": "Unofficial Ren'Py port of Echo Project's Adastra visual novel, distributed as an installable NSP on itch.io.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-adastra.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://kristhedog.itch.io/adastra-switch"
+  ],
+  "author": "Kris The Dog",
+  "status_full": "Released",
+  "method": "Native port · Ren'Py runtime",
+  "switch_release": "v1.0.0, 9 Jan 2026",
+  "port": {
+    "pid": "p00855",
+    "url": "https://kristhedog.itch.io/adastra-switch",
+    "host": "itch.io",
+    "version": "v1.0.0",
+    "released": "2026-01-09",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "port-pc-minecraft-java-edition-26-3-horizon-nx",
+  "title": "PC, Minecraft: Java Edition 26.3 (Horizon NX)",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2026",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "multiplayer": "online",
+  "description": "engine reimplementation in Rust (Horizon, by the Horizon Team) · latest build: KoHaku743 fork, v2.2.2, 26 Nov 2026, the release ships horizon.nro · fork of JohnUzoka's original Switch port · 60 FPS since v1.2.0 via the new mesa-switch graphics driver, with much faster loading · the current build adds server resource packs, in-game mod installs (Get Mods), gyro aiming and a touch keyboard · Microsoft sign-in on the console and multiplayer work per its README · the Lciarallo v0.1.0 build from 16 Nov 2026 (single player at about 25–45 FPS, offline only) remains the earlier build · needs resources prepared from your own Minecraft: Java Edition · a separate port from the Minecraft: Java 1.12.2 entry in the PC 2026 wave row below, both are listed. GitHub scrub find, in none of SwitchPorts, GameBrew or AllRecomps",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pc-minecraft-java-edition-26-3-horizon-nx.webp",
+  "added": "2026-11-17",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/KoHaku743/horizon-nx",
+    "https://github.com/JohnUzoka/horizon-nx",
+    "https://github.com/B-loom/YOUlauncher"
+  ],
+  "author": "KoHaku743 (horizon-nx)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v2.2.2, 26 Nov 2026 · earlier builds: KoHaku743 fork v1.0.0, 19 Nov 2026 · Lciarallo · v0.1.0, 16 Nov 2026",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-11-26",
+  "stars": 119,
+  "port": {
+    "pid": "p01298",
+    "repo": "JohnUzoka/horizon-nx",
+    "url": "https://github.com/JohnUzoka/horizon-nx",
+    "host": "github",
+    "author": "JohnUzoka",
+    "version": "v0.3.8",
+    "label": "Early",
+    "released": "2026-12-20",
+    "asset_hint": "horizon.nro"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "port-cyber-troopers-virtual-on",
+  "title": "Cyber Troopers Virtual-On",
+  "group": "Sega",
+  "console": "arcade",
+  "original": "Arcade",
+  "genre": "Fighting",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cyber-troopers-virtual-on.webp",
+  "updated": "2026-10-10",
+  "source_links": [
+    "https://github.com/Thorhax/Virtual-On-NX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation",
+  "switch_release": "Virtual-On-NX v1.2.0, 10 Oct 2026, ships von.nro",
+  "first_release": "2026-10-09",
+  "latest_release": "2026-10-10",
+  "stars": 3,
+  "port": {
+    "pid": "p00599",
+    "repo": "Thorhax/Virtual-On-NX",
+    "url": "https://github.com/Thorhax/Virtual-On-NX",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v1.2.0",
+    "released": "2026-10-10",
+    "is_main": true,
+    "asset_hint": "von.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/von",
+    "nro_name": "von.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/Virtual-On-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/Virtual-On-NX). Folder corrected sdmc:/switch/Virtual-On-NX -> sdmc:/switch/von."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

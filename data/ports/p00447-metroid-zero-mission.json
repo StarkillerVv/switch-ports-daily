@@ -1,0 +1,49 @@
+{
+  "id": "port-metroid-zero-mission",
+  "title": "Metroid: Zero Mission",
+  "group": "Nintendo",
+  "console": "gba",
+  "original": "GBA",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metroid-zero-mission.webp",
+  "updated": "2026-11-19",
+  "source_links": [
+    "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX"
+  ],
+  "author": "JJTapiaXX",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Recompilation",
+  "switch_release": "nx-v1.4, 19 Nov 2026",
+  "first_release": "2026-10-12",
+  "latest_release": "2026-11-19",
+  "stars": 11,
+  "port": {
+    "pid": "p00447",
+    "repo": "JJTapiaXX/Metroid-Zero-Mission-NX",
+    "url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX",
+    "host": "github",
+    "author": "JJTapiaXX",
+    "version": "v1.4",
+    "released": "2026-11-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Metroid-Zero-Mission-NX",
+    "nro_name": "mzmnx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (JJTapiaXX/Metroid-Zero-Mission-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

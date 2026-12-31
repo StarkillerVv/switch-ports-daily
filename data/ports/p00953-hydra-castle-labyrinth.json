@@ -1,0 +1,47 @@
+{
+  "id": "port-hydra-castle-labyrinth",
+  "title": "Hydra Castle Labyrinth",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC freeware, 2011",
+  "genre": "Action",
+  "description": "Source port of the 2011 PC freeware action game, buildable from source with libnx.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hydra-castle-labyrinth.webp",
+  "added": "2026-12-08",
+  "updated": "2018-03-03",
+  "source_links": [
+    "https://github.com/Rinnegatamante/HCL-Switch"
+  ],
+  "author": "Rinnegatamante (HCL-Switch)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Source port",
+  "switch_release": "Source-build only, no GitHub release (2018); buildable libnx source, Switch Makefile in the repo",
+  "first_release": "2018-02-20",
+  "stars": 12,
+  "port": {
+    "pid": "p00953",
+    "repo": "Rinnegatamante/HCL-Switch",
+    "url": "https://github.com/Rinnegatamante/HCL-Switch",
+    "host": "github",
+    "author": "Rinnegatamante",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "No README and no releases; the 2018 commits mention audio support and crash fixes but nothing states the Switch build actually plays."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/HCL-Switch",
+    "nro_name": "HCL-Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Rinnegatamante/HCL-Switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

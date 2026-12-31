@@ -1,0 +1,31 @@
+{
+  "id": "port-need-for-speed-most-wanted-2012",
+  "title": "Need for Speed: Most Wanted (2012)",
+  "group": "Electronic Arts",
+  "console": "android",
+  "original": "Android, 2012",
+  "genre": "Racing",
+  "genre2": "Open World",
+  "description": "Android loader port, experimental.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-most-wanted-2012.webp",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch",
+    "https://github.com/keikaruu/mw12-nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v0.4.0, 15 Dec 2026",
+  "first_release": "2026-10-10",
+  "latest_release": "2026-12-15",
+  "stars": 59,
+  "port": {
+    "pid": "p00259",
+    "repo": "keikaruu/mw12-nx",
+    "url": "https://github.com/keikaruu/mw12-nx",
+    "host": "github",
+    "author": "keikaruu",
+    "version": "v0.2.5",
+    "released": "2026-12-27"
+  }
+}

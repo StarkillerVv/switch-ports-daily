@@ -1,0 +1,37 @@
+{
+  "id": "port-dink-smallwood",
+  "title": "Dink Smallwood",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "A native Switch port of the 1997 PC action RPG, built on the RTDink source with libnx and SDL2. The release zip extracts to switch/dink-smallwood on the SD card and launches from the homebrew menu; per the README the complete campaign runs at a stable 60 fps (30 fps configurable), with native MIDI music, a SafeSave system, quest log and achievements, in English and Brazilian Portuguese. Your own copy of the game is not needed for the freeware original. Added from catalogue issue 22. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dink-smallwood.webp",
+  "added": "2026-12-29",
+  "updated": "2026-09-24",
+  "source_links": [
+    "https://github.com/type0labs-dev/dink-smallwood-switch"
+  ],
+  "author": "type0labs-dev (dink-smallwood-switch)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.3.2, 24 Sep 2026, Early; the release ships DinkSmallwoodHD-Switch-PTBR-v0.3.2.zip with the NRO inside",
+  "first_release": "2026-09-24",
+  "latest_release": "2026-09-24",
+  "stars": 1,
+  "port": {
+    "pid": "p00903",
+    "repo": "type0labs-dev/dink-smallwood-switch",
+    "url": "https://github.com/type0labs-dev/dink-smallwood-switch",
+    "host": "github",
+    "author": "type0labs-dev",
+    "version": "v0.3.2",
+    "released": "2026-09-24",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Early v0.3.2 ships a prebuilt NRO; the README documents the complete 1997 campaign at a stable 60 or 30 fps with no reported booting problems"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-prey",
+  "title": "Prey",
+  "group": "Take-Two",
+  "console": "pc",
+  "original": "PC, 2006",
+  "genre": "Shooter",
+  "description": "Native Switch port of Prey (2006), Human Head's portal and gravity FPS, built on OpenPrey, the open reimplementation of its id Tech 4 engine. It needs your own PC copy of the game; no game files are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prey.webp",
+  "added": "2026-12-13",
+  "updated": "2026-10-03",
+  "source_links": [
+    "https://github.com/hazevauks/openpreyswitch",
+    "https://github.com/hazevauks/PreyNX"
+  ],
+  "author": "hazevauks (openpreyswitch)",
+  "status_full": "Early",
+  "method": "Source port · OpenPrey",
+  "switch_release": "v0.1.0, 1 Oct 2026, release ships openPREY-switch-0.1.0.zip",
+  "first_release": "2026-09-27",
+  "latest_release": "2026-10-01",
+  "stars": 8,
+  "port": {
+    "pid": "p00766",
+    "repo": "hazevauks/openpreyswitch",
+    "url": "https://github.com/hazevauks/openpreyswitch",
+    "host": "github",
+    "author": "hazevauks",
+    "version": "v0.1.0",
+    "released": "2026-10-01",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "campaign played on real hardware from the start through several chapters at a 30 fps cap"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/openpreyswitch",
+    "nro_name": "openpreyswitch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (hazevauks/openpreyswitch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

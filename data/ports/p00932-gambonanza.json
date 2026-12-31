@@ -1,0 +1,53 @@
+{
+  "id": "port-gambonanza",
+  "title": "Gambonanza",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2025",
+  "genre": "Strategy",
+  "playable": true,
+  "description": "Android loader for the chess roguelike Gambonanza. Your own APK of the game is required. Per its README the game is fully playable at 60 fps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gambonanza.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/lucarchives/Gambonanza-NX"
+  ],
+  "author": "lucarchives (Gambonanza-NX)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.1.6, 13 Dec 2026, release ships Gambonanza-NX-1.1.6.zip",
+  "first_release": "2026-12-13",
+  "latest_release": "2026-12-13",
+  "stars": 5,
+  "port": {
+    "pid": "p00932",
+    "repo": "lucarchives/Gambonanza-NX",
+    "url": "https://github.com/lucarchives/Gambonanza-NX",
+    "host": "github",
+    "author": "lucarchives",
+    "version": "v1.1.6",
+    "released": "2026-12-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.6, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gambonanza",
+    "nro_name": "Gambonanza-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (lucarchives/Gambonanza-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/lucarchives/Gambonanza-NX). Folder corrected sdmc:/switch/Gambonanza-NX -> sdmc:/switch/gambonanza."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

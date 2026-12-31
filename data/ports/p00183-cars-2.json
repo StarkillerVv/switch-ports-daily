@@ -1,0 +1,47 @@
+{
+  "id": "port-cars-2",
+  "title": "Cars 2",
+  "group": "Disney / LucasArts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Racing",
+  "description": "Static recompilation of the Xbox 360 version with ReXGlue and the renut ultimate base renderer. The README status table (19 Dec 2026) states the Switch NRO builds, the game boots, plays the intro movies and opening cutscene and reaches the title screen, but the title 3D scene renders black and the title runs at about 2 fps. No public build yet, so the label is WIP. Found by the porter watch. Same-run sibling check: no other Switch port of Cars 2 found.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cars-2.webp",
+  "added": "2026-12-19",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/Bizzerowasnotavailable/cars2-nx"
+  ],
+  "author": "Bizzerowasnotavailable (cars2-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "WIP, no public release yet; buildable source with Switch build tooling",
+  "first_release": "2026-12-14",
+  "stars": 6,
+  "port": {
+    "pid": "p00183",
+    "repo": "Bizzerowasnotavailable/cars2-nx",
+    "url": "https://github.com/Bizzerowasnotavailable/cars2-nx",
+    "host": "github",
+    "author": "Bizzerowasnotavailable",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Evidence is thin for Switch hardware: the README status table (25 Dec 2026) reports the game playable only in the Eden emulator on PC (tutorial and a race), explicitly not yet tested on a Switch, with no release."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cars2-nx",
+    "nro_name": "cars2-nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Bizzerowasnotavailable/cars2-nx). NRO name corrected None -> cars2-nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

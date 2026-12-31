@@ -1,0 +1,46 @@
+{
+  "id": "port-shattered-pixel-dungeon",
+  "title": "Shattered Pixel Dungeon",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "RPG",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shattered-pixel-dungeon.webp",
+  "updated": "2025-01-13",
+  "source_links": [
+    "https://github.com/SwitchGDX/shattered-pixel-dungeon-switchgdx"
+  ],
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "first_release": "2023-01-13",
+  "latest_release": "2023-01-17",
+  "stars": 10,
+  "port": {
+    "pid": "p01026",
+    "repo": "SwitchGDX/shattered-pixel-dungeon-switchgdx",
+    "url": "https://github.com/SwitchGDX/shattered-pixel-dungeon-switchgdx",
+    "host": "github",
+    "author": "SwitchGDX",
+    "version": "v1.4.3",
+    "released": "2023-01-17",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/shattered-pixel-dungeon-switchgdx",
+    "nro_name": "shattered-pixel-dungeon.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (SwitchGDX/shattered-pixel-dungeon-switchgdx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

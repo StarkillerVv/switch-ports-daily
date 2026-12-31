@@ -1,0 +1,31 @@
+{
+  "id": "port-silent-hill-4",
+  "title": "Silent Hill 4",
+  "group": "Konami",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-silent-hill-4.webp",
+  "updated": "2026-10-22",
+  "source_links": [
+    "https://github.com/72ak/sh4-nx",
+    "https://github.com/cutarev/sh4-nx"
+  ],
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "v0.1, 12 Oct 2026, ships sh4-nx.nro",
+  "first_release": "2026-10-12",
+  "latest_release": "2026-10-12",
+  "stars": 24,
+  "port": {
+    "pid": "p00330",
+    "repo": "cutarev/sh4-nx",
+    "url": "https://github.com/cutarev/sh4-nx",
+    "host": "github",
+    "author": "cutarev",
+    "version": "v0.01",
+    "released": "2026-10-22",
+    "asset_hint": "sh4-nx.nro"
+  }
+}

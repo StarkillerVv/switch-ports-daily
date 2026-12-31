@@ -1,0 +1,32 @@
+{
+  "id": "port-one-night-at-flumptys-3",
+  "title": "One Night at Flumpty's 3",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2021",
+  "genre": "Horror",
+  "description": "Part of a single Android loader project covering the three One Night at Flumpty's games, each from your own APK, with one home menu icon and a game picker. Per the README the project is a work in progress and nothing runs yet, so this entry tracks the loader for this game until a build plays. The repo also builds through GitHub Actions. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-one-night-at-flumptys-3.webp",
+  "added": "2026-12-29",
+  "updated": "2026-11-01",
+  "source_links": [
+    "https://github.com/hazevauks/onaftrilogy_nx"
+  ],
+  "author": "hazevauks (onaftrilogy_nx)",
+  "status_full": "WIP",
+  "method": "Android loader",
+  "switch_release": "No releases yet, 1 Nov 2026, WIP, Build it yourself; one launcher repo covers the three games on the android32 runtime, this game is Android v1.1.3",
+  "stars": 1,
+  "port": {
+    "pid": "p00991",
+    "repo": "hazevauks/onaftrilogy_nx",
+    "url": "https://github.com/hazevauks/onaftrilogy_nx",
+    "host": "github",
+    "author": "hazevauks",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "WIP Android loader bundle; the README says nothing runs yet, no release and no playability evidence"
+  }
+}

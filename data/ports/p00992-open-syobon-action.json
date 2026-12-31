@@ -1,0 +1,50 @@
+{
+  "id": "port-open-syobon-action",
+  "title": "Open Syobon Action",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (freeware), 2007",
+  "genre": "Platformer",
+  "description": "Switch port of the freeware troll platformer also known as Cat Mario.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-open-syobon-action.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-07",
+  "source_links": [
+    "https://github.com/doggywatty/OpenSyobonNX"
+  ],
+  "author": "doggywatty (OpenSyobonNX)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v1.0.2, 7 Dec 2026, release ships OpenSyobonNX-1.0.2.zip",
+  "first_release": "2026-12-06",
+  "latest_release": "2026-12-07",
+  "stars": 2,
+  "port": {
+    "pid": "p00992",
+    "repo": "doggywatty/OpenSyobonNX",
+    "url": "https://github.com/doggywatty/OpenSyobonNX",
+    "host": "github",
+    "author": "doggywatty",
+    "version": "v1.0.2",
+    "released": "2026-12-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenSyobonNX",
+    "nro_name": "OpenSyobonNX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (doggywatty/OpenSyobonNX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

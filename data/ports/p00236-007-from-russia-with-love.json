@@ -1,0 +1,36 @@
+{
+  "id": "port-007-from-russia-with-love",
+  "title": "James Bond 007: From Russia with Love",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "description": "An ahead-of-time recompilation of the Xbox version of 007: From Russia with Love to C++, with an OpenGL renderer, built on hk21x’s PC port work. The author badges the project “early, playable”, and a screenshot caption cites the full 30 FPS in the opening mission. No ready-made NRO ships by design; you build it from your own Xbox copy. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-007-from-russia-with-love.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/thcolin/frwl-nx"
+  ],
+  "author": "thcolin (frwl-nx)",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "Early, Build it yourself; no releases, build from your own Xbox copy",
+  "first_release": "2026-12-23",
+  "stars": 2,
+  "port": {
+    "pid": "p00236",
+    "repo": "thcolin/frwl-nx",
+    "url": "https://github.com/thcolin/frwl-nx",
+    "host": "github",
+    "author": "thcolin",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays well, first mission finished, missions run at full 30 FPS"
+  }
+}

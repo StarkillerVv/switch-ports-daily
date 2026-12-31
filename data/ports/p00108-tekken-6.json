@@ -1,0 +1,81 @@
+{
+  "id": "port-tekken-6",
+  "title": "Tekken 6",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360, 2009",
+  "genre": "Fighting",
+  "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). A web installer builds the package from your own European Xbox 360 disc.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tekken-6.webp",
+  "added": "2026-11-29",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/xsaja/tekken6-nx"
+  ],
+  "author": "xsaja (tekken6-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v2.1.0, 25 Dec 2026, release ships tekken6-nx.nro",
+  "first_release": "2026-11-27",
+  "latest_release": "2026-12-25",
+  "stars": 32,
+  "port": {
+    "pid": "p00108",
+    "repo": "xsaja/tekken6-nx",
+    "url": "https://github.com/xsaja/tekken6-nx",
+    "host": "github",
+    "author": "xsaja",
+    "version": "v2.1.0",
+    "released": "2026-12-25",
+    "is_main": true,
+    "asset_hint": "tekken6-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tekken6-nx",
+    "nro_name": "tekken6-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xsaja/tekken6-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xsaja/tekken6-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Tekken 6 (USA, Europe) (En,Ja,Fr,De,Es,It,Ko,Ru) (Rev 1).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

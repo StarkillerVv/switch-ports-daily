@@ -1,0 +1,80 @@
+{
+  "id": "port-buffy-the-vampire-slayer",
+  "title": "Buffy the Vampire Slayer",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Action",
+  "description": "Early. GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-buffy-the-vampire-slayer.webp",
+  "added": "2026-11-15",
+  "updated": "2026-10-21",
+  "source_links": [
+    "https://github.com/FOTLabs/buffy-nx"
+  ],
+  "author": "FOTLabs",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1, 21 Oct 2026",
+  "first_release": "2026-10-19",
+  "latest_release": "2026-10-21",
+  "stars": 2,
+  "port": {
+    "pid": "p00203",
+    "repo": "FOTLabs/buffy-nx",
+    "url": "https://github.com/FOTLabs/buffy-nx",
+    "host": "github",
+    "author": "FOTLabs",
+    "version": "v1.0.1",
+    "released": "2026-10-21",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/buffyx",
+    "nro_name": "buffy_recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FOTLabs/buffy-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FOTLabs/buffy-nx). Folder corrected sdmc:/switch/buffy-nx -> sdmc:/switch/buffyx."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Buffy the Vampire Slayer (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

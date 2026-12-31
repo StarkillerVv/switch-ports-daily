@@ -1,0 +1,76 @@
+{
+  "id": "port-n-plus",
+  "title": "N+",
+  "group": "Atari",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA), 2008",
+  "genre": "Platformer",
+  "description": "A released port of the Metanet ninja platformer with three public releases shipping the NRO (0.1.0 on 7 Dec, 0.1.1 on 11 Dec, 0.1.3 on 12 Dec 2026).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n-plus.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/JediSolar1/N_PLUS-NX",
+    "https://github.com/slicey64/nplus-nx"
+  ],
+  "author": "JediSolar1 (N_PLUS-NX)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "release-0.1.3, 12 Dec 2026, release ships nplus-nx.nro",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-12",
+  "stars": 4,
+  "port": {
+    "pid": "p00069",
+    "repo": "JediSolar1/N_PLUS-NX",
+    "url": "https://github.com/JediSolar1/N_PLUS-NX",
+    "host": "github",
+    "author": "JediSolar1",
+    "version": "v0.1.3",
+    "released": "2026-12-12",
+    "is_main": true,
+    "asset_hint": "nplus-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "gameplay tested on a physical Switch docked and handheld at about 59.5 to 59.9 fps"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nplus-nx",
+    "nro_name": "nplus-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (slicey64/nplus-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/JediSolar1/N_PLUS-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

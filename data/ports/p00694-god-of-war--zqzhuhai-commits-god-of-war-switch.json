@@ -1,0 +1,35 @@
+{
+  "id": "port-god-of-war",
+  "title": "God of War",
+  "group": "Sony / PlayStation",
+  "console": "vita ps2",
+  "original": "PS Vita, 2014 (orig. PS2, 2005)",
+  "genre": "Action",
+  "playable": true,
+  "description": "The PS Vita executables statically recompiled via vitaRT, libnx + Vulkan (NVK), with one launcher NRO for both games. 30 FPS at stock CPU clocks measured on real hardware (handheld) per its README. The full NRO set is generated from your own PS Vita God of War Collection copy (PCSA00126 USA + work.bin). GitHub scrub find, in none of SwitchPorts, GameBrew or AllRecomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-god-of-war.webp",
+  "added": "2026-11-16",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/gerisson1996/gow-collection-nx",
+    "https://github.com/zqzhuhai-commits/God-Of-War-Switch"
+  ],
+  "author": "gerisson1996 (gow-collection-nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · vitaRT",
+  "switch_release": "1.4, 23 Nov 2026, release ships gow-nx.zip",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-23",
+  "stars": 98,
+  "port": {
+    "pid": "p00694",
+    "repo": "zqzhuhai-commits/God-Of-War-Switch",
+    "url": "https://github.com/zqzhuhai-commits/God-Of-War-Switch",
+    "host": "github",
+    "author": "zqzhuhai-commits",
+    "version": "v1.2",
+    "released": "2026-11-16",
+    "asset_hint": "gow.nro"
+  }
+}

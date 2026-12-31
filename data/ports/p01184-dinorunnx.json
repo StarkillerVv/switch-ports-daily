@@ -1,0 +1,37 @@
+{
+  "id": "port-dinorunnx",
+  "title": "DinoRunNX",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "Web (Chromium)",
+  "genre": "Platformer",
+  "description": "Port of the Chromium “No Internet Dino” game; GitHub releases plus a GameBrew-hosted download.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dinorunnx.webp",
+  "added": "2026-12-15",
+  "updated": "2022-04-15",
+  "source_links": [
+    "https://github.com/HarryPeach/DinoRunNX"
+  ],
+  "author": "HarryPeach (DinoRunNX)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.2, 15 Apr 2022",
+  "first_release": "2019-05-02",
+  "latest_release": "2022-04-15",
+  "stars": 18,
+  "port": {
+    "pid": "p01184",
+    "repo": "HarryPeach/DinoRunNX",
+    "url": "https://github.com/HarryPeach/DinoRunNX",
+    "host": "github",
+    "author": "HarryPeach",
+    "version": "v1.2",
+    "released": "2022-04-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2, Released"
+  }
+}

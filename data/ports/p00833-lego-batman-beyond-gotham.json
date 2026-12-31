@@ -1,0 +1,51 @@
+{
+  "id": "port-lego-batman-beyond-gotham",
+  "title": "LEGO Batman: Beyond Gotham",
+  "group": "Warner Bros. Games",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "description": "A native ReXGlue static recompilation of the Xbox 360 game, a different port by another author: v0.1.0 (25 Dec 2026) ships a package with the prebuilt NRO; you extract your own Xbox 360 disc and run the package's shader tool once on a PC to make the game's shaders from your own files. Per its README the game plays on a real Switch at 30 fps in most places, dipping into the mid 20s in the heaviest scenes. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-batman-beyond-gotham.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/16bryxn/legobatman3-nx",
+    "https://github.com/NaGaa95/lbbg_nx"
+  ],
+  "author": "16bryxn (legobatman3-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "first_release": "2026-07-01",
+  "latest_release": "2026-12-25",
+  "stars": 24,
+  "port": {
+    "pid": "p00833",
+    "repo": "16bryxn/legobatman3-nx",
+    "url": "https://github.com/16bryxn/legobatman3-nx",
+    "host": "github",
+    "author": "16bryxn",
+    "version": "v0.1.0",
+    "released": "2026-12-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lbbg_nx",
+    "nro_name": "lbbg_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/lbbg_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/lbbg_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

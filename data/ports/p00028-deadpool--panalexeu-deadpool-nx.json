@@ -1,0 +1,32 @@
+{
+  "id": "port-deadpool",
+  "title": "Deadpool",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Action",
+  "description": "Targets 30 FPS at stock clocks per its README (720p handheld / 1080p docked). Needs your own Xbox 360 disc files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-deadpool.webp",
+  "added": "2026-11-19",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/BanhMi93P/deadpool-nx",
+    "https://github.com/panalexeu/deadpool-nx"
+  ],
+  "author": "BanhMi93P (deadpool-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue / reNut / deko3d",
+  "switch_release": "v1.0.4, 26 Dec 2026, release ships deadpool-nx-v1.0.4.zip (deadpool.nro)",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-12-26",
+  "stars": 53,
+  "port": {
+    "pid": "p00028",
+    "repo": "panalexeu/deadpool-nx",
+    "url": "https://github.com/panalexeu/deadpool-nx",
+    "host": "github",
+    "author": "panalexeu",
+    "label": "WIP",
+    "format": "build"
+  }
+}

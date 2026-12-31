@@ -1,0 +1,37 @@
+{
+  "id": "port-kirby-air-ride",
+  "title": "Kirby Air Ride",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube, 2003",
+  "genre": "Racing",
+  "description": "A native Switch port based on the Dragoon static recompilation project: PowerPC code converted locally to C and compiled for ARM64, with OpenGL and SDL3, by the author of the catalogued Shinobi port. Per the README, launch and smooth gameplay were observed on a physical Switch Lite; frame-rate measurements, full-game compatibility and local multiplayer are not yet comprehensively tested. Your own USA GameCube disc dump is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kirby-air-ride.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/dimadibil1337-a11y/KirbyAirRide-NX"
+  ],
+  "author": "dimadibil1337-a11y (KirbyAirRide-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.2, 26 Dec 2026, Early, Build it yourself; the release ships a build kit that builds the NRO from your own USA disc dump",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-26",
+  "stars": 1,
+  "port": {
+    "pid": "p00416",
+    "repo": "dimadibil1337-a11y/KirbyAirRide-NX",
+    "url": "https://github.com/dimadibil1337-a11y/KirbyAirRide-NX",
+    "host": "github",
+    "author": "dimadibil1337-a11y",
+    "version": "v0.1.2",
+    "released": "2026-12-26",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Smooth gameplay observed on a real Switch Lite, full game not yet tested"
+  }
+}

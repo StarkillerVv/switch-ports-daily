@@ -1,0 +1,82 @@
+{
+  "id": "port-call-of-duty-advanced-warfare",
+  "title": "Call of Duty: Advanced Warfare",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "Static recompilation (XenonRecomp). Campaign and multiplayer (TU17 and map packs) plus Exo Zombies. Needs your own game discs. Updated to v0.3.6 on 26 Dec 2026. The earlier v0.3.0 (28 Nov 2026) brought performance and stability: up to ~54.6 fps in the campaign's heaviest scene, and no more freezes on network stalls.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-advanced-warfare.webp",
+  "added": "2026-11-28",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/yassinsolim/aw-nx"
+  ],
+  "author": "yassinsolim (aw-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · XenonRecomp",
+  "switch_release": "v0.3.6, 26 Dec 2026, release ships aw-nx.nro",
+  "first_release": "2026-11-28",
+  "latest_release": "2026-12-26",
+  "stars": 19,
+  "port": {
+    "pid": "p00012",
+    "repo": "yassinsolim/aw-nx",
+    "url": "https://github.com/yassinsolim/aw-nx",
+    "host": "github",
+    "author": "yassinsolim",
+    "version": "v0.3.6",
+    "released": "2026-12-26",
+    "is_main": true,
+    "asset_hint": "aw-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays well, campaign runs at up to about 54 FPS in the heaviest scene"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/aw-nx",
+    "nro_name": "aw-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (yassinsolim/aw-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/yassinsolim/aw-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Call of Duty - Advanced Warfare (USA, Europe) (En,Fr,De,Es,It,Pl,Ru) (Game Disc).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

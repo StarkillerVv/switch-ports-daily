@@ -1,0 +1,48 @@
+{
+  "id": "port-hydro-thunder-hurricane",
+  "title": "Hydro Thunder Hurricane",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Racing",
+  "description": "Static recompilation of the Xbox 360 version (ReXGlue, deko3d renderer). The author does not distribute a compiled NRO, since it would contain game code; you build it yourself from your own Xbox 360 copy via Docker. The README reports menus and Lake Powell races playing on a Switch Lite on real hardware, locked at 30 fps in Quality mode at 720p.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hydro-thunder-hurricane.webp",
+  "added": "2026-12-16",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/falk/hydro-thunder-nx"
+  ],
+  "author": "falk (hydro-thunder-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "WIP, no releases yet; buildable source, build from your own Xbox 360 copy",
+  "first_release": "2026-12-16",
+  "stars": 2,
+  "port": {
+    "pid": "p00369",
+    "repo": "falk/hydro-thunder-nx",
+    "url": "https://github.com/falk/hydro-thunder-nx",
+    "host": "github",
+    "author": "falk",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "menus and races play on real hardware, Lake Powell averaged 54 fps on a Switch Lite"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/hydro-thunder-nx",
+    "nro_name": "hydro-thunder-nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/falk/hydro-thunder-nx). NRO name corrected None -> hydro-thunder-nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-tom-and-jerry-war-of-the-whiskers",
+  "title": "Tom and Jerry: War of the Whiskers",
+  "group": "Other publishers",
+  "console": "ps2",
+  "original": "PlayStation 2, 2002",
+  "genre": "Fighting",
+  "description": "Work in progress Switch port of the arena fighter Tom and Jerry: War of the Whiskers; the release ships a Switch controls package. Own copy of the game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tom-and-jerry-war-of-the-whiskers.webp",
+  "added": "2026-12-11",
+  "updated": "2026-11-02",
+  "source_links": [
+    "https://github.com/JohnJames29/WOTW-NX"
+  ],
+  "author": "JohnJames29 (WOTW-NX)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.94.1, 2 Nov 2026",
+  "first_release": "2026-10-06",
+  "latest_release": "2026-11-02",
+  "stars": 12,
+  "port": {
+    "pid": "p01346",
+    "repo": "JohnJames29/WOTW-NX",
+    "url": "https://github.com/JohnJames29/WOTW-NX",
+    "host": "github",
+    "author": "JohnJames29",
+    "version": "v0.94.1",
+    "released": "2026-11-02",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README calls it a complete and fully playable port at a stable 60 fps"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/WOTW-NX",
+    "nro_name": "wotw_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (JohnJames29/WOTW-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

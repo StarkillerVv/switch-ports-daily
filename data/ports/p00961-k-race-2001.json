@@ -1,0 +1,36 @@
+{
+  "id": "port-k-race-2001",
+  "title": "K-Race 2001",
+  "group": "Indie / Self-published",
+  "console": "arcade",
+  "original": "Arcade, 2001",
+  "genre": "Racing",
+  "description": "A remaster of the arcade horse racing game for PC, Switch, Android and iOS, in Vietnamese and English editions, built on an accurate C11 arcade hardware core. The Switch edition is a prebuilt NRO, listed as v1.1.2 in the repo release table. The cover image is a gameplay screenshot from the repo. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-k-race-2001.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/Bonanno1234/K-Race-2001-Remastered"
+  ],
+  "author": "Bonanno1234 (K-Race-2001-Remastered)",
+  "status_full": "Playable",
+  "method": "Remake",
+  "switch_release": "1.0, 27 Dec 2026, Playable; the release ships K-Race_2001_English_NX.nro and the Vietnamese NRO",
+  "first_release": "2026-12-27",
+  "latest_release": "2026-12-27",
+  "stars": 1,
+  "port": {
+    "pid": "p00961",
+    "repo": "Bonanno1234/K-Race-2001-Remastered",
+    "url": "https://github.com/Bonanno1234/K-Race-2001-Remastered",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "1.0",
+    "released": "2026-12-27",
+    "is_main": true,
+    "asset_hint": "K-Race_2001_English_NX.nro"
+  },
+  "files": {
+    "hub_note": "Release ships a prebuilt Switch NRO (Switch v1.1.2 in the repo release table); no playability report yet"
+  }
+}

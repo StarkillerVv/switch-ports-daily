@@ -1,0 +1,52 @@
+{
+  "id": "port-far-cry-android",
+  "title": "Far Cry (Android)",
+  "group": "Ubisoft",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "description": "The catalogue labels it under Android 64; technique as listed there.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-far-cry-android.webp",
+  "updated": "2026-09-27",
+  "source_links": [
+    "https://github.com/artslay/NearChuckle_nx"
+  ],
+  "author": "artslay (NearChuckle_nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader · 64-bit",
+  "switch_release": "v1.0.1, 27 Sep 2026",
+  "first_release": "2026-09-26",
+  "latest_release": "2026-09-27",
+  "stars": 18,
+  "port": {
+    "pid": "p00796",
+    "repo": "artslay/NearChuckle_nx",
+    "url": "https://github.com/artslay/NearChuckle_nx",
+    "host": "github",
+    "author": "artslay",
+    "version": "v1.0.1",
+    "released": "2026-09-27",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/NearChuckle_nx",
+    "nro_name": "NearChuckle_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (artslay/NearChuckle_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/artslay/NearChuckle_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-six-guns",
+  "title": "Six Guns",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android (Gameloft)",
+  "genre": "Shooter",
+  "genre2": "Open World",
+  "description": "An Android-engine loader for Gameloft's western open-world shooter, with controller support, adapted menus, LAN multiplayer and mods, plus a Windows and macOS SD Builder. Needs your own game files, no game files are included. Released in November and found by this run's GitHub scrub. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-six-guns.webp",
+  "added": "2026-12-23",
+  "updated": "2026-11-18",
+  "source_links": [
+    "https://github.com/jorgechavezxyz/SixGuns-NX"
+  ],
+  "author": "jorgechavezxyz (SixGuns-NX)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.4-preview, 18 Nov 2026, Early (prerelease); release ships sixguns.nro",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-11-18",
+  "stars": 1,
+  "port": {
+    "pid": "p01329",
+    "repo": "jorgechavezxyz/SixGuns-NX",
+    "url": "https://github.com/jorgechavezxyz/SixGuns-NX",
+    "host": "github",
+    "author": "jorgechavezxyz",
+    "version": "v0.1.4-preview",
+    "released": "2026-11-18",
+    "is_main": true,
+    "asset_hint": "sixguns.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "full single player campaign with complete controller support and a 60 FPS target"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SixGuns-NX",
+    "nro_name": "sixguns.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

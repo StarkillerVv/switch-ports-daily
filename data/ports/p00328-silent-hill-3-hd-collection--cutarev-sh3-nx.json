@@ -1,0 +1,33 @@
+{
+  "id": "port-silent-hill-3-hd-collection",
+  "title": "Silent Hill 3 (HD Collection)",
+  "group": "Konami",
+  "console": "xbox360 pc",
+  "original": "Xbox 360",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "description": "Xbox 360 HD Collection line.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-silent-hill-3-hd-collection.webp",
+  "updated": "2026-10-30",
+  "source_links": [
+    "https://github.com/gerisson1996/SILENT-HILL-HD-COLLECTION-NX",
+    "https://github.com/cutarev/sh3-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0, 30 Oct 2026, ships sh3.nro",
+  "first_release": "2026-10-30",
+  "latest_release": "2026-10-30",
+  "stars": 56,
+  "port": {
+    "pid": "p00328",
+    "repo": "cutarev/sh3-nx",
+    "url": "https://github.com/cutarev/sh3-nx",
+    "host": "github",
+    "author": "cutarev",
+    "version": "v0.06",
+    "label": "Early",
+    "released": "2026-10-22"
+  }
+}

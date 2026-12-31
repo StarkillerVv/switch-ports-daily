@@ -1,0 +1,34 @@
+{
+  "id": "port-descent-ii",
+  "title": "Descent II",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "DXX Switch / DXX-Rebirth; Thorhax Modern builds.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-descent-ii.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/dimag0g/dxx-rebirth",
+    "https://github.com/Thorhax/Descent2-NX-Modern",
+    "https://github.com/ClusterM/dxx-rebirth-switch"
+  ],
+  "author": "multiple",
+  "status_full": "Released",
+  "method": "Source port · DXX",
+  "switch_release": "2018–2026",
+  "first_release": "2020-12-16",
+  "latest_release": "2026-12-26",
+  "stars": 15,
+  "port": {
+    "pid": "p01174",
+    "repo": "Thorhax/Descent2-NX-Modern",
+    "url": "https://github.com/Thorhax/Descent2-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v0.58.6-nx",
+    "label": "Early",
+    "released": "2026-09-09"
+  }
+}

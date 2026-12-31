@@ -1,0 +1,80 @@
+{
+  "id": "port-spider-man-2",
+  "title": "Spider-Man 2",
+  "group": "Activision",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Marked playable in its README. The release zip ships the port locked, unlock it with your own Xbox disc's default.xbe via its installer page.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spider-man-2.webp",
+  "added": "2026-11-19",
+  "updated": "2026-12-05",
+  "source_links": [
+    "https://github.com/SantiBros/SpiderMan2-2004-NX"
+  ],
+  "author": "SantiBros (SpiderMan2-2004-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.1, 5 Dec 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-12-05",
+  "stars": 25,
+  "port": {
+    "pid": "p00048",
+    "repo": "SantiBros/SpiderMan2-2004-NX",
+    "url": "https://github.com/SantiBros/SpiderMan2-2004-NX",
+    "host": "github",
+    "author": "SantiBros",
+    "version": "v0.5.1",
+    "released": "2026-12-05",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "marked playable and played smoothly on a Switch Lite in handheld mode"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SpiderMan2Xbox",
+    "nro_name": "SpiderMan2-2004-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (SantiBros/SpiderMan2-2004-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/SantiBros/SpiderMan2-2004-NX). Folder corrected sdmc:/switch/SpiderMan2-2004-NX -> sdmc:/switch/SpiderMan2Xbox."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Spider-Man 2 (World).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

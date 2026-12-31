@@ -1,0 +1,52 @@
+{
+  "id": "port-teen-titans-go-figure",
+  "title": "Teen Titans GO Figure!",
+  "group": "Warner Bros. Games",
+  "console": "android",
+  "original": "Android, 2018",
+  "genre": "RPG",
+  "description": "Early Switch loader for Teen Titans GO Figure!, the sequel to Teeny Titans. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-teen-titans-go-figure.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-31",
+  "source_links": [
+    "https://github.com/iqbalriz/teenyfigure_nx"
+  ],
+  "author": "iqbalriz (teenyfigure_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 31 Oct 2026",
+  "first_release": "2026-10-31",
+  "latest_release": "2026-10-31",
+  "stars": 4,
+  "port": {
+    "pid": "p00848",
+    "repo": "iqbalriz/teenyfigure_nx",
+    "url": "https://github.com/iqbalriz/teenyfigure_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-10-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "native release with full controller play, movies, music and saves on the SD card"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/teenyfigure_nx",
+    "nro_name": "teenyfigure_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/teenyfigure_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/teenyfigure_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

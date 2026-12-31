@@ -1,0 +1,49 @@
+{
+  "id": "port-hexic-hd",
+  "title": "Hexic HD",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA)",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hexic-hd.webp",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/hexichd-nx"
+  ],
+  "author": "ChanseyIsTheBest",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 4 Nov 2026",
+  "first_release": "2026-11-04",
+  "latest_release": "2026-11-04",
+  "stars": 4,
+  "port": {
+    "pid": "p00368",
+    "repo": "ChanseyIsTheBest/hexichd-nx",
+    "url": "https://github.com/ChanseyIsTheBest/hexichd-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-11-04",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/hexichd-nx",
+    "nro_name": "hexichd-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/hexichd-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

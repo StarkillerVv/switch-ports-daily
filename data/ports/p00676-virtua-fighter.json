@@ -1,0 +1,35 @@
+{
+  "id": "port-virtua-fighter",
+  "title": "Virtua Fighter",
+  "group": "Sega",
+  "console": "arcade",
+  "original": "Arcade, 1993",
+  "genre": "Fighting",
+  "description": "A Switch port of Virtua Fighter Recomp: the original SEGA Model 1 arcade game’s own V60 code, recompiled to native ARM64 code with devkitPro, libnx and SDL2. The full arcade game is here, with widescreen and 4:3 modes, scanline and CRT filters, an in-game menu for display, sound and arcade settings, saved rankings and two-player support. Nothing from SEGA is included: you build the NRO on your PC from your own MAME vf set. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-virtua-fighter.webp",
+  "added": "2026-12-24",
+  "updated": "2026-10-19",
+  "source_links": [
+    "https://github.com/toniisound/vf1-recomp-nx"
+  ],
+  "author": "toniisound (vf1-recomp-nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "Playable, Build it yourself; no releases, the game code is recompiled from your own MAME vf.zip on your PC into the Switch NRO",
+  "first_release": "2026-10-15",
+  "stars": 3,
+  "port": {
+    "pid": "p00676",
+    "repo": "toniisound/vf1-recomp-nx",
+    "url": "https://github.com/toniisound/vf1-recomp-nx",
+    "host": "github",
+    "author": "toniisound",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable"
+  }
+}

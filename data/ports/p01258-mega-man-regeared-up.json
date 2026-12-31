@@ -1,0 +1,53 @@
+{
+  "id": "port-mega-man-regeared-up",
+  "title": "Mega Man Regeared Up",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Game Gear, 1995",
+  "genre": "Platformer",
+  "description": "Android loader for Mega Man Regeared Up, the Restart Team's modern re-release of the 1995 Game Gear Mega Man. The release ships only the loader (megamangg_nx.nro); you supply the Restart Team Modern Devices APK plus your own 512 KiB Mega Man (USA) Game Gear ROM. Submitted to SwitchPorts by its author and verified against its own repo.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mega-man-regeared-up.webp",
+  "added": "2026-12-17",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/slashieeee/megamangg_nx"
+  ],
+  "author": "slashieeee (megamangg_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.3.4, 16 Dec 2026, Early; the release ships megamangg_nx.nro",
+  "first_release": "2026-12-16",
+  "latest_release": "2026-12-16",
+  "stars": 5,
+  "port": {
+    "pid": "p01258",
+    "repo": "slashieeee/megamangg_nx",
+    "url": "https://github.com/slashieeee/megamangg_nx",
+    "host": "github",
+    "author": "slashieeee",
+    "version": "v0.3.4",
+    "released": "2026-12-16",
+    "is_main": true,
+    "asset_hint": "megamangg_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early loader: v0.3.4 (16 Dec 2026) ships megamangg_nx.nro, and the README marks local 2-player co-op as tested and working on hardware."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/megamangg",
+    "nro_name": "megamangg_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/slashieeee/megamangg_nx). Folder corrected sdmc:/switch/megamangg_nx -> sdmc:/switch/megamangg."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

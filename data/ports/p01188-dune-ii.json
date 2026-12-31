@@ -1,0 +1,48 @@
+{
+  "id": "port-dune-ii",
+  "title": "Dune II",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1992",
+  "genre": "Strategy",
+  "multiplayer": "lan",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dune-ii.webp",
+  "updated": "2025-11-09",
+  "source_links": [
+    "https://github.com/carstene1ns/dunelegacy"
+  ],
+  "author": "carstene1ns",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Dune Legacy (enhanced reimplementation)",
+  "switch_release": "2025 build, 7 Nov 2025",
+  "first_release": "2025-11-06",
+  "stars": 3,
+  "port": {
+    "pid": "p01188",
+    "repo": "carstene1ns/dunelegacy",
+    "url": "https://github.com/carstene1ns/dunelegacy",
+    "host": "github",
+    "author": "carstene1ns",
+    "released": "2025-11-07",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dunelegacy",
+    "nro_name": "dunelegacy.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (carstene1ns/dunelegacy)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

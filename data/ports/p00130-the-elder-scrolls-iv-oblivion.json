@@ -1,0 +1,54 @@
+{
+  "id": "port-the-elder-scrolls-iv-oblivion",
+  "title": "The Elder Scrolls IV: Oblivion",
+  "group": "Bethesda / id Software",
+  "console": "xbox360",
+  "original": "Xbox 360, 2006",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). The installer builds the port on your PC from your own original single-disc Xbox 360 copy (title ID 425307D1).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-elder-scrolls-iv-oblivion.webp",
+  "added": "2026-12-03",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/nxoblivion/NXOblivion",
+    "https://github.com/jorgespfear/NoXblivion",
+    "https://github.com/new-coke/viblivion"
+  ],
+  "author": "nxoblivion (NXOblivion)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1.23, 20 Nov 2026",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-20",
+  "stars": 136,
+  "port": {
+    "pid": "p00130",
+    "repo": "nxoblivion/NXOblivion",
+    "url": "https://github.com/nxoblivion/NXOblivion",
+    "host": "github",
+    "author": "nxoblivion",
+    "version": "v0.1.23",
+    "released": "2026-11-20",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "tested on a real Switch and very playable, about 45 fps outdoors and 25 to 35 fps in cities"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/NXOblivion",
+    "nro_name": "nxoblivion.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (nxoblivion/NXOblivion)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

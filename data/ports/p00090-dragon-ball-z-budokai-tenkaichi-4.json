@@ -1,0 +1,44 @@
+{
+  "id": "port-dragon-ball-z-budokai-tenkaichi-4",
+  "title": "Dragon Ball Z: Budokai Tenkaichi 4",
+  "group": "Bandai Namco",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Fighting",
+  "description": "Needs your own compatible game, no game data included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-budokai-tenkaichi-4.webp",
+  "added": "2026-11-23",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/Tenkaichi4-NX"
+  ],
+  "author": "alexyt2021es (Tenkaichi4-NX)",
+  "status_full": "Released",
+  "method": "Port",
+  "switch_release": "B14 Rev2, GitLab release",
+  "first_release": "2026-11-20",
+  "port": {
+    "pid": "p00090",
+    "url": "https://gitlab.com/alexyt2021es/Tenkaichi4-NX",
+    "host": "gitlab",
+    "author": "alexyt2021es",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dragon_ball_z_budokai_tenkaichi_4",
+    "nro_name": "dragon_ball_z_budokai_tenkaichi_4.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://gitlab.com/alexyt2021es/Tenkaichi4-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

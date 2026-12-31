@@ -1,0 +1,52 @@
+{
+  "id": "port-heroes-lore-2-the-knight-of-frozen-sea",
+  "title": "Heroes Lore 2: The Knight of Frozen Sea",
+  "group": "Other publishers",
+  "console": "mobile",
+  "original": "Mobile",
+  "genre": "RPG",
+  "description": "Static recompilation of the mobile action RPG. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-lore-2-the-knight-of-frozen-sea.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp"
+  ],
+  "author": "davidkalil10 (Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2.19, 17 Dec 2026, release ships heroes_lore_2.nro",
+  "first_release": "2026-10-12",
+  "latest_release": "2026-12-17",
+  "stars": 9,
+  "port": {
+    "pid": "p01226",
+    "repo": "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+    "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+    "host": "github",
+    "author": "davidkalil10",
+    "version": "v0.2.19",
+    "released": "2026-12-17",
+    "is_main": true,
+    "asset_hint": "heroes_lore_2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "full game recompiled with controls and saves, Switch NRO ships in releases"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+    "nro_name": "heroes_lore_2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

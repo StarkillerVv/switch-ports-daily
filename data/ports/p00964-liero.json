@@ -1,0 +1,25 @@
+{
+  "id": "port-liero",
+  "title": "Liero",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Action",
+  "description": "OpenLiero port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-liero.webp",
+  "source_links": [
+    "https://github.com/keeganatorr/wiiero-switch"
+  ],
+  "status_full": "Early",
+  "method": "Classic-era port",
+  "stars": 5,
+  "port": {
+    "pid": "p00964",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Release 0.9 (2018-05-31) ships wiiero.zip with full two-player controls and screenshots; only the sound is noted broken."
+  }
+}

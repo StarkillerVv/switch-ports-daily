@@ -1,0 +1,74 @@
+{
+  "id": "port-torchlight",
+  "title": "Torchlight",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA)",
+  "genre": "RPG",
+  "genre2": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-torchlight.webp",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/liartes/torchlight-nx",
+    "https://github.com/GreenSwampDweller/torchlight-rekindled"
+  ],
+  "author": "liartes",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.7, 23 Dec 2026",
+  "first_release": "2026-10-03",
+  "latest_release": "2026-12-23",
+  "stars": 8,
+  "port": {
+    "pid": "p00382",
+    "repo": "liartes/torchlight-nx",
+    "url": "https://github.com/liartes/torchlight-nx",
+    "host": "github",
+    "author": "liartes",
+    "version": "v1.0.7",
+    "released": "2026-12-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.7, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/torchlight",
+    "nro_name": "torchlight-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (liartes/torchlight-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/liartes/torchlight-nx). Folder corrected sdmc:/switch/torchlight-nx -> sdmc:/switch/torchlight."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

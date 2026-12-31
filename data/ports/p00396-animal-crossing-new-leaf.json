@@ -1,0 +1,36 @@
+{
+  "id": "port-animal-crossing-new-leaf",
+  "title": "Animal Crossing: New Leaf",
+  "group": "Nintendo",
+  "console": "3ds",
+  "original": "Nintendo 3DS, 2012",
+  "genre": "Simulation",
+  "description": "A native recompilation of the Nintendo 3DS game, documented in Portuguese. The author reports it tested on a real Switch, docked at 1080p and handheld at 720p, and calls this first version v0.1, which may have errors. Your own copy of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-animal-crossing-new-leaf.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/defaultdotcfg/FallenLeaf"
+  ],
+  "author": "defaultdotcfg (FallenLeaf)",
+  "status_full": "Early",
+  "method": "Native recompilation",
+  "switch_release": "v0.4.0, 29 Dec 2026, Early, Installer; the first release ships a single FallenLeaf.zip installer asset, no direct NRO, the installer builds your program from your own copy of the game (Welcome amiibo edition)",
+  "first_release": "2026-12-28",
+  "latest_release": "2026-12-28",
+  "stars": 6,
+  "port": {
+    "pid": "p00396",
+    "repo": "defaultdotcfg/FallenLeaf",
+    "url": "https://github.com/defaultdotcfg/FallenLeaf",
+    "host": "github",
+    "author": "defaultdotcfg",
+    "version": "v0.4.0",
+    "released": "2026-12-29",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "hub_note": "First release v0.1 ships a single FallenLeaf.zip installer asset, no direct NRO; the author reports testing on a real Switch docked and handheld and calls v0.1 a first version that may have errors"
+  }
+}

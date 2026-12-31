@@ -1,0 +1,46 @@
+{
+  "id": "port-mindustry",
+  "title": "Mindustry",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Strategy",
+  "genre2": "Simulation",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mindustry.webp",
+  "updated": "2025-03-02",
+  "source_links": [
+    "https://github.com/SwitchGDX/Mindustry-SwitchGDX",
+    "https://github.com/AlexanderR34/Mindustry-Switch"
+  ],
+  "author": "SwitchGDX",
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "first_release": "2024-11-20",
+  "latest_release": "2025-03-02",
+  "port": {
+    "pid": "p00977",
+    "repo": "SwitchGDX/Mindustry-SwitchGDX",
+    "url": "https://github.com/SwitchGDX/Mindustry-SwitchGDX",
+    "host": "github",
+    "author": "SwitchGDX",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Mindustry-SwitchGDX",
+    "nro_name": "Mindustry.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (SwitchGDX/Mindustry-SwitchGDX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

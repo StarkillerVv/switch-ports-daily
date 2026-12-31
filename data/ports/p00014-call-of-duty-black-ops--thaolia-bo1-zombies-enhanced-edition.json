@@ -1,0 +1,33 @@
+{
+  "id": "port-call-of-duty-black-ops",
+  "title": "Call of Duty: Black Ops",
+  "group": "Activision",
+  "console": "pc ps3 xbox360",
+  "original": "PC/PS3/Xbox 360, 2010, PC version used",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "playable": true,
+  "description": "OpenBLOPS-NX, source reconstruction for Windows PC & Nintendo Switch, in the same family as the Requiem NX port above (release signed HDErick, NaGa & TheGabr0). v1.0.0 “Full Release”, 16 Nov 2026 (supersedes the first public beta of 13 Nov 2026): the release notes say “Whole campaign should be completable now!”, campaign completable per the release notes; online multiplayer and online Zombies playable, including the DLC Zombies maps; local split-screen experimental. The v1.0.0 release also adds Switch 2 support, language support and SaltyNX support. v1.1.0, 21 Nov 2026 adds support for every game language in the Switch keyboard and better controller support in menus. Needs your own PC game files (plus the DLC files for DLC content).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops.webp",
+  "added": "2026-11-14",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/HDErick/OpenBLOPS-NX",
+    "https://github.com/Thaolia/bo1-zombies-enhanced-edition"
+  ],
+  "author": "HDErick & NaGaa95 (OpenBLOPS-NX)",
+  "status_full": "Released",
+  "method": "Source reconstruction",
+  "switch_release": "1.2.0, 23 Dec 2026",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-12-23",
+  "stars": 71,
+  "port": {
+    "pid": "p00014",
+    "repo": "Thaolia/bo1-zombies-enhanced-edition",
+    "url": "https://github.com/Thaolia/bo1-zombies-enhanced-edition",
+    "host": "github",
+    "author": "Thaolia",
+    "label": "Early"
+  }
+}

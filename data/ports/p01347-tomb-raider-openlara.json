@@ -1,0 +1,49 @@
+{
+  "id": "port-tomb-raider-openlara",
+  "title": "Tomb Raider (OpenLara)",
+  "group": "Other publishers",
+  "console": "ps1 saturn pc",
+  "original": "PS1/Saturn/PC, 1996",
+  "genre": "Adventure",
+  "description": "own files",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tomb-raider-openlara.webp",
+  "source_links": [
+    "https://github.com/XProger/OpenLara"
+  ],
+  "author": "XProger",
+  "status_full": "Released",
+  "method": "Engine reimplementation",
+  "switch_release": "8 Jan 2019",
+  "first_release": "2019-01-08",
+  "port": {
+    "pid": "p01347",
+    "repo": "XProger/OpenLara",
+    "url": "https://github.com/XProger/OpenLara",
+    "host": "github",
+    "author": "XProger",
+    "released": "2019-01-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenLara",
+    "nro_name": "OpenLara.nro",
+    "required_files": [
+      "sdmc:/switch/OpenLara/level/1/LEVEL1.PHD"
+    ],
+    "game_file_format": "single_named_file",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Copy Tomb Raider data files into sdmc:/switch/OpenLara/"
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

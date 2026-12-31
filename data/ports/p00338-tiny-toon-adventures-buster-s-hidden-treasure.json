@@ -1,0 +1,53 @@
+{
+  "id": "port-tiny-toon-adventures-buster-s-hidden-treasure",
+  "title": "Tiny Toon Adventures: Buster's Hidden Treasure",
+  "group": "Konami",
+  "console": "genesis",
+  "original": "Genesis / Mega Drive, 1993",
+  "genre": "Platformer",
+  "description": "release ships BustersHiddenTreasure_nx.nro; widescreen, music player, level select, cheats and achievements · own US ROM required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tiny-toon-adventures-buster-s-hidden-treasure.webp",
+  "added": "2026-11-18",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/simplePsyduck/BustersHiddenTreasure-NX"
+  ],
+  "author": "simplePsyduck",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0, 17 Nov 2026",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-17",
+  "stars": 2,
+  "port": {
+    "pid": "p00338",
+    "repo": "simplePsyduck/BustersHiddenTreasure-NX",
+    "url": "https://github.com/simplePsyduck/BustersHiddenTreasure-NX",
+    "host": "github",
+    "author": "simplePsyduck",
+    "version": "v1.0",
+    "released": "2026-11-17",
+    "is_main": true,
+    "asset_hint": "BustersHiddenTreasure_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/BustersHiddenTreasure-NX",
+    "nro_name": "BustersHiddenTreasure_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/BustersHiddenTreasure-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

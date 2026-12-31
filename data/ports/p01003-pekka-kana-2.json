@@ -1,0 +1,53 @@
+{
+  "id": "port-pekka-kana-2",
+  "title": "Pekka Kana 2",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2003 (Pistotron)",
+  "genre": "Platformer",
+  "description": "The 2003 freeware platformer from Pistotron, ported natively from the open-source pk2 code and tested on a real Switch.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pekka-kana-2.webp",
+  "added": "2026-12-09",
+  "updated": "2026-10-28",
+  "source_links": [
+    "https://github.com/biuspoly/pekka-kana-2-switch"
+  ],
+  "author": "biuspoly (pekka-kana-2-switch)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "v1.0, 28 Oct 2026, release ships pk2.nro plus resources",
+  "first_release": "2026-10-28",
+  "latest_release": "2026-10-28",
+  "stars": 2,
+  "port": {
+    "pid": "p01003",
+    "repo": "biuspoly/pekka-kana-2-switch",
+    "url": "https://github.com/biuspoly/pekka-kana-2-switch",
+    "host": "github",
+    "author": "biuspoly",
+    "version": "v1.0",
+    "released": "2026-10-28",
+    "is_main": true,
+    "asset_hint": "pk2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pk2",
+    "nro_name": "pk2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (biuspoly/pekka-kana-2-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/biuspoly/pekka-kana-2-switch). Folder corrected sdmc:/switch/pekka-kana-2-switch -> sdmc:/switch/pk2. NRO name corrected pekka-kana-2-switch.nro -> pk2.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

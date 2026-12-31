@@ -1,0 +1,31 @@
+{
+  "id": "port-plants-vs-zombies-2",
+  "title": "Plants vs. Zombies 2",
+  "group": "Electronic Arts",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "description": "Listed among the other major Android loaders.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-plants-vs-zombies-2.webp",
+  "updated": "2026-12-02",
+  "source_links": [
+    "https://github.com/xflipperkast/PVZ2_NX",
+    "https://github.com/xflipperkast/PVZ2RF_NX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android loader",
+  "switch_release": "v1.2.0, 26 Aug 2026",
+  "first_release": "2026-08-12",
+  "latest_release": "2026-08-26",
+  "stars": 32,
+  "port": {
+    "pid": "p00266",
+    "repo": "xflipperkast/PVZ2RF_NX",
+    "url": "https://github.com/xflipperkast/PVZ2RF_NX",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.2.2",
+    "released": "2026-12-02"
+  }
+}

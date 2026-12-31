@@ -1,0 +1,52 @@
+{
+  "id": "port-final-fantasy-xi",
+  "title": "Final Fantasy XI",
+  "group": "Square Enix",
+  "console": "pc",
+  "original": "PC",
+  "genre": "RPG",
+  "multiplayer": "online",
+  "description": "A Final Fantasy XI client for Switch, a fork of rubymatrix's xi-on-anything. It plays on private LandSandBoat servers with your own Final Fantasy XI install, and nothing from Square Enix is included. The Switch version is build-it-yourself with the PC builder; the public Switch releases so far are prereleases carrying only the settings app.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-xi.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/hasanzainul10/xi-on-3dswitch"
+  ],
+  "author": "hasanzainul10 (xi-on-3dswitch)",
+  "status_full": "WIP",
+  "method": "Client port · xi-on-anything",
+  "switch_release": "switch-v0.2 pre-release, 30 Nov 2026, settings app only; the full client is build-it-yourself",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-12-24",
+  "stars": 11,
+  "port": {
+    "pid": "p00739",
+    "repo": "hasanzainul10/xi-on-3dswitch",
+    "url": "https://github.com/hasanzainul10/xi-on-3dswitch",
+    "host": "github",
+    "author": "hasanzainul10",
+    "version": "v0.2",
+    "released": "2026-11-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "README's Switch section states it is playable (sign-in, world, battles, menus, sound) at about 50 to 60 fps, with a Switch v0.2 builder release."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/xi-on-3dswitch",
+    "nro_name": "xi-on-3dswitch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (hasanzainul10/xi-on-3dswitch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

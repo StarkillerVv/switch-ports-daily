@@ -1,0 +1,77 @@
+{
+  "id": "port-pokemon-pinball",
+  "title": "Pokémon Pinball",
+  "group": "Nintendo",
+  "console": "gbc",
+  "original": "Game Boy Color",
+  "genre": "Puzzle",
+  "description": "Static recompilation of the Game Boy Color game, release ships pinball-nx.nro · own game files required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-pinball.webp",
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "source_links": [
+    "https://github.com/Niecks90/pinball-nx"
+  ],
+  "author": "Niecks90 (pinball-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2.0, 24 Nov 2026",
+  "first_release": "2026-11-23",
+  "latest_release": "2026-11-24",
+  "stars": 3,
+  "port": {
+    "pid": "p00472",
+    "repo": "Niecks90/pinball-nx",
+    "url": "https://github.com/Niecks90/pinball-nx",
+    "host": "github",
+    "author": "Niecks90",
+    "version": "v0.2.0",
+    "released": "2026-11-24",
+    "is_main": true,
+    "asset_hint": "pinball-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays on Switch hardware, a boot crash was fixed in v0.1.1 and v0.2.0 adds ball tracking gameplay features"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pinball-nx",
+    "nro_name": "pinball-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Niecks90/pinball-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Niecks90/pinball-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-soulcalibur",
+  "title": "SoulCalibur",
+  "group": "Bandai Namco",
+  "console": "android",
+  "original": "Android (original game Arcade, 1998)",
+  "genre": "Fighting",
+  "description": "Buggy beta per its release notes. Runs the Android v1.0.15 build natively on Switch hardware per its release notes. Needs your own APK + OBB.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-soulcalibur.webp",
+  "added": "2026-11-19",
+  "updated": "2026-11-19",
+  "source_links": [
+    "https://github.com/simplePsyduck/SoulCalibur_nx"
+  ],
+  "author": "simplePsyduck (SoulCalibur_nx)",
+  "status_full": "Early",
+  "method": "Android wrapper · android32 (32-bit)",
+  "switch_release": "beta-v1, 19 Nov 2026, release ships soulcalibur_nx.nro",
+  "first_release": "2026-11-19",
+  "latest_release": "2026-11-19",
+  "stars": 2,
+  "port": {
+    "pid": "p00102",
+    "repo": "simplePsyduck/SoulCalibur_nx",
+    "url": "https://github.com/simplePsyduck/SoulCalibur_nx",
+    "host": "github",
+    "author": "simplePsyduck",
+    "released": "2026-11-19",
+    "is_main": true,
+    "asset_hint": "soulcalibur_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable but rough: the beta-v1 release (19 Nov 2026) runs Android SoulCalibur v1.0.15 natively on Switch hardware via the android32 runtime, and its own notes flag it as a buggy beta."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SoulCalibur_nx",
+    "nro_name": "soulcalibur_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/SoulCalibur_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/simplePsyduck/SoulCalibur_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

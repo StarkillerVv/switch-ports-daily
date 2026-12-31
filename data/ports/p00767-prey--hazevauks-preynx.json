@@ -1,0 +1,33 @@
+{
+  "id": "port-prey",
+  "title": "Prey",
+  "group": "Take-Two",
+  "console": "pc",
+  "original": "PC, 2006",
+  "genre": "Shooter",
+  "description": "Native Switch port of Prey (2006), Human Head's portal and gravity FPS, built on OpenPrey, the open reimplementation of its id Tech 4 engine. It needs your own PC copy of the game; no game files are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prey.webp",
+  "added": "2026-12-13",
+  "updated": "2026-10-03",
+  "source_links": [
+    "https://github.com/hazevauks/openpreyswitch",
+    "https://github.com/hazevauks/PreyNX"
+  ],
+  "author": "hazevauks (openpreyswitch)",
+  "status_full": "Early",
+  "method": "Source port · OpenPrey",
+  "switch_release": "v0.1.0, 1 Oct 2026, release ships openPREY-switch-0.1.0.zip",
+  "first_release": "2026-09-27",
+  "latest_release": "2026-10-01",
+  "stars": 8,
+  "port": {
+    "pid": "p00767",
+    "repo": "hazevauks/PreyNX",
+    "url": "https://github.com/hazevauks/PreyNX",
+    "host": "github",
+    "author": "hazevauks",
+    "version": "v0.1.0",
+    "label": "WIP",
+    "format": "build"
+  }
+}

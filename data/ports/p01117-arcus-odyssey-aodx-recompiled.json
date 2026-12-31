@@ -1,0 +1,54 @@
+{
+  "id": "port-arcus-odyssey-aodx-recompiled",
+  "title": "Arcus Odyssey (AODX Recompiled)",
+  "group": "Other publishers",
+  "console": "genesis",
+  "original": "Sega Genesis / Mega Drive, 1991",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Static recompilation (segagenesisrecomp) with widescreen, twin-stick controls, mini-map, save states/rewind and CRT options. Build it from your own USA ROM: the builder produces switch/arcus-odyssey-dx/arcus-odyssey-dx.nro. Via SwitchPorts.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-arcus-odyssey-aodx-recompiled.webp",
+  "added": "2026-11-16",
+  "updated": "2026-11-17",
+  "source_links": [
+    "https://github.com/sixtyeightk/AODX-Recomp"
+  ],
+  "author": "sixtyeightk (AODX Recompiled)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Static recompilation · segagenesisrecomp",
+  "switch_release": "v1.0.0, 16 Nov 2026, buildable source only, no prebuilt release",
+  "first_release": "2026-11-17",
+  "stars": 8,
+  "port": {
+    "pid": "p01117",
+    "repo": "sixtyeightk/AODX-Recomp",
+    "url": "https://github.com/sixtyeightk/AODX-Recomp",
+    "host": "github",
+    "author": "sixtyeightk",
+    "version": "v1.0.0",
+    "released": "2026-11-16",
+    "is_main": true,
+    "asset_hint": "arcus-odyssey-dx.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable source-build: the README's plug-and-play flow builds a native Switch NRO from your own USA ROM, with widescreen, twin-stick controls, save states and rewind all in place."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/AODX-Recomp",
+    "nro_name": "AODX-Recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (sixtyeightk/AODX-Recomp)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

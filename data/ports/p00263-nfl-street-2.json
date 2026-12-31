@@ -1,0 +1,82 @@
+{
+  "id": "port-nfl-street-2",
+  "title": "NFL Street 2",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Sports",
+  "multiplayer": "local",
+  "description": "Static recompilation of the PAL Xbox game. Runs at 50 FPS in menus and most of a match at stock clocks (busy plays drop to about 38–45 FPS), with widescreen, Switch prompts, saves, music and commentary. A browser installer builds the SD package from your own PAL Xbox copy; season mode and multiplayer are not fully tested yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nfl-street-2.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-11",
+  "source_links": [
+    "https://github.com/sBananz/nflstreet2"
+  ],
+  "author": "sBananz (nflstreet2)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.9.1, 11 Dec 2026, release ships NFLS2NX.nro",
+  "first_release": "2026-12-10",
+  "latest_release": "2026-12-11",
+  "stars": 2,
+  "port": {
+    "pid": "p00263",
+    "repo": "sBananz/nflstreet2",
+    "url": "https://github.com/sBananz/nflstreet2",
+    "host": "github",
+    "author": "sBananz",
+    "version": "v0.9.1",
+    "released": "2026-12-11",
+    "is_main": true,
+    "asset_hint": "NFLS2NX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable, runs at 50 fps in menus and most of a match at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nfls2nx",
+    "nro_name": "NFLS2NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sBananz/nflstreet2).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sBananz/nflstreet2). Folder corrected sdmc:/switch/nflstreet2 -> sdmc:/switch/nfls2nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "NFL Street 2 (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

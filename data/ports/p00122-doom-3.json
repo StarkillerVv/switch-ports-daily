@@ -1,0 +1,53 @@
+{
+  "id": "port-doom-3",
+  "title": "Doom 3",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-doom-3.webp",
+  "updated": "2019-06-06",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/dhewm3",
+    "https://github.com/Akeruz/doom3-switch-port"
+  ],
+  "author": "fgsfdsfgs",
+  "status_full": "Early",
+  "method": "Dhewm3",
+  "switch_release": "v0.1.0_nx, 30 Sep 2018",
+  "first_release": "2018-09-30",
+  "latest_release": "2018-09-30",
+  "stars": 22,
+  "port": {
+    "pid": "p00122",
+    "repo": "fgsfdsfgs/dhewm3",
+    "url": "https://github.com/fgsfdsfgs/dhewm3",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "version": "v0.1.0",
+    "released": "2018-09-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "The only Switch release (fgsfdsfgs v0.1.0, 2018) calls itself 'more of a PoC than an actual playable port' in its own release notes."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dhewm3",
+    "nro_name": "dhewm3.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fgsfdsfgs/dhewm3).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/fgsfdsfgs/dhewm3)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

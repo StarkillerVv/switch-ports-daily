@@ -1,0 +1,36 @@
+{
+  "id": "port-the-getaway",
+  "title": "The Getaway",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2002",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "Static recompilation of Team Soho's London crime game (the NTSC PS2 build) to a Switch NRO with libnx, by the author of this morning's Black Monday port. On a real console the boot, intro and a street cutscene are verified, the cutscene running at 10 to 15 fps in handheld; controlled gameplay is not measured yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-getaway.webp",
+  "added": "2026-12-25",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/VadimVF2312/the-getaway-nx"
+  ],
+  "author": "VadimVF2312 (the-getaway-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 25 Dec 2026, Early, Build it yourself; one documented command builds the NRO from your own disc",
+  "stars": 1,
+  "port": {
+    "pid": "p00691",
+    "repo": "VadimVF2312/the-getaway-nx",
+    "url": "https://github.com/VadimVF2312/the-getaway-nx",
+    "host": "github",
+    "author": "VadimVF2312",
+    "released": "2026-12-25",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Not playable on console yet: the README verifies only boot, intro and a street cutscene at 10 to 15 fps on Switch, with the start of the first mission tested only on PC."
+  }
+}

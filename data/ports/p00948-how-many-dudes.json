@@ -1,0 +1,54 @@
+{
+  "id": "port-how-many-dudes",
+  "title": "How Many Dudes?",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2024",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "Switch wrapper for the counting party game How Many Dudes?. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-how-many-dudes.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-03",
+  "source_links": [
+    "https://github.com/boraeskicioglu/hmd_nx",
+    "https://github.com/lucarchives/HMD-NX"
+  ],
+  "author": "boraeskicioglu (hmd_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 3 Aug 2026",
+  "first_release": "2026-08-03",
+  "latest_release": "2026-08-03",
+  "stars": 6,
+  "port": {
+    "pid": "p00948",
+    "repo": "boraeskicioglu/hmd_nx",
+    "url": "https://github.com/boraeskicioglu/hmd_nx",
+    "host": "github",
+    "author": "boraeskicioglu",
+    "version": "v1.0.0",
+    "released": "2026-08-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/hmd_nx",
+    "nro_name": "hmd_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (boraeskicioglu/hmd_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/boraeskicioglu/hmd_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

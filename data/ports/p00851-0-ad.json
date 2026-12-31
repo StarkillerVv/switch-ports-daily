@@ -1,0 +1,49 @@
+{
+  "id": "port-0-ad",
+  "title": "0 A.D.",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-0-ad.webp",
+  "updated": "2026-06-30",
+  "source_links": [
+    "https://github.com/souldbminerr/0ad-switch"
+  ],
+  "author": "souldbminerr (0ad-switch)",
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "r28-nx1, 30 Jun 2026, release ships pyrogenesis.nro",
+  "first_release": "2026-06-30",
+  "latest_release": "2026-06-30",
+  "stars": 4,
+  "port": {
+    "pid": "p00851",
+    "repo": "souldbminerr/0ad-switch",
+    "url": "https://github.com/souldbminerr/0ad-switch",
+    "host": "github",
+    "author": "souldbminerr",
+    "released": "2026-06-30",
+    "is_main": true,
+    "asset_hint": "pyrogenesis.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, README states full Release 28 gameplay support"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/0ad-switch",
+    "nro_name": "pyrogenesis.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (souldbminerr/0ad-switch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

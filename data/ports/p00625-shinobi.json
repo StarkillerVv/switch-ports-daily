@@ -1,0 +1,38 @@
+{
+  "id": "port-shinobi",
+  "title": "Shinobi",
+  "group": "Sega",
+  "console": "ps2",
+  "original": "PS2, 2002",
+  "genre": "Action",
+  "description": "A static recompilation runtime based on the Hotsuma Vita project: the PS2 EE and VU1 game code is compiled locally from your own copy and runs natively on ARM64, with Mesa OpenGL 4.3, libnx input and AudioOut. Tested on a real Switch Lite at stock clocks, where a 0.0.3 run logged 59.94 source frames per second over the final 90 seconds of gameplay; the author is explicit that a full playthrough, all 28 areas, bosses and saving still need real-device validation. Your own USA disc dump (SLUS-20459) is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shinobi.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/dimadibil1337-a11y/Shinobi-Switch"
+  ],
+  "author": "dimadibil1337-a11y (Shinobi-Switch, Hotsuma NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.0.4, 26 Dec 2026, Early; the release ships the prebuilt Hotsuma-NX-0.0.4-Launcher.nro",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-26",
+  "stars": 2,
+  "port": {
+    "pid": "p00625",
+    "repo": "dimadibil1337-a11y/Shinobi-Switch",
+    "url": "https://github.com/dimadibil1337-a11y/Shinobi-Switch",
+    "host": "github",
+    "author": "dimadibil1337-a11y",
+    "version": "v0.0.4",
+    "released": "2026-12-26",
+    "is_main": true,
+    "asset_hint": "Hotsuma-NX-0.0.4-Launcher.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable on real hardware: release v0.0.4 ships a ready NRO, and the README logs 59.94 fps over the final 90 seconds of gameplay on a stock Switch Lite with smooth gameplay confirmed."
+  }
+}

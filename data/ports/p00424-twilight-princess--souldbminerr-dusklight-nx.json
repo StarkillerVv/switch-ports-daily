@@ -1,0 +1,32 @@
+{
+  "id": "port-twilight-princess",
+  "title": "The Legend of Zelda: Twilight Princess",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "Adventure",
+  "multiplayer": "online",
+  "description": "dusklight switch-v1.4.3, plus forks.\n\nA Dusklight-based Switch edition whose releases ship dusklight.nro, with online co-op and cross-save; you supply your own GameCube/Wii disc dump.\n\nAdditional repo, dusklight (hayatog): Released the upstream dusklight project these Switch editions build on; its Switch line is at switch-v1.4.3. github.com/hayatog/dusklight",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-twilight-princess.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/hayatog/dusklight",
+    "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
+    "https://github.com/souldbminerr/dusklight-nx"
+  ],
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.3.0 (latest full release), 24 Dec 2026",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-12-24",
+  "stars": 244,
+  "port": {
+    "pid": "p00424",
+    "repo": "souldbminerr/dusklight-nx",
+    "url": "https://github.com/souldbminerr/dusklight-nx",
+    "host": "github",
+    "author": "souldbminerr",
+    "version": "v2.0.0-nx2",
+    "released": "2026-09-19"
+  }
+}

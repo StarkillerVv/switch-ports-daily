@@ -1,0 +1,34 @@
+{
+  "id": "port-call-of-duty-4-modern-warfare",
+  "title": "Call of Duty 4: Modern Warfare",
+  "group": "Activision",
+  "console": "pc",
+  "original": "PC, 2007",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "description": "A port of Call of Duty 4 for iOS, Android and Switch, based on KisakCOD. The repo is a fork of KisakCOD, but it ships its own Switch build, so it is listed on its own merits: the first Switch release (switch-R1, 18 Dec 2026) carries single-player and multiplayer NROs, with cross-play against PC. The port is still in development per its README. Your own PC copy of CoD4 (2007) is required; Modern Warfare Remastered files do not work. Found by the porter watch.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-4-modern-warfare.webp",
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/DevZer0D4Y/ReCoD4",
+    "https://github.com/falk/KisakCOD-nx"
+  ],
+  "author": "DevZer0D4Y (ReCoD4)",
+  "status_full": "Early",
+  "method": "Source port · KisakCOD",
+  "switch_release": "switch-R1, 18 Dec 2026, Early; the release ships cod4sp.nro and cod4mp.nro",
+  "first_release": "2026-12-18",
+  "latest_release": "2026-12-18",
+  "stars": 116,
+  "port": {
+    "pid": "p00010",
+    "repo": "falk/KisakCOD-nx",
+    "url": "https://github.com/falk/KisakCOD-nx",
+    "host": "github",
+    "author": "falk",
+    "label": "WIP",
+    "released": "2026-12-23",
+    "format": "build"
+  }
+}

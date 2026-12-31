@@ -1,0 +1,29 @@
+{
+  "id": "port-carmageddon",
+  "title": "Carmageddon",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-carmageddon.webp",
+  "updated": "2025-05-01",
+  "source_links": [
+    "https://github.com/alexart878/dethrace-switch",
+    "https://github.com/jackazz86/dethrace-switch-fw21"
+  ],
+  "author": "alexart878",
+  "status_full": "Released",
+  "method": "Dethrace",
+  "switch_release": "v1.1, 1 May 2025",
+  "first_release": "2025-04-27",
+  "latest_release": "2025-05-01",
+  "stars": 15,
+  "port": {
+    "pid": "p01148",
+    "repo": "jackazz86/dethrace-switch-fw21",
+    "url": "https://github.com/jackazz86/dethrace-switch-fw21",
+    "host": "github",
+    "author": "jackazz86",
+    "released": "2026-10-28"
+  }
+}

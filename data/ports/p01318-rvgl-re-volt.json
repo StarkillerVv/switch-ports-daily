@@ -1,0 +1,50 @@
+{
+  "id": "port-rvgl-re-volt",
+  "title": "RVGL (Re-Volt)",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Racing",
+  "multiplayer": "online local",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rvgl-re-volt.webp",
+  "updated": "2026-02-21",
+  "source_links": [
+    "https://github.com/BirdSentinel/rvgl-for-switch",
+    "https://github.com/ChanseyIsTheBest/revolt_nx",
+    "https://github.com/nesktf/rvgl_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "64-bit Android wave",
+  "first_release": "2024-03-03",
+  "latest_release": "2026-02-21",
+  "stars": 24,
+  "port": {
+    "pid": "p01318",
+    "repo": "BirdSentinel/rvgl-for-switch",
+    "url": "https://github.com/BirdSentinel/rvgl-for-switch",
+    "host": "github",
+    "author": "BirdSentinel",
+    "released": "2026-02-21",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rvgl-for-switch",
+    "nro_name": "rvgl-for-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (BirdSentinel/rvgl-for-switch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "port-color-sheep",
+  "title": "Color Sheep",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "description": "Trinket Studios' colour-matching arcade puzzler: mix the sheep's wool to match the incoming wolves. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-color-sheep.webp",
+  "added": "2026-12-09",
+  "updated": "2026-07-18",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/colorsheep_nx"
+  ],
+  "author": "ChanseyIsTheBest (colorsheep_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.1, 18 Jul 2026",
+  "first_release": "2026-07-11",
+  "latest_release": "2026-07-18",
+  "stars": 4,
+  "port": {
+    "pid": "p00894",
+    "repo": "ChanseyIsTheBest/colorsheep_nx",
+    "url": "https://github.com/ChanseyIsTheBest/colorsheep_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-07-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/colorsheep_nx",
+    "nro_name": "colorsheep_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/colorsheep_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/colorsheep_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-sonic-the-hedgehog-sms-remake",
+  "title": "Sonic the Hedgehog SMS Remake",
+  "group": "Sega",
+  "console": "pc",
+  "original": "PC fangame (Master System remake)",
+  "genre": "Platformer",
+  "description": "Switch port of the PC remake of the 8-bit Master System Sonic the Hedgehog.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-the-hedgehog-sms-remake.webp",
+  "added": "2026-12-08",
+  "updated": "2022-12-01",
+  "source_links": [
+    "https://github.com/MDashK/sonic-1-sms-remake-switch"
+  ],
+  "author": "MDashK (sonic-1-sms-remake-switch)",
+  "status_full": "Released",
+  "method": "Fangame port",
+  "switch_release": "v1.9.2-nsw, 16 Sep 2022 (NSP)",
+  "first_release": "2022-09-16",
+  "latest_release": "2022-09-16",
+  "stars": 13,
+  "port": {
+    "pid": "p00667",
+    "repo": "MDashK/sonic-1-sms-remake-switch",
+    "url": "https://github.com/MDashK/sonic-1-sms-remake-switch",
+    "host": "github",
+    "author": "MDashK",
+    "version": "v1.9.2-nsw",
+    "released": "2022-09-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.9.2-nsw, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonic-1-sms-remake-switch",
+    "nro_name": "sonic-1-sms-remake-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (MDashK/sonic-1-sms-remake-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

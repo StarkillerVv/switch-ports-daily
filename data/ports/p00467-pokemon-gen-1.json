@@ -1,0 +1,47 @@
+{
+  "id": "port-pokemon-gen-1",
+  "title": "Pokémon (Gen 1)",
+  "group": "Nintendo",
+  "console": "gb gbc",
+  "original": "GB",
+  "genre": "RPG",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-gen-1.webp",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/bryanthaboi/gen1recomp"
+  ],
+  "status_full": "Early",
+  "method": "Recreation (LÖVE2D)",
+  "switch_release": "v0.4.28, 30 Dec 2026, Early",
+  "first_release": "2026-07-18",
+  "latest_release": "2026-12-30",
+  "stars": 4314,
+  "port": {
+    "pid": "p00467",
+    "repo": "bryanthaboi/gen1recomp",
+    "url": "https://github.com/bryanthaboi/gen1recomp",
+    "host": "github",
+    "author": "bryanthaboi",
+    "version": "v0.4.28",
+    "released": "2026-12-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early: v0.4.21 (2026-12-28) ships a dedicated gen1recomp-0.4.21-switch.zip among its platform builds, with near-daily releases still landing."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gen1recomp",
+    "nro_name": "gen1recomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (bryanthaboi/gen1recomp)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "port-tekken-dark-resurrection",
+  "title": "Tekken: Dark Resurrection",
+  "group": "Bandai Namco",
+  "console": "psp",
+  "original": "PSP, 2006",
+  "genre": "Fighting",
+  "multiplayer": "local",
+  "description": "Static recompilation of the PSP game to a native Switch .nro. Per its README it runs at a locked 60 fps on stock clocks at 2x resolution handheld and 3x docked, with local 2-player. Build it from your own ULUS-10139 USA v1.00 ISO.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tekken-dark-resurrection.webp",
+  "added": "2026-12-06",
+  "updated": "2026-12-06",
+  "source_links": [
+    "https://github.com/Erikssen04/tkdr-nx"
+  ],
+  "author": "Erikssen04 (tkdr-nx)",
+  "status_full": "Released",
+  "status_note": "source-build only",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 6 Dec 2026, source-build only: the release carries no binary assets, you build the .nro yourself",
+  "first_release": "2026-12-06",
+  "latest_release": "2026-12-06",
+  "stars": 7,
+  "port": {
+    "pid": "p00110",
+    "repo": "Erikssen04/tkdr-nx",
+    "url": "https://github.com/Erikssen04/tkdr-nx",
+    "host": "github",
+    "author": "Erikssen04",
+    "version": "v1.0.0",
+    "released": "2026-12-06",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tkdr-nx",
+    "nro_name": "tkdr-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (Erikssen04/tkdr-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Erikssen04/tkdr-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

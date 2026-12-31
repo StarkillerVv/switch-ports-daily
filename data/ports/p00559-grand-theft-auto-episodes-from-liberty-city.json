@@ -1,0 +1,49 @@
+{
+  "id": "port-grand-theft-auto-episodes-from-liberty-city",
+  "title": "Grand Theft Auto: Episodes From Liberty City",
+  "group": "Rockstar Games",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "Native port of the two GTA IV episodes, The Lost and Damned and The Ballad of Gay Tony, by kabba536, the GTA4NX author. Source only, no release yet. Needs your own Xbox 360 copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-grand-theft-auto-episodes-from-liberty-city.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-12",
+  "source_links": [
+    "https://github.com/kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch"
+  ],
+  "author": "kabba536 (the GTA4NX author)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "No release, source only",
+  "first_release": "2026-12-12",
+  "stars": 4,
+  "port": {
+    "pid": "p00559",
+    "repo": "kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch",
+    "url": "https://github.com/kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch",
+    "host": "github",
+    "author": "kabba536",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README states both TLAD and TBOGT are running natively on Switch hardware, with work focused on reaching GTA4NX v158 performance parity; no release is published in this repo yet."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gta4nx_eflc",
+    "nro_name": "gta4nx_eflc.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch). Folder corrected sdmc:/switch/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch -> sdmc:/switch/gta4nx_eflc. NRO name corrected None -> gta4nx_eflc.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

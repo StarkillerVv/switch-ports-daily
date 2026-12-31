@@ -1,0 +1,51 @@
+{
+  "id": "port-carmageddon",
+  "title": "Carmageddon",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-carmageddon.webp",
+  "updated": "2025-05-01",
+  "source_links": [
+    "https://github.com/alexart878/dethrace-switch",
+    "https://github.com/jackazz86/dethrace-switch-fw21"
+  ],
+  "author": "alexart878",
+  "status_full": "Released",
+  "method": "Dethrace",
+  "switch_release": "v1.1, 1 May 2025",
+  "first_release": "2025-04-27",
+  "latest_release": "2025-05-01",
+  "stars": 15,
+  "port": {
+    "pid": "p01147",
+    "repo": "alexart878/dethrace-switch",
+    "url": "https://github.com/alexart878/dethrace-switch",
+    "host": "github",
+    "author": "alexart878",
+    "version": "v1.1",
+    "released": "2025-05-01",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dethrace",
+    "nro_name": "dethrace.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (alexart878/dethrace-switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/alexart878/dethrace-switch). Folder corrected sdmc:/switch/dethrace-switch -> sdmc:/switch/dethrace."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

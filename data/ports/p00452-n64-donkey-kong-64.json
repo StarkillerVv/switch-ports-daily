@@ -1,0 +1,60 @@
+{
+  "id": "port-n64-donkey-kong-64",
+  "title": "N64, Donkey Kong 64",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Platformer",
+  "genre2": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-donkey-kong-64.webp",
+  "updated": "2026-10-11",
+  "source_links": [
+    "https://github.com/Trinalord777/DK64Recomp-NX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation",
+  "switch_release": "DK64Recomp-NX v1.1.2, 11 Oct 2026",
+  "first_release": "2026-10-06",
+  "latest_release": "2026-10-11",
+  "stars": 13,
+  "port": {
+    "pid": "p00452",
+    "repo": "Trinalord777/DK64Recomp-NX",
+    "url": "https://github.com/Trinalord777/DK64Recomp-NX",
+    "host": "github",
+    "author": "Trinalord777",
+    "version": "v1.1.2",
+    "released": "2026-10-11",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dk64recomp",
+    "nro_name": "dk64recomp.nro",
+    "required_files": [
+      "sdmc:/switch/dk64recomp/dk64.z64"
+    ],
+    "required_identity": "9ec41abf2519fc386cadd0731f6e868c,5b677f4bf93d6578252fcad2c8ceb637",
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".z64",
+      ".v64",
+      ".n64"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Donkey Kong 64 (USA) ROM in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

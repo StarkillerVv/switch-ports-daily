@@ -1,0 +1,31 @@
+{
+  "id": "port-paper-mario",
+  "title": "Paper Mario",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64",
+  "genre": "RPG",
+  "description": "Switch port of the PaperBoat adaptation of the Paper Mario decompilation.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-paper-mario.webp",
+  "updated": "2026-10-21",
+  "source_links": [
+    "https://github.com/Thorhax/PaperBoat-NX-Modern",
+    "https://github.com/CypherNoodle/PaperBoat-nx",
+    "https://github.com/Angle-Brackets/PaperBoat-Switch-Port"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Recompilation",
+  "switch_release": "PaperBoat-NX-Modern v1.0.2, 1 Oct 2026",
+  "first_release": "2026-09-17",
+  "latest_release": "2026-10-01",
+  "stars": 32,
+  "port": {
+    "pid": "p00459",
+    "repo": "CypherNoodle/PaperBoat-nx",
+    "url": "https://github.com/CypherNoodle/PaperBoat-nx",
+    "host": "github",
+    "author": "CypherNoodle",
+    "version": "v1.0.2"
+  }
+}

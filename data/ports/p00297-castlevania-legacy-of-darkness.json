@@ -1,0 +1,73 @@
+{
+  "id": "port-castlevania-legacy-of-darkness",
+  "title": "Castlevania: Legacy of Darkness",
+  "group": "Konami",
+  "console": "n64",
+  "original": "N64",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-legacy-of-darkness.webp",
+  "updated": "2026-09-25",
+  "source_links": [
+    "https://github.com/PalindromicBreadLoaf/LegacyOfDockness"
+  ],
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "v1.0.0-switch-RC1, 25 Sep 2026, pre-release, ships LodRecomp.nro",
+  "first_release": "2026-09-25",
+  "latest_release": "2026-09-25",
+  "stars": 7,
+  "port": {
+    "pid": "p00297",
+    "repo": "PalindromicBreadLoaf/LegacyOfDockness",
+    "url": "https://github.com/PalindromicBreadLoaf/LegacyOfDockness",
+    "host": "github",
+    "author": "PalindromicBreadLoaf",
+    "version": "v1.0.0-switch-RC1",
+    "released": "2026-09-25",
+    "is_main": true,
+    "asset_hint": "LodRecomp.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early port: v1.0.0-switch-RC1 ships LodRecomp.nro with full install and controls in the README; the release notes say everything should be working, with limited testing and some breakage possible."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lodrecomp",
+    "nro_name": "LodRecomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (PalindromicBreadLoaf/LegacyOfDockness).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/PalindromicBreadLoaf/LegacyOfDockness). Folder corrected sdmc:/switch/LegacyOfDockness -> sdmc:/switch/lodrecomp."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

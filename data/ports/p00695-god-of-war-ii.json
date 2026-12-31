@@ -1,0 +1,77 @@
+{
+  "id": "port-god-of-war-ii",
+  "title": "God of War II",
+  "group": "Sony / PlayStation",
+  "console": "vita ps2",
+  "original": "PS Vita, 2014 (orig. PS2, 2007)",
+  "genre": "Action",
+  "playable": true,
+  "description": "The second game in the gow-collection-nx set, one launcher NRO covers both games; see the God of War card for the shared details.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-god-of-war-ii.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/gerisson1996/gow-collection-nx",
+    "https://github.com/Waffle565/God-Of-War-II-Native-Port"
+  ],
+  "author": "gerisson1996 (gow-collection-nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · vitaRT",
+  "switch_release": "1.4, 23 Nov 2026, release ships gow-nx.zip",
+  "first_release": "2026-11-17",
+  "latest_release": "2026-11-23",
+  "stars": 100,
+  "port": {
+    "pid": "p00695",
+    "repo": "gerisson1996/gow-collection-nx",
+    "url": "https://github.com/gerisson1996/gow-collection-nx",
+    "host": "github",
+    "author": "gerisson1996",
+    "version": "v1.4",
+    "released": "2026-11-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gow-nx",
+    "nro_name": "gow-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (gerisson1996/gow-collection-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/gerisson1996/gow-collection-nx). Folder corrected sdmc:/switch/gow-collection-nx -> sdmc:/switch/gow-nx. NRO name corrected gow_collection_nx.nro -> gow-nx.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

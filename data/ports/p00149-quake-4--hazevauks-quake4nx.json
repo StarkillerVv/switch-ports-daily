@@ -1,0 +1,34 @@
+{
+  "id": "port-quake-4",
+  "title": "Quake 4",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 2005",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "playable (single-player campaign), own Steam/GOG data required",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quake-4.webp",
+  "added": "2026-11-16",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/VLPLAY-Games/openQ4_S",
+    "https://github.com/hazevauks/Quake4NX"
+  ],
+  "author": "VLPLAY-Games",
+  "status_full": "Released",
+  "method": "Source port of the openQ4 engine",
+  "switch_release": "v1.2.0, 15 Nov 2026",
+  "first_release": "2026-11-10",
+  "latest_release": "2026-11-15",
+  "stars": 10,
+  "port": {
+    "pid": "p00149",
+    "repo": "hazevauks/Quake4NX",
+    "url": "https://github.com/hazevauks/Quake4NX",
+    "host": "github",
+    "author": "hazevauks",
+    "version": "v0.1.0",
+    "label": "WIP",
+    "format": "build"
+  }
+}

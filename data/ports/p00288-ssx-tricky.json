@@ -1,0 +1,83 @@
+{
+  "id": "port-ssx-tricky",
+  "title": "SSX Tricky",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Sports",
+  "genre2": "Racing",
+  "multiplayer": "local",
+  "description": "A fork of DevCrashDay's OpenTrickyNX, built on GiZcesi's OpenTricky, with quality-of-life changes and a web installer. Its 1.0.0 release (17 Dec 2026) ships SSXTNX.nro, a full non-prerelease build, so this port is now the main port: it is Released while the former main is still Early. A completable full playthrough is not yet verified, so it carries no playable flag.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ssx-tricky.webp",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/sBananz/OpenTrickyNX",
+    "https://github.com/DevCrashDay/OpenTrickyNX"
+  ],
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "1.0.0, 17 Dec 2026, release ships SSXTNX.nro",
+  "first_release": "2026-10-18",
+  "latest_release": "2026-12-17",
+  "stars": 21,
+  "port": {
+    "pid": "p00288",
+    "repo": "sBananz/OpenTrickyNX",
+    "url": "https://github.com/sBananz/OpenTrickyNX",
+    "host": "github",
+    "author": "sBananz",
+    "version": "1.0.0",
+    "released": "2026-12-17",
+    "is_main": true,
+    "asset_hint": "SSXTNX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ssxtnx",
+    "nro_name": "SSXTNX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (DevCrashDay/OpenTrickyNX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/sBananz/OpenTrickyNX). Folder corrected sdmc:/switch/OpenTrickyNX -> sdmc:/switch/ssxtnx. NRO name corrected OpenTrickyNX.nro -> SSXTNX.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "SSX Tricky (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

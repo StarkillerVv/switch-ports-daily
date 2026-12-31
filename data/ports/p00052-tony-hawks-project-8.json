@@ -1,0 +1,43 @@
+{
+  "id": "port-tony-hawks-project-8",
+  "title": "Tony Hawk's Project 8",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Sports",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tony-hawks-project-8.webp",
+  "source_links": [
+    "https://github.com/SubterraneanHomesickAyan/project8recomp_nx",
+    "https://github.com/R-drg/project8-sw"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation · ReXGlue",
+  "port": {
+    "pid": "p00052",
+    "repo": "SubterraneanHomesickAyan/project8recomp_nx",
+    "url": "https://github.com/SubterraneanHomesickAyan/project8recomp_nx",
+    "host": "github",
+    "author": "SubterraneanHomesickAyan",
+    "version": "v1.0.0",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/project8recomp_nx",
+    "nro_name": "project8recomp_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (SubterraneanHomesickAyan/project8recomp_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

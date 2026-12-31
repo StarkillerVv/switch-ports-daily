@@ -1,0 +1,76 @@
+{
+  "id": "port-sonic-pocket-adventure",
+  "title": "Sonic Pocket Adventure",
+  "group": "Sega",
+  "console": "ngpc",
+  "original": "Neo Geo Pocket Color",
+  "genre": "Platformer",
+  "description": "Native Switch port based on Sonic Pocket Redux; tested on real Switch hardware per its README. You supply your own ROM (sonic.ngc).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-pocket-adventure.webp",
+  "added": "2026-12-04",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/boraeskicioglu/sonic-pocket-redux-nx"
+  ],
+  "author": "boraeskicioglu (BESK Entertainment) (Sonic Pocket Redux NX)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.1.1, 4 Dec 2026, release ships sonic-pocket-redux.nro",
+  "first_release": "2026-12-04",
+  "latest_release": "2026-12-04",
+  "stars": 2,
+  "port": {
+    "pid": "p00647",
+    "repo": "boraeskicioglu/sonic-pocket-redux-nx",
+    "url": "https://github.com/boraeskicioglu/sonic-pocket-redux-nx",
+    "host": "github",
+    "author": "boraeskicioglu",
+    "version": "v0.1.1",
+    "released": "2026-12-04",
+    "is_main": true,
+    "asset_hint": "sonic-pocket-redux.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "tested on real Switch hardware through extended play sessions with no issues in the latest playtest"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonic-pocket-redux",
+    "nro_name": "sonic-pocket-redux.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (boraeskicioglu/sonic-pocket-redux-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/boraeskicioglu/sonic-pocket-redux-nx). Folder corrected sdmc:/switch/sonic-pocket-redux-nx -> sdmc:/switch/sonic-pocket-redux."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

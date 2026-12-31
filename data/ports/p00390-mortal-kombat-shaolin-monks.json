@@ -1,0 +1,81 @@
+{
+  "id": "port-mortal-kombat-shaolin-monks",
+  "title": "Mortal Kombat: Shaolin Monks",
+  "group": "Midway",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Action",
+  "multiplayer": "local",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mortal-kombat-shaolin-monks.webp",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/Thorhax/ShaolinMonks-NX",
+    "https://github.com/BlekjekSudo/mksm-nx"
+  ],
+  "author": "Thorhax (ShaolinMonks-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.0, 23 Nov 2026, release ships shaolinmonks.nro",
+  "first_release": "2026-10-21",
+  "latest_release": "2026-11-23",
+  "stars": 23,
+  "port": {
+    "pid": "p00390",
+    "repo": "Thorhax/ShaolinMonks-NX",
+    "url": "https://github.com/Thorhax/ShaolinMonks-NX",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v0.5.0",
+    "released": "2026-11-23",
+    "is_main": true,
+    "asset_hint": "shaolinmonks.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs the story at full speed 60 fps with audio, tested in handheld mode"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/shaolinmonks",
+    "nro_name": "shaolinmonks.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Thorhax/ShaolinMonks-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Thorhax/ShaolinMonks-NX). Folder corrected sdmc:/switch/ShaolinMonks-NX -> sdmc:/switch/shaolinmonks."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Mortal Kombat - Shaolin Monks (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

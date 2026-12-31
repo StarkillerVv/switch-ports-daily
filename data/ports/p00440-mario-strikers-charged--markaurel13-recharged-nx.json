@@ -1,0 +1,33 @@
+{
+  "id": "port-mario-strikers-charged",
+  "title": "Mario Strikers Charged",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii, 2007",
+  "genre": "Sports",
+  "multiplayer": "local",
+  "description": "Decompilation port of the Wii game, a different game from Super Mario Strikers (GameCube). The v1.2.10 full release shipped on 20 Dec 2026, following the prerelease test build of the same version. Needs your own disc image.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-strikers-charged.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/previouslevelgames/recharged",
+    "https://github.com/markaurel13/recharged_nx"
+  ],
+  "author": "previouslevelgames (recharged)",
+  "status_full": "Released",
+  "method": "Decompilation port",
+  "switch_release": "v1.2.11, 23 Dec 2026, releases ship a switch-aarch64.zip",
+  "first_release": "2026-10-02",
+  "latest_release": "2026-12-23",
+  "stars": 273,
+  "port": {
+    "pid": "p00440",
+    "repo": "markaurel13/recharged_nx",
+    "url": "https://github.com/markaurel13/recharged_nx",
+    "host": "github",
+    "author": "markaurel13",
+    "version": "v1.0.0",
+    "released": "2026-12-09"
+  }
+}

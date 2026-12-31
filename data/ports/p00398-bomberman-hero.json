@@ -1,0 +1,53 @@
+{
+  "id": "port-bomberman-hero",
+  "title": "Bomberman Hero",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "Nintendo 64, 1998",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "Recompilation of Hudson’s 3D Bomberman adventure (BMHeroRecomp). Needs your own N64 ROM, none is included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bomberman-hero.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-20",
+  "source_links": [
+    "https://github.com/simplePsyduck/BMHeroRecomp-NX",
+    "https://github.com/hazevauks/BombermanHeroNX"
+  ],
+  "author": "simplePsyduck (BMHeroRecomp-NX)",
+  "status_full": "Early",
+  "method": "Recompilation · BMHeroRecomp",
+  "switch_release": "beta-v1 (pre-release), 20 Nov 2026, release ships BMHero_nx.nro",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-20",
+  "stars": 4,
+  "port": {
+    "pid": "p00398",
+    "repo": "simplePsyduck/BMHeroRecomp-NX",
+    "url": "https://github.com/simplePsyduck/BMHeroRecomp-NX",
+    "host": "github",
+    "author": "simplePsyduck",
+    "released": "2026-11-20",
+    "is_main": true,
+    "asset_hint": "BMHero_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable on real hardware: the beta-v1 release ships BMHero_nx.nro with widescreen rendering, and the companion port's status table confirms it starts and plays on a console at 60 fps in handheld (Horizon 23.0.1), with full-game coverage still untested."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/BMHeroRecomp-NX",
+    "nro_name": "BMHero_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (simplePsyduck/BMHeroRecomp-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

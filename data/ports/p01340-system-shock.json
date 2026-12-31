@@ -1,0 +1,49 @@
+{
+  "id": "port-system-shock",
+  "title": "System Shock",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1994",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-system-shock.webp",
+  "updated": "2020-12-22",
+  "source_links": [
+    "https://github.com/capsterx-switch/systemshock"
+  ],
+  "author": "capsterx",
+  "status_full": "Early",
+  "method": "Shockolate source port",
+  "switch_release": "v0.8.2-r5, 22 Dec 2020",
+  "first_release": "2020-12-16",
+  "latest_release": "2020-12-22",
+  "stars": 4,
+  "port": {
+    "pid": "p01340",
+    "repo": "capsterx-switch/systemshock",
+    "url": "https://github.com/capsterx-switch/systemshock",
+    "host": "github",
+    "author": "capsterx-switch",
+    "version": "v0.8.2-r5",
+    "released": "2020-12-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Five Switch releases up to v0.8.2-r5 (2020-12-22) ship systemshock zips, with release notes fixing in-game sound and audio-log crashes."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/systemshock",
+    "nro_name": "systemshock.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (capsterx-switch/systemshock)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

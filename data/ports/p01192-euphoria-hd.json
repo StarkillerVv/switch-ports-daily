@@ -1,0 +1,49 @@
+{
+  "id": "port-euphoria-hd",
+  "title": "Euphoria HD",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC (visual novel)",
+  "genre": "Visual Novel",
+  "genre2": "Horror",
+  "description": "Port of the YU-RIS engine the visual novel runs on. Boot is confirmed on Switch hardware. Needs your own Japanese copy. The 2.0.0 full release (23 Dec 2026) ships a Switch build, euphoria-switch-headless-2.0.0.nsp, so the card flips from WIP to Playable.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-euphoria-hd.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/syhily/euphoria-switch"
+  ],
+  "author": "syhily (euphoria-switch)",
+  "status_full": "Released",
+  "method": "Engine port · YU-RIS",
+  "switch_release": "2.1.0, 24 Dec 2026, Playable; full release ships Euphoria.HD-2.1.0-Switch-headless.nsp",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-24",
+  "stars": 23,
+  "port": {
+    "pid": "p01192",
+    "repo": "syhily/euphoria-switch",
+    "url": "https://github.com/syhily/euphoria-switch",
+    "host": "github",
+    "author": "syhily",
+    "released": "2026-12-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/euphoria-switch",
+    "nro_name": "euphoria-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (syhily/euphoria-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

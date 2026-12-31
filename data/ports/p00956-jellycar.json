@@ -1,0 +1,37 @@
+{
+  "id": "port-jellycar",
+  "title": "JellyCar",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2008",
+  "genre": "Racing",
+  "description": "A reimplementation of Walaber’s physics driving game JellyCar for Switch, made with the original author’s permission. Release 1.1 ships a ready Switch build. The port was missed by earlier sweeps: an earlier check set it aside for having no verifiable source repo, and the repo and its release have since been verified directly. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jellycar.webp",
+  "added": "2026-12-24",
+  "updated": "2020-03-22",
+  "source_links": [
+    "https://github.com/DrakonPL/JellyCar"
+  ],
+  "author": "DrakonPL (JellyCar)",
+  "status_full": "Playable",
+  "method": "Reimplementation",
+  "switch_release": "v1.1, 22 Mar 2020, the release ships JellyCarSwitch.zip",
+  "first_release": "2020-03-22",
+  "latest_release": "2020-03-22",
+  "stars": 42,
+  "port": {
+    "pid": "p00956",
+    "repo": "DrakonPL/JellyCar",
+    "url": "https://github.com/DrakonPL/JellyCar",
+    "host": "github",
+    "author": "DrakonPL",
+    "version": "v1.1",
+    "released": "2020-03-22",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Playable"
+  }
+}

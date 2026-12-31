@@ -1,0 +1,79 @@
+{
+  "id": "port-robert-ludlums-the-bourne-conspiracy",
+  "title": "Robert Ludlum's The Bourne Conspiracy",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Action",
+  "description": "Static recompilation. It boots and plays, and every mission map loads; the README reports about 30 FPS at 1428 MHz. The NSP is built from your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-robert-ludlums-the-bourne-conspiracy.webp",
+  "added": "2026-11-28",
+  "updated": "2026-11-28",
+  "source_links": [
+    "https://github.com/zhtipu/Bourne-NX"
+  ],
+  "author": "zhtipu (Bourne-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 28 Nov 2026",
+  "first_release": "2026-11-28",
+  "latest_release": "2026-11-28",
+  "stars": 6,
+  "port": {
+    "pid": "p01317",
+    "repo": "zhtipu/Bourne-NX",
+    "url": "https://github.com/zhtipu/Bourne-NX",
+    "host": "github",
+    "author": "zhtipu",
+    "version": "v0.1.0",
+    "released": "2026-11-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, every mission map loads, about 30 FPS"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Bourne-NX",
+    "nro_name": "bourne.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (zhtipu/Bourne-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/zhtipu/Bourne-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Robert Ludlum's The Bourne Conspiracy (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

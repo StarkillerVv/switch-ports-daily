@@ -1,0 +1,34 @@
+{
+  "id": "port-star-wars-rogue-squadron-iii-rebel-strike",
+  "title": "Star Wars Rogue Squadron III: Rebel Strike",
+  "group": "Disney / LucasArts",
+  "console": "gamecube",
+  "original": "GameCube, 2003",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "description": "A native Switch port by static recompilation, PowerPC code translated to C++ ahead of time with a deko3d renderer, by the author of the catalogued Ico port. Per the README status table, the title, menus and movies work, the opening missions plus six more missions run on the console, and saves create and load; the console measurements were taken in handheld with an overclocked CPU, with scenes at 40 to 60 fps and known slow sections. There is no public build yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-wars-rogue-squadron-iii-rebel-strike.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/thcolin/rebelstrike-nx"
+  ],
+  "author": "thcolin (rebelstrike-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 26 Dec 2026, WIP, Build it yourself; you build it from your own American GameCube disc with Docker",
+  "stars": 2,
+  "port": {
+    "pid": "p00187",
+    "repo": "thcolin/rebelstrike-nx",
+    "url": "https://github.com/thcolin/rebelstrike-nx",
+    "host": "github",
+    "author": "thcolin",
+    "released": "2026-12-26",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Missions run on console, measured only with an overclocked CPU, stock clock performance unproven"
+  }
+}

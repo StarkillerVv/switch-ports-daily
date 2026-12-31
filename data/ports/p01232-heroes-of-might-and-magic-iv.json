@@ -1,0 +1,57 @@
+{
+  "id": "port-heroes-of-might-and-magic-iv",
+  "title": "Heroes of Might and Magic IV",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2002",
+  "genre": "Strategy",
+  "genre2": "RPG",
+  "multiplayer": "lan",
+  "description": "release ships reHoMM4-v0.5.7-switch.nro Update, v0.5.8 (30 Dec 2026): ships the Switch 1 NRO among the platform assets.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-of-might-and-magic-iv.webp",
+  "added": "2026-11-18",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/evilHazzarD/ReHoMM4"
+  ],
+  "author": "evilHazzarD",
+  "status_full": "Early",
+  "method": "Native port (ReHoMM4)",
+  "switch_release": "v0.5.8, 30 Dec 2026, Early",
+  "first_release": "2026-11-18",
+  "latest_release": "2026-12-30",
+  "stars": 54,
+  "port": {
+    "pid": "p01232",
+    "repo": "evilHazzarD/ReHoMM4",
+    "url": "https://github.com/evilHazzarD/ReHoMM4",
+    "host": "github",
+    "author": "evilHazzarD",
+    "version": "v0.5.8",
+    "released": "2026-12-30",
+    "is_main": true,
+    "asset_hint": "reHoMM4-v0.5.7-switch.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "native port ships a Switch NRO with the full game, maps and multiplayer"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ReHoMM4",
+    "nro_name": "ReHoMM4.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (evilHazzarD/ReHoMM4).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/evilHazzarD/ReHoMM4). NRO name corrected reHoMM4-v0.5.7-switch.nro -> ReHoMM4.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

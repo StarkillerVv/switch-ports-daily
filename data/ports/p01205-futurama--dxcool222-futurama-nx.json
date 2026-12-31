@@ -1,0 +1,34 @@
+{
+  "id": "port-futurama",
+  "title": "Futurama",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Native port. Every level plays at 60 fps handheld at stock clocks, in 16:9 Hor+ or 4:3, with a deko3d renderer and full sound. A web installer builds the SD package from your own Xbox copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-futurama.webp",
+  "added": "2026-12-01",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/marmota94/futurama_nx",
+    "https://github.com/dxcool222/Futurama-NX"
+  ],
+  "author": "marmota94 (futurama_nx), built on the hiburn8/futurama-the-game-the-recomp decompilation",
+  "status_full": "Released",
+  "method": "Native port · decompilation",
+  "switch_release": "v1.1.0, 1 Dec 2026, release ships futurama_nx.nro",
+  "first_release": "2026-12-01",
+  "latest_release": "2026-12-28",
+  "stars": 5,
+  "port": {
+    "pid": "p01205",
+    "repo": "dxcool222/Futurama-NX",
+    "url": "https://github.com/dxcool222/Futurama-NX",
+    "host": "github",
+    "author": "dxcool222",
+    "label": "Playable",
+    "released": "2026-12-28",
+    "asset_hint": "Futurama.nro"
+  }
+}

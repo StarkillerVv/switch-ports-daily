@@ -1,0 +1,33 @@
+{
+  "id": "port-prince-of-persia-warrior-within",
+  "title": "Prince of Persia: Warrior Within",
+  "group": "Ubisoft",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of the Xbox game (reWW, from the rePOP project) running natively on Switch, by the author of the catalogued Sands of Time port. A web installer builds the game in the browser from your own Xbox disc image, and the README links a gameplay test video recorded on a Switch. No game files are included. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prince-of-persia-warrior-within.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/barelyagamer/reWW-Switch",
+    "https://github.com/themperr0r/pop-ww-nx"
+  ],
+  "author": "barelyagamer (reWW-Switch)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "Playable, Installer; web installer builds the game from your own Xbox disc image; release v2.2, 29 Dec 2026, ships WarriorWithin.nro",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-29",
+  "stars": 10,
+  "port": {
+    "pid": "p00803",
+    "repo": "themperr0r/pop-ww-nx",
+    "url": "https://github.com/themperr0r/pop-ww-nx",
+    "host": "github",
+    "author": "themperr0r",
+    "label": "WIP",
+    "format": "build"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "port-super-mario-127",
+  "title": "Super Mario 127",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC (fan game)",
+  "genre": "Platformer",
+  "description": "Work in progress Switch port of Super Mario 127, the Super Mario 64 fan sequel. The repo is public but no build has been released yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-127.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-14",
+  "source_links": [
+    "https://github.com/aks796/sm127_nx"
+  ],
+  "author": "aks796 (sm127_nx)",
+  "status_full": "WIP",
+  "method": "Native port",
+  "switch_release": "No public release yet",
+  "first_release": "2026-09-14",
+  "stars": 3,
+  "port": {
+    "pid": "p00494",
+    "repo": "aks796/sm127_nx",
+    "url": "https://github.com/aks796/sm127_nx",
+    "host": "github",
+    "author": "aks796",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "No release exists on the repo and the README never states the wrapper was run on hardware, so playability is unproven from the repo alone."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sm127",
+    "nro_name": "sm127_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (aks796/sm127_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/sm127_nx). Folder corrected sdmc:/switch/sm127_nx -> sdmc:/switch/sm127."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

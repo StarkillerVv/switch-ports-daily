@@ -1,0 +1,50 @@
+{
+  "id": "port-sonic-rush",
+  "title": "Sonic Rush",
+  "group": "Sega",
+  "console": "ds",
+  "original": "Nintendo DS, 2005",
+  "genre": "Platformer",
+  "description": "Port of the DS game. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-rush.webp",
+  "added": "2026-11-30",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/FurryLilManChild/SonicRush-nx"
+  ],
+  "author": "FurryLilManChild (SonicRush-nx)",
+  "status_full": "Early",
+  "method": "Port",
+  "switch_release": "v0.5.0, 23 Nov 2026, release ships SonicRush-nx-0.5.0.zip",
+  "first_release": "2026-11-23",
+  "latest_release": "2026-11-23",
+  "stars": 5,
+  "port": {
+    "pid": "p00655",
+    "repo": "FurryLilManChild/SonicRush-nx",
+    "url": "https://github.com/FurryLilManChild/SonicRush-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.0",
+    "released": "2026-11-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "60 FPS at the default 1428 MHz clock in play"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/SonicRush-nx",
+    "nro_name": "sonicrush_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/SonicRush-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

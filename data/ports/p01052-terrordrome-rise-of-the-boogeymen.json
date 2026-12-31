@@ -1,0 +1,53 @@
+{
+  "id": "port-terrordrome-rise-of-the-boogeymen",
+  "title": "Terrordrome: Rise of the Boogeymen",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (free fan game), 2015",
+  "genre": "Fighting",
+  "genre2": "Horror",
+  "description": "Unofficial Switch port of Huracan Studio's free Windows fan fighting game, pitting classic horror movie icons against each other. Per the README it runs fights at 60 fps on deko3d, with story, versus and training modes and two local players. Needs your own copy of the free Windows version 2.10.3, no game files are included. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-terrordrome-rise-of-the-boogeymen.webp",
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/DomazinUS/Terrordrome-Switch"
+  ],
+  "author": "DomazinUS (Terrordrome-Switch)",
+  "status_full": "Early",
+  "method": "Homebrew port",
+  "switch_release": "v0.4.0, 22 Dec 2026, Early; release ships Terrordrome-Switch-0.4.0.zip and terrordrome.nro",
+  "first_release": "2026-12-22",
+  "latest_release": "2026-12-22",
+  "stars": 2,
+  "port": {
+    "pid": "p01052",
+    "repo": "DomazinUS/Terrordrome-Switch",
+    "url": "https://github.com/DomazinUS/Terrordrome-Switch",
+    "host": "github",
+    "author": "DomazinUS",
+    "version": "v0.4.0",
+    "released": "2026-12-22",
+    "is_main": true,
+    "asset_hint": "terrordrome.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "fights run at 60 fps with story, versus and training modes and two local players"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/terrordrome",
+    "nro_name": "terrordrome.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/DomazinUS/Terrordrome-Switch). Folder corrected sdmc:/switch/Terrordrome-Switch -> sdmc:/switch/terrordrome."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

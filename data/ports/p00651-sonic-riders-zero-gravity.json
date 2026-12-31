@@ -1,0 +1,51 @@
+{
+  "id": "port-sonic-riders-zero-gravity",
+  "title": "Sonic Riders: Zero Gravity",
+  "group": "Sega",
+  "console": "wii",
+  "original": "Wii, 2008",
+  "genre": "Racing",
+  "description": "An experimental ahead-of-time translation of the Wii game to ARM64. The README calls it a beta running at about 41 percent of the Wii speed. The release ships riderszg.nro plus data files; your own game files are required. Found by the full title sweep. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-riders-zero-gravity.webp",
+  "added": "2026-12-23",
+  "updated": "2026-10-24",
+  "source_links": [
+    "https://github.com/MegaTail/zg-switch"
+  ],
+  "author": "MegaTail (zg-switch)",
+  "status_full": "Early",
+  "method": "Ahead-of-time translation",
+  "switch_release": "0.29.3, 24 Oct 2026, Early; release ships riderszg.nro plus data files",
+  "first_release": "2026-10-24",
+  "latest_release": "2026-10-24",
+  "stars": 4,
+  "port": {
+    "pid": "p00651",
+    "repo": "MegaTail/zg-switch",
+    "url": "https://github.com/MegaTail/zg-switch",
+    "host": "github",
+    "author": "MegaTail",
+    "version": "0.29.3",
+    "released": "2026-10-24",
+    "is_main": true,
+    "asset_hint": "riderszg.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Not playable in practice yet: the README beta status puts races at about 41 to 44 percent of Wii speed (about 25 FPS) and states it is not yet playable at full speed, with stable 30 FPS still a goal."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/zg-switch",
+    "nro_name": "riderszg.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

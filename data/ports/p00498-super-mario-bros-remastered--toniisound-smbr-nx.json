@@ -1,0 +1,33 @@
+{
+  "id": "port-super-mario-bros-remastered",
+  "title": "Super Mario Bros. Remastered",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC (fan game), 2025",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Switch port of Super Mario Bros. Remastered, the fan remake of the original Super Mario Bros. with widescreen and new features. Free fan game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-bros-remastered.webp",
+  "added": "2026-12-11",
+  "updated": "2026-07-28",
+  "source_links": [
+    "https://github.com/delsonazevedo/Super-Mario-Bros.-Remastered-Switch",
+    "https://github.com/toniisound/smbr-nx"
+  ],
+  "author": "delsonazevedo (Super-Mario-Bros.-Remastered-Switch)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 28 Jul 2026",
+  "first_release": "2026-07-28",
+  "latest_release": "2026-07-28",
+  "stars": 25,
+  "port": {
+    "pid": "p00498",
+    "repo": "toniisound/smbr-nx",
+    "url": "https://github.com/toniisound/smbr-nx",
+    "host": "github",
+    "author": "toniisound",
+    "version": "v1.1.1",
+    "released": "2026-12-10"
+  }
+}

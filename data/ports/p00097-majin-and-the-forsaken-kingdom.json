@@ -1,0 +1,76 @@
+{
+  "id": "port-majin-and-the-forsaken-kingdom",
+  "title": "Majin and the Forsaken Kingdom",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360, 2010",
+  "genre": "Adventure",
+  "description": "Static recompilation (ReXGlue). Playable on real hardware at stock clocks; full-campaign soak testing is still in progress.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-majin-and-the-forsaken-kingdom.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/kelvynzucco/majistic-nx"
+  ],
+  "author": "kelvynzucco (majistic-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "WIP, no GitHub release; a web installer builds the Switch package from your own PAL disc",
+  "first_release": "2026-12-01",
+  "stars": 3,
+  "port": {
+    "pid": "p00097",
+    "repo": "kelvynzucco/majistic-nx",
+    "url": "https://github.com/kelvynzucco/majistic-nx",
+    "host": "github",
+    "author": "kelvynzucco",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable on real hardware at a locked 30 fps on stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/majistic-nx",
+    "nro_name": "majistic-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (kelvynzucco/majistic-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/kelvynzucco/majistic-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Majin and the Forsaken Kingdom (USA) (En,Fr,Es,Ko).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

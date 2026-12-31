@@ -1,0 +1,49 @@
+{
+  "id": "port-class-of-09-arceler0",
+  "title": "Class of '09",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2021 (SBN3)",
+  "genre": "Visual Novel",
+  "description": "A second Switch port of SBN3's 2021 visual novel, separate from the dannyboyjaros native port above and from Class of '09: The Re-Up, which has its own card. Per its README the release zip is the Switch download, tested on HOS 19.0.1. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-class-of-09-arceler0.webp",
+  "added": "2026-12-12",
+  "updated": "2026-06-09",
+  "source_links": [
+    "https://github.com/Arceler0/Class-of-09-NSW"
+  ],
+  "author": "Arceler0 (Class-of-09-NSW)",
+  "status_full": "Early",
+  "method": "Switch port",
+  "switch_release": "v1, 28 Mar 2025, release ships 0.zip",
+  "first_release": "2025-03-28",
+  "latest_release": "2025-03-28",
+  "stars": 3,
+  "port": {
+    "pid": "p00889",
+    "repo": "Arceler0/Class-of-09-NSW",
+    "url": "https://github.com/Arceler0/Class-of-09-NSW",
+    "host": "github",
+    "author": "Arceler0",
+    "released": "2025-03-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Release v1 ships the Switch download; the README states it was tested on HOS 19.0.1 with Atmosphere 1.9.0."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Class-of-09-NSW",
+    "nro_name": "class_of_09_nsw.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Arceler0/Class-of-09-NSW)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

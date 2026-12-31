@@ -1,0 +1,49 @@
+{
+  "id": "port-space-hulk",
+  "title": "Space Hulk",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-space-hulk.webp",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/liartes/spacehulk-nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v0.1.5, 6 Nov 2026, Early; 32-bit Android wave",
+  "first_release": "2026-10-06",
+  "latest_release": "2026-11-06",
+  "stars": 3,
+  "port": {
+    "pid": "p01035",
+    "repo": "liartes/spacehulk-nx",
+    "url": "https://github.com/liartes/spacehulk-nx",
+    "host": "github",
+    "author": "liartes",
+    "version": "v0.1.5",
+    "released": "2026-11-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Public build v0.1.5, Early"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/spacehulk_nx",
+    "nro_name": "spacehulk-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (liartes/spacehulk-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/liartes/spacehulk-nx). Folder corrected sdmc:/switch/spacehulk-nx -> sdmc:/switch/spacehulk_nx."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

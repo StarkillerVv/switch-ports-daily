@@ -1,0 +1,52 @@
+{
+  "id": "port-project-gotham-racing-3",
+  "title": "Project Gotham Racing 3",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360, 2005",
+  "genre": "Racing",
+  "description": "Native port / static recompilation (ReXGlue, Renut/deko3d renderer). The whole game with Title Update #5, Geometry Wars: Retro Evolved, and the optional DLC car packs (27 cars). Runs at 720p handheld and docked at the game’s own 30 FPS, with 4x MSAA + SMAA when docked. A web installer builds the package from your own PAL disc and Title Update #5. GBAtemp/GitHub scrub find.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-project-gotham-racing-3.webp",
+  "added": "2026-12-04",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/pgr3-nx/releases"
+  ],
+  "author": "ChanseyIsTheBest (pgr3-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.1, 18 Dec 2026, release ships pgr3-nx.nro",
+  "first_release": "2026-12-03",
+  "latest_release": "2026-12-18",
+  "stars": 11,
+  "port": {
+    "pid": "p00378",
+    "repo": "ChanseyIsTheBest/pgr3-nx",
+    "url": "https://github.com/ChanseyIsTheBest/pgr3-nx/releases",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-12-18",
+    "is_main": true,
+    "asset_hint": "pgr3-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pgr3-nx",
+    "nro_name": "pgr3-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/pgr3-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

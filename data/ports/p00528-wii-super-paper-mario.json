@@ -1,0 +1,74 @@
+{
+  "id": "port-wii-super-paper-mario",
+  "title": "Wii, Super Paper Mario",
+  "group": "Nintendo",
+  "console": "wii",
+  "original": "Wii, 2007",
+  "genre": "RPG",
+  "description": "static recompilation (spm-nx), Switch port of New Super Paper Bros (JosiahG's static recompilation) · Early: boots and plays on real hardware, heavy areas have performance problems · needs your own USA disc files (R8PE01 rev 0). V0.5.6 (21 Dec 2026) has not been tested on hardware, the author notes his Switch is broken; v0.5.5 is the last hardware-proven release. GitHub scrub find, in none of SwitchPorts, GameBrew or AllRecomps",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wii-super-paper-mario.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/Eladerino/spm-nx"
+  ],
+  "author": "Eladerino",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.6, 21 Dec 2026",
+  "first_release": "2026-11-09",
+  "latest_release": "2026-12-21",
+  "stars": 12,
+  "port": {
+    "pid": "p00528",
+    "repo": "Eladerino/spm-nx",
+    "url": "https://github.com/Eladerino/spm-nx",
+    "host": "github",
+    "author": "Eladerino",
+    "version": "v0.5.6",
+    "released": "2026-12-21",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README says it boots and plays on real hardware, with performance problems in heavy areas"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/spm-nx",
+    "nro_name": "spm-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Eladerino/spm-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Eladerino/spm-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "port-dmc-devil-may-cry",
+  "title": "DmC: Devil May Cry",
+  "group": "Capcom",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Action",
+  "description": "Static recompilation (ReXGlue, deko3d), the Xbox 360 default.xex + NTJobCode.xex recompiled; Title Update 1 required. Needs your own Xbox 360 disc files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dmc-devil-may-cry.webp",
+  "added": "2026-11-26",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/BanhMi93P/dmc_devil-nx"
+  ],
+  "author": "BanhMi93P (dmc_devil-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.2, 25 Dec 2026",
+  "first_release": "2026-11-25",
+  "latest_release": "2026-12-25",
+  "stars": 31,
+  "port": {
+    "pid": "p00164",
+    "repo": "BanhMi93P/dmc_devil-nx",
+    "url": "https://github.com/BanhMi93P/dmc_devil-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0.2",
+    "released": "2026-12-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dmc_devil",
+    "nro_name": "dmc_devil_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (BanhMi93P/dmc_devil-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/dmc_devil-nx). Folder corrected sdmc:/switch/dmc_devil-nx -> sdmc:/switch/dmc_devil."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "DmC - Devil May Cry (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

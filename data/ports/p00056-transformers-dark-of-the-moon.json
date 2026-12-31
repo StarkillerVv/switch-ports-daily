@@ -1,0 +1,53 @@
+{
+  "id": "port-transformers-dark-of-the-moon",
+  "title": "Transformers: Dark of the Moon",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Action",
+  "description": "The port reached its first full release: v1.0.1 ships the complete package, T3DOTM.nro with its shader caches, for use with your own copy of the Xbox 360 game. This replaces the card’s earlier WIP state, when only development builds existed and the game crashed on device. The release zip was downloaded and its contents verified for this update. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-transformers-dark-of-the-moon.webp",
+  "added": "2026-11-15",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/mzy1996/Transformers3DOTM-NX"
+  ],
+  "author": "mzy1996 (Transformers3DOTM-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.1, 24 Dec 2026, the release ships the full package with T3DOTM.nro",
+  "first_release": "2026-10-18",
+  "latest_release": "2026-12-24",
+  "stars": 3,
+  "port": {
+    "pid": "p00056",
+    "repo": "mzy1996/Transformers3DOTM-NX",
+    "url": "https://github.com/mzy1996/Transformers3DOTM-NX",
+    "host": "github",
+    "author": "mzy1996",
+    "version": "v1.0.1",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "T3DOTM.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Transformers3DOTM",
+    "nro_name": "T3DOTM.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/mzy1996/Transformers3DOTM-NX). Folder corrected sdmc:/switch/Transformers3DOTM-NX -> sdmc:/switch/Transformers3DOTM."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

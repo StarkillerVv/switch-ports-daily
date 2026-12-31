@@ -1,0 +1,53 @@
+{
+  "id": "port-fate-seeker",
+  "title": "Fate Seeker",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "RPG",
+  "description": "A PC2Android wrapper port of the wuxia martial arts RPG, with native deko3d rendering. The release ships fate_seeker_nx.nro and a map fix. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fate-seeker.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/BanhMi93P/fate-seeker-nx"
+  ],
+  "author": "BanhMi93P (fate-seeker-nx)",
+  "status_full": "Released",
+  "method": "PC2Android wrapper",
+  "switch_release": "v1.0, 23 Dec 2026, Playable; release ships fate_seeker_nx.nro",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-23",
+  "stars": 2,
+  "port": {
+    "pid": "p01197",
+    "repo": "BanhMi93P/fate-seeker-nx",
+    "url": "https://github.com/BanhMi93P/fate-seeker-nx",
+    "host": "github",
+    "author": "BanhMi93P",
+    "version": "v1.0",
+    "released": "2026-12-23",
+    "is_main": true,
+    "asset_hint": "fate_seeker_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fate_seeker_nx",
+    "nro_name": "fate_seeker_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BanhMi93P/fate-seeker-nx). Folder corrected sdmc:/switch/fate-seeker-nx -> sdmc:/switch/fate_seeker_nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

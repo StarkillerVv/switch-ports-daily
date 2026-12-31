@@ -1,0 +1,49 @@
+{
+  "id": "port-zombie-infection",
+  "title": "Zombie Infection",
+  "group": "Other publishers",
+  "console": "mobile",
+  "original": "iOS/iPad (Gameloft), 2010",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "description": "The repo docs record a real-hardware boot, the runtime starts and the guest entry point is reached, with decoder bugs fixed afterwards; gameplay is not proven yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zombie-infection.webp",
+  "added": "2026-12-05",
+  "updated": "2026-12-07",
+  "source_links": [
+    "https://github.com/mzy1996/zombieInfection_nx"
+  ],
+  "author": "mzy1996 (zombieInfection_nx)",
+  "status_full": "WIP",
+  "method": "Native port · source build",
+  "switch_release": "Source-build only, Dec 2026, no release; build the .nro from source",
+  "stars": 3,
+  "port": {
+    "pid": "p01367",
+    "repo": "mzy1996/zombieInfection_nx",
+    "url": "https://github.com/mzy1996/zombieInfection_nx",
+    "host": "github",
+    "author": "mzy1996",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Boot only, no game yet: docs/STATUS.md verifies a real-hardware boot reaching the guest entry point and drawView on the host after decoder fixes, with no gameplay proven and no releases."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/zombieInfection_nx",
+    "nro_name": "zombieinfection.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (mzy1996/zombieInfection_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/mzy1996/zombieInfection_nx). NRO name corrected zombieInfection_nx.nro -> zombieinfection.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

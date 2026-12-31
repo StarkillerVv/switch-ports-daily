@@ -1,0 +1,34 @@
+{
+  "id": "port-grand-theft-auto-iii",
+  "title": "Grand Theft Auto III",
+  "group": "Rockstar Games",
+  "console": "ps2 pc",
+  "original": "PS2/PC, 2001, Android version used",
+  "genre": "Open World",
+  "genre2": "Action",
+  "playable": true,
+  "description": "Playable. An Android-version loader: it loads the Android game's libGame.so and runs it through Mesa/GLES. The headline release, 1.0.4 (16 Oct 2026), is a full release shipping gta3.nro; 60 FPS is possible with the 30 FPS cap turned off in its settings. Needs the Android game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-grand-theft-auto-iii.webp",
+  "updated": "2026-10-16",
+  "source_links": [
+    "https://github.com/mariob0y/gta3-nx",
+    "https://github.com/AGraber/re3-nx",
+    "https://gbatemp.net/threads/re3-nx-reverse-engineered-gta-3-for-nintendo-switch.574308/page-20",
+    "https://github.com/aarvsn/gta3-nx"
+  ],
+  "author": "mariob0y (gta3-nx)",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Android-.so loader",
+  "switch_release": "v1.0.4, 16 Oct 2026, full release ships gta3.nro",
+  "first_release": "2026-08-22",
+  "latest_release": "2026-10-16",
+  "stars": 16,
+  "port": {
+    "pid": "p00553",
+    "repo": "AGraber/re3-nx",
+    "url": "https://github.com/AGraber/re3-nx",
+    "host": "github",
+    "author": "AGraber"
+  }
+}

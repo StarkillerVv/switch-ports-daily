@@ -1,0 +1,49 @@
+{
+  "id": "port-heroes-of-might-and-magic-ii",
+  "title": "Heroes of Might and Magic II",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Strategy",
+  "genre2": "RPG",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-of-might-and-magic-ii.webp",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/ihhub/fheroes2"
+  ],
+  "author": "fheroes2 team",
+  "status_full": "Released",
+  "method": "Fheroes2 (engine recreation)",
+  "switch_release": "v1.1.19, 26 Dec 2026",
+  "first_release": "2019-08-30",
+  "latest_release": "2026-12-26",
+  "stars": 3780,
+  "port": {
+    "pid": "p01230",
+    "repo": "ihhub/fheroes2",
+    "url": "https://github.com/ihhub/fheroes2",
+    "host": "github",
+    "author": "ihhub",
+    "version": "v1.1.19",
+    "released": "2026-12-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.19, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fheroes2",
+    "nro_name": "fheroes2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ihhub/fheroes2)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "port-to-heart",
+  "title": "To Heart",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997 (Leaf)",
+  "genre": "Visual Novel",
+  "description": "From-scratch SDL2 reimplementation of Leaf's LVNS3 engine. The scenario already plays, backgrounds, event CGs, sprites, the script interpreter, choices and CD music/SFX, but save/load, the title screen and the album are not done yet. Needs your own PC copy or CD image.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-to-heart.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/760194962/toheart-nx",
+    "https://github.com/760194962/lvns3-decomp"
+  ],
+  "author": "760194962 (toheart-nx)",
+  "status_full": "Early",
+  "status_note": "nightly pre-release",
+  "method": "Engine reimplementation · SDL2",
+  "switch_release": "v0.2 nightly pre-release, 7 Dec 2026",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-07",
+  "stars": 6,
+  "port": {
+    "pid": "p01344",
+    "repo": "760194962/toheart-nx",
+    "url": "https://github.com/760194962/toheart-nx",
+    "host": "github",
+    "author": "760194962",
+    "version": "v0.2",
+    "released": "2026-12-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README says the scenario plays with save and load working, endings not yet done"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/toheart",
+    "nro_name": "toheart-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (760194962/toheart-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/760194962/toheart-nx). Folder corrected sdmc:/switch/toheart-nx -> sdmc:/switch/toheart."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

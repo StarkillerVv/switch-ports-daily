@@ -1,0 +1,72 @@
+{
+  "id": "port-silent-hill-2",
+  "title": "Silent Hill 2",
+  "group": "Konami",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-silent-hill-2.webp",
+  "updated": "2026-11-09",
+  "source_links": [
+    "https://github.com/cutarev/sh2-nx"
+  ],
+  "status_full": "Released",
+  "method": "Recomp / source port",
+  "switch_release": "sh2-nx v1.03, PC exe recomp [AR]",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-11-09",
+  "stars": 70,
+  "port": {
+    "pid": "p00326",
+    "repo": "cutarev/sh2-nx",
+    "url": "https://github.com/cutarev/sh2-nx",
+    "host": "github",
+    "author": "cutarev",
+    "version": "v1.03",
+    "released": "2026-11-09",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.03, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sh2-nx",
+    "nro_name": "sh2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cutarev/sh2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/cutarev/sh2-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

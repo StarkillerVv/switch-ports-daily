@@ -1,0 +1,78 @@
+{
+  "id": "port-the-simpsons-game",
+  "title": "The Simpsons Game",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Action",
+  "description": "Heavy particles dip below 30fps [AR].",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-simpsons-game.webp",
+  "updated": "2026-10-06",
+  "source_links": [
+    "https://github.com/R-drg/the-simpsons-game-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.1, 6 Oct 2026",
+  "first_release": "2026-10-02",
+  "latest_release": "2026-10-06",
+  "stars": 24,
+  "port": {
+    "pid": "p00276",
+    "repo": "R-drg/the-simpsons-game-nx",
+    "url": "https://github.com/R-drg/the-simpsons-game-nx",
+    "host": "github",
+    "author": "R-drg",
+    "version": "v1.0.1",
+    "released": "2026-10-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/the_simpsons_game",
+    "nro_name": "the_simpsons_game.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (R-drg/the-simpsons-game-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/R-drg/the-simpsons-game-nx). Folder corrected sdmc:/switch/the-simpsons-game-nx -> sdmc:/switch/the_simpsons_game."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Simpsons Game, The (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

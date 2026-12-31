@@ -1,0 +1,52 @@
+{
+  "id": "port-minecraft-java-1-12-2",
+  "title": "Minecraft: Java 1.12.2",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "description": "The source is now identified: etonedemid/minecraft-switch. Minecraft Java 1.12.2 with OptiFine, compiled ahead of time with GraalVM native-image into a Switch app (mc.nro); offline play and LAN work, online servers need a real account login, and only 1.12.2 data works. The release is unversioned (tag “crafti”, 21 Oct 2026) and ships mc.nro. Treat with caution (see §14).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minecraft-java-1-12-2.webp",
+  "updated": "2026-10-21",
+  "source_links": [
+    "https://github.com/etonedemid/minecraft-switch"
+  ],
+  "author": "etonedemid (minecraft-switch)",
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "unversioned (tag “crafti”), 21 Oct 2026, ships mc.nro",
+  "first_release": "2026-10-21",
+  "latest_release": "2026-10-21",
+  "stars": 29,
+  "port": {
+    "pid": "p01271",
+    "repo": "etonedemid/minecraft-switch",
+    "url": "https://github.com/etonedemid/minecraft-switch",
+    "host": "github",
+    "author": "etonedemid",
+    "released": "2026-10-21",
+    "is_main": true,
+    "asset_hint": "mc.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "The 'crafti' release (2026-10-21) ships mc.nro; the README confirms offline play and LAN work with 1.12.2 data."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/minecraft-switch",
+    "nro_name": "mc.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (etonedemid/minecraft-switch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

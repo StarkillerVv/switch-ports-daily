@@ -1,0 +1,49 @@
+{
+  "id": "port-mcosu",
+  "title": "McOsu",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Rhythm",
+  "description": "osu! practice client.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mcosu.webp",
+  "updated": "2026-08-08",
+  "source_links": [
+    "https://github.com/McKay42/McOsu-NX"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "v33.14, 8 Aug 2026",
+  "first_release": "2019-01-22",
+  "latest_release": "2026-08-08",
+  "stars": 77,
+  "port": {
+    "pid": "p00971",
+    "repo": "McKay42/McOsu-NX",
+    "url": "https://github.com/McKay42/McOsu-NX",
+    "host": "github",
+    "author": "McKay42",
+    "version": "v33.14",
+    "released": "2026-08-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v33.14, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/McOsu-NX",
+    "nro_name": "McOsu-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (McKay42/McOsu-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "port-prototype-2",
+  "title": "Prototype 2",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Static recompilation (ReXGlue) of the Xbox 360 version. The release is a ready-made build, no self-building needed: unzip Prototype2-NX.zip to the SD card, add your own Xbox 360 copy extracted as a game_root folder, and the optional forwarder NSP puts the game on the HOME menu. Secondary coverage reports roughly 25 to 30 fps with a heavy overclock. The author does not state whether the game is completable start to finish, so it carries the Released label without the playable flag.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prototype-2.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/penettrator/prototype2-nx",
+    "https://github.com/fungalspores/prototype-switch"
+  ],
+  "author": "penettrator (prototype2-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.1, 5 Dec 2026, release ships Prototype2-NX.zip and Prototype2-forwarder.nsp",
+  "first_release": "2026-10-14",
+  "latest_release": "2026-12-05",
+  "stars": 24,
+  "port": {
+    "pid": "p00042",
+    "repo": "penettrator/prototype2-nx",
+    "url": "https://github.com/penettrator/prototype2-nx",
+    "host": "github",
+    "author": "penettrator",
+    "version": "v1.1",
+    "released": "2026-12-05",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Prototype2",
+    "nro_name": "prototype2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (penettrator/prototype2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/penettrator/prototype2-nx). Folder corrected sdmc:/switch/prototype2-nx -> sdmc:/switch/Prototype2."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Prototype 2 (USA, Europe).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

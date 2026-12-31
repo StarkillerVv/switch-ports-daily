@@ -1,0 +1,52 @@
+{
+  "id": "port-insaniquarium",
+  "title": "Insaniquarium",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Simulation",
+  "description": "PopCap's aquarium sim: feed the fish, bank the coins, and blast the aliens that drop in for a snack. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-insaniquarium.webp",
+  "added": "2026-12-09",
+  "updated": "2026-11-22",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/insaniquarium_nx",
+    "https://github.com/AsmGecko/switchfish"
+  ],
+  "author": "ChanseyIsTheBest (insaniquarium_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.1, 6 Sep 2026",
+  "first_release": "2026-09-05",
+  "latest_release": "2026-09-06",
+  "stars": 4,
+  "port": {
+    "pid": "p01237",
+    "repo": "ChanseyIsTheBest/insaniquarium_nx",
+    "url": "https://github.com/ChanseyIsTheBest/insaniquarium_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-09-06",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/insaniquarium_nx",
+    "nro_name": "insaniquarium_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/insaniquarium_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

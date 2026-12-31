@@ -1,0 +1,53 @@
+{
+  "id": "port-abyssal-deep-3d-submarine-odyssey",
+  "title": "ABYSSAL: Deep 3D Submarine Odyssey",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2016",
+  "genre": "Action",
+  "playable": true,
+  "description": "Port of the Godot edition of Deep 3D: Submarine Odyssey, a first person submarine action game. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-abyssal-deep-3d-submarine-odyssey.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-03",
+  "source_links": [
+    "https://github.com/artslay/abyssal_nx"
+  ],
+  "author": "artslay (abyssal_nx)",
+  "status_full": "Released",
+  "method": "Native port · Godot",
+  "switch_release": "v1.0.3, 3 Oct 2026",
+  "first_release": "2026-09-17",
+  "latest_release": "2026-10-03",
+  "stars": 5,
+  "port": {
+    "pid": "p00854",
+    "repo": "artslay/abyssal_nx",
+    "url": "https://github.com/artslay/abyssal_nx",
+    "host": "github",
+    "author": "artslay",
+    "version": "v1.0.3",
+    "released": "2026-10-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/abyssal_nx",
+    "nro_name": "abyssal_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (artslay/abyssal_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/artslay/abyssal_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

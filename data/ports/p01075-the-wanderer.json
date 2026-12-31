@@ -1,0 +1,31 @@
+{
+  "id": "port-the-wanderer",
+  "title": "The Wanderer",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Visual Novel",
+  "description": "Unofficial port of xPtitLoupx's The Wanderer, distributed as an NSP on itch.io.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-wanderer.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/The_Wanderer_Switch"
+  ],
+  "author": "Kris The Dog",
+  "status_full": "Released",
+  "method": "Native port · Ren'Py runtime",
+  "switch_release": "v1.0.0, 8 Jan 2026",
+  "port": {
+    "pid": "p01075",
+    "url": "https://www.gamebrew.org/wiki/The_Wanderer_Switch",
+    "host": "gamebrew",
+    "version": "v1.0.0",
+    "released": "2026-01-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  }
+}

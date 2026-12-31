@@ -1,0 +1,47 @@
+{
+  "id": "port-donkey-kong-country-3",
+  "title": "Donkey Kong Country 3",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-donkey-kong-country-3.webp",
+  "updated": "2026-11-28",
+  "source_links": [
+    "https://github.com/souldbminerr/DKC3Recomp-NX"
+  ],
+  "author": "souldbminerr",
+  "status_full": "Early",
+  "method": "Recompilation",
+  "switch_release": "DKC3Recomp-NX v0.0.5.1, 28 Nov 2026",
+  "first_release": "2026-09-30",
+  "latest_release": "2026-11-28",
+  "stars": 11,
+  "port": {
+    "pid": "p00404",
+    "repo": "souldbminerr/DKC3Recomp-NX",
+    "url": "https://github.com/souldbminerr/DKC3Recomp-NX",
+    "host": "github",
+    "author": "souldbminerr",
+    "version": "v0.0.5.1",
+    "released": "2026-11-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: Switch NROs ship in releases up to 0.0.5.1, but the README and BRINGUP record call it bring-up and verify only boot, launcher and Lakeside Limbo on Mac and Windows, with no Switch hardware play record."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/DKC3Recomp-NX",
+    "nro_name": "dkc3-ounce.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (souldbminerr/DKC3Recomp-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

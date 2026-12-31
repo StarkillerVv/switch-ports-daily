@@ -1,0 +1,36 @@
+{
+  "id": "port-four-swords-adventures-reunited",
+  "title": "The Legend of Zelda: Four Swords Adventures",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube, 2004",
+  "genre": "Adventure",
+  "genre2": "Action",
+  "description": "Four Swords Adventures with up to 4 players all on one Switch, built on the game decompilation. The release ships the Switch screen package; the game itself is built by the project script from your own US disc and GBA BIOS. Per the project, the Switch version was tested only in Ryujinx so far (menus, story, into a level), never on a real console. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-four-swords-adventures-reunited.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/ArnoldDeRuiter/Four-Swords-Adventures-Reunited"
+  ],
+  "author": "ArnoldDeRuiter (Four-Swords-Adventures-Reunited)",
+  "status_full": "Playable",
+  "method": "Decompilation",
+  "switch_release": "port-v4.0.0, 30 Dec 2026, Playable, Build it yourself; a fork of the Four Swords Adventures decompilation with its own Switch releases, the game is built by the project script from your own US disc and GBA BIOS, up to 4 players on one Switch",
+  "first_release": "2026-12-30",
+  "latest_release": "2026-12-30",
+  "stars": 3,
+  "port": {
+    "pid": "p01387",
+    "repo": "ArnoldDeRuiter/Four-Swords-Adventures-Reunited",
+    "url": "https://github.com/ArnoldDeRuiter/Four-Swords-Adventures-Reunited",
+    "host": "github",
+    "author": "ArnoldDeRuiter",
+    "released": "2026-12-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Full release port-v4.0.0, but the Switch version was tested only in Ryujinx (menus, story, into a level), never on a real console, speed unknown"
+  }
+}

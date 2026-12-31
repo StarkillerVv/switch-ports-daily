@@ -1,0 +1,50 @@
+{
+  "id": "port-subway-surfers",
+  "title": "Subway Surfers",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "description": "Listed among the other major Android loaders. Newest release v1.0.4, 3 Nov 2026, ships subwaysurfers_nx.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-subway-surfers.webp",
+  "updated": "2026-11-04",
+  "source_links": [
+    "https://github.com/NaGaa95/subwaysurfers_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader",
+  "first_release": "2026-07-31",
+  "latest_release": "2026-11-03",
+  "stars": 19,
+  "port": {
+    "pid": "p01044",
+    "repo": "NaGaa95/subwaysurfers_nx",
+    "url": "https://github.com/NaGaa95/subwaysurfers_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.4",
+    "released": "2026-11-03",
+    "is_main": true,
+    "asset_hint": "subwaysurfers_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/subwaysurfers_nx",
+    "nro_name": "subwaysurfers_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/subwaysurfers_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/subwaysurfers_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

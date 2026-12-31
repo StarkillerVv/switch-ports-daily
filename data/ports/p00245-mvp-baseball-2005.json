@@ -1,0 +1,79 @@
+{
+  "id": "port-mvp-baseball-2005",
+  "title": "MVP Baseball 2005",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Sports",
+  "description": "Static recompilation of EA's MVP Baseball 2005 from the Xbox version. Own copy of the Xbox game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mvp-baseball-2005.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/xsaja/mvpbaseball05-nx"
+  ],
+  "author": "xsaja (mvpbaseball05-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.3.0, 25 Dec 2026",
+  "first_release": "2026-10-26",
+  "latest_release": "2026-12-25",
+  "stars": 3,
+  "port": {
+    "pid": "p00245",
+    "repo": "xsaja/mvpbaseball05-nx",
+    "url": "https://github.com/xsaja/mvpbaseball05-nx",
+    "host": "github",
+    "author": "xsaja",
+    "version": "v0.3.0",
+    "released": "2026-12-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "full exhibition games tested on console at about 58 fps median on stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mvp05",
+    "nro_name": "mvp05.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xsaja/mvpbaseball05-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xsaja/mvpbaseball05-nx). Folder corrected sdmc:/switch/mvpbaseball05-nx -> sdmc:/switch/mvp05."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "MVP Baseball 2005 (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

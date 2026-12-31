@@ -1,0 +1,39 @@
+{
+  "id": "port-spoiler-alert",
+  "title": "Spoiler Alert",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 2015",
+  "genre": "Platformer",
+  "genre2": "Puzzle",
+  "playable": true,
+  "description": "A native C++17, OpenGL ES 2.0 and libnx port of the reverse platformer, by the author of this morning Zombie Shooter port. A native GameMaker VM runs your own data.win at 1280x720, with full gamepad and touchscreen support, Switch prompts and real-time audio, docked and handheld, with console screenshots in the README. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spoiler-alert.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/Bonanno1234/SpoilerAlert-NX"
+  ],
+  "author": "Bonanno1234 (SpoilerAlert-NX)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "v1.0, 26 Dec 2026, Playable; release ships the NRO package zips and installable NSP builds",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-26",
+  "stars": 1,
+  "port": {
+    "pid": "p01334",
+    "repo": "Bonanno1234/SpoilerAlert-NX",
+    "url": "https://github.com/Bonanno1234/SpoilerAlert-NX",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "v1.0",
+    "released": "2026-12-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Playable"
+  }
+}

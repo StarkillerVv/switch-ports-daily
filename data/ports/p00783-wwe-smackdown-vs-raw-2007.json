@@ -1,0 +1,38 @@
+{
+  "id": "port-wwe-smackdown-vs-raw-2007",
+  "title": "WWE SmackDown vs. Raw 2007",
+  "group": "THQ / THQ Nordic",
+  "console": "xbox360",
+  "original": "Xbox 360, 2006",
+  "genre": "Sports",
+  "genre2": "Fighting",
+  "description": "A static recompilation of the Xbox 360 game, game code translated to C++ and compiled for Switch with a deko3d renderer. Per the README, single matches, entrances and a six-man Armageddon Hell in a Cell match were played on a real Switch at stock clocks, at 60 fps in menus and matches and 30 fps in entrances, 720p handheld and 1080p docked; season mode, create modes and multiplayer are not yet tried much. Your own Xbox 360 copy is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-smackdown-vs-raw-2007.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/seaman-271/SvR2007-NX"
+  ],
+  "author": "seaman-271 (SvR2007-NX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "1.1.1, 29 Dec 2026, Playable, Installer; the browser installer builds the NRO from your own disc image",
+  "first_release": "2026-12-27",
+  "latest_release": "2026-12-29",
+  "stars": 3,
+  "port": {
+    "pid": "p00783",
+    "repo": "seaman-271/SvR2007-NX",
+    "url": "https://github.com/seaman-271/SvR2007-NX",
+    "host": "github",
+    "author": "seaman-271",
+    "version": "1.1.1",
+    "released": "2026-12-29",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.1.1, matches played on a real Switch at 60 fps"
+  }
+}

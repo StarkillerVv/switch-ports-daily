@@ -1,0 +1,50 @@
+{
+  "id": "port-speed-racer-the-great-plan",
+  "title": "Speed Racer: The Great Plan",
+  "group": "Other publishers",
+  "console": "mobile",
+  "original": "Mobile (J2ME), 2007",
+  "genre": "Racing",
+  "description": "Early Switch port of the mobile game Speed Racer: The Great Plan. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-speed-racer-the-great-plan.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-11",
+  "source_links": [
+    "https://github.com/r4lix/speedracer_tgp-nx"
+  ],
+  "author": "r4lix (speedracer_tgp-nx)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.1.0, 11 Oct 2026",
+  "first_release": "2026-10-11",
+  "latest_release": "2026-10-11",
+  "stars": 3,
+  "port": {
+    "pid": "p01333",
+    "repo": "r4lix/speedracer_tgp-nx",
+    "url": "https://github.com/r4lix/speedracer_tgp-nx",
+    "host": "github",
+    "author": "r4lix",
+    "version": "v0.1.0",
+    "released": "2026-10-11",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "first release called stable with all gadgets, opponents, HUD, sound and mini-games"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/speedracer_tgp-nx",
+    "nro_name": "speedracer-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (r4lix/speedracer_tgp-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

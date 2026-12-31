@@ -1,0 +1,72 @@
+{
+  "id": "port-sega-rally",
+  "title": "Sega Rally",
+  "group": "Sega",
+  "console": "arcade",
+  "original": "Arcade",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sega-rally.webp",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/jacquesdupontd/port0r"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "port0r switch-v0.5.5, 24 Nov 2026, ships segarally.nro",
+  "first_release": "2026-10-06",
+  "latest_release": "2026-11-24",
+  "stars": 203,
+  "port": {
+    "pid": "p00620",
+    "repo": "jacquesdupontd/port0r",
+    "url": "https://github.com/jacquesdupontd/port0r",
+    "host": "github",
+    "author": "jacquesdupontd",
+    "version": "v0.5.5",
+    "released": "2026-11-24",
+    "is_main": true,
+    "asset_hint": "segarally.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "active Switch port with in game updates, scores, replays and ghosts kept between versions"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/segarally/gpt61sol",
+    "nro_name": "segarally.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (jacquesdupontd/port0r).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/jacquesdupontd/port0r). Folder corrected sdmc:/switch/port0r -> sdmc:/switch/segarally/gpt61sol. NRO name corrected port0r.nro -> segarally.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

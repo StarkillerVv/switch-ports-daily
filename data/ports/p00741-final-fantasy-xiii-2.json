@@ -1,0 +1,80 @@
+{
+  "id": "port-final-fantasy-xiii-2",
+  "title": "Final Fantasy XIII-2",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "RPG",
+  "description": "Static recompilation of the Xbox 360 version. Its README documents performance in detail: prologue cutscenes run at almost locked 30 FPS at stock handheld clocks, prologue battles drop to around 20 FPS, later areas drop to 10-20 FPS at stock, and with the CPU overclocked to 1963 MHz about 99% of the game runs at 30 FPS. Own Xbox 360 copy + title update required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-xiii-2.webp",
+  "added": "2026-11-17",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/recomp-nx/fnxf_xiii-2",
+    "https://github.com/BlackDes1/FFXIII-2-NX"
+  ],
+  "author": "recomp-nx (fnxf_xiii-2)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.2, 19 Dec 2026, release ships fnxf_xiii-2.zip",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-12-19",
+  "stars": 21,
+  "port": {
+    "pid": "p00741",
+    "repo": "recomp-nx/fnxf_xiii-2",
+    "url": "https://github.com/recomp-nx/fnxf_xiii-2",
+    "host": "github",
+    "author": "recomp-nx",
+    "version": "v1.0.2",
+    "released": "2026-12-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fnxf_xiii-2",
+    "nro_name": "ffxiii_2_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (BlackDes1/FFXIII-2-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/recomp-nx/fnxf_xiii-2). Folder corrected sdmc:/switch/FFXIII-2-NX -> sdmc:/switch/fnxf_xiii-2."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Final Fantasy XIII-2 (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

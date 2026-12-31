@@ -1,0 +1,52 @@
+{
+  "id": "port-banana-kong",
+  "title": "Banana Kong",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "description": "FDG's endless-runner platformer: swing, bounce and surf through the jungle ahead of the banana avalanche. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-banana-kong.webp",
+  "added": "2026-12-09",
+  "updated": "2026-09-18",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/bananakong_nx"
+  ],
+  "author": "ChanseyIsTheBest (bananakong_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 18 Sep 2026",
+  "first_release": "2026-09-18",
+  "latest_release": "2026-09-18",
+  "stars": 4,
+  "port": {
+    "pid": "p01127",
+    "repo": "ChanseyIsTheBest/bananakong_nx",
+    "url": "https://github.com/ChanseyIsTheBest/bananakong_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-09-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/bananakong",
+    "nro_name": "bananakong_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/bananakong_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/bananakong_nx). Folder corrected sdmc:/switch/bananakong_nx -> sdmc:/switch/bananakong."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "port-ufc-undisputed-2010",
+  "title": "UFC Undisputed 2010",
+  "group": "THQ / THQ Nordic",
+  "console": "psp",
+  "original": "PSP, 2010",
+  "genre": "Sports",
+  "genre2": "Fighting",
+  "description": "Native port of the PSP version (European edition, ULES01410): the game's MIPS (Allegrex) code is statically recompiled to C and built for ARM64 as an .nro, with an HLE runtime replacing the PSP firmware, GPU, audio and IO. The README now states that the game is fully playable, with every mode running on a real Switch at a steady 30 fps. A v1.0.0 source-only release was published 15 Dec 2026 with no assets and no prebuilt build, so you build the NRO from your own ULES01410 ISO with the installer. A different game from UFC Undisputed 3.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ufc-undisputed-2010.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/MisterARP/Undisputed10NX"
+  ],
+  "author": "MisterARP (Undisputed10NX)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 15 Dec 2026, source-only release with no assets and no prebuilt build; work in progress, a web installer builds the NRO from your own ULES01410 ISO",
+  "stars": 5,
+  "port": {
+    "pid": "p00780",
+    "repo": "MisterARP/Undisputed10NX",
+    "url": "https://github.com/MisterARP/Undisputed10NX",
+    "host": "github",
+    "author": "MisterARP",
+    "version": "v1.0.0",
+    "released": "2026-12-15",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README says fully playable, every mode runs on a real Switch at a steady 30 fps in fights"
+  }
+}

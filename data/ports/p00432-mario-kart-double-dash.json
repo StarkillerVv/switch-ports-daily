@@ -1,0 +1,64 @@
+{
+  "id": "port-mario-kart-double-dash",
+  "title": "Mario Kart: Double Dash!!",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube",
+  "genre": "Racing",
+  "multiplayer": "lan local",
+  "description": "Static recomp [AR].",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-kart-double-dash.webp",
+  "updated": "2026-12-22",
+  "source_links": [
+    "https://github.com/digdat0/mkdd-nx"
+  ],
+  "author": "digdat0 (mkdd-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "mkdd-nx v2.1.4, 22 Dec 2026, static recompilation shipping MKDD-NX.nro, close to 60 FPS at stock clocks per its README",
+  "first_release": "2026-10-17",
+  "latest_release": "2026-12-22",
+  "stars": 72,
+  "port": {
+    "pid": "p00432",
+    "repo": "digdat0/mkdd-nx",
+    "url": "https://github.com/digdat0/mkdd-nx",
+    "host": "github",
+    "author": "digdat0",
+    "version": "v2.1.4",
+    "released": "2026-12-22",
+    "is_main": true,
+    "asset_hint": "MKDD-NX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.1.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MKDD-NX",
+    "nro_name": "MKDD-NX.nro",
+    "required_files": [
+      "sdmc:/switch/MKDD-NX/GM4E01.iso"
+    ],
+    "required_identity": "GM4E01",
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso",
+      ".gcm",
+      ".ciso",
+      ".rvz"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Mario Kart Double Dash USA (GM4E01) .iso or .rvz in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-plumbers-dont-wear-ties",
+  "title": "Plumber’s Don’t Wear Ties",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1993",
+  "genre": "Visual Novel",
+  "description": "SDL2 implementation of the 1993 FMV game with a Switch port. The release ships PlumbersDontWearTies-switch-v0.2.zip.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-plumbers-dont-wear-ties.webp",
+  "added": "2026-12-08",
+  "updated": "2022-05-14",
+  "source_links": [
+    "https://github.com/MaikelChan/PlumbersDontWearTies-SDL"
+  ],
+  "author": "MaikelChan (PlumbersDontWearTies-SDL)",
+  "status_full": "Early",
+  "method": "SDL2 port",
+  "switch_release": "v0.2-switch, 10 Jan 2022",
+  "first_release": "2022-01-10",
+  "latest_release": "2022-01-10",
+  "stars": 29,
+  "port": {
+    "pid": "p01304",
+    "repo": "MaikelChan/PlumbersDontWearTies-SDL",
+    "url": "https://github.com/MaikelChan/PlumbersDontWearTies-SDL",
+    "host": "github",
+    "author": "MaikelChan",
+    "version": "v0.2-switch",
+    "released": "2022-01-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Release v0.2-switch (2022-01-10) ships PlumbersDontWearTies-switch-v0.2.zip as the initial Switch release of the complete SDL2 implementation."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/PlumbersDontWearTies-SDL",
+    "nro_name": "PlumbersDontWearTies-SDL.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (MaikelChan/PlumbersDontWearTies-SDL)."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

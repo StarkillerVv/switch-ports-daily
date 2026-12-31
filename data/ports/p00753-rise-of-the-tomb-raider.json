@@ -1,0 +1,52 @@
+{
+  "id": "port-rise-of-the-tomb-raider",
+  "title": "Rise of the Tomb Raider",
+  "group": "Square Enix",
+  "console": "xbox360",
+  "original": "Xbox 360, 2015",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "The port has its first release: v2026-12-24-switch ships rottr.nro.zip, a ready Switch build, so the card moves from WIP to Early. The author notes the build was never tested on a real Switch. Your own copy of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rise-of-the-tomb-raider.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch"
+  ],
+  "author": "zqzhuhai-commits (Rise-of-the-Tomb-Raider-switch)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "First release v2026-12-24-switch, 24 Dec 2026, ships rottr.nro.zip; the author notes it was never tested on a real Switch",
+  "first_release": "2026-10-20",
+  "latest_release": "2026-12-24",
+  "stars": 2,
+  "port": {
+    "pid": "p00753",
+    "repo": "zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch",
+    "url": "https://github.com/zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch",
+    "host": "github",
+    "author": "zqzhuhai-commits",
+    "version": "v2026-12-24-switch",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "rottr.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Release v2026-12-24-switch ran the full flow on a real Switch at only 2 to 3 FPS, and the 25 Dec 2026 README update reports the in-game 3D world still renders pure black on the native renderer path."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Rise-of-the-Tomb-Raider-switch",
+    "nro_name": "rottr.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

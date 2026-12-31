@@ -1,0 +1,54 @@
+{
+  "id": "port-far-cry-3-blood-dragon",
+  "title": "Far Cry 3: Blood Dragon",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Shooter",
+  "genre2": "Open World",
+  "description": "A static recompilation of the Xbox 360 version of Far Cry 3: Blood Dragon (ReXGlue, deko3d), from the author of the Far Cry 3 and Far Cry 4 ports on this page. The release ships a ready package (fcbd.nro, config and shader library) to copy beside your own 360 disc image. The author tested it on his own console: the game starts, a new game begins, and the opening and helicopter ride play. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-far-cry-3-blood-dragon.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/plv890/F-CryBD-NX"
+  ],
+  "author": "plv890 (F-CryBD-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1, 24 Dec 2026, the release ships a ready package with fcbd.nro",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 3,
+  "port": {
+    "pid": "p00793",
+    "repo": "plv890/F-CryBD-NX",
+    "url": "https://github.com/plv890/F-CryBD-NX",
+    "host": "github",
+    "author": "plv890",
+    "version": "v0.1",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "fcbd.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "starts, a new game begins and the opening and helicopter ride play"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fcbd-nx",
+    "nro_name": "fcbd.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/plv890/F-CryBD-NX). Folder corrected sdmc:/switch/F-CryBD-NX -> sdmc:/switch/fcbd-nx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

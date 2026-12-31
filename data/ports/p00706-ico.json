@@ -1,0 +1,36 @@
+{
+  "id": "port-ico",
+  "title": "Ico",
+  "group": "Sony / PlayStation",
+  "console": "ps2",
+  "original": "PS2, 2002",
+  "genre": "Adventure",
+  "genre2": "Puzzle",
+  "description": "The game code translated from PS2 MIPS to C ahead of time and compiled for Switch, drawn with deko3d, with no CPU emulation. Per the README status table, the title, menus, opening forest and first castle steps play on console, 58 stages each open and run on console without a crash, and saves, sound, 16:9 and 60 Hz work; the whole game has not been played through yet. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ico.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/thcolin/ico-nx"
+  ],
+  "author": "thcolin (ico-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "No GitHub releases yet, 25 Dec 2026, Early, Build it yourself; you build the NRO from your own PS2 disc",
+  "stars": 1,
+  "port": {
+    "pid": "p00706",
+    "repo": "thcolin/ico-nx",
+    "url": "https://github.com/thcolin/ico-nx",
+    "host": "github",
+    "author": "thcolin",
+    "released": "2026-12-25",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "title, menus and opening areas played on console at 30 fps with saves and sound"
+  }
+}

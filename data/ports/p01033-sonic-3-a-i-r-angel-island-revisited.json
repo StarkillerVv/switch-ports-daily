@@ -1,0 +1,53 @@
+{
+  "id": "port-sonic-3-a-i-r-angel-island-revisited",
+  "title": "Sonic 3 A.I.R. (Angel Island Revisited)",
+  "group": "Indie / Self-published",
+  "console": "genesis",
+  "original": "Genesis, 1994 fan remaster",
+  "genre": "Platformer",
+  "description": "widescreen remaster port, not a decomp of the original binary alone\n\nRelease ships Sonic3AIR.nro; the upstream Sonic 3 A.I.R. source with a Switch build.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-3-a-i-r-angel-island-revisited.webp",
+  "updated": "2026-09-21",
+  "source_links": [
+    "https://github.com/fm360/sonic3air",
+    "https://github.com/Leerp-debug/Sonic3AIR-Switch-Modern"
+  ],
+  "author": "Eukaryot; Switch ultra-azu / heyjoeway",
+  "status_full": "Released",
+  "method": "Decompilation",
+  "switch_release": "10 Sep 2022",
+  "first_release": "2026-07-24",
+  "latest_release": "2026-09-21",
+  "stars": 8,
+  "port": {
+    "pid": "p01033",
+    "repo": "fm360/sonic3air",
+    "url": "https://github.com/fm360/sonic3air",
+    "host": "github",
+    "author": "fm360",
+    "version": "v26.03.28.0",
+    "released": "2026-09-21",
+    "is_main": true,
+    "asset_hint": "Sonic3AIR.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v26.03.28.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonic3air",
+    "nro_name": "Sonic3AIR.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (fm360/sonic3air)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

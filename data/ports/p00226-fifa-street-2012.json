@@ -1,0 +1,51 @@
+{
+  "id": "port-fifa-street-2012",
+  "title": "FIFA Street (2012)",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Sports",
+  "multiplayer": "local",
+  "description": "Static recompilation (deko3d). Performance tested on a Switch OLED; targets 30 FPS at 720p. Needs your own Xbox 360 files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fifa-street-2012.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/JohnJames29/Street12-NX"
+  ],
+  "author": "JohnJames29 (Street12-NX)",
+  "status_full": "Released",
+  "method": "Static recompilation · deko3d",
+  "switch_release": "v1.0.0, 25 Dec 2026, Playable, Installer; the release ships the installer source and the port source, and the installer builds the package from your own Xbox 360 copy; local multiplayer up to 4",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-25",
+  "stars": 12,
+  "port": {
+    "pid": "p00226",
+    "repo": "JohnJames29/Street12-NX",
+    "url": "https://github.com/JohnJames29/Street12-NX",
+    "host": "github",
+    "author": "JohnJames29",
+    "version": "v1.0.0",
+    "released": "2026-12-25",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Street12-NX",
+    "nro_name": "Street12-NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (JohnJames29/Street12-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

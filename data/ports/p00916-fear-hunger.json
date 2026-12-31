@@ -1,0 +1,52 @@
+{
+  "id": "port-fear-hunger",
+  "title": "Fear & Hunger",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2018",
+  "genre": "RPG",
+  "description": "Miro Haverinen's RPG Maker MV horror RPG, running natively on Switch through r4lix's port. You need your own PC copy of the game (version 1.4.1): its www folder goes next to the NRO on the SD card. PC mods and translations install the same way as on PC. The author notes the port was built with AI coding tools and may have bugs.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fear-hunger.webp",
+  "added": "2026-12-14",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/r4lix/fh-nx"
+  ],
+  "author": "r4lix (fh-nx)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.2.1, 4 Dec 2026, full release ships fh-nx.nro",
+  "first_release": "2026-10-15",
+  "latest_release": "2026-12-04",
+  "stars": 12,
+  "port": {
+    "pid": "p00916",
+    "repo": "r4lix/fh-nx",
+    "url": "https://github.com/r4lix/fh-nx",
+    "host": "github",
+    "author": "r4lix",
+    "version": "v1.2.1",
+    "released": "2026-12-04",
+    "is_main": true,
+    "asset_hint": "fh-nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fh-nx",
+    "nro_name": "fh-nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/r4lix/fh-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

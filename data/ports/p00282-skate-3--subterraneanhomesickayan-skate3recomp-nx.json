@@ -1,0 +1,33 @@
+{
+  "id": "port-skate-3",
+  "title": "Skate 3",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Sports",
+  "genre2": "Open World",
+  "description": "Release ships skate3.nro; needs your own Xbox 360 copy + title update.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-skate-3.webp",
+  "updated": "2026-11-28",
+  "source_links": [
+    "https://github.com/andrewnakas/skate3-switch",
+    "https://github.com/SubterraneanHomesickAyan/skate3recomp_nx",
+    "https://github.com/JohnUzoka/skate-3-rust-engine-nx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0, 6 Oct 2026",
+  "first_release": "2026-10-06",
+  "latest_release": "2026-10-06",
+  "stars": 80,
+  "port": {
+    "pid": "p00282",
+    "repo": "SubterraneanHomesickAyan/skate3recomp_nx",
+    "url": "https://github.com/SubterraneanHomesickAyan/skate3recomp_nx",
+    "host": "github",
+    "author": "SubterraneanHomesickAyan",
+    "version": "v1.0.0",
+    "label": "WIP",
+    "released": "2026-10-21"
+  }
+}

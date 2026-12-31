@@ -1,0 +1,76 @@
+{
+  "id": "port-tony-hawks-underground-2",
+  "title": "Tony Hawk's Underground 2",
+  "group": "Activision",
+  "console": "xbox",
+  "original": "Xbox, 2004",
+  "genre": "Sports",
+  "description": "Static recompilation (x86-to-C++, deko3d). Boot, menus, story mode and saving work, but it has been tested in an emulator only, not yet on real hardware. You generate the recompiled code from your own Xbox copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tony-hawks-underground-2.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/ip-xc/thug2-nx"
+  ],
+  "author": "ip-xc (thug2-nx)",
+  "status_full": "WIP",
+  "status_note": "pre-release",
+  "method": "Static recompilation · deko3d",
+  "switch_release": "First release tag v0.1, 26 Dec 2026, no assets; the recompiled code is generated on your own PC from your own XBE, and testing so far is in the Eden emulator, not on real hardware",
+  "stars": 14,
+  "port": {
+    "pid": "p00055",
+    "repo": "ip-xc/thug2-nx",
+    "url": "https://github.com/ip-xc/thug2-nx",
+    "host": "github",
+    "author": "ip-xc",
+    "released": "2026-11-28",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed: testing so far is in the Eden emulator only, no real hardware test"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/thug2",
+    "nro_name": "thug2-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (ip-xc/thug2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ip-xc/thug2-nx). Folder corrected sdmc:/switch/thug2-nx -> sdmc:/switch/thug2."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Tony Hawk's Underground 2 (USA, Europe) (En,Fr,De).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "port-prototype-2",
+  "title": "Prototype 2",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "Static recompilation (ReXGlue) of the Xbox 360 version. The release is a ready-made build, no self-building needed: unzip Prototype2-NX.zip to the SD card, add your own Xbox 360 copy extracted as a game_root folder, and the optional forwarder NSP puts the game on the HOME menu. Secondary coverage reports roughly 25 to 30 fps with a heavy overclock. The author does not state whether the game is completable start to finish, so it carries the Released label without the playable flag.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prototype-2.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/penettrator/prototype2-nx",
+    "https://github.com/fungalspores/prototype-switch"
+  ],
+  "author": "penettrator (prototype2-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.1, 5 Dec 2026, release ships Prototype2-NX.zip and Prototype2-forwarder.nsp",
+  "first_release": "2026-10-14",
+  "latest_release": "2026-12-05",
+  "stars": 24,
+  "port": {
+    "pid": "p00043",
+    "repo": "fungalspores/prototype-switch",
+    "url": "https://github.com/fungalspores/prototype-switch",
+    "host": "github",
+    "author": "fungalspores",
+    "version": "v0.2.0"
+  }
+}

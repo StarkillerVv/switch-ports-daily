@@ -1,0 +1,83 @@
+{
+  "id": "port-futurama",
+  "title": "Futurama",
+  "group": "Other publishers",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Native port. Every level plays at 60 fps handheld at stock clocks, in 16:9 Hor+ or 4:3, with a deko3d renderer and full sound. A web installer builds the SD package from your own Xbox copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-futurama.webp",
+  "added": "2026-12-01",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/marmota94/futurama_nx",
+    "https://github.com/dxcool222/Futurama-NX"
+  ],
+  "author": "marmota94 (futurama_nx), built on the hiburn8/futurama-the-game-the-recomp decompilation",
+  "status_full": "Released",
+  "method": "Native port · decompilation",
+  "switch_release": "v1.1.0, 1 Dec 2026, release ships futurama_nx.nro",
+  "first_release": "2026-12-01",
+  "latest_release": "2026-12-28",
+  "stars": 5,
+  "port": {
+    "pid": "p01204",
+    "repo": "marmota94/futurama_nx",
+    "url": "https://github.com/marmota94/futurama_nx",
+    "host": "github",
+    "author": "marmota94",
+    "version": "v1.1.0",
+    "released": "2026-12-01",
+    "is_main": true,
+    "asset_hint": "futurama_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/futurama_nx",
+    "nro_name": "futurama_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (marmota94/futurama_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/marmota94/futurama_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Futurama (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

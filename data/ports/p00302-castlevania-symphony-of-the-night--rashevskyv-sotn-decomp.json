@@ -1,0 +1,35 @@
+{
+  "id": "port-castlevania-symphony-of-the-night",
+  "title": "Castlevania: Symphony of the Night",
+  "group": "Konami",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "genre2": "RPG",
+  "description": "Android loader port, part of the Nov 2026 RPG wave.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-castlevania-symphony-of-the-night.webp",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/NaGaa95/sotn_nx",
+    "https://github.com/rashevskyv/sotn-decomp",
+    "https://github.com/Surmavanick/castlevania-nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.4, 3 Dec 2026",
+  "first_release": "2026-06-28",
+  "latest_release": "2026-12-03",
+  "stars": 50,
+  "port": {
+    "pid": "p00302",
+    "repo": "rashevskyv/sotn-decomp",
+    "url": "https://github.com/rashevskyv/sotn-decomp",
+    "host": "github",
+    "author": "rashevskyv",
+    "version": "v0.8.265",
+    "label": "Early",
+    "released": "2026-12-14",
+    "asset_hint": "sotn.nro"
+  }
+}

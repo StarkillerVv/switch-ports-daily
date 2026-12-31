@@ -1,0 +1,61 @@
+{
+  "id": "port-perfect-dark",
+  "title": "Perfect Dark",
+  "group": "Other publishers",
+  "console": "n64",
+  "original": "N64, 2000",
+  "genre": "Shooter",
+  "multiplayer": "local",
+  "playable": true,
+  "description": "“mostly functional, singleplayer and split-screen multiplayer fully working”; minor gfx/crashes remain · own ROM",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-perfect-dark.webp",
+  "updated": "2026-05-29",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/perfect_dark_port"
+  ],
+  "author": "fgsfdsfgs",
+  "status_full": "Released",
+  "method": "Decompilation",
+  "switch_release": "CI dev build 14 May 2024; builds listed Aug–Nov 2026",
+  "first_release": "2026-05-29",
+  "stars": 5,
+  "port": {
+    "pid": "p01301",
+    "repo": "fgsfdsfgs/perfect_dark_port",
+    "url": "https://github.com/fgsfdsfgs/perfect_dark_port",
+    "host": "github",
+    "author": "fgsfdsfgs",
+    "released": "2024-05-14",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/perfectdark",
+    "nro_name": "pd.arm64.nro",
+    "required_files": [
+      "sdmc:/switch/perfectdark/data/pd.ntsc-final.z64"
+    ],
+    "required_identity": "e03b088b6ac9e0080440efed07c1e40f",
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".z64",
+      ".v64",
+      ".n64"
+    ],
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop Perfect Dark (USA Rev 1 / NTSC v1.1) in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_required_md5",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

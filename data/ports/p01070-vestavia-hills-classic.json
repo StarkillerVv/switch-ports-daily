@@ -1,0 +1,49 @@
+{
+  "id": "port-vestavia-hills-classic",
+  "title": "Vestavia Hills Classic",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, homebrew original by MD Wade",
+  "genre": "Shooter",
+  "description": "A homebrew port of MD Wade’s top-down arcade shooter, inspired by Hotline Miami and Call of Duty: Zombies: fight off waves of enemies, collect money, buy weapons and survive as long as you can, with an original 16-bit soundtrack. The Switch build installs as an NSP. Its changelog calls v0.9.5 the first and probably last release, as the game had already been out of development for years.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-vestavia-hills-classic.webp",
+  "added": "2026-12-10",
+  "updated": "2022-04-03",
+  "source_links": [
+    "https://github.com/MD-Wade/Vestavia-Hills-Classic-Switch"
+  ],
+  "author": "MD-Wade (Vestavia-Hills-Classic-Switch)",
+  "status_full": "Early",
+  "method": "Homebrew port",
+  "switch_release": "v0.9.5, 3 Apr 2022, release ships an installable NSP",
+  "first_release": "2022-04-03",
+  "latest_release": "2022-04-03",
+  "stars": 3,
+  "port": {
+    "pid": "p01070",
+    "repo": "MD-Wade/Vestavia-Hills-Classic-Switch",
+    "url": "https://github.com/MD-Wade/Vestavia-Hills-Classic-Switch",
+    "host": "github",
+    "author": "MD-Wade",
+    "version": "v0.9.5",
+    "released": "2022-04-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "release ships an installable NSP of the complete homebrew game"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Vestavia-Hills-Classic-Switch",
+    "nro_name": "Vestavia-Hills-Classic-Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (MD-Wade/Vestavia-Hills-Classic-Switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "port-2014-fifa-world-cup-brazil",
+  "title": "2014 FIFA World Cup Brazil",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Sports",
+  "description": "A ReXGlue static recompilation of the Xbox 360 version of the 2014 World Cup game. The first release ships the NRO; the port needs a 39-bit address space and 4 CPU cores, which the README sets up through the Sphaira forwarder. Your own copy of the game is required. A different game from 2010 FIFA World Cup South Africa, which is also in the catalogue. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-2014-fifa-world-cup-brazil.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/xsaja/brazuca-nx"
+  ],
+  "author": "xsaja (brazuca-nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.2, 29 Dec 2026, Playable; the release carries brazuca-nx.nro, and a companion web installer can make the package from your own copy",
+  "first_release": "2026-12-27",
+  "latest_release": "2026-12-29",
+  "stars": 4,
+  "port": {
+    "pid": "p00194",
+    "repo": "xsaja/brazuca-nx",
+    "url": "https://github.com/xsaja/brazuca-nx",
+    "host": "github",
+    "author": "xsaja",
+    "version": "v1.0.2",
+    "released": "2026-12-29",
+    "is_main": true,
+    "asset_hint": "brazuca-nx.nro"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2 ships a prebuilt NRO; the v1.0.2 notes fix SD card freezes during a match while recording a replay"
+  }
+}

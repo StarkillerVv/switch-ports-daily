@@ -1,0 +1,56 @@
+{
+  "id": "port-diablo-hellfire",
+  "title": "Diablo: Hellfire",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "RPG",
+  "genre2": "Action",
+  "multiplayer": "online",
+  "description": "Expansion, covered by the DevilutionX port (see the Diablo card).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-diablo-hellfire.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/diasurgical/DevilutionX",
+    "https://github.com/dxmxlxtxxn/damnationx-nx"
+  ],
+  "author": "diasurgical (DevilutionX)",
+  "status_full": "Released",
+  "method": "Source port · DevilutionX",
+  "switch_release": "DevilutionX v1.5.5, 30 Oct 2025",
+  "first_release": "2018-08-02",
+  "latest_release": "2025-10-30",
+  "port": {
+    "pid": "p01182",
+    "repo": "diasurgical/DevilutionX",
+    "url": "https://github.com/diasurgical/DevilutionX",
+    "host": "github",
+    "author": "diasurgical",
+    "version": "v1.5.5",
+    "released": "2025-10-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.5.5, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/devilutionx",
+    "nro_name": "devilutionx-switch.nro",
+    "required_files": [
+      "sdmc:/switch/devilutionx/diabdat.mpq"
+    ],
+    "game_file_format": "single_named_file",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Drop diabdat.mpq in sdmc:/switch/RecompNX/roms/ and press X"
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_required_file",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

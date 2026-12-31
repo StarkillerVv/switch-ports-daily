@@ -1,0 +1,36 @@
+{
+  "id": "port-meritous",
+  "title": "meritous",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2007",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A Switch port of the Lancer-X action dungeon game, a 3000 room dungeon crawl. Per GameBrew the port crashes the homebrew launcher on exit (an incomplete SDL port), so quit through the game menu where possible. The cover image is a gameplay screenshot (the in-game automap). Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-meritous.webp",
+  "added": "2026-12-29",
+  "updated": "2018-03-17",
+  "source_links": [
+    "https://github.com/Nop90-Switch/Meritous-Switch"
+  ],
+  "author": "nop90 (Meritous-Switch), original by Lancer-X",
+  "status_full": "Playable",
+  "method": "Source port",
+  "switch_release": "1.0, 17 Mar 2018, Playable; the release ships Meritous_v1.0.zip",
+  "first_release": "2018-03-17",
+  "latest_release": "2018-03-17",
+  "stars": 6,
+  "port": {
+    "pid": "p00975",
+    "repo": "Nop90-Switch/Meritous-Switch",
+    "url": "https://github.com/Nop90-Switch/Meritous-Switch",
+    "host": "github",
+    "author": "Nop90-Switch",
+    "version": "1.0",
+    "released": "2018-03-17",
+    "is_main": true
+  },
+  "files": {
+    "hub_note": "Full release 1.0 ships Meritous_v1.0.zip; a full 3000 room dungeon per GameBrew, but it crashes the homebrew launcher on exit and an emulator note reports about 20 fps, conflicting evidence"
+  }
+}

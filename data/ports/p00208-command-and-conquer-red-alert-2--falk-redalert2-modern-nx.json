@@ -1,0 +1,33 @@
+{
+  "id": "port-command-and-conquer-red-alert-2",
+  "title": "Command & Conquer: Red Alert 2",
+  "group": "Electronic Arts",
+  "console": "pc",
+  "original": "PC, 2000",
+  "genre": "Strategy",
+  "description": "Engine port. Needs your own PC game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-command-and-conquer-red-alert-2.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-11",
+  "source_links": [
+    "https://github.com/Thorhax/ra2-engine-switch",
+    "https://github.com/falk/redalert2-modern-nx"
+  ],
+  "author": "Thorhax (ra2-engine-switch)",
+  "status_full": "Released",
+  "method": "Engine port",
+  "switch_release": "v1.4.3, 11 Nov 2026, release ships Switch zips",
+  "first_release": "2026-11-01",
+  "latest_release": "2026-11-11",
+  "stars": 7,
+  "port": {
+    "pid": "p00208",
+    "repo": "falk/redalert2-modern-nx",
+    "url": "https://github.com/falk/redalert2-modern-nx",
+    "host": "github",
+    "author": "falk",
+    "label": "WIP",
+    "released": "2026-12-19",
+    "asset_hint": "ra2-native.nro"
+  }
+}

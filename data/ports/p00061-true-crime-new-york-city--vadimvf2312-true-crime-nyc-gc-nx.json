@@ -1,0 +1,34 @@
+{
+  "id": "port-true-crime-new-york-city",
+  "title": "True Crime: New York City",
+  "group": "Activision",
+  "console": "xbox",
+  "original": "Xbox, 2005",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "A Switch build of the True Crime: New York City recompilation, with its own libnx and OpenGL (Mesa) work on top of the upstream recomp project. Both December releases are flagged prerelease and ship TrueCrimeNYCPALEU.nro (PAL/EU build) with install notes and checksums. Your own game files are required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-true-crime-new-york-city.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/VadimVF2312/true-crime-nyc-nx",
+    "https://github.com/VadimVF2312/true-crime-nyc-gc-nx"
+  ],
+  "author": "VadimVF2312 (true-crime-nyc-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.5-switch.2, 23 Dec 2026, Early (prerelease); release ships TrueCrimeNYCPALEU.nro",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-24",
+  "stars": 3,
+  "port": {
+    "pid": "p00061",
+    "repo": "VadimVF2312/true-crime-nyc-gc-nx",
+    "url": "https://github.com/VadimVF2312/true-crime-nyc-gc-nx",
+    "host": "github",
+    "author": "VadimVF2312",
+    "version": "v0.1.1",
+    "released": "2026-12-24",
+    "format": "build"
+  }
+}

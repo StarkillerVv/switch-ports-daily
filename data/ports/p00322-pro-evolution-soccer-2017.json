@@ -1,0 +1,46 @@
+{
+  "id": "port-pro-evolution-soccer-2017",
+  "title": "Pro Evolution Soccer 2017",
+  "group": "Konami",
+  "console": "xbox360",
+  "original": "Xbox 360, 2016",
+  "genre": "Sports",
+  "description": "Native Switch port of the Xbox 360 version by AOT recompilation (XenonRecomp base, about 73,000 recompiled functions), with a native Horizon OS runtime, a deko3d renderer, libnx input and audout audio. Full build-from-source instructions (devkitPro, libnx, deko3d) are in the repo; there is no prebuilt release yet.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pro-evolution-soccer-2017.webp",
+  "added": "2026-12-16",
+  "updated": "2026-12-16",
+  "source_links": [
+    "https://github.com/imnotsharingmyname/PES2017NX"
+  ],
+  "author": "imnotsharingmyname (PES2017NX)",
+  "status_full": "WIP",
+  "method": "Static recompilation · XenonRecomp",
+  "switch_release": "WIP, no releases yet; buildable source, build from your own Xbox 360 Europe dump",
+  "first_release": "2026-12-16",
+  "stars": 8,
+  "port": {
+    "pid": "p00322",
+    "repo": "imnotsharingmyname/PES2017NX",
+    "url": "https://github.com/imnotsharingmyname/PES2017NX",
+    "host": "github",
+    "author": "imnotsharingmyname",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Evidence is thin: the README covers only architecture and build-from-source steps, with no run, performance or hardware status, no releases, and only three scaffold commits on 16 Dec 2026."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/PES2017NX",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/imnotsharingmyname/PES2017NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

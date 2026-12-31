@@ -1,0 +1,50 @@
+{
+  "id": "port-openarena",
+  "title": "OpenArena",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2005 (Q3-derived)",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-openarena.webp",
+  "updated": "2026-11-15",
+  "source_links": [
+    "https://github.com/faithvoid/OpenArenaNX"
+  ],
+  "author": "faithvoid",
+  "status_full": "Early",
+  "method": "OpenArenaNX",
+  "switch_release": "v0.7.8.1, 28 Jun 2023",
+  "first_release": "2021-10-09",
+  "latest_release": "2023-06-28",
+  "stars": 12,
+  "port": {
+    "pid": "p00993",
+    "repo": "faithvoid/OpenArenaNX",
+    "url": "https://github.com/faithvoid/OpenArenaNX",
+    "host": "github",
+    "author": "faithvoid",
+    "version": "v0.7.8.1",
+    "released": "2023-06-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "established Switch port with full install and play instructions, known bugs are sleep mode crashes and slowdown in hectic battles"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/OpenArenaNX",
+    "nro_name": "OpenArenaNX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cyberiainteraktiv/OpenArenaNX)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

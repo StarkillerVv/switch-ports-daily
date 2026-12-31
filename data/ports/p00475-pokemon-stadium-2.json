@@ -1,0 +1,71 @@
+{
+  "id": "port-pokemon-stadium-2",
+  "title": "Pokémon Stadium 2",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 2000",
+  "genre": "Strategy",
+  "description": "A native port in the Kyujo line, for Windows, Linux, Android and Switch. Bring your own ROM. Source-build only, no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-stadium-2.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/clearmoon247/kyujo2"
+  ],
+  "author": "clearmoon247 (kyujo2)",
+  "status_full": "WIP",
+  "method": "Native port · Kyujo",
+  "switch_release": "WIP, source-build only, no releases, own ROM required",
+  "first_release": "2026-11-23",
+  "stars": 2,
+  "port": {
+    "pid": "p00475",
+    "repo": "clearmoon247/kyujo2",
+    "url": "https://github.com/clearmoon247/kyujo2",
+    "host": "github",
+    "author": "clearmoon247",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable WIP, source-build only by design: the README describes the full game including GB Tower and Transfer Pak, with Switch GPU rendering and detailed Switch play instructions; the only noted issue is short shader-compile pauses on first run."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/kyujo2",
+    "nro_name": "kyujo2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (clearmoon247/kyujo2).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/clearmoon247/kyujo2)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

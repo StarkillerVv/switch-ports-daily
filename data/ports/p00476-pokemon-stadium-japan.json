@@ -1,0 +1,35 @@
+{
+  "id": "port-pokemon-stadium-japan",
+  "title": "Pokémon Stadium (Japan)",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 1998 (Japan)",
+  "genre": "Strategy",
+  "description": "A native port of the 1998 Japanese original, a distinct game from the international Pokémon Stadium: fewer Pokémon, and never released in the West. Bring your own ROM. Source-build only, no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-stadium-japan.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/clearmoon247/Kyujo0"
+  ],
+  "author": "clearmoon247 (Kyujo0)",
+  "status_full": "WIP",
+  "method": "Native port · Kyujo",
+  "switch_release": "WIP, source-build only, no releases, own ROM required",
+  "first_release": "2026-11-23",
+  "stars": 2,
+  "port": {
+    "pid": "p00476",
+    "repo": "clearmoon247/Kyujo0",
+    "url": "https://github.com/clearmoon247/Kyujo0",
+    "host": "github",
+    "author": "clearmoon247",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable WIP, source-build only by design: the README gives a Switch build-and-play route and full features (in-game menu, GB Tower, Transfer Pak, English text); known issues are minor only (GB Tower sound gaps, an occasional black frame, loading times)."
+  }
+}

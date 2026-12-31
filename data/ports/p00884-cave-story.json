@@ -1,0 +1,43 @@
+{
+  "id": "port-cave-story",
+  "title": "Cave Story",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC freeware, 2004",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "NXEngine-evo reimplementation; CSE2 decomp; doukutsu-rs also lists Switch",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cave-story.webp",
+  "source_links": [
+    "https://github.com/heyjoeway/Cave-Story-Engine-2"
+  ],
+  "author": "nxengine / heyjoeway",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "2019–2024",
+  "port": {
+    "pid": "p00884",
+    "repo": "heyjoeway/Cave-Story-Engine-2",
+    "url": "https://github.com/heyjoeway/Cave-Story-Engine-2",
+    "host": "github",
+    "author": "heyjoeway",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Cave-Story-Engine-2",
+    "nro_name": "Cave-Story-Engine-2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (heyjoeway/Cave-Story-Engine-2)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-papa-pear-saga",
+  "title": "Papa Pear Saga",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2013",
+  "genre": "Puzzle",
+  "playable": true,
+  "description": "Switch loader for King's physics puzzle game Papa Pear Saga. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-papa-pear-saga.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-09",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/papapear_nx"
+  ],
+  "author": "ChanseyIsTheBest (papapear_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 9 Sep 2026",
+  "first_release": "2026-09-09",
+  "latest_release": "2026-09-09",
+  "stars": 2,
+  "port": {
+    "pid": "p01296",
+    "repo": "ChanseyIsTheBest/papapear_nx",
+    "url": "https://github.com/ChanseyIsTheBest/papapear_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-09-09",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/papapear_nx",
+    "nro_name": "papapear_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/papapear_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

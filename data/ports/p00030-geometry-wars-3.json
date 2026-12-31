@@ -1,0 +1,54 @@
+{
+  "id": "port-geometry-wars-3",
+  "title": "Geometry Wars 3",
+  "group": "Activision",
+  "console": "android",
+  "original": "Android",
+  "genre": "Shooter",
+  "description": "Native port of the Android version of Geometry Wars 3: Dimensions Evolved: the game’s ARM code runs through a JIT with the Android pieces rebuilt for Switch. The release ships gw3nx.nro.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-geometry-wars-3.webp",
+  "updated": "2026-10-26",
+  "source_links": [
+    "https://github.com/Theonesabove/gw3nx"
+  ],
+  "author": "Theonesabove (gw3nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.29, 26 Oct 2026, ships gw3nx.nro",
+  "first_release": "2026-10-26",
+  "latest_release": "2026-10-26",
+  "stars": 6,
+  "port": {
+    "pid": "p00030",
+    "repo": "Theonesabove/gw3nx",
+    "url": "https://github.com/Theonesabove/gw3nx",
+    "host": "github",
+    "author": "Theonesabove",
+    "version": "v0.29",
+    "released": "2026-10-26",
+    "is_main": true,
+    "asset_hint": "gw3nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "the full game runs at 60 fps, 1080p docked and 720p handheld"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gw3",
+    "nro_name": "gw3nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Theonesabove/gw3nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Theonesabove/gw3nx). Folder corrected sdmc:/switch/gw3nx -> sdmc:/switch/gw3."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

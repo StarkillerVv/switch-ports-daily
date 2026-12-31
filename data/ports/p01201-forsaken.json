@@ -1,0 +1,48 @@
+{
+  "id": "port-forsaken",
+  "title": "Forsaken",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Shooter",
+  "description": "Source port of ForsakenX, the community port of the 1998 shooter. Needs your own game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-forsaken.webp",
+  "added": "2026-12-08",
+  "updated": "2019-01-29",
+  "source_links": [
+    "https://github.com/lantus/forsaken-nx"
+  ],
+  "author": "lantus (forsaken-nx)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Source port · ForsakenX",
+  "switch_release": "Source-build only, no release (repo from Jan 2019); full source tree with a Switch Makefile",
+  "first_release": "2019-01-29",
+  "stars": 8,
+  "port": {
+    "pid": "p01201",
+    "repo": "lantus/forsaken-nx",
+    "url": "https://github.com/lantus/forsaken-nx",
+    "host": "github",
+    "author": "lantus",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "The repo's last commit (2019-01-29) is titled 'builds, displays gibberish then crashes'; no release ever followed."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/forsaken-nx",
+    "nro_name": "forsaken-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (lantus/forsaken-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

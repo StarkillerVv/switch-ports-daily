@@ -1,0 +1,37 @@
+{
+  "id": "port-mega-man-w",
+  "title": "Mega Man W",
+  "group": "Capcom",
+  "console": "pc",
+  "original": "PC (fangame)",
+  "genre": "Platformer",
+  "description": "Switch homebrew runtime for the Mega Man W fangame, built on the Godot-NX runtime. The release ships the runtime only: you supply your own Mega Man W.pck from the official download.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mega-man-w.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-20",
+  "source_links": [
+    "https://github.com/Vroccolli/mega-man-w-switch-homebrew"
+  ],
+  "author": "Vroccolli (mega-man-w-switch-homebrew)",
+  "status_full": "Early",
+  "method": "Godot-NX runtime",
+  "switch_release": "v0.1.0, 27 Oct 2026, release ships an SD card zip build",
+  "first_release": "2026-10-27",
+  "latest_release": "2026-10-27",
+  "stars": 5,
+  "port": {
+    "pid": "p00169",
+    "repo": "Vroccolli/mega-man-w-switch-homebrew",
+    "url": "https://github.com/Vroccolli/mega-man-w-switch-homebrew",
+    "host": "github",
+    "author": "Vroccolli",
+    "version": "v0.1.0",
+    "released": "2026-10-27",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "v0.1.0 release ships the Godot-NX runtime SD package; the README confirms levels load and play, with first loads taking close to a minute."
+  }
+}

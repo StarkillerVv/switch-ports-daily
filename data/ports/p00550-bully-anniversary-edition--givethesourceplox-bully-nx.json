@@ -1,0 +1,31 @@
+{
+  "id": "port-bully-anniversary-edition",
+  "title": "Bully: Anniversary Edition",
+  "group": "Rockstar Games",
+  "console": "ps2",
+  "original": "PS2, 2006, Android 64-bit v1.4.311 used",
+  "genre": "Open World",
+  "genre2": "Action",
+  "description": "A continuation of givethesourceplox's Bully-NX, rebuilt on a Deko3d reimplementation for better graphics and stable fps. It restores the original blur, fog and colour palette (toggleable), adds native Brazilian Portuguese, extra visual options and mod support, and a 60 fps cap option in the graphics menu (30 fps by default). The author played it start to finish. Downloads are under the GitLab repo's releases, with a separate optional download bundling popular mods.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bully-anniversary-edition.webp",
+  "source_links": [
+    "https://gitlab.com/wiredlainn/Bully-NX",
+    "https://gbatemp.net/threads/bully-anniversary-edition-bully-nx-continued.687719/",
+    "https://github.com/givethesourceplox/bully_nx",
+    "https://gbatemp.net/threads/bully-switch-port-wip.680904/",
+    "https://github.com/jvsulista/Bully-NX"
+  ],
+  "author": "Wiredlainn (Bully-NX continuation)",
+  "status_full": "Early",
+  "method": "Android compatibility layer",
+  "switch_release": "v1.0.1, 18 Dec 2026 (GitLab release)",
+  "port": {
+    "pid": "p00550",
+    "repo": "givethesourceplox/bully_nx",
+    "url": "https://github.com/givethesourceplox/bully_nx",
+    "host": "github",
+    "author": "givethesourceplox",
+    "version": "v0.0.2",
+    "released": "2026-04-06"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "port-guwange",
+  "title": "Guwange",
+  "group": "Other publishers",
+  "console": "arcade",
+  "original": "Arcade",
+  "genre": "Shooter",
+  "description": "Cave arcade shooter, SwitchPorts catch-up [SP].",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-guwange.webp",
+  "updated": "2026-11-24",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/guwange-nx"
+  ],
+  "author": "ChanseyIsTheBest",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1, 28 Oct 2026",
+  "first_release": "2026-10-22",
+  "latest_release": "2026-10-28",
+  "stars": 4,
+  "port": {
+    "pid": "p01212",
+    "repo": "ChanseyIsTheBest/guwange-nx",
+    "url": "https://github.com/ChanseyIsTheBest/guwange-nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-10-28",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/guwange-nx",
+    "nro_name": "guwange.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/guwange-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

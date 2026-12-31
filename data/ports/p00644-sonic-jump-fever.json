@@ -1,0 +1,50 @@
+{
+  "id": "port-sonic-jump-fever",
+  "title": "Sonic Jump Fever",
+  "group": "Sega",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "description": "Android loader port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-jump-fever.webp",
+  "updated": "2026-10-08",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/sonicjumpfever_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "v1.0.0, 8 Oct 2026; 64-bit Android wave",
+  "first_release": "2026-10-08",
+  "latest_release": "2026-10-08",
+  "stars": 2,
+  "port": {
+    "pid": "p00644",
+    "repo": "ChanseyIsTheBest/sonicjumpfever_nx",
+    "url": "https://github.com/ChanseyIsTheBest/sonicjumpfever_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.0",
+    "released": "2026-10-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonicjumpfever_nx",
+    "nro_name": "sonicjumpfever_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/sonicjumpfever_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/sonicjumpfever_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

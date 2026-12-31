@@ -1,0 +1,32 @@
+{
+  "id": "port-bomberman-hero",
+  "title": "Bomberman Hero",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "Nintendo 64, 1998",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "Recompilation of Hudson’s 3D Bomberman adventure (BMHeroRecomp). Needs your own N64 ROM, none is included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bomberman-hero.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-20",
+  "source_links": [
+    "https://github.com/simplePsyduck/BMHeroRecomp-NX",
+    "https://github.com/hazevauks/BombermanHeroNX"
+  ],
+  "author": "simplePsyduck (BMHeroRecomp-NX)",
+  "status_full": "Early",
+  "method": "Recompilation · BMHeroRecomp",
+  "switch_release": "beta-v1 (pre-release), 20 Nov 2026, release ships BMHero_nx.nro",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-20",
+  "stars": 4,
+  "port": {
+    "pid": "p00399",
+    "repo": "hazevauks/BombermanHeroNX",
+    "url": "https://github.com/hazevauks/BombermanHeroNX",
+    "host": "github",
+    "author": "hazevauks",
+    "label": "WIP"
+  }
+}

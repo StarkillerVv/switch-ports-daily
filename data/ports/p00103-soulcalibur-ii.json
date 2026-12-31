@@ -1,0 +1,84 @@
+{
+  "id": "port-soulcalibur-ii",
+  "title": "Soulcalibur II",
+  "group": "Bandai Namco",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Fighting",
+  "multiplayer": "local",
+  "description": "Early/playable, 720p 16:9. GitHub scrub find. A second build alongside it: markaurel13/soulcalibur2-nx release 0.5.0, 20 Nov 2026 (ships soulcalibur2.nro), with all three console guest fighters (Spawn, Link, Heihachi); the GBAtemp thread reports it 100% functional at 60 FPS.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-soulcalibur-ii.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/markaurel13/soulcalibur2-nx",
+    "https://github.com/toniisound/sc2-nx"
+  ],
+  "author": "toniisound (sc2-nx) · markaurel13 (soulcalibur2-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.4.0, 14 Nov 2026 · markaurel13 release 0.5.0, 20 Nov 2026",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-11-20",
+  "stars": 26,
+  "port": {
+    "pid": "p00103",
+    "repo": "markaurel13/soulcalibur2-nx",
+    "url": "https://github.com/markaurel13/soulcalibur2-nx",
+    "host": "github",
+    "author": "toniisound",
+    "version": "v0.4.0",
+    "released": "2026-11-14",
+    "is_main": true,
+    "asset_hint": "soulcalibur2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "full speed 60 FPS gameplay on stock clocks, handheld and docked"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/soulcalibur2",
+    "nro_name": "soulcalibur2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (markaurel13/soulcalibur2-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/markaurel13/soulcalibur2-nx). Folder corrected sdmc:/switch/soulcalibur2-nx -> sdmc:/switch/soulcalibur2."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Soulcalibur II (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "port-flappy-birds-family",
+  "title": "Flappy Birds Family",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2014",
+  "genre": "Action",
+  "playable": true,
+  "description": "Switch loader for Flappy Birds Family, the multiplayer party follow-up to Flappy Bird. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-flappy-birds-family.webp",
+  "added": "2026-12-11",
+  "updated": "2026-10-01",
+  "source_links": [
+    "https://github.com/aks796/flappybirdsfamily_nx"
+  ],
+  "author": "aks796 (flappybirdsfamily_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.2, 1 Oct 2026",
+  "first_release": "2026-09-30",
+  "latest_release": "2026-10-01",
+  "stars": 2,
+  "port": {
+    "pid": "p00925",
+    "repo": "aks796/flappybirdsfamily_nx",
+    "url": "https://github.com/aks796/flappybirdsfamily_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.2",
+    "released": "2026-10-01",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/flappybirdsfamily_nx",
+    "nro_name": "flappybirdsfamily_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/flappybirdsfamily_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/flappybirdsfamily_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "port-digimon-world-3",
+  "title": "Digimon World 3",
+  "group": "Bandai Namco",
+  "console": "ps1",
+  "original": "PS1",
+  "genre": "RPG",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-digimon-world-3.webp",
+  "updated": "2026-11-12",
+  "source_links": [
+    "https://github.com/Larbaco/dw3-switch"
+  ],
+  "author": "Larbaco (dw3-switch)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.9.0, 12 Nov 2026, full release shipping dw3-switch.nro",
+  "first_release": "2026-10-10",
+  "latest_release": "2026-11-12",
+  "stars": 9,
+  "port": {
+    "pid": "p00086",
+    "repo": "Larbaco/dw3-switch",
+    "url": "https://github.com/Larbaco/dw3-switch",
+    "host": "github",
+    "author": "Larbaco",
+    "version": "v0.9.0",
+    "released": "2026-11-12",
+    "is_main": true,
+    "asset_hint": "dw3-switch.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable from the start past the first boss on a Switch OLED"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dw3-switch",
+    "nro_name": "dw3-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Larbaco/dw3-switch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

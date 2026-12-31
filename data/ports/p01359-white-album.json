@@ -1,0 +1,47 @@
+{
+  "id": "port-white-album",
+  "title": "WHITE ALBUM",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998 (Leaf)",
+  "genre": "Visual Novel",
+  "description": "A clean-room decompilation and modern port of Leaf’s 1998 visual novel. Its README targets Windows, Linux and Nintendo Switch (devkitPro, libnx, switch-sdl2) and carries Switch build instructions. Source only, no releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-white-album.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/760194962/WHITE-ALBUM-1998-decomp"
+  ],
+  "author": "760194962 (WHITE-ALBUM-1998-decomp)",
+  "status_full": "WIP",
+  "method": "Decompilation port",
+  "switch_release": "WIP, source only, no releases, Switch build instructions in the README",
+  "stars": 2,
+  "port": {
+    "pid": "p01359",
+    "repo": "760194962/WHITE-ALBUM-1998-decomp",
+    "url": "https://github.com/760194962/WHITE-ALBUM-1998-decomp",
+    "host": "github",
+    "author": "760194962",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "No releases and the README only documents building whitealbum-nx.nro; recent commits show the Switch port still being worked through, with no hardware run claimed."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/whitealbum-nx",
+    "nro_name": "WHITE-ALBUM-1998-decomp.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (760194962/WHITE-ALBUM-1998-decomp).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/760194962/WHITE-ALBUM-1998-decomp). Folder corrected sdmc:/switch/WHITE-ALBUM-1998-decomp -> sdmc:/switch/whitealbum-nx."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "port-lego-ninjago-shadow-of-ronin",
+  "title": "LEGO Ninjago: Shadow of Ronin",
+  "group": "Warner Bros. Games",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "description": "Android loader. Needs your own Android copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-ninjago-shadow-of-ronin.webp",
+  "updated": "2026-12-05",
+  "source_links": [
+    "https://github.com/NaGaa95/lnsor_nx"
+  ],
+  "author": "NaGaa95 (lnsor_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.3, 5 Dec 2026, release ships lnsor_nx.nro",
+  "first_release": "2026-07-07",
+  "latest_release": "2026-12-05",
+  "stars": 16,
+  "port": {
+    "pid": "p00838",
+    "repo": "NaGaa95/lnsor_nx",
+    "url": "https://github.com/NaGaa95/lnsor_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.3",
+    "released": "2026-12-05",
+    "is_main": true,
+    "asset_hint": "lnsor_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lnsor_nx",
+    "nro_name": "lnsor_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/lnsor_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

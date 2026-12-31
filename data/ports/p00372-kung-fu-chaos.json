@@ -1,0 +1,81 @@
+{
+  "id": "port-kung-fu-chaos",
+  "title": "Kung Fu Chaos",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Fighting",
+  "multiplayer": "local",
+  "description": "Clean-room port of the Xbox party fighter, x86 to ARM64 JIT with an OpenGL NV2A renderer. Runs at 35–40 FPS handheld at stock clocks, 55–60 FPS overclocked, with 4-player local multiplayer. Needs your own Xbox disc (Title ID 4D530031).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kung-fu-chaos.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort"
+  ],
+  "author": "OutlastCode (Kung-Fu-Chaos-SwitchPort)",
+  "status_full": "Early",
+  "method": "Clean-room port",
+  "switch_release": "v0.6.3, 10 Dec 2026, release ships kfc-switch-0.6.3-public-install.zip (contains kfc.nro)",
+  "first_release": "2026-12-10",
+  "latest_release": "2026-12-10",
+  "stars": 2,
+  "port": {
+    "pid": "p00372",
+    "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort",
+    "url": "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort",
+    "host": "github",
+    "author": "OutlastCode",
+    "version": "v0.6.3",
+    "released": "2026-12-10",
+    "is_main": true,
+    "asset_hint": "kfc.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs at 35 to 40 fps handheld stock and 55 to 60 fps overclocked with 4 player multiplayer"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/kungfuchaos",
+    "nro_name": "kfc.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (OutlastCode/Kung-Fu-Chaos-SwitchPort).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort). Folder corrected sdmc:/switch/Kung-Fu-Chaos-SwitchPort -> sdmc:/switch/kungfuchaos. NRO name corrected Kung-Fu-Chaos-SwitchPort.nro -> kfc.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Kung Fu Chaos (Europe) (En,Fr,De).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

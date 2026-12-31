@@ -1,0 +1,77 @@
+{
+  "id": "port-kingdom-hearts-358-2-days",
+  "title": "Kingdom Hearts 358/2 Days",
+  "group": "Square Enix",
+  "console": "ds",
+  "original": "Nintendo DS, 2009",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "Switch host of the khdays-port project. Tested on real hardware: GPU rendering in HD with FSR, about 30 FPS in the field, and saves and touch input work. Needs your own DS copy.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kingdom-hearts-358-2-days.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/fildicio/kh358-nx"
+  ],
+  "author": "fildicio (kh358-nx)",
+  "status_full": "WIP",
+  "status_note": "beta pre-release",
+  "method": "Native port · khdays-port",
+  "switch_release": "switch-v0.3.1-beta prerelease, 24 Dec 2026, no assets; khdays.nro built via the included Docker script",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-24",
+  "stars": 6,
+  "port": {
+    "pid": "p00747",
+    "repo": "fildicio/kh358-nx",
+    "url": "https://github.com/fildicio/kh358-nx",
+    "host": "github",
+    "author": "fildicio",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "khdays.nro",
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs on real hardware with field, menus, saves and about 30 fps in the field"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/khdays",
+    "nro_name": "kh358-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (fildicio/kh358-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/fildicio/kh358-nx). Folder corrected sdmc:/switch/kh358-nx -> sdmc:/switch/khdays."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "port-mount-and-blade-warband",
+  "title": "Mount and Blade: Warband",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "PC, 2010",
+  "genre": "RPG",
+  "genre2": "Action",
+  "playable": true,
+  "description": "Android (Tegra) loader wrapper for the medieval action RPG. You supply your own APK and OBB from your own copy of the game. Per its README the full campaign is playable at stock clocks, tested on a Switch Lite.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mount-and-blade-warband.webp",
+  "added": "2026-12-13",
+  "updated": "2026-12-20",
+  "source_links": [
+    "https://github.com/Kaays/warband_nx",
+    "https://github.com/SazukinPavel/warband-nx"
+  ],
+  "author": "Kaays (warband_nx)",
+  "status_full": "Released",
+  "method": "Android loader, Tegra",
+  "switch_release": "v1.0.3, 16 Dec 2026, release ships warband_nx.nro",
+  "first_release": "2026-12-11",
+  "latest_release": "2026-12-16",
+  "stars": 11,
+  "port": {
+    "pid": "p01281",
+    "repo": "Kaays/warband_nx",
+    "url": "https://github.com/Kaays/warband_nx",
+    "host": "github",
+    "author": "Kaays",
+    "version": "v1.0.3",
+    "released": "2026-12-16",
+    "is_main": true,
+    "asset_hint": "warband_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/warband_nx",
+    "nro_name": "warband_nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Kaays/warband_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

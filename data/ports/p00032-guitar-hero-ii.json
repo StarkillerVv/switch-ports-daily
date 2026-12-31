@@ -1,0 +1,36 @@
+{
+  "id": "port-guitar-hero-ii",
+  "title": "Guitar Hero II",
+  "group": "Activision",
+  "console": "ps2",
+  "original": "PlayStation 2",
+  "genre": "Rhythm",
+  "description": "Static recompilation of Guitar Hero II (GH Classic, deko3d); it builds an NRO or NSP from your own PS2 ISO. All build phases are marked done in the repo, including running on console. Source-build only.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-guitar-hero-ii.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-18",
+  "source_links": [
+    "https://github.com/Memphyz/ps2-iso-switch-port"
+  ],
+  "author": "Memphyz (ps2-iso-switch-port)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "Static recompilation · deko3d",
+  "switch_release": "No release, source-build only",
+  "first_release": "2026-12-09",
+  "stars": 3,
+  "port": {
+    "pid": "p00032",
+    "repo": "Memphyz/ps2-iso-switch-port",
+    "url": "https://github.com/Memphyz/ps2-iso-switch-port",
+    "host": "github",
+    "author": "Memphyz",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable source build: the README marks all build phases done, including the deko3d renderer, input and audio and NSP packaging, and documents running GH Classic on console via title takeover."
+  }
+}

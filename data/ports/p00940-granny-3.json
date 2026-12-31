@@ -1,0 +1,52 @@
+{
+  "id": "port-granny-3",
+  "title": "Granny 3",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Horror",
+  "description": "Android port of the third Granny game, from the same author as the Chapter Two port above. Needs your own Android game files.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-granny-3.webp",
+  "added": "2026-11-17",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/xflipperkast/granny3_nx"
+  ],
+  "author": "xflipperkast (granny3_nx)",
+  "status_full": "Released",
+  "method": "Android port",
+  "switch_release": "v1.0, 16 Nov 2026",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-11-16",
+  "stars": 2,
+  "port": {
+    "pid": "p00940",
+    "repo": "xflipperkast/granny3_nx",
+    "url": "https://github.com/xflipperkast/granny3_nx",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.0",
+    "released": "2026-11-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/granny3_nx",
+    "nro_name": "granny3_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/granny3_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xflipperkast/granny3_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

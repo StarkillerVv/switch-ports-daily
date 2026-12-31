@@ -1,0 +1,76 @@
+{
+  "id": "port-zelda-link-s-awakening-dx-hd",
+  "title": "Zelda: Link's Awakening DX (HD)",
+  "group": "Nintendo",
+  "console": "gbc",
+  "original": "GBC, 1998",
+  "genre": "Adventure",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-link-s-awakening-dx-hd.webp",
+  "updated": "2026-10-16",
+  "source_links": [
+    "https://github.com/Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
+    "https://github.com/delsonazevedo/Zelda-LA-DX-HD-Updated"
+  ],
+  "author": "Alexgg1014, a port of bighead's Link's Awakening DX HD fan remake",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Recompilation / reimplementation",
+  "switch_release": "v1.2.0, 16 Oct 2026, ships ProjectZ.Switch.nro",
+  "first_release": "2026-09-18",
+  "latest_release": "2026-10-16",
+  "stars": 21,
+  "port": {
+    "pid": "p00531",
+    "repo": "Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
+    "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
+    "host": "github",
+    "author": "Alexgg1014",
+    "version": "v1.2.0",
+    "released": "2026-10-16",
+    "is_main": true,
+    "asset_hint": "ProjectZ.Switch.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/zelda-ladxhd",
+    "nro_name": "ProjectZ.Switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition). Folder corrected sdmc:/switch/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition -> sdmc:/switch/zelda-ladxhd."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

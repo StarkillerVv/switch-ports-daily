@@ -1,0 +1,50 @@
+{
+  "id": "port-donkey-kong-country",
+  "title": "Donkey Kong Country",
+  "group": "Nintendo",
+  "console": "snes",
+  "original": "SNES",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-donkey-kong-country.webp",
+  "updated": "2026-10-09",
+  "source_links": [
+    "https://github.com/mrot4/dkc1recomp-nx",
+    "https://github.com/souldbminerr/DKC1Recomp-NX"
+  ],
+  "author": "mrot4 (dkc1recomp-nx)",
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.0.3, 9 Oct 2026, release ships DKC1Recomp-NX-switch.zip",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-10-09",
+  "stars": 16,
+  "port": {
+    "pid": "p00400",
+    "repo": "mrot4/dkc1recomp-nx",
+    "url": "https://github.com/mrot4/dkc1recomp-nx",
+    "host": "github",
+    "author": "mrot4",
+    "version": "v1.0.3",
+    "released": "2026-10-09",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dkc1recomp-nx",
+    "nro_name": "dkc1recomp-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (mrot4/dkc1recomp-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

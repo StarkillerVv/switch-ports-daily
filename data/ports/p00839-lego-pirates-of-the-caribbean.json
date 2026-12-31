@@ -1,0 +1,51 @@
+{
+  "id": "port-lego-pirates-of-the-caribbean",
+  "title": "LEGO Pirates of the Caribbean",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2011",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "The Xbox 360 version's PowerPC code recompiled to ARM64, running natively on Switch. The release zip already contains the NRO, a 720p profile and an installer that adds a HOME-menu tile. (The release carries no version number.)",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-pirates-of-the-caribbean.webp",
+  "added": "2026-12-10",
+  "updated": "2026-11-30",
+  "source_links": [
+    "https://github.com/derzhivkurse/lego-pirates-nx"
+  ],
+  "author": "derzhivkurse (lego-pirates-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "\"installer\" release, 30 Nov 2026, the SD zip contains the game's NRO",
+  "first_release": "2026-11-30",
+  "latest_release": "2026-11-30",
+  "stars": 4,
+  "port": {
+    "pid": "p00839",
+    "repo": "derzhivkurse/lego-pirates-nx",
+    "url": "https://github.com/derzhivkurse/lego-pirates-nx",
+    "host": "github",
+    "author": "derzhivkurse",
+    "released": "2026-11-30",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Evidence is thin: the linked repo page is dead, returning HTTP 404 from both the GitHub API and the web page on 26 Dec 2026, so no README, release or commit evidence can be checked."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lego-pirates-of-the-caribbean-nx",
+    "nro_name": "lego-pirates-of-the-caribbean-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (derzhivkurse/lego-pirates-of-the-caribbean-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

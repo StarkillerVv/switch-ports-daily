@@ -1,0 +1,47 @@
+{
+  "id": "port-metal-gear-solid-v-ground-zeroes",
+  "title": "Metal Gear Solid V: Ground Zeroes",
+  "group": "Konami",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Action",
+  "description": "A static recompilation of the Xbox 360 Ground Zeroes with ReXGlue and the Renut renderer, a separate game from the same author catalogued Phantom Pain port. Measured on a real Switch in handheld mode in Camp Omega at 21 to 28 fps in play, with the opening cutscene at about 14 fps. Early alpha; your own Xbox 360 ISO (title ID 4B4E085C) is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-solid-v-ground-zeroes.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/davidwstt/mgsgz-recomp",
+    "https://github.com/MYusufY/mgsv-gz-switch-research"
+  ],
+  "author": "davidwstt (mgsgz-recomp)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2, 25 Dec 2026, Early, Installer; no GitHub releases, the browser installer builds the package from your own Xbox 360 ISO",
+  "stars": 4,
+  "port": {
+    "pid": "p00311",
+    "repo": "davidwstt/mgsgz-recomp",
+    "url": "https://github.com/davidwstt/mgsgz-recomp",
+    "host": "github",
+    "author": "davidwstt",
+    "version": "v0.2",
+    "released": "2026-12-25",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README v0.2 installer build measured on a real Switch in handheld Camp Omega at 21 to 28 FPS in play, early alpha with a slow opening cutscene."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mgsgz-recomp",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

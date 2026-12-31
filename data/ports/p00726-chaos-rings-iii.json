@@ -1,0 +1,50 @@
+{
+  "id": "port-chaos-rings-iii",
+  "title": "Chaos Rings III",
+  "group": "Square Enix",
+  "console": "android",
+  "original": "Android",
+  "genre": "RPG",
+  "description": "Android loader port, part of the v1.0.2, 3 Nov 2026 RPG / Square Enix wave.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-chaos-rings-iii.webp",
+  "updated": "2026-11-04",
+  "source_links": [
+    "https://github.com/NaGaa95/cr3_nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.2, 3 Nov 2026",
+  "first_release": "2026-06-21",
+  "latest_release": "2026-11-03",
+  "stars": 9,
+  "port": {
+    "pid": "p00726",
+    "repo": "NaGaa95/cr3_nx",
+    "url": "https://github.com/NaGaa95/cr3_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.2, 3 Nov 2026",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/chaosring3",
+    "nro_name": "chaosring3_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/cr3_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/cr3_nx). Folder corrected sdmc:/switch/cr3_nx -> sdmc:/switch/chaosring3."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

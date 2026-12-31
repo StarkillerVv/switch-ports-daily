@@ -1,0 +1,47 @@
+{
+  "id": "port-infinity-blade",
+  "title": "Infinity Blade",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-infinity-blade.webp",
+  "updated": "2026-09-01",
+  "source_links": [
+    "https://github.com/aks796/infinityblade_nx"
+  ],
+  "status_full": "Released",
+  "method": "Android loader · 64-bit",
+  "switch_release": "64-bit Android wave",
+  "first_release": "2026-09-01",
+  "latest_release": "2026-09-01",
+  "stars": 10,
+  "port": {
+    "pid": "p01236",
+    "repo": "aks796/infinityblade_nx",
+    "url": "https://github.com/aks796/infinityblade_nx",
+    "host": "github",
+    "author": "aks796",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/infinityblade_nx",
+    "nro_name": "infinityblade_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/infinityblade_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/infinityblade_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

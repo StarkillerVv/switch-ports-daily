@@ -1,0 +1,31 @@
+{
+  "id": "port-untold",
+  "title": "Untold",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2020",
+  "genre": "Adventure",
+  "description": "Godot Switch port of JohnGabrielUK's Godot Wild Jam game; GameBrew-hosted download.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-untold.webp",
+  "added": "2026-12-15",
+  "source_links": [
+    "https://www.gamebrew.org/wiki/Untold_Switch"
+  ],
+  "author": "faithvoid",
+  "status_full": "Released",
+  "method": "Native port · Godot",
+  "switch_release": "v1.0, 10 Mar 2022",
+  "port": {
+    "pid": "p01067",
+    "url": "https://www.gamebrew.org/wiki/Untold_Switch",
+    "host": "gamebrew",
+    "version": "v1.0",
+    "released": "2022-03-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0, Released"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "port-to-heart",
+  "title": "To Heart",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997 (Leaf)",
+  "genre": "Visual Novel",
+  "description": "From-scratch SDL2 reimplementation of Leaf's LVNS3 engine. The scenario already plays, backgrounds, event CGs, sprites, the script interpreter, choices and CD music/SFX, but save/load, the title screen and the album are not done yet. Needs your own PC copy or CD image.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-to-heart.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/760194962/toheart-nx",
+    "https://github.com/760194962/lvns3-decomp"
+  ],
+  "author": "760194962 (toheart-nx)",
+  "status_full": "Early",
+  "status_note": "nightly pre-release",
+  "method": "Engine reimplementation · SDL2",
+  "switch_release": "v0.2 nightly pre-release, 7 Dec 2026",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-07",
+  "stars": 6,
+  "port": {
+    "pid": "p01345",
+    "repo": "760194962/lvns3-decomp",
+    "url": "https://github.com/760194962/lvns3-decomp",
+    "host": "github",
+    "author": "760194962",
+    "label": "WIP"
+  }
+}

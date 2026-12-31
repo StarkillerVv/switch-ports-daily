@@ -1,0 +1,52 @@
+{
+  "id": "port-burger-shop",
+  "title": "Burger Shop",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Simulation",
+  "description": "GoBit's time-management diner sim: take orders, build burgers and keep the queue moving. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-burger-shop.webp",
+  "added": "2026-12-09",
+  "updated": "2026-07-16",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/burgershop_nx"
+  ],
+  "author": "ChanseyIsTheBest (burgershop_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.1, 15 Jul 2026",
+  "first_release": "2026-07-05",
+  "latest_release": "2026-07-15",
+  "stars": 4,
+  "port": {
+    "pid": "p00880",
+    "repo": "ChanseyIsTheBest/burgershop_nx",
+    "url": "https://github.com/ChanseyIsTheBest/burgershop_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-07-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/burgershop",
+    "nro_name": "burgershop_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/burgershop_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/burgershop_nx). Folder corrected sdmc:/switch/burgershop_nx -> sdmc:/switch/burgershop."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

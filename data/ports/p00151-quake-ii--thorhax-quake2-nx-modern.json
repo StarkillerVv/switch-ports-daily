@@ -1,0 +1,32 @@
+{
+  "id": "port-quake-ii",
+  "title": "Quake II",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Shooter",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-quake-ii.webp",
+  "updated": "2026-09-01",
+  "source_links": [
+    "https://github.com/fgsfdsfgs/nxquake2",
+    "https://github.com/Thorhax/Quake2-NX-Modern"
+  ],
+  "author": "fgsfdsfgs",
+  "status_full": "Released",
+  "method": "NXQuake2 (Yamagi Quake II)",
+  "switch_release": "build 060, 20 Dec 2022; latest v8.21-nx, 1 Sep 2026 (Quake2-NX-Modern)",
+  "first_release": "2018-09-04",
+  "latest_release": "2026-09-01",
+  "stars": 37,
+  "port": {
+    "pid": "p00151",
+    "repo": "Thorhax/Quake2-NX-Modern",
+    "url": "https://github.com/Thorhax/Quake2-NX-Modern",
+    "host": "github",
+    "author": "Thorhax",
+    "version": "v8.21-nx",
+    "released": "2026-09-01",
+    "asset_hint": "nxquake2.nro"
+  }
+}

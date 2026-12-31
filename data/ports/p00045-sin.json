@@ -1,0 +1,48 @@
+{
+  "id": "port-sin",
+  "title": "SiN",
+  "group": "Activision",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sin.webp",
+  "updated": "2025-12-25",
+  "source_links": [
+    "https://github.com/rohit-n/dominatrix"
+  ],
+  "author": "rohit-n",
+  "status_full": "Released",
+  "method": "SiN Switch",
+  "switch_release": "v1.2, 4 Feb 2025",
+  "first_release": "2023-11-08",
+  "latest_release": "2025-02-04",
+  "stars": 93,
+  "port": {
+    "pid": "p00045",
+    "repo": "rohit-n/dominatrix",
+    "url": "https://github.com/rohit-n/dominatrix",
+    "host": "github",
+    "author": "rohit-n",
+    "version": "v1.2",
+    "released": "2025-02-04",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dominatrix",
+    "nro_name": "dominatrix.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rohit-n/dominatrix)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

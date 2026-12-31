@@ -1,0 +1,53 @@
+{
+  "id": "port-gravity-defied",
+  "title": "Gravity Defied",
+  "group": "Indie / Self-published",
+  "console": "mobile",
+  "original": "Mobile (J2ME), 2004",
+  "genre": "Racing",
+  "genre2": "Platformer",
+  "description": "Switch port of the J2ME motorcycle trials game, based on the C++/SDL2 implementation and the PlayStation Vita adaptation. The README states the game has been launched and tested on real Switch hardware, with gameplay and controller input verified; broader compatibility and save persistence still need testing. Found by the porter watch.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gravity-defied.webp",
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/The1Day/gravity-defied-nx"
+  ],
+  "author": "The1Day (gravity-defied-nx)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.1.0, 19 Dec 2026, Early; the release ships gravity-defied-nx.nro and gravity-defied-nx-0.1.0.zip",
+  "first_release": "2026-12-19",
+  "latest_release": "2026-12-19",
+  "stars": 2,
+  "port": {
+    "pid": "p00942",
+    "repo": "The1Day/gravity-defied-nx",
+    "url": "https://github.com/The1Day/gravity-defied-nx",
+    "host": "github",
+    "author": "The1Day",
+    "version": "v0.1.0",
+    "released": "2026-12-19",
+    "is_main": true,
+    "asset_hint": "gravity-defied-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "launched and tested on Switch hardware with gameplay and input verified"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gravity-defied-nx",
+    "nro_name": "gravity-defied-nx.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/The1Day/gravity-defied-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "port-the-godfather",
+  "title": "The Godfather",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Open World",
+  "genre2": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-godfather.webp",
+  "updated": "2026-11-21",
+  "source_links": [
+    "https://github.com/CYBERPUNK20/godfather-nx"
+  ],
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.2, 13 Nov 2026",
+  "first_release": "2026-11-02",
+  "latest_release": "2026-11-13",
+  "stars": 11,
+  "port": {
+    "pid": "p00230",
+    "repo": "CYBERPUNK20/godfather-nx",
+    "url": "https://github.com/CYBERPUNK20/godfather-nx",
+    "host": "github",
+    "author": "CYBERPUNK20",
+    "version": "v1.0.2",
+    "released": "2026-11-13",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/godfather-nx",
+    "nro_name": "godfather.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (CYBERPUNK20/godfather-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/CYBERPUNK20/godfather-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Godfather, The (Europe) (En,Nl,Sv,Da).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

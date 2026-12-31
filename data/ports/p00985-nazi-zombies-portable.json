@@ -1,0 +1,48 @@
+{
+  "id": "port-nazi-zombies-portable",
+  "title": "Nazi Zombies: Portable",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "genre2": "Horror",
+  "multiplayer": "online",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nazi-zombies-portable.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/nzp-team/nzportable"
+  ],
+  "status_full": "Early",
+  "method": "Recomp / source port",
+  "switch_release": "2.0.0-indev, nightly builds (nzportable-switch.zip)",
+  "first_release": "2022-02-08",
+  "latest_release": "2026-12-24",
+  "stars": 912,
+  "port": {
+    "pid": "p00985",
+    "repo": "nzp-team/nzportable",
+    "url": "https://github.com/nzp-team/nzportable",
+    "host": "github",
+    "author": "nzp-team",
+    "version": "v2.0.0-indev",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Nightly releases ship nzportable-switch.zip (latest 2026-12-24) for the long-running, feature-complete CoD Zombies demake."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nzportable",
+    "nro_name": "nzportable.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (nzp-team/nzportable)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

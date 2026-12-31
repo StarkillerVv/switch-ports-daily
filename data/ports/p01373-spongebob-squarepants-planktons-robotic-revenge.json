@@ -1,0 +1,49 @@
+{
+  "id": "port-spongebob-squarepants-planktons-robotic-revenge",
+  "title": "SpongeBob SquarePants: Plankton's Robotic Revenge",
+  "group": "What the research could not verify",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Action",
+  "genre2": "Platformer",
+  "description": "Xbox 360 static recompilation (ReXGlue, Renut on deko3d) with the whole game recompiled, both code modules, at 1280x720 up to 60 FPS, with local co-op for up to 4 players. The web installer builds the full switch/spongebob-nx/ package from your own Xbox 360 copy; the release NRO on its own is for updating an installed copy. No completable statement, so the completable flag is not set. Found by the porter watch. A different game from The SpongeBob SquarePants Movie, listed separately.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spongebob-squarepants-planktons-robotic-revenge.webp",
+  "added": "2026-12-21",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/iqbalriz/spongebob-nx"
+  ],
+  "author": "iqbalriz (spongebob-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.1, 23 Dec 2026, Playable; the web installer builds the full package from your own Xbox 360 copy",
+  "first_release": "2026-12-21",
+  "latest_release": "2026-12-23",
+  "stars": 1,
+  "port": {
+    "pid": "p01373",
+    "repo": "iqbalriz/spongebob-nx",
+    "url": "https://github.com/iqbalriz/spongebob-nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v1.0.1",
+    "released": "2026-12-23",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/spongebob-nx",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

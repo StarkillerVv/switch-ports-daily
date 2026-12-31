@@ -1,0 +1,35 @@
+{
+  "id": "port-hexen-ii",
+  "title": "Hexen II",
+  "group": "Activision",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Shooter",
+  "description": "An unofficial Switch port built on the uHexen2 source port. Source only so far, no GitHub release; your own game files are required. Found by the full title sweep. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hexen-ii.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/hazevauks/HeXen2NX"
+  ],
+  "author": "hazevauks (HeXen2NX)",
+  "status_full": "WIP",
+  "method": "Source port · uHexen2",
+  "switch_release": "v0.1.0 in the README, source only, no GitHub release yet; WIP, build it yourself",
+  "stars": 3,
+  "port": {
+    "pid": "p00035",
+    "repo": "hazevauks/HeXen2NX",
+    "url": "https://github.com/hazevauks/HeXen2NX",
+    "host": "github",
+    "author": "hazevauks",
+    "version": "v0.1.0",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "The repo's own docs/status.md marks the boot stage 'Waiting for a console: not yet on hardware'; only PC host checks have passed and there is no release."
+  }
+}

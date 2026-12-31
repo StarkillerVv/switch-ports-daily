@@ -1,0 +1,48 @@
+{
+  "id": "port-marvel-ultimate-alliance",
+  "title": "Marvel: Ultimate Alliance (Gold Edition)",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2006",
+  "genre": "Action",
+  "genre2": "RPG",
+  "description": "Xbox 360 static recompilation (ReXGlue, renut base). The 0.9.0 release ships an update zip (the updated NRO and config) for existing installs; a companion installer builds the full Switch package in the browser from your own Xbox 360 Gold Edition disc.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-marvel-ultimate-alliance.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/FurryLilManChild/MUA-nx"
+  ],
+  "author": "FurryLilManChild (MUA-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.9.0, 16 Dec 2026",
+  "first_release": "2026-12-15",
+  "latest_release": "2026-12-17",
+  "stars": 5,
+  "port": {
+    "pid": "p00039",
+    "repo": "FurryLilManChild/MUA-nx",
+    "url": "https://github.com/FurryLilManChild/MUA-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.9.0",
+    "released": "2026-12-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs at 30 fps at stock clocks in most of the game"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MUA-nx",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

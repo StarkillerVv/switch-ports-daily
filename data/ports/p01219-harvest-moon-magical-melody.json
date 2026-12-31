@@ -1,0 +1,75 @@
+{
+  "id": "port-harvest-moon-magical-melody",
+  "title": "Harvest Moon: Magical Melody",
+  "group": "Other publishers",
+  "console": "gamecube",
+  "original": "GameCube, 2005",
+  "genre": "Simulation",
+  "genre2": "RPG",
+  "description": "Native AArch64 static recompilation (deko3d), 720p/30 FPS. Loads your own NTSC-U disc image; tested on Switch Lite in handheld (docked untested).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-harvest-moon-magical-melody.webp",
+  "added": "2026-11-25",
+  "updated": "2026-12-04",
+  "source_links": [
+    "https://github.com/zxkzxx/HMMMGC-NX"
+  ],
+  "author": "zxkzxx (HMMMGC-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "0.2.0, 4 Dec 2026",
+  "first_release": "2026-11-25",
+  "latest_release": "2026-12-04",
+  "stars": 4,
+  "port": {
+    "pid": "p01219",
+    "repo": "zxkzxx/HMMMGC-NX",
+    "url": "https://github.com/zxkzxx/HMMMGC-NX",
+    "host": "github",
+    "author": "zxkzxx",
+    "version": "v0.2.0",
+    "released": "2026-12-04",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "native 30 fps port tested on a Switch Lite in handheld mode"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/HMMMGC-NX",
+    "nro_name": "hmmmgc_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (zxkzxx/HMMMGC-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/zxkzxx/HMMMGC-NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

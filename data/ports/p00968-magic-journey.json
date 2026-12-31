@@ -1,0 +1,36 @@
+{
+  "id": "port-magic-journey",
+  "title": "Magic Journey",
+  "group": "Indie / Self-published",
+  "console": "arcade",
+  "original": "Arcade",
+  "genre": "Action",
+  "description": "A multi-platform remake of the arcade game Magic Journey (Tien Dao Dien Nghia, I.A.M. BIG 2), in English and Vietnamese editions. The Switch edition is a prebuilt libnx NRO with RomFS, icon and NACP bundled, listed as v1.9.1 in the repo. The cover image is a gameplay screenshot from the repo. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-magic-journey.webp",
+  "added": "2026-12-28",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/Bonanno1234/MagicJourneyRemake-PC-Switch-Android-IOS"
+  ],
+  "author": "Bonanno1234 (MagicJourneyRemake)",
+  "status_full": "Playable",
+  "method": "Remake",
+  "switch_release": "1.0, 27 Dec 2026, Playable; the release ships MagicJourney_EN.nro and the Vietnamese NRO",
+  "first_release": "2026-12-27",
+  "latest_release": "2026-12-27",
+  "stars": 1,
+  "port": {
+    "pid": "p00968",
+    "repo": "Bonanno1234/MagicJourneyRemake-PC-Switch-Android-IOS",
+    "url": "https://github.com/Bonanno1234/MagicJourneyRemake-PC-Switch-Android-IOS",
+    "host": "github",
+    "author": "Bonanno1234",
+    "version": "1.0",
+    "released": "2026-12-27",
+    "is_main": true,
+    "asset_hint": "MagicJourney_EN.nro"
+  },
+  "files": {
+    "hub_note": "Release ships a prebuilt Switch NRO (Switch v1.9.1 in the repo); no playability report yet"
+  }
+}

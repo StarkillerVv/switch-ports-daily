@@ -1,0 +1,52 @@
+{
+  "id": "port-n64-goldeneye-007",
+  "title": "N64, GoldenEye 007",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "N64, 1997",
+  "genre": "Shooter",
+  "multiplayer": "local",
+  "description": "“Project Dam”, Switch port of jkdansereau/goldeneye-pc-port (the decomp-based PC port) · early. Its repository (christphe/project-dam-nx) has since been deleted, so the stated v0.2.0 (16 Nov 2026) can no longer be verified. A surviving copy exists at christphe/project-dam-nx-old, and the project-dam-v0.1.0 release (11 Nov 2026) is there.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-goldeneye-007.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-01",
+  "source_links": [
+    "https://github.com/christphe/project-dam-nx-old",
+    "https://github.com/jshsakura/goldeneye-007-switch"
+  ],
+  "author": "christphe",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2.0, 16 Nov 2026 (v0.1.0, 12 Nov 2026)",
+  "first_release": "2026-11-11",
+  "latest_release": "2026-11-11",
+  "stars": 1,
+  "port": {
+    "pid": "p00453",
+    "repo": "christphe/project-dam-nx-old",
+    "url": "https://github.com/christphe/project-dam-nx-old",
+    "host": "github",
+    "version": "v0.2.0",
+    "released": "2026-11-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable on Switch: Project Dam v0.1.0 (2026-11-11) ships a release archive with the NRO, rendering at 1080p docked and 720p handheld with a zone-change stutter fix in the changelog; the surviving repo is archived, so this is the latest verifiable Switch build."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/project-dam-nx-old",
+    "nro_name": "project-dam-nx-old.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (christphe/project-dam-nx-old)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

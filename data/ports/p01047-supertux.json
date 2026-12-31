@@ -1,0 +1,54 @@
+{
+  "id": "port-supertux",
+  "title": "SuperTux",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC (open-source platformer)",
+  "genre": "Platformer",
+  "description": "A multi-console release of SuperTux (Milestone 2) covering PS Vita, Switch and PS3; the release ships supertux2.nro for Switch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-supertux.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/theheroGAC/SuperTux-Milestone-2-Multi-Console",
+    "https://github.com/headshot2017/supertux-switch"
+  ],
+  "author": "theheroGAC (SuperTux-Milestone-2-Multi-Console)",
+  "status_full": "Released",
+  "method": "Source port",
+  "switch_release": "1.00, 11 Oct 2026, release ships supertux2.nro",
+  "first_release": "2026-10-11",
+  "latest_release": "2026-10-11",
+  "stars": 9,
+  "port": {
+    "pid": "p01047",
+    "repo": "theheroGAC/SuperTux-Milestone-2-Multi-Console",
+    "url": "https://github.com/theheroGAC/SuperTux-Milestone-2-Multi-Console",
+    "host": "github",
+    "author": "theheroGAC",
+    "version": "1.00",
+    "label": "Playable",
+    "released": "2026-10-11",
+    "is_main": true,
+    "asset_hint": "supertux2.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "headshot2017's v0.1.1b release ships the Milestone 1 port, and theheroGAC's 1.00 release ships a self-contained supertux2.nro for Milestone 2."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/supertux-switch",
+    "nro_name": "supertux-switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (headshot2017/supertux-switch)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

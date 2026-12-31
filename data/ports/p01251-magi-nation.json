@@ -1,0 +1,52 @@
+{
+  "id": "port-magi-nation",
+  "title": "Magi Nation",
+  "group": "Other publishers",
+  "console": "gbc",
+  "original": "Game Boy Color, 2001",
+  "genre": "RPG",
+  "description": "A native port of the Game Boy Color RPG Magi Nation. The v1.0.0 release ships two packages: the NX1 zip holds the Switch 1 build and the NX2 zip the Switch 2 build; only the Switch 1 build is listed here. It adds a widescreen conversion, screen filters and save states. Your own copy of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-magi-nation.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/BelmontSlayer/Magi-Nation-NX"
+  ],
+  "author": "BelmontSlayer (Magi-Nation-NX)",
+  "status_full": "Playable",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 23 Dec 2026, the NX1 zip ships the Switch 1 build (Magi-Nation-NX.nro)",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-23",
+  "stars": 3,
+  "port": {
+    "pid": "p01251",
+    "repo": "BelmontSlayer/Magi-Nation-NX",
+    "url": "https://github.com/BelmontSlayer/Magi-Nation-NX",
+    "host": "github",
+    "author": "BelmontSlayer",
+    "version": "v1.0.0",
+    "released": "2026-12-23",
+    "is_main": true,
+    "asset_hint": "Magi-Nation-NX.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Magi-Nation-NX",
+    "nro_name": "Magi-Nation-NX.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/BelmontSlayer/Magi-Nation-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

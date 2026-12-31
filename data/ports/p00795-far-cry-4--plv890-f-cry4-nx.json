@@ -1,0 +1,35 @@
+{
+  "id": "port-far-cry-4",
+  "title": "Far Cry 4",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Shooter",
+  "genre2": "Open World",
+  "description": "Early. Its README reports it in-game on a real console at about 15–20 FPS (540p handheld / 648p docked), with dark water and occasional black frames. Needs your own disc image. SwitchPorts catch-up (row added 16 Nov 2026), verified against its own repo.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-far-cry-4.webp",
+  "added": "2026-11-16",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Steammaker212/FC4-NX",
+    "https://github.com/plv890/F-Cry4-NX"
+  ],
+  "author": "Steammaker212 (FC4-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1.1, 24 Dec 2026, first GitHub releases (v0.1.0 and v0.1.1 the same day), shipping fc4-nx.nro.locked",
+  "first_release": "2026-11-12",
+  "latest_release": "2026-12-24",
+  "stars": 22,
+  "port": {
+    "pid": "p00795",
+    "repo": "plv890/F-Cry4-NX",
+    "url": "https://github.com/plv890/F-Cry4-NX",
+    "host": "github",
+    "author": "plv890",
+    "version": "v1.0",
+    "label": "Playable",
+    "released": "2026-12-24",
+    "asset_hint": "fc4.nro"
+  }
+}

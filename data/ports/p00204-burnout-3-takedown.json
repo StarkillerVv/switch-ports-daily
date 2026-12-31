@@ -1,0 +1,33 @@
+{
+  "id": "port-burnout-3-takedown",
+  "title": "Burnout 3: Takedown",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-burnout-3-takedown.webp",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/falk/burnout3-nx",
+    "https://github.com/antoxa2584x/burnout3-sw"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2.4",
+  "first_release": "2026-10-19",
+  "port": {
+    "pid": "p00204",
+    "repo": "falk/burnout3-nx",
+    "url": "https://github.com/falk/burnout3-nx",
+    "host": "github",
+    "author": "falk",
+    "version": "v0.2.4",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays well, races and menus run at 60 FPS on the console"
+  }
+}

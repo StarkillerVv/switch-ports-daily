@@ -1,0 +1,34 @@
+{
+  "id": "port-splinter-cell-conviction",
+  "title": "Splinter Cell: Conviction",
+  "group": "Ubisoft",
+  "console": "android",
+  "original": "Android, 2010",
+  "genre": "Action",
+  "description": "A port of the Android HD build: a native AArch32 wrapper for the Android game. Its release 0.1.0 (22 Dec 2026) ships splintercell_nx.nro and splintercell_nx_0.1.0.zip, so unlike the mzy1996 port it has a public prebuilt build. Needs your own Android game files. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-conviction.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/iqbalriz/splintercell_nx",
+    "https://github.com/mzy1996/SplinterCellConviction_nx"
+  ],
+  "author": "iqbalriz (splintercell_nx)",
+  "status_full": "Early",
+  "method": "Android loader",
+  "switch_release": "v0.1.0, 22 Dec 2026, release ships splintercell_nx.nro",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-22",
+  "stars": 3,
+  "port": {
+    "pid": "p00812",
+    "repo": "mzy1996/SplinterCellConviction_nx",
+    "url": "https://github.com/mzy1996/SplinterCellConviction_nx",
+    "host": "github",
+    "author": "mzy1996",
+    "version": "v0.0.1",
+    "label": "WIP",
+    "released": "2026-12-07",
+    "format": "build"
+  }
+}

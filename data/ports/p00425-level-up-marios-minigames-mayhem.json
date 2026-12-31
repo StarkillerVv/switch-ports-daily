@@ -1,0 +1,53 @@
+{
+  "id": "port-level-up-marios-minigames-mayhem",
+  "title": "Level UP: Mario's Minigames Mayhem",
+  "group": "Nintendo",
+  "console": "android",
+  "original": "Android (fan game), 2023",
+  "genre": "Action",
+  "playable": true,
+  "description": "Switch loader for the fan made Mario minigame collection Level UP: Mario's Minigames Mayhem. Own copy of the Android fan game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-level-up-marios-minigames-mayhem.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-14",
+  "source_links": [
+    "https://github.com/aks796/lummm_nx"
+  ],
+  "author": "aks796 (lummm_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 14 Sep 2026",
+  "first_release": "2026-09-14",
+  "latest_release": "2026-09-14",
+  "stars": 3,
+  "port": {
+    "pid": "p00425",
+    "repo": "aks796/lummm_nx",
+    "url": "https://github.com/aks796/lummm_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.0",
+    "released": "2026-09-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lummm",
+    "nro_name": "lummm_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/lummm_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/lummm_nx). Folder corrected sdmc:/switch/lummm_nx -> sdmc:/switch/lummm."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

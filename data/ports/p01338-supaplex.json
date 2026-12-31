@@ -1,0 +1,49 @@
+{
+  "id": "port-supaplex",
+  "title": "Supaplex",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Puzzle",
+  "description": "OpenSupaplex port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-supaplex.webp",
+  "updated": "2026-10-23",
+  "source_links": [
+    "https://github.com/sergiou87/open-supaplex"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Classic-era port",
+  "switch_release": "v7.2.2, 30 Mar 2026",
+  "first_release": "2020-05-05",
+  "latest_release": "2026-03-30",
+  "stars": 327,
+  "port": {
+    "pid": "p01338",
+    "repo": "sergiou87/open-supaplex",
+    "url": "https://github.com/sergiou87/open-supaplex",
+    "host": "github",
+    "author": "sergiou87",
+    "version": "v7.2.2",
+    "released": "2026-03-30",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v7.2.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/open-supaplex",
+    "nro_name": "open-supaplex.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sergiou87/open-supaplex)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

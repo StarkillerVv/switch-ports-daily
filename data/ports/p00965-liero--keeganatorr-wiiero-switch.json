@@ -1,0 +1,25 @@
+{
+  "id": "port-liero",
+  "title": "Liero",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Action",
+  "description": "OpenLiero port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-liero.webp",
+  "source_links": [
+    "https://github.com/keeganatorr/wiiero-switch"
+  ],
+  "status_full": "Early",
+  "method": "Classic-era port",
+  "stars": 5,
+  "port": {
+    "pid": "p00965",
+    "repo": "keeganatorr/wiiero-switch",
+    "url": "https://github.com/keeganatorr/wiiero-switch",
+    "host": "github",
+    "author": "keeganatorr",
+    "version": "v0.9",
+    "released": "2018-05-31"
+  }
+}

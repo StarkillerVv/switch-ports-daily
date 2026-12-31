@@ -1,0 +1,74 @@
+{
+  "id": "port-guardian-heroes",
+  "title": "Guardian Heroes",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360 (XBLA)",
+  "genre": "Action",
+  "genre2": "RPG",
+  "description": "Static recompilation (ReXGlue) of Treasure's beat-'em-up via its Xbox 360 XBLA version. Per its README it plays at 60 fps on hardware and both graphics modes work. Needs your own XBLA package.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-guardian-heroes.webp",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/rashevskyv/guardian-heroes-recomp-public"
+  ],
+  "author": "rashevskyv (guardian-heroes-recomp-public)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.133.2960bb5, 25 Dec 2026, release ships the Switch zip",
+  "first_release": "2026-10-23",
+  "latest_release": "2026-12-25",
+  "stars": 25,
+  "port": {
+    "pid": "p00604",
+    "repo": "rashevskyv/guardian-heroes-recomp-public",
+    "url": "https://github.com/rashevskyv/guardian-heroes-recomp-public",
+    "host": "github",
+    "author": "rashevskyv",
+    "version": "v0.133.2960bb5",
+    "released": "2026-12-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "plays at 60 fps on hardware with sound and both graphics modes"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/gh",
+    "nro_name": "guardian-heroes-recomp-public.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rashevskyv/guardian-heroes-recomp-public).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/rashevskyv/guardian-heroes-recomp-public). Folder corrected sdmc:/switch/guardian-heroes-recomp-public -> sdmc:/switch/gh."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

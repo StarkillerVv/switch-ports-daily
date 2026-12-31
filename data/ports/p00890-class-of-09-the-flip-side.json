@@ -1,0 +1,35 @@
+{
+  "id": "port-class-of-09-the-flip-side",
+  "title": "Class of '09: The Flip Side",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Visual Novel",
+  "description": "A native Switch homebrew runtime for The Flip Side, based on the first game's Switch runtime by the same author. No game assets are included and there is no release yet; your own game files are required. Cover image is a screenshot of the game. Found by the full title sweep. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-class-of-09-the-flip-side.webp",
+  "added": "2026-12-23",
+  "updated": "2026-11-09",
+  "source_links": [
+    "https://github.com/dannyboyjaros/switchclassof09theflipside"
+  ],
+  "author": "dannyboyjaros (switchclassof09theflipside)",
+  "status_full": "WIP",
+  "method": "Native runtime",
+  "switch_release": "Source only, no GitHub release yet; WIP, build it yourself",
+  "first_release": "2026-11-09",
+  "stars": 2,
+  "port": {
+    "pid": "p00890",
+    "repo": "dannyboyjaros/switchclassof09theflipside",
+    "url": "https://github.com/dannyboyjaros/switchclassof09theflipside",
+    "host": "github",
+    "author": "dannyboyjaros",
+    "released": "2026-12-23",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "No release yet and, despite a detailed feature list, the README never states the runtime was tested on a Switch, so hardware playability is unproven."
+  }
+}

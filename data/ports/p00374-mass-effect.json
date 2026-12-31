@@ -1,0 +1,81 @@
+{
+  "id": "port-mass-effect",
+  "title": "Mass Effect",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "RPG",
+  "genre2": "Shooter",
+  "description": "Slow startup, fps dips, black title planet [AR]. Mass Effect 2 is pre-release (§12).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect.webp",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/nebadasSwifty/masseffect-nx",
+    "https://github.com/The1Day/meinfiltrator_nx"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.3.0, 10 Dec 2026, release ships masseffect-nx.nro (Switch 1 build)",
+  "first_release": "2026-10-04",
+  "latest_release": "2026-12-10",
+  "stars": 58,
+  "port": {
+    "pid": "p00374",
+    "repo": "nebadasSwifty/masseffect-nx",
+    "url": "https://github.com/nebadasSwifty/masseffect-nx",
+    "host": "github",
+    "author": "nebadasSwifty",
+    "version": "v0.3.0",
+    "released": "2026-12-10",
+    "is_main": true,
+    "asset_hint": "masseffect-nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Final release v0.3.0 (10 Dec 2026) ships masseffect-nx.nro; the README notes the last builds tested on a Switch 1 are in v0.2.1, and the project is now closed with no further fixes."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/masseffect-nx",
+    "nro_name": "masseffect-nx-rus.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (nebadasSwifty/masseffect-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/nebadasSwifty/masseffect-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Mass Effect (USA, Europe) (En,Es,Pl) (Rev 1).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

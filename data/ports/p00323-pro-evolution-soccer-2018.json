@@ -1,0 +1,38 @@
+{
+  "id": "port-pro-evolution-soccer-2018",
+  "title": "Pro Evolution Soccer 2018",
+  "group": "Konami",
+  "console": "xbox360",
+  "original": "Xbox 360, 2017",
+  "genre": "Sports",
+  "description": "An unofficial native Switch port of the Xbox 360 game by static recompilation, with a browser installer. Local multiplayer for up to eight players, mod support, 1080p docked and 720p handheld at stock clocks; a docked test match on a Switch OLED averaged 59.9 fps in play, with occasional lost frames and short pauses, which is why the author has not called it v1.0.0 yet. Your own copy of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pro-evolution-soccer-2018.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/JohnJames29/PES18-NX"
+  ],
+  "author": "JohnJames29 (PES18-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.98.1, 27 Dec 2026, Early, Installer; the browser installer builds the package from your own copy",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-27",
+  "stars": 4,
+  "port": {
+    "pid": "p00323",
+    "repo": "JohnJames29/PES18-NX",
+    "url": "https://github.com/JohnJames29/PES18-NX",
+    "host": "github",
+    "author": "JohnJames29",
+    "version": "v0.98.1",
+    "released": "2026-12-27",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "docked test match on a Switch OLED averaged 59.9 fps in play at stock clocks"
+  }
+}

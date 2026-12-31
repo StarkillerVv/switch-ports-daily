@@ -1,0 +1,54 @@
+{
+  "id": "port-counter-strike-source",
+  "title": "Counter-Strike: Source",
+  "group": "Valve",
+  "console": "pc",
+  "original": "PC, 2004",
+  "genre": "Shooter",
+  "multiplayer": "online lan",
+  "description": "offline bots + IP servers",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-counter-strike-source.webp",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/NaGaa95/css_nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android loader (nillerusr engine)",
+  "switch_release": "v1.0.3, 3 Dec 2026, release ships css_nx.nro and css_nx2.nro",
+  "first_release": "2026-07-06",
+  "latest_release": "2026-12-03",
+  "stars": 33,
+  "port": {
+    "pid": "p00824",
+    "repo": "NaGaa95/css_nx",
+    "url": "https://github.com/NaGaa95/css_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.3",
+    "released": "2026-12-03",
+    "is_main": true,
+    "asset_hint": "css_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.3, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/css_nx",
+    "nro_name": "css_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/css_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/css_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

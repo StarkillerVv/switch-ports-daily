@@ -1,0 +1,47 @@
+{
+  "id": "port-commander-keen-galaxy-etc",
+  "title": "Commander Keen (Galaxy etc.)",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1991",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-commander-keen-galaxy-etc.webp",
+  "updated": "2020-07-12",
+  "source_links": [
+    "https://github.com/EliasOenal/Commander-Genius",
+    "https://github.com/aprithul/Clone-Keen-NX"
+  ],
+  "author": "Elias Oenal",
+  "status_full": "Released",
+  "method": "Commander Keen Switch (CloneKeen/Omnispeak line)",
+  "switch_release": "v3.3.0 May 2023; v3.6.0 Feb 2026",
+  "first_release": "2020-07-11",
+  "stars": 9,
+  "port": {
+    "pid": "p01155",
+    "repo": "EliasOenal/Commander-Genius",
+    "url": "https://github.com/EliasOenal/Commander-Genius",
+    "host": "github",
+    "author": "EliasOenal",
+    "version": "v3.3.0",
+    "released": "2023-05-00",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v3.3.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Commander-Genius",
+    "nro_name": "Commander-Genius.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (EliasOenal/Commander-Genius)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

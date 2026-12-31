@@ -1,0 +1,77 @@
+{
+  "id": "port-blue-dragon",
+  "title": "Blue Dragon",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "RPG",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-blue-dragon.webp",
+  "updated": "2026-11-15",
+  "source_links": [
+    "https://github.com/Ad0ky/reblue"
+  ],
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.3.6, 15 Nov 2026",
+  "first_release": "2026-10-17",
+  "latest_release": "2026-11-15",
+  "stars": 16,
+  "port": {
+    "pid": "p00346",
+    "repo": "Ad0ky/reblue",
+    "url": "https://github.com/Ad0ky/reblue",
+    "host": "github",
+    "author": "Ad0ky",
+    "version": "v1.3.6",
+    "released": "2026-11-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.3.6, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/reblue",
+    "nro_name": "reblue.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Ad0ky/reblue).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Ad0ky/reblue)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Blue Dragon (USA, Europe) (En,Fr) (Disc 1).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

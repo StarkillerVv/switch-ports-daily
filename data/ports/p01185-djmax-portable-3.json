@@ -1,0 +1,32 @@
+{
+  "id": "port-djmax-portable-3",
+  "title": "DJMax Portable 3",
+  "group": "Other publishers",
+  "console": "psp",
+  "original": "PSP, 2010",
+  "genre": "Rhythm",
+  "description": "A static recompilation of the PSP rhythm game built with psprecomp. Per its README it boots, plays and passes the author tests under the Ryujinx emulator at 60 fps; it is untested on real hardware, and the author warns the Switch port code was written by an AI (DeepSeek Flash) and has not been human audited. Your own copy of the game is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-djmax-portable-3.webp",
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/kr3st1k/emotionalsense-p3-switch"
+  ],
+  "author": "kr3st1k (emotionalsense-p3-switch)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 27 Dec 2026, WIP, Build it yourself; static recompilation of the PSP game with psprecomp",
+  "stars": 2,
+  "port": {
+    "pid": "p01185",
+    "repo": "kr3st1k/emotionalsense-p3-switch",
+    "url": "https://github.com/kr3st1k/emotionalsense-p3-switch",
+    "host": "github",
+    "author": "kr3st1k",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "Static recompilation boots, plays and passes the author tests under Ryujinx at 60 fps; real hardware untested, and the author warns the Switch port code was AI written and not human audited"
+  }
+}

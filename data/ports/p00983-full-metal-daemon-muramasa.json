@@ -1,0 +1,32 @@
+{
+  "id": "port-full-metal-daemon-muramasa",
+  "title": "Full Metal Daemon: Muramasa",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2009",
+  "genre": "Visual Novel",
+  "description": "A Switch port of the Nitroplus visual novel, marked experimental by its author. No prebuilt NRO or NSP is published: the README documents the full build with devkitPro. Earlier milestones ran on original Switch hardware, but the latest benchmarked build was verified on a Windows host and an emulator, so full-route hardware testing is unfinished. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-full-metal-daemon-muramasa.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/awangs1986/switch-Muramasa"
+  ],
+  "author": "awangs1986 (switch-Muramasa)",
+  "status_full": "WIP",
+  "method": "Source port",
+  "switch_release": "No releases yet, 30 Dec 2026, WIP, Build it yourself; the README documents building the NRO with devkitPro, libnx and deko3d, no prebuilt package",
+  "stars": 1,
+  "port": {
+    "pid": "p00983",
+    "repo": "awangs1986/switch-Muramasa",
+    "url": "https://github.com/awangs1986/switch-Muramasa",
+    "host": "github",
+    "author": "awangs1986",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "hub_note": "No releases; full Switch build instructions for an NRO with devkitPro and deko3d, earlier milestones ran on original Switch hardware but the latest build is verified on host and emulator only, experimental"
+  }
+}

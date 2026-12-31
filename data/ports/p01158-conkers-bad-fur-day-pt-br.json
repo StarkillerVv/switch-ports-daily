@@ -1,0 +1,36 @@
+{
+  "id": "port-conkers-bad-fur-day-pt-br",
+  "title": "Conker's Bad Fur Day PT-BR",
+  "group": "Other publishers",
+  "console": "n64",
+  "original": "N64, 2001",
+  "genre": "Platformer",
+  "description": "The Dream64 Brazilian Portuguese uncensored edition of Conker's Bad Fur Day, adapted to run on Switch through ConkerRecomp. The NRO targets the exact Dream64 PT-BR Uncensored v1.0.1 ROM, which you supply yourself. The porter confirms the game boots on a real Switch with the text in Brazilian Portuguese. Known issues from the README: widescreen crops the edges in 16:9, and the HD texture pack may need re-enabling in the Mods options after installing the NRO. Ships as ConkerRecomp_Dream64_PTBR.nro. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-conkers-bad-fur-day-pt-br.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/Cybenetico/ConkerRecomp-Dream64-PTBR-Switch"
+  ],
+  "author": "Cybenetico (ConkerRecomp-Dream64-PTBR-Switch)",
+  "status_full": "Released",
+  "method": "Recompilation",
+  "switch_release": "v1.0.1-ptbr, 24 Dec 2026, Released",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 1,
+  "port": {
+    "pid": "p01158",
+    "repo": "Cybenetico/ConkerRecomp-Dream64-PTBR-Switch",
+    "url": "https://github.com/Cybenetico/ConkerRecomp-Dream64-PTBR-Switch",
+    "host": "github",
+    "author": "Cybenetico",
+    "version": "v1.0.1-ptbr",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "ConkerRecomp_Dream64_PTBR.nro"
+  },
+  "files": {
+    "hub_note": "Added 30 Dec 2026 under the owner's variant ruling; the porter's own functional test only, no independent hardware report yet"
+  }
+}

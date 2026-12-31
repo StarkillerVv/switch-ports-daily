@@ -1,0 +1,77 @@
+{
+  "id": "port-need-for-speed-underground",
+  "title": "Need for Speed: Underground",
+  "group": "Electronic Arts",
+  "console": "xbox xbox360",
+  "original": "Xbox / Xbox 360",
+  "genre": "Racing",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-underground.webp",
+  "updated": "2026-10-15",
+  "source_links": [
+    "https://github.com/antoxa2584x/nfsu1-sw",
+    "https://github.com/Horraizer/nfsu_switch"
+  ],
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.4.0, 15 Oct 2026",
+  "first_release": "2026-10-08",
+  "latest_release": "2026-10-15",
+  "stars": 83,
+  "port": {
+    "pid": "p00261",
+    "repo": "antoxa2584x/nfsu1-sw",
+    "url": "https://github.com/antoxa2584x/nfsu1-sw",
+    "host": "github",
+    "author": "antoxa2584x",
+    "version": "v0.4.0",
+    "released": "2026-10-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "menus and Quick Race run at 30 fps on Switch hardware with the Vulkan build"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nfsu1x",
+    "nro_name": "nfsu1x.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (antoxa2584x/nfsu1-sw).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/antoxa2584x/nfsu1-sw). Folder corrected sdmc:/switch/nfsu1-sw -> sdmc:/switch/nfsu1x. NRO name corrected nfsu1-sw.nro -> nfsu1x.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Need for Speed - Underground (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

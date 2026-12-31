@@ -1,0 +1,34 @@
+{
+  "id": "port-megabonk",
+  "title": "Megabonk",
+  "group": "Indie / Self-published",
+  "console": "pc android",
+  "original": "PC / Android",
+  "genre": "Action",
+  "description": "Runs Megabonk on Switch through OpenBonk 0.1.45, an Android Unity IL2CPP compatibility loader. The release ships megabonk_nx.nro. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-megabonk.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/BanhMi93P/megabonk-nx",
+    "https://github.com/falk/openbonk-nx",
+    "https://github.com/megakip/megabonk-port"
+  ],
+  "author": "BanhMi93P (megabonk-nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.4, 25 Dec 2026, Playable; release ships megabonk_nx-v1.0.4.zip, megabonk_nx.nro and shaders",
+  "first_release": "2026-12-23",
+  "latest_release": "2026-12-25",
+  "stars": 30,
+  "port": {
+    "pid": "p00973",
+    "repo": "falk/openbonk-nx",
+    "url": "https://github.com/falk/openbonk-nx",
+    "host": "github",
+    "author": "falk",
+    "label": "WIP",
+    "asset_hint": "openbonk-unity.nro",
+    "format": "build"
+  }
+}

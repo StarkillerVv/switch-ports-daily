@@ -1,0 +1,73 @@
+{
+  "id": "port-pokemon-black-and-white",
+  "title": "Pokémon Black and White",
+  "group": "Nintendo",
+  "console": "ds",
+  "original": "Nintendo DS, 2010",
+  "genre": "RPG",
+  "description": "Unverified: native decompilation port. The releases ship a Switch build, but the project itself says that build is tested in emulators only, hardware verification is still pending. Needs your own ROM. Update, v0.8.98 (30 Dec 2026): two more 0.8.x bumps today, adding EXP Share options and game-speed options for the Colosseum titles; still Early. Update, v0.4.28 (30 Dec 2026): three 0.4.x bumps today; the launcher now lists the DS titles (HeartGold, SoulSilver, Black and White) in beta, with custom carts and ID Sync; still Early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-black-and-white.webp",
+  "added": "2026-12-08",
+  "updated": "2026-12-23",
+  "source_links": [
+    "https://github.com/Project-Holon/eidos"
+  ],
+  "author": "Project-Holon (eidos)",
+  "status_full": "Early",
+  "method": "Decompilation port",
+  "switch_release": "v0.3.0, 23 Dec 2026, Early",
+  "first_release": "2026-12-06",
+  "latest_release": "2026-12-23",
+  "stars": 228,
+  "port": {
+    "pid": "p00469",
+    "repo": "Project-Holon/eidos",
+    "url": "https://github.com/Project-Holon/eidos",
+    "host": "github",
+    "author": "Project-Holon",
+    "version": "v0.3.0",
+    "released": "2026-12-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Unassessed for Switch: eidos v0.3.0 ships a Switch build and calls the main story playable on other platforms, but its README says the Switch and Vita builds are tested in emulators only, with hardware verification still unchecked."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/eidos",
+    "nro_name": "eidos.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Project-Holon/eidos).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Project-Holon/eidos)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

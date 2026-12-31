@@ -1,0 +1,39 @@
+{
+  "id": "port-jumpnbump",
+  "title": "Jump 'n' Bump",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Platformer",
+  "genre2": "Action",
+  "playable": true,
+  "description": "A source port of the 1998 multiplayer platform game: up to four players stomp each other as bunnies, local multiplayer only, there is no AI. The Switch release is a prebuilt NRO. The cover image is a gameplay screenshot. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jumpnbump.webp",
+  "added": "2026-12-29",
+  "updated": "2021-05-23",
+  "source_links": [
+    "https://github.com/rsn8887/jumpnbump"
+  ],
+  "author": "rsn8887 (jumpnbump)",
+  "status_full": "Playable",
+  "method": "Source port",
+  "switch_release": "1.02, 23 May 2021, Playable; the release ships jumpnbump_1.02_switch.zip with jumpnbump.nro",
+  "first_release": "2021-05-23",
+  "latest_release": "2021-05-23",
+  "stars": 11,
+  "port": {
+    "pid": "p00960",
+    "repo": "rsn8887/jumpnbump",
+    "url": "https://github.com/rsn8887/jumpnbump",
+    "host": "github",
+    "author": "rsn8887",
+    "version": "1.02",
+    "released": "2021-05-23",
+    "is_main": true,
+    "asset_hint": "jumpnbump.nro"
+  },
+  "files": {
+    "hub_worthy": "worthy",
+    "hub_note": "Full release 1.02 ships jumpnbump_1.02_switch.zip with the NRO; the complete multiplayer game, up to 4 players, no AI"
+  }
+}

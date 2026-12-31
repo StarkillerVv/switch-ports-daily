@@ -1,0 +1,76 @@
+{
+  "id": "port-kid-icarus-uprising",
+  "title": "Kid Icarus: Uprising",
+  "group": "Nintendo",
+  "console": "3ds",
+  "original": "Nintendo 3DS, 2012",
+  "genre": "Shooter",
+  "description": "Self-bootstrapping AOT recompilation, the NRO compiles your own decrypted US 3DS ROM (CTR-P-AKDE) on the console. Updated to v0.4.3 on 24 Dec 2026; the repo was renamed from UprisingNX to UprisingRecompiled (same project).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kid-icarus-uprising.webp",
+  "added": "2026-11-26",
+  "updated": "2026-12-24",
+  "source_links": [
+    "https://github.com/Angle-Brackets/UprisingRecompiled"
+  ],
+  "author": "Angle-Brackets (UprisingRecompiled)",
+  "status_full": "Early",
+  "method": "AOT recompilation",
+  "switch_release": "v0.4.3, 24 Dec 2026, release ships UprisingNX-v0.4.3-switch.zip and uprising_nx.nro",
+  "first_release": "2026-11-24",
+  "latest_release": "2026-12-24",
+  "stars": 194,
+  "port": {
+    "pid": "p00415",
+    "repo": "Angle-Brackets/UprisingRecompiled",
+    "url": "https://github.com/Angle-Brackets/UprisingRecompiled",
+    "host": "github",
+    "author": "Angle-Brackets",
+    "version": "v0.4.3",
+    "released": "2026-12-24",
+    "is_main": true,
+    "asset_hint": "uprising_nx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable Early: v0.4.3 (2026-12-24) ships UprisingNX-v0.4.3-switch.zip and uprising_nx.nro, a self-bootstrapping recomp that compiles your own decrypted ROM on the console."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/uprisingnx",
+    "nro_name": "uprising_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Angle-Brackets/UprisingRecompiled).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Angle-Brackets/UprisingRecompiled). Folder corrected sdmc:/switch/UprisingRecompiled -> sdmc:/switch/uprisingnx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

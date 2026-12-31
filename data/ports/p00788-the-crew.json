@@ -1,0 +1,46 @@
+{
+  "id": "port-the-crew",
+  "title": "The Crew",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Racing",
+  "genre2": "Open World",
+  "description": "A static recompilation of the Xbox 360 game (PowerPC code translated to C++, deko3d renderer, ReXGlue-family tooling). The README reports it running on a real console: booting, entering the career, driving in free roam and missions with sound, at 12.6 FPS average in handheld at stock clocks and up to 17.7 FPS with the shader cache and optimised loop, with short freezes and other known problems listed. No game files, no translated game code and no prebuilt NRO are included; you build it yourself from your own disc. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-crew.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/nicogcf2007/thecrew-nx"
+  ],
+  "author": "nicogcf2007 (thecrew-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No release yet, 23 Dec 2026, WIP, build it yourself from your own disc",
+  "stars": 3,
+  "port": {
+    "pid": "p00788",
+    "repo": "nicogcf2007/thecrew-nx",
+    "url": "https://github.com/nicogcf2007/thecrew-nx",
+    "host": "github",
+    "author": "nicogcf2007",
+    "released": "2026-12-23",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README status is 'playable, slow, work in progress': seen on a real console booting, entering the career and driving free roam and missions, latest session 27.8 FPS average over 29 minutes (24 Dec 2026)."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/thecrew-nx",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

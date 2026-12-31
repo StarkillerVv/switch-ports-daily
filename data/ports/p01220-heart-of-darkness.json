@@ -1,0 +1,48 @@
+{
+  "id": "port-heart-of-darkness",
+  "title": "Heart of Darkness",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1998",
+  "genre": "Platformer",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heart-of-darkness.webp",
+  "updated": "2025-10-19",
+  "source_links": [
+    "https://github.com/usineur/hode",
+    "https://github.com/MaximLopez/HeartOfDarkness-SDL"
+  ],
+  "author": "usineur",
+  "status_full": "Released",
+  "method": "Engine rewrite · HODE",
+  "switch_release": "2020",
+  "first_release": "2019-10-27",
+  "latest_release": "2020-08-03",
+  "stars": 228,
+  "port": {
+    "pid": "p01220",
+    "repo": "usineur/hode",
+    "url": "https://github.com/usineur/hode",
+    "host": "github",
+    "author": "usineur",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/hode",
+    "nro_name": "hode.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (usineur/hode)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

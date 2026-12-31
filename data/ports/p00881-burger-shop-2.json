@@ -1,0 +1,52 @@
+{
+  "id": "port-burger-shop-2",
+  "title": "Burger Shop 2",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Simulation",
+  "description": "The sequel: more restaurants, more menu items, the same frantic order-filling. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-burger-shop-2.webp",
+  "added": "2026-12-09",
+  "updated": "2026-07-15",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/burgershop2_nx"
+  ],
+  "author": "ChanseyIsTheBest (burgershop2_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.1, 15 Jul 2026",
+  "first_release": "2026-07-05",
+  "latest_release": "2026-07-15",
+  "stars": 3,
+  "port": {
+    "pid": "p00881",
+    "repo": "ChanseyIsTheBest/burgershop2_nx",
+    "url": "https://github.com/ChanseyIsTheBest/burgershop2_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.0.1",
+    "released": "2026-07-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/burgershop2",
+    "nro_name": "burgershop.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/burgershop2_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/burgershop2_nx). Folder corrected sdmc:/switch/burgershop2_nx -> sdmc:/switch/burgershop2. NRO name corrected burgershop2.nro -> burgershop.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

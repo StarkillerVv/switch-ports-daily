@@ -1,0 +1,55 @@
+{
+  "id": "port-pokemmo",
+  "title": "PokeMMO",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC, 2012",
+  "genre": "RPG",
+  "multiplayer": "online",
+  "playable": true,
+  "description": "Switch client for PokeMMO, the fan made Pokemon MMO. Played online with other players. Own Pokemon ROMs required, per the PokeMMO rules.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemmo.webp",
+  "added": "2026-12-11",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/Petit-Prince-dev/PokeMMO-NX",
+    "https://github.com/TomSellecksMustache/PokeMMO-NXpanded"
+  ],
+  "author": "Petit-Prince-dev (PokeMMO-NX)",
+  "status_full": "Released",
+  "method": "Native client port",
+  "switch_release": "v1.1.11, 10 Nov 2026",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-12-29",
+  "stars": 101,
+  "port": {
+    "pid": "p00463",
+    "repo": "Petit-Prince-dev/PokeMMO-NX",
+    "url": "https://github.com/Petit-Prince-dev/PokeMMO-NX",
+    "host": "github",
+    "author": "Petit-Prince-dev",
+    "version": "v1.1.11",
+    "released": "2026-11-10",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.11, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/PokeMMO",
+    "nro_name": "PokeMMO.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Petit-Prince-dev/PokeMMO-NX).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Petit-Prince-dev/PokeMMO-NX). Folder corrected sdmc:/switch/PokeMMO-NX -> sdmc:/switch/PokeMMO. NRO name corrected pokemmo_nx.nro -> PokeMMO.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

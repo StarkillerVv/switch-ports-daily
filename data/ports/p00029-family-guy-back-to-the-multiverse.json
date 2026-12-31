@@ -1,0 +1,38 @@
+{
+  "id": "port-family-guy-back-to-the-multiverse",
+  "title": "Family Guy: Back to the Multiverse",
+  "group": "Activision",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Action",
+  "genre2": "Shooter",
+  "description": "A static recompilation of the Xbox 360 game with ReXGlue and the reNut deko3d renderer, by the author of the catalogued LEGO Batman 3 and LEGO Movie ports. Played on a real Switch through the menus, cutscenes, the first level and the start of the second in a 40 minute console run, at about 29 fps at stock clocks with dips to about 24, and a steady 30 at CPU 1428 MHz. Your own Xbox 360 disc is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-family-guy-back-to-the-multiverse.webp",
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/16bryxn/familyguy-nx"
+  ],
+  "author": "16bryxn (familyguy-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 26 Dec 2026, Early; release ships familyguy-nx-0.1.0.zip",
+  "first_release": "2026-12-26",
+  "latest_release": "2026-12-26",
+  "stars": 4,
+  "port": {
+    "pid": "p00029",
+    "repo": "16bryxn/familyguy-nx",
+    "url": "https://github.com/16bryxn/familyguy-nx",
+    "host": "github",
+    "author": "16bryxn",
+    "version": "v0.1.0",
+    "released": "2026-12-26",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "menus, cutscenes and first levels play at about 29 fps at stock clocks"
+  }
+}

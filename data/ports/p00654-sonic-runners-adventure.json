@@ -1,0 +1,50 @@
+{
+  "id": "port-sonic-runners-adventure",
+  "title": "Sonic Runners Adventure",
+  "group": "Sega",
+  "console": "android",
+  "original": "Android",
+  "genre": "Platformer",
+  "description": "Android loader port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-runners-adventure.webp",
+  "updated": "2026-08-18",
+  "source_links": [
+    "https://github.com/boraeskicioglu/sonic_runners_adventure_nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 64-bit",
+  "switch_release": "sonic_runners_adventure_nx v0.1.46, 18 Aug 2026, by boraeskicioglu",
+  "first_release": "2026-08-18",
+  "latest_release": "2026-08-18",
+  "stars": 5,
+  "port": {
+    "pid": "p00654",
+    "repo": "boraeskicioglu/sonic_runners_adventure_nx",
+    "url": "https://github.com/boraeskicioglu/sonic_runners_adventure_nx",
+    "host": "github",
+    "author": "boraeskicioglu",
+    "version": "v0.1.46",
+    "released": "2026-08-18",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "currently playable on Nintendo Switch hardware with working saves and progression"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/sonic_runners_nx",
+    "nro_name": "sonic_runners_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (boraeskicioglu/sonic_runners_adventure_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/boraeskicioglu/sonic_runners_adventure_nx). Folder corrected sdmc:/switch/sonic_runners_adventure_nx -> sdmc:/switch/sonic_runners_nx."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

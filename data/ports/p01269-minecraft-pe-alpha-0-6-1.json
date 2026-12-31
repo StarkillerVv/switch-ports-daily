@@ -1,0 +1,53 @@
+{
+  "id": "port-minecraft-pe-alpha-0-6-1",
+  "title": "Minecraft PE (MCPE Alpha 0.6.1)",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2013",
+  "genre": "Simulation",
+  "genre2": "Open World",
+  "description": "Native port of Minecraft Pocket Edition Alpha 0.6.1; the v1.0.0 release ships minecraftcpp.nro and an NSP, install and play. (A later v0.8.4 prerelease exists on the repo; the headline stays on the v1.0.0 full release.)",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minecraft-pe-alpha-0-6-1.webp",
+  "added": "2026-12-15",
+  "updated": "2026-06-03",
+  "source_links": [
+    "https://github.com/efimandreev0/minecraftpe-nx-ctr",
+    "https://github.com/SaMeiers/Minecraft-Pe-Switch-Port"
+  ],
+  "author": "efimandreev0 (minecraftpe-nx-ctr)",
+  "status_full": "Released",
+  "method": "Native port",
+  "switch_release": "v1.0.0, 12 Mar 2026",
+  "first_release": "2026-03-12",
+  "latest_release": "2026-03-12",
+  "stars": 114,
+  "port": {
+    "pid": "p01269",
+    "repo": "efimandreev0/minecraftpe-nx-ctr",
+    "url": "https://github.com/efimandreev0/minecraftpe-nx-ctr",
+    "host": "github",
+    "author": "efimandreev0",
+    "version": "v1.0.0",
+    "released": "2026-03-12",
+    "is_main": true,
+    "asset_hint": "minecraftcpp.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/minecraftpe-nx-ctr",
+    "nro_name": "minecraftcpp.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

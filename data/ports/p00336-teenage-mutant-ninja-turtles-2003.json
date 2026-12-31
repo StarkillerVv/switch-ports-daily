@@ -1,0 +1,78 @@
+{
+  "id": "port-teenage-mutant-ninja-turtles-2003",
+  "title": "Teenage Mutant Ninja Turtles (2003)",
+  "group": "Konami",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Action",
+  "description": "Static recompilation (deko3d) of the 2003 console game, a different game from the TMNT arcade entry. Starts, plays, saves and loads at 60 FPS at stock clocks; tested on a Switch OLED. You build the app from your own disc dump. A v1.0.0 tag was published 10 Dec 2026 but ships no files, so the port remains source-build only.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-teenage-mutant-ninja-turtles-2003.webp",
+  "added": "2026-11-30",
+  "updated": "2026-12-10",
+  "source_links": [
+    "https://github.com/LoLrD/tmnt-nx"
+  ],
+  "author": "LoLrD (tmnt-nx)",
+  "status_full": "Released",
+  "status_note": "source-build",
+  "method": "Static recompilation · deko3d",
+  "switch_release": "Source-build, 30 Nov 2026, no prebuilt release",
+  "first_release": "2026-11-30",
+  "stars": 4,
+  "port": {
+    "pid": "p00336",
+    "repo": "LoLrD/tmnt-nx",
+    "url": "https://github.com/LoLrD/tmnt-nx",
+    "host": "github",
+    "author": "LoLrD",
+    "released": "2026-11-30",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tmnt",
+    "nro_name": "tmnt-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (LoLrD/tmnt-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/LoLrD/tmnt-nx). Folder corrected sdmc:/switch/tmnt-nx -> sdmc:/switch/tmnt."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Teenage Mutant Ninja Turtles (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

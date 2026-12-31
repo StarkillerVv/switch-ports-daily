@@ -1,0 +1,76 @@
+{
+  "id": "port-sonic-the-hedgehog-4-episode-ii-xbla",
+  "title": "Sonic the Hedgehog 4: Episode II",
+  "group": "Sega",
+  "console": "xbox360",
+  "original": "Xbox 360 XBLA, 2012",
+  "genre": "Platformer",
+  "description": "Static recompilation of the Xbox 360 XBLA version, early.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-the-hedgehog-4-episode-ii-xbla.webp",
+  "added": "2026-11-22",
+  "updated": "2026-11-23",
+  "source_links": [
+    "https://github.com/FurryLilManChild/S4ep2-XBLA-nx",
+    "https://github.com/boraeskicioglu/s4ep2-nx"
+  ],
+  "author": "FurryLilManChild (S4ep2-XBLA-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.5.1 (first release v0.5.0, 20 Nov 2026, release ships S4ep2-XBLA-nx-0.5.0-switch.zip)",
+  "first_release": "2026-11-20",
+  "latest_release": "2026-11-23",
+  "stars": 21,
+  "port": {
+    "pid": "p00660",
+    "repo": "FurryLilManChild/S4ep2-XBLA-nx",
+    "url": "https://github.com/FurryLilManChild/S4ep2-XBLA-nx",
+    "host": "github",
+    "author": "FurryLilManChild",
+    "version": "v0.5.1",
+    "released": "2026-11-23",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "steady 60 FPS at stock clocks in handheld, zones, acts and special stages tested"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/S4ep2-XBLA-nx",
+    "nro_name": "s4ep2.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FurryLilManChild/S4ep2-XBLA-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FurryLilManChild/S4ep2-XBLA-nx). NRO name corrected s4ep2_xbla_nx.nro -> s4ep2.nro."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

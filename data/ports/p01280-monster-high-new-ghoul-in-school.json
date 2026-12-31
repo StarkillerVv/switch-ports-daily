@@ -1,0 +1,47 @@
+{
+  "id": "port-monster-high-new-ghoul-in-school",
+  "title": "Monster High: New Ghoul in School",
+  "group": "Other publishers",
+  "console": "xbox360",
+  "original": "Xbox 360, 2015",
+  "genre": "Adventure",
+  "description": "Native Switch static recompilation of the Xbox 360 game; the README states it is playable at 60 fps tested on a Switch Lite, with full devkitPro Switch build instructions; no ready-made NRO is shipped, you build it yourself.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-monster-high-new-ghoul-in-school.webp",
+  "added": "2026-12-15",
+  "updated": "2026-10-21",
+  "source_links": [
+    "https://github.com/adumah/mhnwis-nx"
+  ],
+  "author": "adumah (mhnwis-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "WIP, no release yet",
+  "first_release": "2026-10-20",
+  "stars": 3,
+  "port": {
+    "pid": "p01280",
+    "repo": "adumah/mhnwis-nx",
+    "url": "https://github.com/adumah/mhnwis-nx",
+    "host": "github",
+    "author": "adumah",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "playable at 60 fps in handheld mode tested on a Switch Lite"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mhnwis-nx",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/adumah/mhnwis-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

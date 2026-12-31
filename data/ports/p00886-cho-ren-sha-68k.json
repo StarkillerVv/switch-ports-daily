@@ -1,0 +1,52 @@
+{
+  "id": "port-cho-ren-sha-68k",
+  "title": "Cho Ren Sha 68K",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "Sharp X68000, 1995",
+  "genre": "Shooter",
+  "description": "Homebrew port of the Sharp X68000 vertical shooter (Cho Ren Sha 68k v1.10): the original program (SZ2.X) runs unmodified on a Musashi 68000 core while a small host emulates the X68000 hardware (CRTC, video controller, sprites, MFP, YM2151 and ADPCM). One NRO offers both versions at start-up: the X68000 version (the game’s own MCDRV music on the emulated YM2151, at most 32 sprites per line as on real hardware) and a Windows-style version (MDX music, no sprite line limit). Earlier builds were hardware-tested. The game files are not included and must be supplied by the user.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-cho-ren-sha-68k.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-08",
+  "source_links": [
+    "https://github.com/sodasoba1/Cho-Ren-Cha-NX"
+  ],
+  "author": "sodasoba1 (Cho-Ren-Cha-NX)",
+  "status_full": "Early",
+  "method": "Native port",
+  "switch_release": "v0.0.2, 8 Dec 2026, release ships chorensha.nro",
+  "first_release": "2026-12-08",
+  "latest_release": "2026-12-08",
+  "stars": 3,
+  "port": {
+    "pid": "p00886",
+    "repo": "sodasoba1/Cho-Ren-Cha-NX",
+    "url": "https://github.com/sodasoba1/Cho-Ren-Cha-NX",
+    "host": "github",
+    "author": "sodasoba1",
+    "version": "v0.0.2",
+    "released": "2026-12-08",
+    "is_main": true,
+    "asset_hint": "chorensha.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "runs on the Switch and earlier builds were hardware tested"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Cho-Ren-Cha-NX",
+    "nro_name": "chorensha.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (sodasoba1/Cho-Ren-Cha-NX)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "port-tom-clancys-rainbow-six-vegas-2",
+  "title": "Tom Clancy’s Rainbow Six: Vegas 2",
+  "group": "Ubisoft",
+  "console": "xbox360",
+  "original": "Xbox 360, 2008",
+  "genre": "Shooter",
+  "description": "Static recompilation of the Xbox 360 version, the sequel to the Vegas entry above. The v0.1.21 release is named \"Sync Deadlock Fixes & Maxwell Tiled Cache\". Needs your own copy of the game; no game files are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tom-clancys-rainbow-six-vegas-2.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-14",
+  "source_links": [
+    "https://github.com/ipungsx/TCRSV2x360-Port-Switch"
+  ],
+  "author": "ipungsx (TCRSV2x360-Port-Switch)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.21, 14 Dec 2026, release ships rsv2-nx-v0.1.21-release.1.zip",
+  "first_release": "2026-12-06",
+  "latest_release": "2026-12-14",
+  "stars": 4,
+  "port": {
+    "pid": "p00819",
+    "repo": "ipungsx/TCRSV2x360-Port-Switch",
+    "url": "https://github.com/ipungsx/TCRSV2x360-Port-Switch",
+    "host": "github",
+    "author": "ipungsx",
+    "version": "v0.1.21",
+    "released": "2026-12-14",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README shows menu and in-game cover gameplay on Switch, releases ship stability fixes"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rsv2-nx",
+    "nro_name": "tcrsv2x360_port_switch.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ipungsx/TCRSV2x360-Port-Switch).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ipungsx/TCRSV2x360-Port-Switch). Folder corrected sdmc:/switch/TCRSV2x360-Port-Switch -> sdmc:/switch/rsv2-nx."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Tom Clancy's Rainbow Six - Vegas 2 (USA, Europe) (En,Fr,De,Es,It).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

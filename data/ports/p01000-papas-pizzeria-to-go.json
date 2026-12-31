@@ -1,0 +1,53 @@
+{
+  "id": "port-papas-pizzeria-to-go",
+  "title": "Papa's Pizzeria To Go!",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2012",
+  "genre": "Simulation",
+  "playable": true,
+  "description": "Switch port of Flipline Studios' pizza shop time management game. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-papas-pizzeria-to-go.webp",
+  "added": "2026-12-11",
+  "updated": "2026-08-20",
+  "source_links": [
+    "https://github.com/xflipperkast/papapizzatg_nx"
+  ],
+  "author": "xflipperkast (papapizzatg_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 20 Aug 2026",
+  "first_release": "2026-08-20",
+  "latest_release": "2026-08-20",
+  "stars": 9,
+  "port": {
+    "pid": "p01000",
+    "repo": "xflipperkast/papapizzatg_nx",
+    "url": "https://github.com/xflipperkast/papapizzatg_nx",
+    "host": "github",
+    "author": "xflipperkast",
+    "version": "v1.0.0",
+    "released": "2026-08-20",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pizzeria_nx",
+    "nro_name": "pizzeria_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (xflipperkast/papapizzatg_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/xflipperkast/papapizzatg_nx). Folder corrected sdmc:/switch/papapizzatg_nx -> sdmc:/switch/pizzeria_nx."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

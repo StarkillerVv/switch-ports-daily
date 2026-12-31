@@ -1,0 +1,43 @@
+{
+  "id": "port-super-mario-bros-35",
+  "title": "Super Mario Bros. 35",
+  "group": "Nintendo",
+  "console": "switch",
+  "original": "Nintendo Switch, 2020",
+  "genre": "Platformer",
+  "multiplayer": "online",
+  "description": "Nintendo's own 35-player battle royale platformer, released on the eShop in October 2020. Nintendo closed its servers and delisted the game in April 2021, so an unpatched copy cannot be played at all today. The community project SM35 Revamped by retromods brings it back with its own server and a game patch that adds custom Special Battle event modes, stats and leaderboards, playable on a modded Switch with your own dumped copy of the game. Another community revival of the same game exists: the SMB35 Continued Interest Server (an IPS patch from smb35server.com).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-bros-35.webp",
+  "added": "2026-12-11",
+  "source_links": [
+    "https://mario35.retromods.co.uk/"
+  ],
+  "author": "retromods (SM35 Revamped)",
+  "status_full": "Released",
+  "method": "Fan server revival",
+  "port": {
+    "pid": "p00496",
+    "url": "https://mario35.retromods.co.uk/",
+    "host": "other",
+    "author": "retromods",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/super_mario_bros_35",
+    "nro_name": "super_mario_bros_35.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (https://mario35.retromods.co.uk/)."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_title_match",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

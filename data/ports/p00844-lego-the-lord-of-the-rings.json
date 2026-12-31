@@ -1,0 +1,81 @@
+{
+  "id": "port-lego-the-lord-of-the-rings",
+  "title": "LEGO The Lord of the Rings",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2012",
+  "genre": "Adventure",
+  "genre2": "Action",
+  "multiplayer": "local",
+  "description": "Static recompilation of the Xbox 360 version of Traveller’s Tales’ LEGO take on the film trilogy. Needs your own game files. None are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-the-lord-of-the-rings.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-19",
+  "source_links": [
+    "https://github.com/g-brrzzn/lego-lord-of-the-rings-nx"
+  ],
+  "author": "g-brrzzn (lego-lord-of-the-rings-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.2.1, 19 Dec 2026, release ships lotr-v0.2.1.zip; shaders were removed from the release and the web installer now builds the package and all shader variants from your own Xbox 360 disc",
+  "first_release": "2026-12-10",
+  "latest_release": "2026-12-19",
+  "stars": 6,
+  "port": {
+    "pid": "p00844",
+    "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
+    "url": "https://github.com/g-brrzzn/lego-lord-of-the-rings-nx",
+    "host": "github",
+    "author": "g-brrzzn",
+    "version": "v0.2.1",
+    "released": "2026-12-19",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots, loads and is playable at 30 fps handheld with sound, saves and co-op"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/lotr",
+    "nro_name": "lotr.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (g-brrzzn/lego-lord-of-the-rings-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/g-brrzzn/lego-lord-of-the-rings-nx). Folder corrected sdmc:/switch/lego-lord-of-the-rings-nx -> sdmc:/switch/lotr. NRO name corrected lego_lord_of_the_rings_nx.nro -> lotr.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "LEGO The Lord of the Rings (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

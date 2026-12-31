@@ -1,0 +1,48 @@
+{
+  "id": "port-shadow-warrior",
+  "title": "Shadow Warrior",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1997",
+  "genre": "Shooter",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-shadow-warrior.webp",
+  "updated": "2024-12-05",
+  "source_links": [
+    "https://github.com/alexart878/jfsw-switch"
+  ],
+  "author": "alexart878",
+  "status_full": "Released",
+  "method": "JFSW Switch",
+  "switch_release": "v1.1-NX, 5 Dec 2024",
+  "first_release": "2024-12-03",
+  "latest_release": "2024-12-05",
+  "stars": 8,
+  "port": {
+    "pid": "p01325",
+    "repo": "alexart878/jfsw-switch",
+    "url": "https://github.com/alexart878/jfsw-switch",
+    "host": "github",
+    "author": "alexart878",
+    "version": "v1.1-NX",
+    "released": "2024-12-05",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1-NX, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/jfsw-switch",
+    "nro_name": "jfsw.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (alexart878/jfsw-switch)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

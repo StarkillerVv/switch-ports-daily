@@ -1,0 +1,54 @@
+{
+  "id": "port-injustice-gods-among-us",
+  "title": "Injustice: Gods Among Us",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Fighting",
+  "description": "Xbox 360 static recompilation (ReXGlue, reNut renderer on deko3d) of the Ultimate Edition. The prebuilt injustice.nro ships inside the release package; the setup tool reads the shaders from your own extracted Xbox 360 copy, compiles them on your computer and builds the SD card folder, about 9 GB free needed. The README reports 60 FPS in emulator testing. V0.0.4 (21 Dec 2026) fixes deferred depth clearing (Atlantis water, a Gotham sign, light rendering over characters), adds an in-game menu (L3 plus R3) with lower handheld resolutions, and reports fights at 34 to 46 FPS, GPU-limited, on real hardware; known issues include black debris and characters after special moves and on the victory screen, and untested cutscenes. No game files are included.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-injustice-gods-among-us.webp",
+  "added": "2026-12-20",
+  "updated": "2026-12-26",
+  "source_links": [
+    "https://github.com/FelipheStival/injustice-nx"
+  ],
+  "author": "FelipheStival (injustice-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.0.6, 26 Dec 2026, Early; release ships injustice-nx-0.0.6.zip with a prebuilt NRO, and the port's setup tool builds the SD card package from your own Xbox 360 Ultimate Edition copy",
+  "first_release": "2026-12-20",
+  "latest_release": "2026-12-26",
+  "stars": 5,
+  "port": {
+    "pid": "p00831",
+    "repo": "FelipheStival/injustice-nx",
+    "url": "https://github.com/FelipheStival/injustice-nx",
+    "host": "github",
+    "author": "FelipheStival",
+    "version": "v0.0.6",
+    "released": "2026-12-26",
+    "is_main": true,
+    "asset_hint": "injustice.nro",
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "fights run at 34 to 46 fps on a real Switch with a prebuilt NRO"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/injustice-nx",
+    "nro_name": "injustice.nro",
+    "confidence": "high",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path.",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/FelipheStival/injustice-nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_catalog_cpp_default_pattern",
+      "port_readme_install_section"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "port-ncaa-football-14",
+  "title": "NCAA Football 14",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Sports",
+  "description": "A native Switch port of NCAA Football 14 whose v1.0.0 release ships nxcaa2014.nro with its deko3d shaders. Per the README it runs at a solid 50 to 60 fps at 97 percent gameplay speed on retail hardware at stock clocks. It becomes the main port in this run: a full 1.0 release with a prebuilt NRO and strong verified performance, against the previous main port at v0.1.0 Early. Your own copy is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ncaa-football-14.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/digdat0/nxcaa2014",
+    "https://github.com/16bryxn/ncaa14-nx"
+  ],
+  "author": "digdat0 (nxcaa2014)",
+  "status_full": "Playable",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.0, 30 Dec 2026, Playable; the release ships nxcaa2014.nro and deko3d shaders",
+  "first_release": "2026-12-12",
+  "latest_release": "2026-12-30",
+  "stars": 3,
+  "port": {
+    "pid": "p00249",
+    "repo": "16bryxn/ncaa14-nx",
+    "url": "https://github.com/16bryxn/ncaa14-nx",
+    "host": "github",
+    "author": "16bryxn",
+    "version": "v0.1.0",
+    "label": "Early",
+    "released": "2026-12-12"
+  }
+}

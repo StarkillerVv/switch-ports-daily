@@ -1,0 +1,73 @@
+{
+  "id": "port-crash-tag-team-racing",
+  "title": "Crash Tag Team Racing",
+  "group": "Other publishers",
+  "console": "ps2",
+  "original": "PS2",
+  "genre": "Racing",
+  "description": "Static recompilation with ps2-native-recomp, via NyxBorn’s PC port; the first public build was v0.1.0, 29 Nov 2026. Boots and plays on real hardware: legal screen, intro, menus and the park hub at about 10 FPS at stock clocks; a full race has not been verified end to end. Requires your own US disc (SLUS-21191).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crash-tag-team-racing.webp",
+  "added": "2026-11-18",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/Eladerino/cttr-nx"
+  ],
+  "author": "Eladerino (cttr-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.3, 21 Dec 2026, release ships cttr-nx-0.1.3.zip; first public build was v0.1.0, 29 Nov 2026",
+  "first_release": "2026-11-29",
+  "latest_release": "2026-12-21",
+  "stars": 6,
+  "port": {
+    "pid": "p01160",
+    "repo": "Eladerino/cttr-nx",
+    "url": "https://github.com/Eladerino/cttr-nx",
+    "host": "github",
+    "author": "Eladerino",
+    "version": "v0.1.3",
+    "released": "2026-12-21",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_note": "Boots and plays on real hardware per the README: legal screen, intro, menus and park hub run in release v0.1.3, albeit slowly at about 10 fps in the hub and with a full race not yet verified."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cttr-ps2",
+    "nro_name": "cttr_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Eladerino/cttr-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Eladerino/cttr-nx). Folder corrected sdmc:/switch/cttr-nx -> sdmc:/switch/cttr-ps2."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

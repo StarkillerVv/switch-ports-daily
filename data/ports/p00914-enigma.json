@@ -1,0 +1,44 @@
+{
+  "id": "port-enigma",
+  "title": "Enigma",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Puzzle",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-enigma.webp",
+  "updated": "2021-05-23",
+  "source_links": [
+    "https://github.com/rsn8887/Enigma"
+  ],
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "first_release": "2018-03-14",
+  "latest_release": "2021-05-23",
+  "stars": 13,
+  "port": {
+    "pid": "p00914",
+    "repo": "rsn8887/Enigma",
+    "url": "https://github.com/rsn8887/Enigma",
+    "host": "github",
+    "author": "rsn8887",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Enigma",
+    "nro_name": "Enigma.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (rsn8887/Enigma)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

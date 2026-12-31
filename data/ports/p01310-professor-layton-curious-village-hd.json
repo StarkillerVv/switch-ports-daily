@@ -1,0 +1,51 @@
+{
+  "id": "port-professor-layton-curious-village-hd",
+  "title": "Professor Layton and the Curious Village HD",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android",
+  "genre": "Puzzle",
+  "genre2": "Adventure",
+  "description": "Listed among the other major Android loaders.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-professor-layton-curious-village-hd.webp",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/NaGaa95/layton_nx"
+  ],
+  "author": "NaGaa95",
+  "status_full": "Released",
+  "method": "Android loader",
+  "first_release": "2026-06-14",
+  "latest_release": "2026-12-03",
+  "stars": 17,
+  "port": {
+    "pid": "p01310",
+    "repo": "NaGaa95/layton_nx",
+    "url": "https://github.com/NaGaa95/layton_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.6",
+    "released": "2026-12-03",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/layton",
+    "nro_name": "layton_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (NaGaa95/layton_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/NaGaa95/layton_nx). Folder corrected sdmc:/switch/layton_nx -> sdmc:/switch/layton."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

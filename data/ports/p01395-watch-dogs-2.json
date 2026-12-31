@@ -1,0 +1,33 @@
+{
+  "id": "port-watch-dogs-2",
+  "title": "Watch Dogs 2",
+  "group": "Ubisoft",
+  "console": "ps4",
+  "original": "PlayStation 4, 2016",
+  "genre": "Action",
+  "genre2": "Open World",
+  "description": "A static recompilation of Watch Dogs 2 (PS4) for Switch. The author states plainly that it is a research prototype and not playable yet: the 3D world renders black. No release ships. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-watch-dogs-2.webp",
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "source_links": [
+    "https://github.com/VadimVF2312/watch-dogs-2-nx"
+  ],
+  "author": "VadimVF2312 (watch-dogs-2-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "No releases yet, 30 Dec 2026, WIP; a research prototype built from your own PS4 copy, no game files included",
+  "stars": 0,
+  "port": {
+    "pid": "p01395",
+    "repo": "VadimVF2312/watch-dogs-2-nx",
+    "url": "https://github.com/VadimVF2312/watch-dogs-2-nx",
+    "host": "github",
+    "author": "VadimVF2312",
+    "is_main": true
+  },
+  "files": {
+    "hub_worthy": "not-worthy",
+    "hub_note": "The author states it is a research prototype, not playable, the 3D world renders black"
+  }
+}

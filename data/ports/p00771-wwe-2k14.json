@@ -1,0 +1,50 @@
+{
+  "id": "port-wwe-2k14",
+  "title": "WWE 2K14",
+  "group": "Take-Two",
+  "console": "xbox360",
+  "original": "Xbox 360, 2013",
+  "genre": "Sports",
+  "description": "Static recompilation (ReXGlue) with deko3d. A browser installer builds the package from your own Xbox 360 disc.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wwe-2k14.webp",
+  "added": "2026-12-02",
+  "updated": "2026-12-03",
+  "source_links": [
+    "https://github.com/FOTLabs/wwe2k14-nx"
+  ],
+  "author": "FOTLabs (wwe2k14-nx)",
+  "status_full": "Released",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v1.0.1, 2 Dec 2026, release ships WWE2K14-NX-1.0.1.zip",
+  "first_release": "2026-12-02",
+  "latest_release": "2026-12-02",
+  "stars": 8,
+  "port": {
+    "pid": "p00771",
+    "repo": "FOTLabs/wwe2k14-nx",
+    "url": "https://github.com/FOTLabs/wwe2k14-nx",
+    "host": "github",
+    "author": "FOTLabs",
+    "version": "v1.0.1",
+    "released": "2026-12-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wwe2k14-nx",
+    "nro_name": "wwe2k14-nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (FOTLabs/wwe2k14-nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

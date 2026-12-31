@@ -1,0 +1,32 @@
+{
+  "id": "port-phigros",
+  "title": "Phigros",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android",
+  "genre": "Rhythm",
+  "description": "Pigeon Games' free rhythm game, famous for its tilting, sliding judgement lines. Android loader port. Needs your own copy of the game.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-phigros.webp",
+  "added": "2026-12-09",
+  "updated": "2026-12-21",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/phigros_nx",
+    "https://github.com/6eone6/phigros_nx_cn"
+  ],
+  "author": "ChanseyIsTheBest (phigros_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.3, 20 Aug 2026",
+  "first_release": "2026-08-13",
+  "latest_release": "2026-08-20",
+  "stars": 22,
+  "port": {
+    "pid": "p01006",
+    "repo": "6eone6/phigros_nx_cn",
+    "url": "https://github.com/6eone6/phigros_nx_cn",
+    "host": "github",
+    "author": "6eone6",
+    "version": "v2.2.0",
+    "released": "2026-09-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "port-mindustry",
+  "title": "Mindustry",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Strategy",
+  "genre2": "Simulation",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mindustry.webp",
+  "updated": "2025-03-02",
+  "source_links": [
+    "https://github.com/SwitchGDX/Mindustry-SwitchGDX",
+    "https://github.com/AlexanderR34/Mindustry-Switch"
+  ],
+  "author": "SwitchGDX",
+  "status_full": "Released",
+  "method": "Classic-era port",
+  "first_release": "2024-11-20",
+  "latest_release": "2025-03-02",
+  "port": {
+    "pid": "p00978",
+    "repo": "AlexanderR34/Mindustry-Switch",
+    "url": "https://github.com/AlexanderR34/Mindustry-Switch",
+    "host": "github",
+    "author": "AlexanderR34",
+    "label": "WIP"
+  }
+}

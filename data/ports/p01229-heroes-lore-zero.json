@@ -1,0 +1,53 @@
+{
+  "id": "port-heroes-lore-zero",
+  "title": "Heroes Lore: Zero",
+  "group": "Other publishers",
+  "console": "mobile",
+  "original": "Mobile",
+  "genre": "RPG",
+  "description": "Static recompilation of the mobile action RPG. The same release also carries a separate Switch 2 NRO; this entry is the Switch 1 build, heroes_lore_zero.nro. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-lore-zero.webp",
+  "added": "2026-12-12",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp"
+  ],
+  "author": "davidkalil10 (Heroes-Lore-Zero-Recomp)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.19, 17 Dec 2026, release ships heroes_lore_zero.nro",
+  "first_release": "2026-10-13",
+  "latest_release": "2026-12-17",
+  "stars": 12,
+  "port": {
+    "pid": "p01229",
+    "repo": "davidkalil10/Heroes-Lore-Zero-Recomp",
+    "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp",
+    "host": "github",
+    "author": "davidkalil10",
+    "version": "v1.0.19",
+    "released": "2026-12-17",
+    "is_main": true,
+    "asset_hint": "heroes_lore_zero.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.19, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Heroes-Lore-Zero-Recomp",
+    "nro_name": "heroes_lore_zero.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (davidkalil10/Heroes-Lore-Zero-Recomp)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

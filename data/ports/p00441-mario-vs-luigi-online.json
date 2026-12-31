@@ -1,0 +1,38 @@
+{
+  "id": "port-mario-vs-luigi-online",
+  "title": "Mario vs. Luigi Online",
+  "group": "Nintendo",
+  "console": "pc",
+  "original": "PC fan game",
+  "genre": "Platformer",
+  "multiplayer": "online",
+  "description": "Switch port of the NSMB Mario vs. Luigi fan game by ipodtouch0218 (game version 2.2.1.0), running its Android Unity build through libnx. Online cross-play with PC and browser players works, tested on firmware 22.1.0, with screenshots of the title, lobby and a match on a real Switch in the README. The game is a free fan game, so the release zip is all you need. Cover image is a gameplay screenshot of the game. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-vs-luigi-online.webp",
+  "added": "2026-12-23",
+  "updated": "2026-12-17",
+  "source_links": [
+    "https://github.com/Jonathan8520/mvlo-nx"
+  ],
+  "author": "Jonathan8520 (mvlo-nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 16 Dec 2026, Playable; release ships mvlo-nx-1.0.0.zip",
+  "first_release": "2026-12-16",
+  "latest_release": "2026-12-16",
+  "stars": 3,
+  "port": {
+    "pid": "p00441",
+    "repo": "Jonathan8520/mvlo-nx",
+    "url": "https://github.com/Jonathan8520/mvlo-nx",
+    "host": "github",
+    "author": "Jonathan8520",
+    "version": "v1.0.0",
+    "released": "2026-12-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  }
+}

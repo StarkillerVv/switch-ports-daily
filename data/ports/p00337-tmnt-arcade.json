@@ -1,0 +1,48 @@
+{
+  "id": "port-tmnt-arcade",
+  "title": "Teenage Mutant Ninja Turtles (arcade)",
+  "group": "Konami",
+  "console": "arcade",
+  "original": "Arcade (1989)",
+  "genre": "Action",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tmnt-arcade.webp",
+  "updated": "2026-12-15",
+  "source_links": [
+    "https://github.com/cheviman/tmnt-port"
+  ],
+  "author": "cheviman (tmnt-port)",
+  "status_full": "Released",
+  "method": "Static recompilation",
+  "switch_release": "v1.1.4, 15 Dec 2026, release ships tmnt-switch-arm64.zip",
+  "first_release": "2026-11-06",
+  "latest_release": "2026-12-15",
+  "stars": 161,
+  "port": {
+    "pid": "p00337",
+    "repo": "cheviman/tmnt-port",
+    "url": "https://github.com/cheviman/tmnt-port",
+    "host": "github",
+    "author": "cheviman",
+    "version": "v1.1.4",
+    "released": "2026-12-15",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.4, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/tmnt-port",
+    "nro_name": "tmnt-port.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (cheviman/tmnt-port)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

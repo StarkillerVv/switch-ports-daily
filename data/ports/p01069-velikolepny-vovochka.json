@@ -1,0 +1,76 @@
+{
+  "id": "port-velikolepny-vovochka",
+  "title": "Velikolepny Vovochka",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2002",
+  "genre": "Platformer",
+  "playable": true,
+  "description": "Switch build of the open source reimplementation of Velikolepny Vovochka, the 2002 Russian platformer by Macho Studio. The release ships vovochka.switch.zip. Own game files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-velikolepny-vovochka.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-16",
+  "source_links": [
+    "https://github.com/worthis/Vovochka"
+  ],
+  "author": "worthis (Vovochka)",
+  "status_full": "Released",
+  "method": "Reimplementation",
+  "switch_release": "v1.0.1.0, 16 Sep 2026",
+  "first_release": "2026-09-15",
+  "latest_release": "2026-09-16",
+  "stars": 2,
+  "port": {
+    "pid": "p01069",
+    "repo": "worthis/Vovochka",
+    "url": "https://github.com/worthis/Vovochka",
+    "host": "github",
+    "author": "worthis",
+    "version": "v1.0.1.0",
+    "released": "2026-09-16",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.1.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Vovochka",
+    "nro_name": "Vovochka.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (worthis/Vovochka).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/worthis/Vovochka)."
+    ],
+    "evidence_sources": [
+      "catalogue_description_named_file",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

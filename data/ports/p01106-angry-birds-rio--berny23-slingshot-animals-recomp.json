@@ -1,0 +1,32 @@
+{
+  "id": "port-angry-birds-rio",
+  "title": "Angry Birds Rio",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2011",
+  "genre": "Puzzle",
+  "description": "Native AArch32 wrapper (android32 runtime + libnx32) running the game's own libAngryBirdsRio.so from Rovio's Rio 2.6.8 release. Needs your own APK.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-rio.webp",
+  "added": "2026-12-07",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/aks796/abrio_nx",
+    "https://github.com/Berny23/slingshot-animals-recomp"
+  ],
+  "author": "aks796 (abrio_nx)",
+  "status_full": "Released",
+  "method": "Android wrapper · 32-bit",
+  "switch_release": "v1.0.0, 7 Dec 2026",
+  "first_release": "2026-12-07",
+  "latest_release": "2026-12-28",
+  "stars": 102,
+  "port": {
+    "pid": "p01106",
+    "repo": "Berny23/slingshot-animals-recomp",
+    "url": "https://github.com/Berny23/slingshot-animals-recomp",
+    "host": "github",
+    "author": "Berny23",
+    "version": "v1.3.9",
+    "released": "2026-12-28"
+  }
+}

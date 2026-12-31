@@ -1,0 +1,77 @@
+{
+  "id": "port-crimson-skies-high-road-to-revenge",
+  "title": "Crimson Skies: High Road to Revenge",
+  "group": "Microsoft / Xbox Game Studios",
+  "console": "xbox",
+  "original": "Xbox, 2003",
+  "genre": "Action",
+  "genre2": "Simulation",
+  "description": "Native Switch static recompilation of the original Xbox game (Xbox XBE Recomp). No game data is included, so bring your own disc. No releases.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crimson-skies-high-road-to-revenge.webp",
+  "added": "2026-12-10",
+  "updated": "2026-12-28",
+  "source_links": [
+    "https://github.com/falk/crimson-skies-hrr-nx"
+  ],
+  "author": "falk (crimson-skies-hrr-nx)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "WIP, source only, no releases, own disc required",
+  "first_release": "2026-12-06",
+  "stars": 6,
+  "port": {
+    "pid": "p00350",
+    "repo": "falk/crimson-skies-hrr-nx",
+    "url": "https://github.com/falk/crimson-skies-hrr-nx",
+    "host": "github",
+    "author": "falk",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README describes a playable locally built NRO with mission starts, in-mission settings and saves, targeting 60 fps at 720p handheld with frame drops in busy combat; actively committed through 2026-12-24, though source-only with no releases."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/crimsonskies",
+    "nro_name": "crimsonskies.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (falk/crimson-skies-hrr-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/falk/crimson-skies-hrr-nx). Folder corrected sdmc:/switch/crimson-skies-hrr-nx -> sdmc:/switch/crimsonskies. NRO name corrected crimson-skies-hrr-nx.nro -> crimsonskies.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Crimson Skies - High Road to Revenge (USA) (En,Fr,De,Zh,Ko).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

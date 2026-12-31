@@ -1,0 +1,51 @@
+{
+  "id": "port-call-of-duty-strike-team",
+  "title": "Call of Duty: Strike Team",
+  "group": "Activision",
+  "console": "android",
+  "original": "Android",
+  "genre": "Strategy",
+  "genre2": "Shooter",
+  "description": "Android loader port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-strike-team.webp",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/Zumoly/cod-strike-team-nx"
+  ],
+  "status_full": "Early",
+  "method": "Android loader · 32-bit",
+  "switch_release": "v0.1.0, 7 Nov 2026",
+  "first_release": "2026-11-07",
+  "latest_release": "2026-11-07",
+  "stars": 4,
+  "port": {
+    "pid": "p00026",
+    "repo": "Zumoly/cod-strike-team-nx",
+    "url": "https://github.com/Zumoly/cod-strike-team-nx",
+    "host": "github",
+    "author": "Zumoly",
+    "version": "v0.1.0",
+    "released": "2026-11-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays well, runs at 60 FPS with campaign and survival modes working"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cod_st",
+    "nro_name": "cod_st.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Zumoly/cod-strike-team-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Zumoly/cod-strike-team-nx). Folder corrected sdmc:/switch/cod-strike-team-nx -> sdmc:/switch/cod_st. NRO name corrected cod-strike-team-nx.nro -> cod_st.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

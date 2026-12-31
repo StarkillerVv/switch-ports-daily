@@ -1,0 +1,54 @@
+{
+  "id": "port-hero-of-sparta",
+  "title": "Hero of Sparta",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android (Gameloft), 2011",
+  "genre": "Action",
+  "description": "Android loader / native AArch32 wrapper. Your own Android APK + data files required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hero-of-sparta.webp",
+  "added": "2026-12-02",
+  "updated": "2026-12-02",
+  "source_links": [
+    "https://github.com/iqbalriz/heroofsparta_nx"
+  ],
+  "author": "iqbalriz (heroofsparta_nx)",
+  "status_full": "Early",
+  "method": "Android loader · native AArch32 wrapper",
+  "switch_release": "v0.1.0, 2 Dec 2026, release ships heroofsparta_nx.nro plus a zip",
+  "first_release": "2026-12-02",
+  "latest_release": "2026-12-02",
+  "stars": 2,
+  "port": {
+    "pid": "p01223",
+    "repo": "iqbalriz/heroofsparta_nx",
+    "url": "https://github.com/iqbalriz/heroofsparta_nx",
+    "host": "github",
+    "author": "iqbalriz",
+    "version": "v0.1.0",
+    "released": "2026-12-02",
+    "is_main": true,
+    "asset_hint": "heroofsparta_nx.nro"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "runs natively at full speed with sound, saves and intro movie"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/heroofsparta_nx",
+    "nro_name": "heroofsparta_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (iqbalriz/heroofsparta_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/iqbalriz/heroofsparta_nx)."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

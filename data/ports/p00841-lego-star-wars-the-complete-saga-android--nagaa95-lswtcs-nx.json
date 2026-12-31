@@ -1,0 +1,32 @@
+{
+  "id": "port-lego-star-wars-the-complete-saga-android",
+  "title": "LEGO Star Wars: The Complete Saga",
+  "group": "Warner Bros. Games",
+  "console": "android xbox360",
+  "original": "Android",
+  "genre": "Action",
+  "multiplayer": "local",
+  "description": "Static recompilation (XenonRecomp) of the Xbox 360 version (2007), v0.6.0, 10 Dec 2026 (first released as v0.1.0/v0.2.0 on 16 Nov 2026; the release includes lswtcs.nro); status Released · early. v0.5.0 (21 Nov 2026) made the title movie play at full speed with a clean picture, plus a GPU command-stream thread optimisation. Story, two-player co-op and saves per its README. Needs your own USA/Europe Rev 1 disc.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-star-wars-the-complete-saga-android.webp",
+  "updated": "2026-12-20",
+  "source_links": [
+    "https://github.com/lswtcs-nx/lswtcs-nx",
+    "https://github.com/NaGaa95/lswtcs_nx"
+  ],
+  "author": "lswtcs-nx (lswtcs-nx); Android loader port by NaGaa95",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "first_release": "2026-11-16",
+  "latest_release": "2026-12-10",
+  "stars": 43,
+  "port": {
+    "pid": "p00841",
+    "repo": "NaGaa95/lswtcs_nx",
+    "url": "https://github.com/NaGaa95/lswtcs_nx",
+    "host": "github",
+    "author": "NaGaa95",
+    "version": "v1.0.4",
+    "label": "Released",
+    "released": "2026-11-03"
+  }
+}

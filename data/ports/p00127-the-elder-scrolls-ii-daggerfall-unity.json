@@ -1,0 +1,52 @@
+{
+  "id": "port-the-elder-scrolls-ii-daggerfall-unity",
+  "title": "The Elder Scrolls II: Daggerfall (Unity)",
+  "group": "Bethesda / id Software",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "RPG",
+  "genre2": "Open World",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-elder-scrolls-ii-daggerfall-unity.webp",
+  "updated": "2026-09-09",
+  "source_links": [
+    "https://github.com/ChanseyIsTheBest/daggerfall_nx"
+  ],
+  "author": "ChanseyIsTheBest",
+  "status_full": "Released",
+  "status_note": "playable",
+  "method": "Daggerfall Unity loader",
+  "switch_release": "v1.1.1.9s1.0.2, 8 Sep 2026",
+  "first_release": "2026-09-07",
+  "latest_release": "2026-09-08",
+  "stars": 7,
+  "port": {
+    "pid": "p00127",
+    "repo": "ChanseyIsTheBest/daggerfall_nx",
+    "url": "https://github.com/ChanseyIsTheBest/daggerfall_nx",
+    "host": "github",
+    "author": "ChanseyIsTheBest",
+    "version": "v1.1.1.9s1.0.2",
+    "released": "2026-09-08",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1.1.9s1.0.2, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/daggerfall_nx",
+    "nro_name": "daggerfall_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (ChanseyIsTheBest/daggerfall_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/ChanseyIsTheBest/daggerfall_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

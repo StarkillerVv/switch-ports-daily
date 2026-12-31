@@ -1,0 +1,42 @@
+{
+  "id": "port-blood-omen-2",
+  "title": "Blood Omen 2",
+  "group": "What the research could not verify",
+  "genre": "Action",
+  "description": "felipesuarez-dev/BloodOmen2NX, its own README states the Switch backend has not started yet (development runs on Linux), so it is still unverified for Switch. Not counted as a released port.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-blood-omen-2.webp",
+  "updated": "2026-11-20",
+  "source_links": [
+    "https://github.com/felipesuarez-dev/BloodOmen2NX"
+  ],
+  "author": "felipesuarez-dev",
+  "status_full": "Unverified",
+  "first_release": "2026-10-25",
+  "stars": 3,
+  "port": {
+    "pid": "p01376",
+    "repo": "felipesuarez-dev/BloodOmen2NX",
+    "url": "https://github.com/felipesuarez-dev/BloodOmen2NX",
+    "host": "github",
+    "author": "felipesuarez-dev",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "not-worthy",
+    "hub_note": "Switch backend has not started yet per its own README; no releases"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/BloodOmen2NX",
+    "nro_name": "BloodOmen2NX.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint: Requires PC setup / web installer / external download (felipesuarez-dev/BloodOmen2NX)."
+    ],
+    "evidence_sources": [
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

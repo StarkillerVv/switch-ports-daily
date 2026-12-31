@@ -1,0 +1,49 @@
+{
+  "id": "port-the-lego-movie-videogame",
+  "title": "The LEGO Movie Videogame",
+  "group": "Warner Bros. Games",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A static recompilation of the Xbox 360 version of The LEGO Movie Videogame (ReXGlue, Renut renderer on deko3d), from the author of the NCAA Football 14 port. The README reports the whole game playing on a real Switch at a steady 30 FPS, dipping to about 20 in the busiest scenes, from console runs documented on 22 and 23 Dec 2026. Your own 360 disc is required. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-lego-movie-videogame.webp",
+  "added": "2026-12-24",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/16bryxn/legomovie-nx",
+    "https://github.com/makaka393/lego-movie-nx"
+  ],
+  "author": "16bryxn (legomovie-nx)",
+  "status_full": "Early",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "v0.1.0, 24 Dec 2026, the release ships legomovie-nx-0.1.0.zip",
+  "first_release": "2026-12-24",
+  "latest_release": "2026-12-24",
+  "stars": 6,
+  "port": {
+    "pid": "p00836",
+    "repo": "16bryxn/legomovie-nx",
+    "url": "https://github.com/16bryxn/legomovie-nx",
+    "host": "github",
+    "author": "16bryxn",
+    "version": "v0.1.0",
+    "released": "2026-12-24",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "the whole game plays on a real Switch at a steady 30 FPS, dipping to about 20 in busy scenes"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/legomovie-nx",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

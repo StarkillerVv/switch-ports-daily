@@ -1,0 +1,52 @@
+{
+  "id": "port-angry-birds-go",
+  "title": "Angry Birds Go!",
+  "group": "Other publishers",
+  "console": "android",
+  "original": "Android, 2013",
+  "genre": "Racing",
+  "playable": true,
+  "description": "The Android version's 32-bit ARM engine library (libABK.so, from your own APK of Angry Birds Go! v1.8.7) is statically recompiled to portable C and run on a small fake-Android layer built on SDL2. The Switch target is a homebrew NRO or installable NSP, built from your own APK; the repo contains no game files. The v1.1 tag shipped on 27 Dec 2026 with no assets, so you still build it yourself.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-go.webp",
+  "added": "2026-12-15",
+  "updated": "2026-12-27",
+  "source_links": [
+    "https://github.com/WarriorCrystal/ABGoNX",
+    "https://github.com/mariikkkk/abgo_nx"
+  ],
+  "author": "WarriorCrystal (ABGoNX)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "Release v1.1, 27 Dec 2026, Playable, Build it yourself; the releases ship no assets, you build the NRO from your own APK",
+  "first_release": "2026-12-15",
+  "latest_release": "2026-12-27",
+  "stars": 8,
+  "port": {
+    "pid": "p01101",
+    "repo": "WarriorCrystal/ABGoNX",
+    "url": "https://github.com/WarriorCrystal/ABGoNX",
+    "host": "github",
+    "author": "WarriorCrystal",
+    "version": "v1.1",
+    "released": "2026-12-27",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "boots and plays, fully playable and completable, Switch runs at 60 FPS"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ABGoNX",
+    "nro_name": "abgo_nx.nro",
+    "confidence": "low",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}

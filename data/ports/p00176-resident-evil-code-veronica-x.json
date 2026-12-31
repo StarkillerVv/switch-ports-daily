@@ -1,0 +1,78 @@
+{
+  "id": "port-resident-evil-code-veronica-x",
+  "title": "Resident Evil Code: Veronica X",
+  "group": "Capcom",
+  "console": "ps2",
+  "original": "PS2, 2001",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "description": "Native decompilation port. OpenGL 3.3, gyro aiming. Needs your own PS2 NTSC-U ISO (SLUS-20184). Found by the 15 Nov 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-resident-evil-code-veronica-x.webp",
+  "added": "2026-11-15",
+  "updated": "2026-11-16",
+  "source_links": [
+    "https://github.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT",
+    "https://gbatemp.net/threads/resident-evil-code-veronica-x-nx-port-ps2.686504/"
+  ],
+  "author": "gerisson1996 (RECOMP-GUTO)",
+  "status_full": "Released",
+  "method": "Decompilation port · recvx-decomp / Project Veronica",
+  "switch_release": "v1.1-nx, 16 Nov 2026, recvx.nro",
+  "first_release": "2026-11-13",
+  "latest_release": "2026-11-16",
+  "stars": 18,
+  "port": {
+    "pid": "p00176",
+    "repo": "gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT",
+    "url": "https://github.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT",
+    "host": "github",
+    "author": "gerisson1996",
+    "version": "v1.1-nx",
+    "released": "2026-11-16",
+    "is_main": true,
+    "asset_hint": "recvx.nro"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.1-nx, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/recvx",
+    "nro_name": "recvx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT). Folder corrected sdmc:/switch/RESIDENT-CODE-VERONICA-NX-PORT -> sdmc:/switch/recvx."
+    ],
+    "evidence_sources": [
+      "catalogue_asset_hint",
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice2_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "A",
+      "archive": "zip"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

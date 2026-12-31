@@ -1,0 +1,54 @@
+{
+  "id": "port-bombsquad",
+  "title": "BombSquad",
+  "group": "Indie / Self-published",
+  "console": "android",
+  "original": "Android, 2014",
+  "genre": "Action",
+  "playable": true,
+  "description": "Switch loader for Eric Froemling's party game of mini games and bomb throwing. Own copy of the Android game required.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bombsquad.webp",
+  "added": "2026-12-11",
+  "updated": "2026-09-07",
+  "source_links": [
+    "https://github.com/aks796/bombsquad_nx",
+    "https://github.com/aks796/bse_rebombed_nx"
+  ],
+  "author": "aks796 (bombsquad_nx)",
+  "status_full": "Released",
+  "method": "Android loader",
+  "switch_release": "v1.0.0, 7 Sep 2026",
+  "first_release": "2026-09-07",
+  "latest_release": "2026-09-07",
+  "stars": 8,
+  "port": {
+    "pid": "p00871",
+    "repo": "aks796/bombsquad_nx",
+    "url": "https://github.com/aks796/bombsquad_nx",
+    "host": "github",
+    "author": "aks796",
+    "version": "v1.0.0",
+    "released": "2026-09-07",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/bombsquad_nx",
+    "nro_name": "bombsquad_nx.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (aks796/bombsquad_nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/aks796/bombsquad_nx)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section"
+    ]
+  }
+}

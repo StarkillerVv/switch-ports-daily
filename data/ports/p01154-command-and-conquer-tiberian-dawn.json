@@ -1,0 +1,48 @@
+{
+  "id": "port-command-and-conquer-tiberian-dawn",
+  "title": "Command & Conquer: Tiberian Dawn",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1995",
+  "genre": "Strategy",
+  "description": "Vanilla Conquer (Remastered Collection cross-platform build). No Switch OpenRA port found, OpenRA itself is PC/Mac/Linux only in sources checked (see §13).",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-command-and-conquer-tiberian-dawn.webp",
+  "updated": "2021-01-06",
+  "source_links": [
+    "https://github.com/capsterx/Vanilla-Conquer",
+    "https://github.com/capsterx-switch/vanilla-conquer"
+  ],
+  "author": "capsterx",
+  "status_full": "Released",
+  "method": "Source port · Vanilla Conquer",
+  "switch_release": "0-r6, 2 Jan 2021",
+  "first_release": "2020-12-17",
+  "stars": 12,
+  "port": {
+    "pid": "p01154",
+    "repo": "capsterx-switch/vanilla-conquer",
+    "url": "https://github.com/capsterx-switch/vanilla-conquer",
+    "host": "github",
+    "author": "capsterx-switch",
+    "released": "2021-01-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/vanilla-conquer",
+    "nro_name": "vanilla-conquer.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (capsterx-switch/vanilla-conquer)."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json"
+    ]
+  }
+}

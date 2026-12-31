@@ -1,0 +1,81 @@
+{
+  "id": "port-need-for-speed-carbon",
+  "title": "Need for Speed: Carbon",
+  "group": "Electronic Arts",
+  "console": "xbox",
+  "original": "Xbox",
+  "genre": "Racing",
+  "genre2": "Open World",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-carbon.webp",
+  "updated": "2026-12-25",
+  "source_links": [
+    "https://github.com/Kaays/nfscarbon-nx",
+    "https://github.com/antoxa2584x/nfsc-sw",
+    "https://github.com/zofo007/NFS-Carbon-NX"
+  ],
+  "author": "Kaays (nfscarbon-nx) · zofo007 (second port)",
+  "status_full": "Released",
+  "status_note": "early",
+  "method": "Static recompilation",
+  "switch_release": "Kaays v2.0.0, 25 Dec 2026 (10 regional edition zips plus a forwarder NSP; new deko3d renderer, about 30 fps at 720p on stock clocks) · zofo007 v1.1.0, 30 Oct 2026",
+  "first_release": "2026-10-16",
+  "latest_release": "2026-12-25",
+  "stars": 117,
+  "port": {
+    "pid": "p00252",
+    "repo": "Kaays/nfscarbon-nx",
+    "url": "https://github.com/Kaays/nfscarbon-nx",
+    "host": "github",
+    "author": "Kaays",
+    "version": "v2.0.0",
+    "released": "2026-12-25",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v2.0.0, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/nfscarbon-nx",
+    "nro_name": "nfscarbon.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "high",
+    "notes": [
+      "RecompNX required_hint (generic): Own copy/game files may be required; check repo README (Kaays/nfscarbon-nx).",
+      "Confidence raised to high 2026-12-28 (0.3.14 placement-evidence pass): install layout stated in the port author's README (https://github.com/Kaays/nfscarbon-nx). NRO name corrected nfscarbon-nx.nro -> nfscarbon.nro."
+    ],
+    "evidence_sources": [
+      "recompnx_installable_true",
+      "recompnx_romfs_catalog.json",
+      "port_readme_install_section",
+      "tier2_slice3_derived_recipe"
+    ]
+  },
+  "prep": {
+    "input": {
+      "form": "B",
+      "archive": "zip",
+      "member": "Need for Speed - Carbon (USA).iso"
+    },
+    "steps": [
+      {
+        "op": "extract",
+        "format": "zip"
+      },
+      {
+        "op": "extract",
+        "format": "xiso"
+      }
+    ],
+    "requiredFiles": [],
+    "testedFiles": {},
+    "minFreeSpace": 0,
+    "fat32Split": false,
+    "manualSteps": [],
+    "needsComputer": false,
+    "unavailable": null,
+    "experimental": true,
+    "verified": false
+  }
+}

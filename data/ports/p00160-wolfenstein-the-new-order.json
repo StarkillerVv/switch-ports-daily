@@ -1,0 +1,44 @@
+{
+  "id": "port-wolfenstein-the-new-order",
+  "title": "Wolfenstein: The New Order",
+  "group": "Bethesda / id Software",
+  "console": "xbox360",
+  "original": "Xbox 360, 2014",
+  "genre": "Shooter",
+  "description": "Static recompilation of the Xbox 360 version (ReXGlue, deko3d), from the same author as the Wolfenstein (2009) port. The README status (WIP 0.3.8, experimental) reports that it boots, reaches the main menu and plays Chapter 1 gameplay on the bomber, with all 402 shaders compiling. There are no releases; you build it yourself from your own four Xbox 360 discs.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wolfenstein-the-new-order.webp",
+  "added": "2026-12-16",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/ipungsx/wolfensteinTNOX360-Port-Switch"
+  ],
+  "author": "ipungsx (wolfensteinTNOX360-Port-Switch)",
+  "status_full": "WIP",
+  "method": "Static recompilation · ReXGlue",
+  "switch_release": "WIP 0.3.8, no releases, source-build only from your own four Xbox 360 discs",
+  "stars": 3,
+  "port": {
+    "pid": "p00160",
+    "repo": "ipungsx/wolfensteinTNOX360-Port-Switch",
+    "url": "https://github.com/ipungsx/wolfensteinTNOX360-Port-Switch",
+    "host": "github",
+    "author": "ipungsx",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "app",
+    "hub_worthy": "worthy",
+    "hub_note": "README says it boots, reaches the main menu and plays Chapter 1 gameplay on the bomber"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/wolfensteinTNOX360-Port-Switch",
+    "confidence": "none",
+    "notes": [
+      "Target folder is the RecompNX default pattern (catalog.cpp sync fallback), not a per-game verified path."
+    ],
+    "evidence_sources": [
+      "recompnx_catalog_cpp_default_pattern"
+    ]
+  }
+}
