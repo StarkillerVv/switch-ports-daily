@@ -15,8 +15,11 @@ Procedure files for the morning port scan (moved out of the job body on 2026-12-
 - cover-selection.md: the cover selection procedure (SteamGridDB ladder, manifest) for the 05:00 scan
 - scan-search-steps.md: steps 1 to 2i (master sources, pull requests, issues, wishlist, GitHub scrub, sweep, porter watch, code and date search, release watch, GitLab and Codeberg, sibling check, no dropped finds)
 - scan-card-steps.md: steps 4 and 4b, the status label definitions and the label evolution rule
-- scan-publishing-steps.md: steps 5 to 8c (no-change report, GTA IV and GTA V report, findings, releases, CATALOGUE.md, page, RSS, data export)
-- scan-gbatemp-thread.md: step 10, the GBAtemp thread step
+- scan-publishing-steps.md: steps 5 to 8c (no-change report, GTA IV and GTA V report, findings, releases, CATALOGUE.md, page, RSS, data export), morning wording (the morning run never touches the RSS feed)
+- scan-publishing-steps-evening.md: steps 5 to 8c, evening wording (step 8b runs the daily RSS regeneration in this run)
+- scan-gbatemp-thread.md: step 10, the GBAtemp thread step, morning wording
+- scan-gbatemp-thread-evening.md: step 10, the GBAtemp thread step, evening wording
+- scan-x-draft.md: the X (Twitter) draft step, evening run only
 
 Byte-exact backups of job bodies from before any migration live in instructions/job-backups/, one file per job, named with the date and the job id.
 - preservnx-regen.md: the PortHubNX recipe and feed regeneration, run by both port scans once per run right after the data export step (step 8c)
