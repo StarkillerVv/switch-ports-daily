@@ -2,10 +2,10 @@
  "format": "porthubnx-mod-files-index",
  "generated": "2026-12-31",
  "counts": {
-  "mods": 85,
+  "mods": 86,
   "linked_to_ports": 18,
   "multi_game": 9,
-  "official_game_only": 58
+  "official_game_only": 59
  },
  "mods": [
   {
@@ -635,6 +635,12 @@
    "file": "m00085-tokimeki-memorial-forever-with-you-emotional-english-translation.json",
    "name": "Tokimeki Memorial: Forever with You Emotional English Translation",
    "group": "Tokimeki Memorial: Forever with You Emotional"
+  },
+  {
+   "pid": "m00086",
+   "file": "m00086-simple-trainer-bl2-switch.json",
+   "name": "Simple Trainer BL2 - Switch",
+   "group": "Borderlands 2"
   }
  ]
 }

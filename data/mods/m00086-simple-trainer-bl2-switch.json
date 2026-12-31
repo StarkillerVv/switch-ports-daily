@@ -1,0 +1,19 @@
+{
+ "pid": "m00086",
+ "id": null,
+ "name": "Simple Trainer BL2 - Switch",
+ "group": "Borderlands 2",
+ "game": "Borderlands 2",
+ "author": "theoui2",
+ "needs": "Borderlands 2 v1.0.2 on Switch 1, with Theoui's Trainers 1.0 launcher and Atmosphere (Ultrahand).",
+ "status": "Early",
+ "version": "v0.1",
+ "release": "v0.1, 19 Oct 2026",
+ "added": "2026-12-31",
+ "checked": "2026-12-31",
+ "description": "Trainer overlay for the Switch version of Borderlands 2, with player and world cheats.",
+ "source_link": "https://github.com/theoui2/Simple-Trainer-BL2-SWITCH",
+ "source_links": [
+  "https://github.com/theoui2/Simple-Trainer-BL2-SWITCH"
+ ]
+}

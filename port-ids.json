@@ -10401,7 +10401,13 @@
    "group": "Tokimeki Memorial: Forever with You Emotional",
    "source_link": "https://github.com/rsc-pl/Tokimeki-Memorial-Human-Overhaul",
    "last_seen": "2026-12-31"
+  },
+  "m00086": {
+   "name": "Simple Trainer BL2 - Switch",
+   "group": "Borderlands 2",
+   "source_link": "https://github.com/theoui2/Simple-Trainer-BL2-SWITCH",
+   "last_seen": "2026-12-31"
   }
  },
- "next_mod": 86
+ "next_mod": 87
 }
