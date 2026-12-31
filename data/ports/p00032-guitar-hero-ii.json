@@ -32,5 +32,24 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "Playable source build: the README marks all build phases done, including the deko3d renderer, input and audio and NSP packaging, and documents running GH Classic on console via title takeover."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ghclassic",
+    "nro_name": "ghclassic.nro",
+    "required_files": [
+      "PUT_DISC_HERE"
+    ],
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Memphyz/ps2-iso-switch-port (README, Run on console (NRO) section)",
+      "scan_enrichment"
+    ]
   }
 }

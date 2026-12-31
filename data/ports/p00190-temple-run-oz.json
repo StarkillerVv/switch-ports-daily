@@ -29,5 +29,21 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "WIP Android loader; the README says the first builds are for testing on hardware and the game is not playable yet"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/templerunoz_nx",
+    "nro_name": "templerunoz_nx.nro",
+    "game_file_format": "single_named_file",
+    "accepted_extensions": [
+      ".apk"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/hazevauks/templerunoz_nx (README, Installing section)",
+      "scan_enrichment"
+    ]
   }
 }

@@ -31,5 +31,20 @@
   "files": {
     "files_status": "app",
     "hub_note": "Evidence is thin for Switch play: the README status table says only that it launches on a console, with speed, picture and the latest audio fixes not yet verified there, and there are no releases."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/callofcthulhu",
+    "required_files": [
+      "game/default.xbe"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/VadimVF2312/call-of-cthulhu-dcote-nx (README, Switch install steps in README (Russian section))",
+      "scan_enrichment"
+    ]
   }
 }

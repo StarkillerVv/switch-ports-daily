@@ -32,5 +32,20 @@
     "files_status": "own",
     "hub_worthy": "not-worthy",
     "hub_note": "does not boot the game yet and has no releases"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/f4data",
+    "required_files": [
+      "Data"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/jose-guilherme93/diamondnx (README, Data path and boot harness sections)",
+      "scan_enrichment"
+    ]
   }
 }

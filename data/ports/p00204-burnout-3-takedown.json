@@ -29,5 +29,24 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "boots and plays well, races and menus run at 60 FPS on the console"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/burnout3",
+    "nro_name": "burnout3.nro",
+    "required_files": [
+      "game/default.xbe",
+      "game/Data",
+      "game/Graphics",
+      "game/Tracks"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/falk/burnout3-nx (README, Installing section)",
+      "scan_enrichment"
+    ]
   }
 }

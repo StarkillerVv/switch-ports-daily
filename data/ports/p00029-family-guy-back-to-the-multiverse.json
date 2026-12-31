@@ -34,5 +34,25 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "menus, cutscenes and first levels play at about 29 fps at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/familyguy-nx",
+    "nro_name": "familyguy-nx.nro",
+    "required_files": [
+      "game_root/DEFAULT.XEX",
+      "game_root/FGUY",
+      "game_root/FMV",
+      "game_root/Media",
+      "deko3d_glsl.bin"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/16bryxn/familyguy-nx (README, docs/release/INSTALL.txt, What goes where section)",
+      "scan_enrichment"
+    ]
   }
 }

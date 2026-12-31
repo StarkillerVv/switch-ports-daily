@@ -34,5 +34,23 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "First release v0.1.0 ships only a forwarder; there is no da2.nro to download, the game is built from the reader own Xbox 360 copy, early work in progress"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/da2-nx",
+    "nro_name": "da2.nro",
+    "required_files": [
+      "game_root",
+      "deko3d_glsl.bin",
+      "deko3d_shaders.bin"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Chazq2023/DAO2-NX (README, Installing on the Switch section)",
+      "scan_enrichment"
+    ]
   }
 }

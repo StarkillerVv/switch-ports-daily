@@ -33,5 +33,21 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Prerelease 1.0-beta, no assets; fights run 25 to 30 fps at 720p handheld with dips to about 20 fps in heavy scenes per the README, tested on one console, not played start to finish"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/victory-nx",
+    "nro_name": "victory-nx.nro",
+    "required_files": [
+      "jogo"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Ezerkk/Victory-NX (README, Switch build and console files section)",
+      "scan_enrichment"
+    ]
   }
 }

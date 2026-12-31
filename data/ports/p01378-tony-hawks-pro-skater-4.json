@@ -33,5 +33,22 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Source only v0.12, no NRO in the releases; the developer reports the game running on real Switch hardware with original career goals working at about 60 fps with a CPU overclock, no independent testing yet"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/thps4-nx",
+    "nro_name": "THPS4.nro",
+    "required_files": [
+      "game/default.xbe",
+      "game/data"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Horraizer/th4_switch (README, docs/BUILD.md, Launch on Switch section)",
+      "scan_enrichment"
+    ]
   }
 }

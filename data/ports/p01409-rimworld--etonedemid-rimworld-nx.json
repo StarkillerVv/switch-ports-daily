@@ -29,5 +29,21 @@
     "version": "v0.1.1",
     "released": "2026-12-31",
     "asset_hint": "rimworld-nx.nro"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rimworld-nx",
+    "nro_name": "rimworld-nx.nro",
+    "required_files": [
+      "game"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/etonedemid/rimworld-nx (README, Install section)",
+      "scan_enrichment"
+    ]
   }
 }

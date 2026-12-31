@@ -1,5 +1,5 @@
 {
- "next": 1412,
+ "next": 1417,
  "ports": {
   "p00001": {
    "card": "port-the-amazing-spider-man",
@@ -9888,6 +9888,41 @@
    "repo": null,
    "url": "https://gbatemp.net/threads/bloodborne-switch-1-gorilladev-recomp-ps4-switch-1.688193/",
    "author": "GorillaDev",
+   "last_seen": "2026-12-31"
+  },
+  "p01412": {
+   "card": "port-tony-hawks-underground",
+   "repo": "erpkar2k/thug1nx",
+   "url": "https://github.com/erpkar2k/thug1nx",
+   "author": "erpkar2k",
+   "last_seen": "2026-12-31"
+  },
+  "p01413": {
+   "card": "port-saint-seiya-sanctuary-battle",
+   "repo": "jcdark/Saint-Seiya-PS3Recomp-BLUS31004",
+   "url": "https://github.com/jcdark/Saint-Seiya-PS3Recomp-BLUS31004",
+   "author": "jcdark",
+   "last_seen": "2026-12-31"
+  },
+  "p01414": {
+   "card": "port-environmental-station-alpha",
+   "repo": "760194962/EnvironmentalStationAlpha-NX",
+   "url": "https://github.com/760194962/EnvironmentalStationAlpha-NX",
+   "author": "760194962",
+   "last_seen": "2026-12-31"
+  },
+  "p01415": {
+   "card": "port-lost-life",
+   "repo": null,
+   "url": "https://gitlab.com/adou-nx/LostLife-NX",
+   "author": "adou-nx",
+   "last_seen": "2026-12-31"
+  },
+  "p01416": {
+   "card": "port-winter-memories",
+   "repo": null,
+   "url": "https://gitlab.com/adou-nx/WinterMemories-NX",
+   "author": "adou-nx",
    "last_seen": "2026-12-31"
   }
  },

@@ -31,5 +31,21 @@
     "files_status": "own",
     "hub_worthy": "not-worthy",
     "hub_note": "The repo's own docs/status.md marks the boot stage 'Waiting for a console: not yet on hardware'; only PC host checks have passed and there is no release."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/HeXen2NX",
+    "nro_name": "HeXen2NX.nro",
+    "required_files": [
+      "data1"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/hazevauks/HeXen2NX (README, Installing section)",
+      "scan_enrichment"
+    ]
   }
 }

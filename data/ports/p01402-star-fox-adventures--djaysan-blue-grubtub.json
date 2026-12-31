@@ -28,5 +28,21 @@
     "version": "v0.4.0",
     "label": "Early",
     "released": "2026-12-31"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/blue-grubtub",
+    "nro_name": "blue-grubtub.nro",
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/djaysan/blue-grubtub (README, Install section)",
+      "scan_enrichment"
+    ]
   }
 }

@@ -31,5 +31,23 @@
   "files": {
     "files_status": "own",
     "hub_note": "Source archive only, no release and no playability report yet"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/dao-horizon",
+    "nro_name": "dao.nro",
+    "required_files": [
+      "game/default.xex",
+      "game/default.xexp",
+      "shaders"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/sirnosex/Dragon-Age-Origins---Switch-1-port (README, Copy to the SD card section)",
+      "scan_enrichment"
+    ]
   }
 }

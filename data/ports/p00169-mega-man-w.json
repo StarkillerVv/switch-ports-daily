@@ -33,5 +33,21 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "v0.1.0 release ships the Godot-NX runtime SD package; the README confirms levels load and play, with first loads taking close to a minute."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Mega Man W",
+    "nro_name": "Mega Man W.nro",
+    "required_files": [
+      "Mega Man W.pck"
+    ],
+    "game_file_format": "single_named_file",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Vroccolli/mega-man-w-switch-homebrew (README, SD-card layout section)",
+      "scan_enrichment"
+    ]
   }
 }

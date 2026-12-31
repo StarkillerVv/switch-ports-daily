@@ -5,6 +5,27 @@
   "console": "pc",
   "original": "PC, 2007",
   "genre": "Fighting",
+  "placement": {
+    "target_folder": "sdmc:/switch/DBME2007-NX",
+    "nro_name": "DBME2007-NX.nro",
+    "required_files": [
+      "DBME2007.exe",
+      "chars",
+      "data",
+      "font",
+      "sound",
+      "stages"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Bonanno1234/DBME2007-NX (README, Requirements & Installation section)",
+      "scan_enrichment"
+    ]
+  },
   "playable": true,
   "description": "A fan game rebuilt for Switch: the 2007 MUGEN edition recompiled statically from x86 to C++17 on SDL2 and libnx, no emulator and no Ikemen GO. The release contains only the port executable and runtime; you supply your own DBME2007.exe and the chars, data, font, sound and stages folders. Per the README it runs natively at 60 fps, with screenshots taken on Switch hardware. Repo starred. Update, v1.5.5 (30 Dec 2026): three same-day fix releases covering a Joy-Con input overhaul, freeze fixes and move-command fixes; still Playable.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-mugen-edition-2007.webp",

@@ -34,5 +34,23 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "runs natively on Switch with full translations, install add your ROM and play"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Marchwind64",
+    "required_files": [
+      "rom.z64"
+    ],
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".z64"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/dyzz/srw64-recomp (README, Switch install paragraph in README)",
+      "scan_enrichment"
+    ]
   }
 }

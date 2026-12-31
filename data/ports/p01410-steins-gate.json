@@ -37,13 +37,19 @@
   "placement": {
     "target_folder": "sdmc:/switch/sg-pc",
     "nro_name": "sg-pc.nro",
+    "required_files": [
+      "game"
+    ],
     "game_file_format": "folder_of_extracted_files",
     "confidence": "high",
     "notes": [
-      "Install steps stated in the port author's README (Install): the release's /sg-pc folder is copied into /switch, everything inside the owner's Steam folder STEINS;GATE is copied into /switch/sg-pc/game, and the release's NSP is installed; updates replace sg-pc.nro only."
+      "Install steps stated in the port author's README (Install): the release's /sg-pc folder is copied into /switch, everything inside the owner's Steam folder STEINS;GATE is copied into /switch/sg-pc/game, and the release's NSP is installed; updates replace sg-pc.nro only.",
+      "Placement fields filled 2026-12-31 by scan enrichment (evidence: port_readme): placement.required_files. Existing authored values were not changed."
     ],
     "evidence_sources": [
-      "port_readme_install_section"
+      "port_readme_install_section",
+      "https://github.com/dofumo/steins-gate-nx (README, Install section)",
+      "scan_enrichment"
     ]
   }
 }

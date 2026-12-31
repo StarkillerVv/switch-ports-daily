@@ -31,5 +31,21 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Missions run on console, measured only with an overclocked CPU, stock clock performance unproven"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/RebelStrike-NX",
+    "nro_name": "RebelStrike-NX.nro",
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".rvz"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2026-12-31 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/thcolin/rebelstrike-nx (README, Install on the Switch section)",
+      "scan_enrichment"
+    ]
   }
 }
