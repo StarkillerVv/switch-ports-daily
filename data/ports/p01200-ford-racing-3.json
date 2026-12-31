@@ -18,7 +18,7 @@
   "switch_release": "v0.3.0, 29 Dec 2026, Early; the release ships fr3-switch-v0.3.0-no-assets.zip with fr3_switch.nro inside, your own PC copy supplies the game data",
   "first_release": "2026-12-29",
   "latest_release": "2026-12-29",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p01200",
     "repo": "ArakiW/FR3-Switch",

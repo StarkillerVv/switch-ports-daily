@@ -7,7 +7,6 @@
   "genre": "Action",
   "genre2": "Open World",
   "description": "A Switch build of the True Crime: New York City recompilation, with its own libnx and OpenGL (Mesa) work on top of the upstream recomp project. Both December releases are flagged prerelease and ship TrueCrimeNYCPALEU.nro (PAL/EU build) with install notes and checksums. Your own game files are required. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-true-crime-new-york-city.webp",
   "added": "2026-12-23",
   "updated": "2026-12-24",
   "source_links": [

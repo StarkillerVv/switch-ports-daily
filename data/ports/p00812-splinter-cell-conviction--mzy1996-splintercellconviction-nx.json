@@ -6,7 +6,6 @@
   "original": "Android, 2010",
   "genre": "Action",
   "description": "A port of the Android HD build: a native AArch32 wrapper for the Android game. Its release 0.1.0 (22 Dec 2026) ships splintercell_nx.nro and splintercell_nx_0.1.0.zip, so unlike the mzy1996 port it has a public prebuilt build. Needs your own Android game files. Found by the porter watch. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-splinter-cell-conviction.webp",
   "added": "2026-12-07",
   "updated": "2026-12-30",
   "source_links": [

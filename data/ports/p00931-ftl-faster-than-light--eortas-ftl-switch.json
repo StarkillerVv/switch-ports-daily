@@ -8,7 +8,6 @@
   "genre2": "Simulation",
   "playable": true,
   "description": "iPad ARM64 host [AR].\n\nThaolia (FasterThanLight-nx), v1.0, 1 Dec 2026, a native Switch port of Project Wormhole, the open-source FTL engine (Kotlin transpiled to C++ with Clearwing VM); playable per the author; needs the ftl.dat from your own copy of the latest FTL version.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ftl-faster-than-light.webp",
   "updated": "2026-12-01",
   "source_links": [
     "https://github.com/Thaolia/FasterThanLight-nx",

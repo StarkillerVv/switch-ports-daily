@@ -16,24 +16,24 @@
   "author": "lucarchives (Gambonanza-NX)",
   "status_full": "Released",
   "method": "Android loader",
-  "switch_release": "v1.1.6, 13 Dec 2026, release ships Gambonanza-NX-1.1.6.zip",
+  "switch_release": "v1.2.0, 29 Dec 2026, release ships Gambonanza-NX-1.1.6.zip",
   "first_release": "2026-12-13",
-  "latest_release": "2026-12-13",
-  "stars": 5,
+  "latest_release": "2026-12-29",
+  "stars": 6,
   "port": {
     "pid": "p00932",
     "repo": "lucarchives/Gambonanza-NX",
     "url": "https://github.com/lucarchives/Gambonanza-NX",
     "host": "github",
     "author": "lucarchives",
-    "version": "v1.1.6",
-    "released": "2026-12-13",
+    "version": "v1.2.0",
+    "released": "2026-12-29",
     "is_main": true
   },
   "files": {
     "files_status": "own",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.1.6, Released"
+    "hub_note": "Full release v1.2.0, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/gambonanza",

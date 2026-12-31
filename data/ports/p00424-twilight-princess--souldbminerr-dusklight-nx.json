@@ -7,7 +7,6 @@
   "genre": "Adventure",
   "multiplayer": "online",
   "description": "dusklight switch-v1.4.3, plus forks.\n\nA Dusklight-based Switch edition whose releases ship dusklight.nro, with online co-op and cross-save; you supply your own GameCube/Wii disc dump.\n\nAdditional repo, dusklight (hayatog): Released the upstream dusklight project these Switch editions build on; its Switch line is at switch-v1.4.3. github.com/hayatog/dusklight",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-twilight-princess.webp",
   "updated": "2026-12-24",
   "source_links": [
     "https://github.com/hayatog/dusklight",

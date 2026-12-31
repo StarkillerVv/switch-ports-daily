@@ -6,7 +6,6 @@
   "original": "Android",
   "genre": "Shooter",
   "description": "Android loader port.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops-zombies.webp",
   "updated": "2026-09-30",
   "source_links": [
     "https://github.com/r4lix/codboz-nx",

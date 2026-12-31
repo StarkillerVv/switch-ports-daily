@@ -7,7 +7,6 @@
   "genre": "Horror",
   "genre2": "Shooter",
   "description": "Verified playable: 540p/30fps stock, 720p/30 OC, first level tested on hardware.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-space.webp",
   "updated": "2026-11-11",
   "source_links": [
     "https://github.com/VasilkovND/ds1-nx",

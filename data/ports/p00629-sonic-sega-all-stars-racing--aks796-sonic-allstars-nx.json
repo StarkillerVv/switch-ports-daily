@@ -7,7 +7,6 @@
   "genre": "Racing",
   "multiplayer": "local",
   "description": "Android loader port.\n\nXbox 360 static recompilation (ReXGlue), released as a web installer plus an NRO. Single player and split screen; TU2 and DLC supported.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-sonic-sega-all-stars-racing.webp",
   "updated": "2026-12-02",
   "source_links": [
     "https://github.com/ChanseyIsTheBest/ssasr-nx",

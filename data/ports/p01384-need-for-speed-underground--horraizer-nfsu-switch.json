@@ -5,7 +5,6 @@
   "console": "xbox xbox360",
   "original": "Xbox / Xbox 360",
   "genre": "Racing",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-underground.webp",
   "updated": "2026-10-15",
   "source_links": [
     "https://github.com/antoxa2584x/nfsu1-sw",
@@ -16,7 +15,7 @@
   "switch_release": "v0.4.0, 15 Oct 2026",
   "first_release": "2026-10-08",
   "latest_release": "2026-10-15",
-  "stars": 83,
+  "stars": 90,
   "port": {
     "pid": "p01384",
     "repo": "Horraizer/nfsu_switch",

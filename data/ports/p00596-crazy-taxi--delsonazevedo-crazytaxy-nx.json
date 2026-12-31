@@ -6,7 +6,6 @@
   "original": "Dreamcast",
   "genre": "Racing",
   "description": "V0.5.0 (prerelease), 4 Nov 2026, release ships CTDC-nx-0.5.0.zip. A native static recompilation of the Dreamcast original with the original soundtrack, not the mobile one: per its README, Arcade and Original modes play start to finish at 60 fps, at about 90% speed in the busiest scenes at stock clocks.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-crazy-taxi.webp",
   "updated": "2026-12-30",
   "source_links": [
     "https://github.com/FurryLilManChild/CTDC-nx",

@@ -6,7 +6,6 @@
   "original": "N64, 1997",
   "genre": "Shooter",
   "description": "own US 1.0/1.1 ROM; generate sf64.o2r on PC first",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-fox-64-starship.webp",
   "updated": "2026-11-15",
   "source_links": [
     "https://github.com/HarbourMasters/Starship",

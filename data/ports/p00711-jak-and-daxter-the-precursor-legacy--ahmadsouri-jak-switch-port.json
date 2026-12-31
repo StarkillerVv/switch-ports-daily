@@ -7,7 +7,6 @@
   "genre": "Platformer",
   "genre2": "Adventure",
   "description": "Note on the fildicio releases: the v1.2.1 release (27 Dec 2026) carries jak1.nro, jak2.nro and jak3.nro plus the extractor archives. The same repo added Jak X: Combat Racing on 27 Dec 2026 (v1.0.1, its release carries jakx.nro). All three games bootable, native .nro, 540p/720p internal; NROs + extraction tools [AR]. (A native Jak port was long considered blocked because OpenGOAL targeted x86, not ARM, this is a separate adaptation, not upstream OpenGOAL.)",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jak-and-daxter-the-precursor-legacy.webp",
   "updated": "2026-12-29",
   "source_links": [
     "https://github.com/fildicio/jak-project-nx",

@@ -6,7 +6,6 @@
   "original": "GameCube",
   "genre": "Platformer",
   "description": "TSSM Dehydrated: an actively released port that ships a Switch NRO in every release, most recently v0.9.10 on 12 Dec 2026. Per its README it targets the Xbox version's extras (glow, spotlights, crowds, water, the 30 fps levels). Needs your own game files.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-spongebob-squarepants-movie.webp",
   "updated": "2026-12-12",
   "source_links": [
     "https://github.com/aidp2/tssm-ports",

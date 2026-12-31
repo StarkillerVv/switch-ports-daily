@@ -7,7 +7,6 @@
   "genre": "Adventure",
   "genre2": "Action",
   "description": "Static recompilation of the 3DS game: its own ARM code is translated to C and compiled for the Switch, with a native 3DS system layer and a PICA200 renderer on deko3d, not an emulator. Per its README the game boots, plays and saves, and has been played from the start into the open overworld at 60 FPS in most places at stock clocks; it has not been played through to the end. No game data is included, you need your own decrypted USA cartridge dump. Known issue: constant flickering when grabbing pots and grass and in certain locations, reported by players and confirmed by others, so treat the build as unstable for now.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-a-link-between-worlds.webp",
   "added": "2026-12-10",
   "updated": "2026-12-30",
   "source_links": [

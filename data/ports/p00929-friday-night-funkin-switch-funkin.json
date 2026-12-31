@@ -8,7 +8,7 @@
   "description": "Psych Engine 1.0.4 running natively on Switch via lime-switch/libnx. Also on the HB App Store. A separate variant, the Rewritten and V-Slice ports have their own cards.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-friday-night-funkin-switch-funkin.webp",
   "added": "2026-12-07",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "source_links": [
     "https://github.com/Slushi-Github/Switch-Funkin"
   ],

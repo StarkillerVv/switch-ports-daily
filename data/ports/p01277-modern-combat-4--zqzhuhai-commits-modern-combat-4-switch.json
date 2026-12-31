@@ -7,7 +7,6 @@
   "genre": "Shooter",
   "playable": true,
   "description": "Native Switch port of the Android release, running on the android32 runtime, not an emulator: the game's own ARM library runs natively. The README states “Version 1.0.1, playable”, hardware-tested through the campaign, menus, gameplay, sound, videos, cutscenes and saves across restarts all work. 60 FPS target, 720p handheld / 1080p docked.\n\nMultiplayer and online features do not work, Gameloft's servers are gone. Needs a modded Switch with Atmosphère able to run 32-bit homebrew, sphaira for the HOME-menu forwarder, and your own copy of Modern Combat 4 1.2.3e for Android (APK + both OBB files).",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-modern-combat-4.webp",
   "updated": "2026-10-27",
   "source_links": [
     "https://github.com/Kaays/mc4_nx",

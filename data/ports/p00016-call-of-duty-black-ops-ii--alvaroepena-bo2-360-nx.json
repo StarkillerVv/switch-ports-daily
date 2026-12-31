@@ -7,7 +7,6 @@
   "genre": "Shooter",
   "multiplayer": "online",
   "description": "PC decompilation port (Requiem) focused on Zombies and Multiplayer, with full mod support and an active online community; the campaign is not publicly available yet. V0.5.1 (21 Dec 2026) ships bo2requiem.zip for Switch 1; a separate Switch 2 package in the same release is out of scope here. Updated almost weekly; the author reports 60 FPS without overclock on Switch 1 since the last updates.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-black-ops-ii.webp",
   "updated": "2026-12-28",
   "source_links": [
     "https://github.com/HDErick/BO2-Requiem-NX",

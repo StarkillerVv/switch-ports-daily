@@ -6,7 +6,6 @@
   "original": "N64",
   "genre": "RPG",
   "description": "Switch port of the PaperBoat adaptation of the Paper Mario decompilation.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-paper-mario.webp",
   "updated": "2026-10-21",
   "source_links": [
     "https://github.com/Thorhax/PaperBoat-NX-Modern",

@@ -7,7 +7,6 @@
   "genre": "Platformer",
   "multiplayer": "online local",
   "description": "Jazz 2 Resurrection. The v3.9.0 release (17 Oct 2026) ships Jazz2_3.9.0_Switch.zip. Correction, 21 Dec 2026: the Switch build belongs to this repo, deathkiller/jazz2; earlier versions of this card attributed it to jazz2-native, which has no releases.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jazz-jackrabbit-2.webp",
   "updated": "2026-10-17",
   "source_links": [
     "https://github.com/deathkiller/jazz2",

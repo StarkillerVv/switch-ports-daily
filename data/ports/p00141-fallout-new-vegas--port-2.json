@@ -7,7 +7,6 @@
   "genre": "RPG",
   "genre2": "Open World",
   "description": "Now released: FNV-NX by CypherNoodle is an Xbox 360 static recompilation; the reference build was tested on a physical Switch per its release notes. Requires your own Xbox 360 disc (Title ID 425307E0, Title Update 5).",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fallout-new-vegas.webp",
   "updated": "2026-12-19",
   "source_links": [
     "https://github.com/CypherNoodle/FNV-NX",
@@ -19,7 +18,7 @@
   "switch_release": "v1.3, 19 Dec 2026, full release",
   "first_release": "2026-12-04",
   "latest_release": "2026-12-19",
-  "stars": 65,
+  "stars": 67,
   "port": {
     "pid": "p00141",
     "author": "DerilDX",

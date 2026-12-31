@@ -32,6 +32,6 @@
   },
   "files": {
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.5.2c ships the Switch release zip; the README badges the port Playable and claims native ARM64 at 60 fps with Switch hardware screenshots"
+    "hub_note": "Full release v1.5.5 ships the Switch release zip; the README badges the port Playable and claims native ARM64 at 60 fps with Switch hardware screenshots"
   }
 }

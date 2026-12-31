@@ -7,7 +7,6 @@
   "genre": "Horror",
   "genre2": "Strategy",
   "description": "The Godot game runs natively on a custom deko3d renderer at 50–60 fps. The package is built from your own Steam copy (PC version 2.2.x), your own copy required.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-buckshot-roulette.webp",
   "added": "2026-12-09",
   "updated": "2026-12-13",
   "source_links": [

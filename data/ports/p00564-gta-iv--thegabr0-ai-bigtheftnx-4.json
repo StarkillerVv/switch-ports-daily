@@ -7,7 +7,6 @@
   "genre": "Open World",
   "genre2": "Action",
   "description": "A static recompilation of the Xbox 360 version (USA release + TU8) via LibertyRecomp/ReXGlue. Six public releases so far (v35, v50, v75, v128, v158, v163); the headline build, v163-master-edition (16 Dec 2026), is a full release shipping GTA4NX.v163.Master.Edition.zip. It keeps everything from v158, fixes the story mission crashes reported in previous versions (No Love Lost, Paper Trail and the Elizabeta missions) and adds switch-frame-tap streaming support with better performance while streaming. Per the v158 release notes it runs at 20–25 FPS at stock clocks (lows of 15–16), and 25–30 overclocked; the README's higher figures (26–30 stock, up to 41) are community reports and are contradicted by those release notes. v128's own log statistics show a 21.55 FPS mean overclocked. The Episodes (TLAD/TBOGT) are not playable yet.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gta-iv.webp",
   "updated": "2026-12-27",
   "source_links": [
     "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
@@ -24,7 +23,7 @@
   "switch_release": "v163-master-edition, 16 Dec 2026, full release ships GTA4NX.v163.Master.Edition.zip",
   "first_release": "2026-10-17",
   "latest_release": "2026-12-16",
-  "stars": 102,
+  "stars": 114,
   "port": {
     "pid": "p00564",
     "repo": "TheGabr0-AI/BigTheftNX-4",

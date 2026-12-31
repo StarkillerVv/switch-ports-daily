@@ -17,9 +17,9 @@
   "status_full": "Playable",
   "method": "Static recompilation · ReXGlue",
   "switch_release": "v1.0.0, 30 Dec 2026, Playable; the release ships nxcaa2014.nro and deko3d shaders",
-  "first_release": "2026-12-12",
+  "first_release": "2026-12-03",
   "latest_release": "2026-12-30",
-  "stars": 3,
+  "stars": 5,
   "port": {
     "pid": "p01381",
     "repo": "digdat0/nxcaa2014",

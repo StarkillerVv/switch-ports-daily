@@ -8,7 +8,7 @@
   "description": "A native Switch port, by static recompilation, of Final Fantasy VI SNES Advance v1.8 (Regular), the romhack that puts the GBA Advance version's extra content back into the SNES game. It forks FinalFantasyViSNESRecomp and adds the romhack support and the Switch version: 1080p when docked, optional 2.5D voxel views for the world map, towns, castles, dungeons and battles, and an options panel covering run, fast-forward, encounters, reward multipliers, auto-save, side art and widescreen. You build it yourself with devkitPro and package it with your own ROM, the romhack already applied; the repo contains no ROM and no executable. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-final-fantasy-vi-advance.webp",
   "added": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2026-12-26",
   "source_links": [
     "https://github.com/douugr/ff6advance-nx"
   ],
@@ -18,7 +18,7 @@
   "switch_release": "v1.0, 24 Dec 2026, Released, Build it yourself",
   "first_release": "2026-12-24",
   "latest_release": "2026-12-24",
-  "stars": 3,
+  "stars": 4,
   "port": {
     "pid": "p00737",
     "repo": "douugr/ff6advance-nx",

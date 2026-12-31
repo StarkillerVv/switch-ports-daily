@@ -6,7 +6,6 @@
   "original": "Xbox, 2005",
   "genre": "Action",
   "description": "An unofficial Switch port of Team Ninja's Ninja Gaiden Black (Xbox, 2005), a fork of the ngbrecomp recompilation with its own Switch commits and releases: v1.03, a full release on 21 Dec 2026, ships a prebuilt ngb-startup.nro, installs to /switch/ngb-runtime/ and runs from your own US files through the Homebrew Menu. Per its README it targets 720p at 60 fps in most scenes with overclock, although the v1.03 notes say that version was not yet verified on real hardware and not all realtime cutscenes were replay-checked. It is the earlier of the two ports here (first Switch release 17 Nov 2026) and the one the other port credits; made the main port at the owner's call on catalogue issue 26. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ninja-gaiden-black.webp",
   "added": "2026-12-29",
   "updated": "2026-12-30",
   "source_links": [

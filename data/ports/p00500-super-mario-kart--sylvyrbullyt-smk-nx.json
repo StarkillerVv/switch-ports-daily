@@ -7,7 +7,6 @@
   "genre": "Racing",
   "multiplayer": "local",
   "description": "Native libnx port with true 16:9 widescreen, a locked 60 FPS, 2-player split-screen and save states. Needs your own SNES ROM.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-kart.webp",
   "added": "2026-12-08",
   "updated": "2026-12-13",
   "source_links": [

@@ -7,7 +7,6 @@
   "genre": "RPG",
   "genre2": "Action",
   "description": "A ReXGlue + reNut/deko3d static recompilation of the Xbox 360 version; the release ZIP installs sdmc:/switch/ds2-nx/ds2.nro. Your own two-disc Xbox 360 Scholar of the First Sin copy is required.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dark-souls-ii-scholar-of-the-first-sin.webp",
   "updated": "2026-12-11",
   "source_links": [
     "https://github.com/liartes/ds2-nx",

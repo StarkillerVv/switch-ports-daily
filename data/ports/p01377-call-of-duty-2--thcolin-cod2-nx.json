@@ -6,7 +6,6 @@
   "original": "Xbox 360, 2005",
   "genre": "Shooter",
   "description": "Native Switch port of the Xbox 360 version of Call of Duty 2 by static recompilation with ReXGlue, built as a hard fork of the nfsmw-nx base. The translated program runs on PC and the Switch NRO builds, but the newest changes still need a confirming run on a real console, and there is no downloadable build yet: you build it from source with your own Xbox 360 copy.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-2.webp",
   "added": "2026-12-14",
   "updated": "2026-12-12",
   "source_links": [
@@ -18,7 +17,7 @@
   "method": "Static recompilation · ReXGlue",
   "switch_release": "No release yet, work in progress, the Switch NRO builds from source, repo created 9 Oct 2026",
   "first_release": "2026-10-09",
-  "stars": 3,
+  "stars": 5,
   "port": {
     "pid": "p01377",
     "repo": "thcolin/cod2-nx",

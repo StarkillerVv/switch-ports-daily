@@ -7,7 +7,6 @@
   "genre": "Simulation",
   "genre2": "Open World",
   "description": "Playable since the v2.0 full release (25 Dec 2026, not a prerelease, ships a prebuilt NRO; the release note says it needs less overclock than before). Needs your own USA/Europe Xbox 360 disc (media ID 21CDDF46) plus Title Update 1; overclock strongly recommended. Found by the 15 Nov 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-sims-3.webp",
   "added": "2026-11-15",
   "updated": "2026-12-25",
   "source_links": [

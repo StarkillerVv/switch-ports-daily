@@ -5,7 +5,6 @@
   "console": "pc",
   "original": "PC, 1995",
   "genre": "Shooter",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tyrian.webp",
   "updated": "2021-02-14",
   "source_links": [
     "https://github.com/theflippedbit/opentyrian-nx"

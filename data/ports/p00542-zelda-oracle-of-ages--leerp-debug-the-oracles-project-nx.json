@@ -6,7 +6,6 @@
   "original": "GBC, 2001",
   "genre": "Adventure",
   "description": "Decompilation, native C, “no CPU emulator and no ROM code” · own USA ROM · 60fps-class.\n\nAdditional repo, the-oracles-project-nx (toniisound): Released 1.3.0, 29 Oct 2026, the project repo behind the oracles-nx port; the release ships the-oracles-project-nx.nro. github.com/toniisound/the-oracles-project-nx",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-oracle-of-ages.webp",
   "source_links": [
     "https://github.com/toniisound/the-oracles-project-nx",
     "https://github.com/Leerp-debug/The-Oracles-Project-NX"

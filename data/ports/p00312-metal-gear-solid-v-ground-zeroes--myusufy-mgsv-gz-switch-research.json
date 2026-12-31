@@ -6,7 +6,6 @@
   "original": "Xbox 360, 2014",
   "genre": "Action",
   "description": "A static recompilation of the Xbox 360 Ground Zeroes with ReXGlue and the Renut renderer, a separate game from the same author catalogued Phantom Pain port. Measured on a real Switch in handheld mode in Camp Omega at 21 to 28 fps in play, with the opening cutscene at about 14 fps. Early alpha; your own Xbox 360 ISO (title ID 4B4E085C) is required. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-solid-v-ground-zeroes.webp",
   "added": "2026-12-26",
   "updated": "2026-12-25",
   "source_links": [

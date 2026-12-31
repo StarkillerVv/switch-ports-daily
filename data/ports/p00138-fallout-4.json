@@ -18,7 +18,7 @@
   "status_full": "WIP",
   "method": "Native port",
   "switch_release": "No releases yet, 26 Dec 2026, WIP; the project does not boot the game yet",
-  "stars": 12,
+  "stars": 13,
   "port": {
     "pid": "p00138",
     "repo": "jose-guilherme93/diamondnx",

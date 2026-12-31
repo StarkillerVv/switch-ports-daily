@@ -8,7 +8,7 @@
   "description": "Per its README it boots, menus work and full fights run at 30 FPS on hardware.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fight-night-champion.webp",
   "added": "2026-11-29",
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "source_links": [
     "https://github.com/berio23/FightingNX"
   ],

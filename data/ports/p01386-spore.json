@@ -6,7 +6,7 @@
   "original": "PC, 2008",
   "genre": "Simulation",
   "genre2": "Strategy",
-  "description": "A port of the PC life simulation Spore for Switch. The source is public and the project was created today; no release ships yet and there is no playability evidence yet. Repo starred.",
+  "description": "A port of the PC life simulation Spore for Switch. The source is public and the project was created today; no release ships yet and there is no playability evidence yet. The repo was archived by its author on 30 Dec 2026. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-spore.webp",
   "added": "2026-12-30",
   "updated": "2026-12-30",
@@ -17,7 +17,7 @@
   "status_full": "WIP",
   "method": "Source port",
   "switch_release": "No releases yet, 30 Dec 2026, WIP; a source port built from your own PC copy",
-  "stars": 0,
+  "stars": 2,
   "port": {
     "pid": "p01386",
     "repo": "jackunodev/spore-nx",

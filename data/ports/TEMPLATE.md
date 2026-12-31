@@ -21,7 +21,7 @@ The split is mechanical and field-for-field reversible: `split-map.json` (the sp
 
 ## Rules that do not change
 
-- **One file per port.** A game with four ports becomes four public files; the game identity block repeats at the top of each, and the port's own fields sit in the single `port` block.
+- **One file per port.** A game with four ports becomes four public files; the game identity block repeats at the top of each, and the port's own fields sit in the single `port` block. One exception: `cover_url` does not repeat. The cover is the game's art, so the address is recorded in the main port's file only and extra-port files omit it (owner's ruling, 2026-12-30).
 - **Sparse.** A field at its default is omitted; absence always means the default, never unknown. A section with nothing non-default to say is omitted whole. No empty `{}` or `[]` placeholders survive pruning, except inside a prep block, where the schema's own empty values (`testedFiles`, `manualSteps`) are meaningful.
 - **The `port` block leads with `pid`.** The pid is permanent, minted only by the catalogue, never changed and never reused. Filename pid, port-block pid and catalogue pid must agree three ways; the data gate fails on any disagreement.
 - **Key order** follows the generator's carrier order: identity block, status and release lines, `port`, `files`, `placement`, `prep`, then the extras (`lossless`, `unpack_route`, `companion_assets`, `tested_build_pin`, `region_version_preference`, `known_issues` travels with the identity block). The order never changes between files.
@@ -31,7 +31,7 @@ The split is mechanical and field-for-field reversible: `split-map.json` (the sp
 
 ### Identity (top level)
 
-`id`, `title`, `group`, `console`, `original`, `genre`, `genre2`, `multiplayer`, `playable`, `description`, `cover_url`, `added`, `updated`, `source_links`, `author`, and `known_issues` (short dated notes about what is broken or unconfirmed on real hardware; absence means none recorded, never none exist). Prune rules as in the current template: `id`, `title` and `status_full` are required; the rest prune at their defaults.
+`id`, `title`, `group`, `console`, `original`, `genre`, `genre2`, `multiplayer`, `playable`, `description`, `cover_url`, `added`, `updated`, `source_links`, `author`, and `known_issues` (short dated notes about what is broken or unconfirmed on real hardware; absence means none recorded, never none exist). Prune rules as in the current template: `id`, `title` and `status_full` are required; the rest prune at their defaults. `cover_url` is the one identity field recorded in the main port's file only (see the rules above): in an extra port's file its absence is structural, and a reader takes the game's cover address from the main port's file. It is catalogue-sourced, rebuilt from the export on every generator and pipeline run, and the pipeline's cover agreement gate fails a run where a main file's address disagrees with the export.
 
 ### Port and release
 

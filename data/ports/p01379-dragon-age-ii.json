@@ -18,7 +18,7 @@
   "switch_release": "v0.1.0, 29 Dec 2026, Early, Build it yourself; the release ships a forwarder NSP only, the NRO is built from your own Xbox 360 copy (media ID 14F3A730) and its title update",
   "first_release": "2026-12-29",
   "latest_release": "2026-12-29",
-  "stars": 1,
+  "stars": 3,
   "port": {
     "pid": "p01379",
     "repo": "Chazq2023/DAO2-NX",

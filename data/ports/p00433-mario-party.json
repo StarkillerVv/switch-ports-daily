@@ -16,7 +16,7 @@
   "author": "Yirr777 (StarRoll-NX)",
   "status_full": "Early",
   "method": "Recompilation",
-  "switch_release": "v0.1.4, 30 Dec 2026, Early",
+  "switch_release": "v0.1.5, 30 Dec 2026, Early",
   "first_release": "2026-12-29",
   "latest_release": "2026-12-30",
   "stars": 3,
@@ -26,11 +26,11 @@
     "url": "https://github.com/Yirr777/StarRoll-NX",
     "host": "github",
     "author": "Yirr777",
-    "version": "v0.1.4",
+    "version": "v0.1.5",
     "released": "2026-12-30",
     "is_main": true
   },
   "files": {
-    "hub_note": "Release v0.1.3 ships StarRoll-switch.zip; play-tested on real hardware per README at native 720p handheld and 1080p docked, no completion report yet"
+    "hub_note": "Full release v0.1.5, Early"
   }
 }

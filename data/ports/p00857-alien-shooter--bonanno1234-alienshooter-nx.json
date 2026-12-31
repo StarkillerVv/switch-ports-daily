@@ -6,7 +6,6 @@
   "original": "PC, 2003",
   "genre": "Shooter",
   "description": "A 1:1 x86-32 static recompilation of Sigma Team's isometric shooter (Alien Shooter v1.2), rendered with deko3d at 1280x720. Needs your own PC copy, no game files are included. Found by the porter watch. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-alien-shooter.webp",
   "added": "2026-12-22",
   "updated": "2026-12-23",
   "source_links": [

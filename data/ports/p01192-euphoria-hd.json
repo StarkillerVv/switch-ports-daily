@@ -32,7 +32,7 @@
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Released"
+    "hub_note": "Full release v2.1.0, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/euphoria-switch",

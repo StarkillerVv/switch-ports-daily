@@ -9,7 +9,7 @@
   "description": "A native port of the PS2 motocross game by static recompilation (PS2Recomp): the game's code is translated to C++ and compiled for Switch. The author reports races holding 50 fps in handheld mode, full speed for the PAL version, at up to 1024x768, tested on his own console. A web installer checks your own PAL disc ISO (SLES-50753) in the browser and builds the SD package; the ISO is never uploaded and no game files are included. Known issues: brief ground glitches on some tracks, one controller only, no rumble, docked mode untested. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-freekstyle.webp",
   "added": "2026-12-23",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source_links": [
     "https://github.com/AlexMonroy69/Freekstyle-NX"
   ],
@@ -17,7 +17,7 @@
   "status_full": "Playable",
   "method": "Static recompilation · PS2Recomp",
   "switch_release": "Playable, Installer; web installer builds the game from your own PAL disc ISO, no GitHub release",
-  "stars": 4,
+  "stars": 7,
   "port": {
     "pid": "p00229",
     "repo": "AlexMonroy69/Freekstyle-NX",

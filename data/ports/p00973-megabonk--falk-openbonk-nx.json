@@ -6,7 +6,6 @@
   "original": "PC / Android",
   "genre": "Action",
   "description": "Runs Megabonk on Switch through OpenBonk 0.1.45, an Android Unity IL2CPP compatibility loader. The release ships megabonk_nx.nro. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-megabonk.webp",
   "added": "2026-12-23",
   "updated": "2026-12-28",
   "source_links": [

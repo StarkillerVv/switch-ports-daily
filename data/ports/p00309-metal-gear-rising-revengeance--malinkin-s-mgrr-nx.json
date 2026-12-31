@@ -6,7 +6,6 @@
   "original": "Xbox 360",
   "genre": "Action",
   "description": "The first full v1.0 release (not prerelease-flagged), based on tuancapoo's mgr-nx-deko (deko3d); the release ships Mgrr-nx.nro and is billed as full DLC and Title Update 4 support, and a web installer builds the package from your own Xbox 360 copy. Playable at 30 FPS on stock clocks per its README.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-rising-revengeance.webp",
   "updated": "2026-12-14",
   "source_links": [
     "https://github.com/Spawnn-7/Mgrr-nx",

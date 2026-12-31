@@ -6,7 +6,6 @@
   "original": "Android",
   "genre": "Puzzle",
   "description": "Android loader port. The Xbox 360 Angry Birds Trilogy release (§10) does not include Space.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-space.webp",
   "updated": "2026-12-28",
   "source_links": [
     "https://github.com/aks796/abspace_nx",

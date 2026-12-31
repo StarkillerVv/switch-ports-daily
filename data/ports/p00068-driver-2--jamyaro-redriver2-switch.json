@@ -6,8 +6,7 @@
   "original": "PC",
   "genre": "Racing",
   "genre2": "Open World",
-  "description": "A Switch port of Driver 2 (REDriver2). Its first release v1.0.0 (28 Dec 2026) ships REDriverNX-v1.0.zip. No playability report yet. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-driver-2.webp",
+  "description": "A Switch port of Driver 2 (REDriver2). Its first release v1.0.0 (28 Dec 2026) ships REDriverNX-v1.0.zip. Documented 29 FPS while driving. Repo starred.",
   "updated": "2026-12-28",
   "source_links": [
     "https://github.com/Dex793/REDriver2NX",

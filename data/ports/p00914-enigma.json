@@ -21,6 +21,8 @@
     "url": "https://github.com/rsn8887/Enigma",
     "host": "github",
     "author": "rsn8887",
+    "version": "v1.16",
+    "released": "2021-05-23",
     "is_main": true
   },
   "files": {

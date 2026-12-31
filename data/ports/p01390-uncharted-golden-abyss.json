@@ -19,7 +19,7 @@
   "switch_release": "v0.13.0, 30 Dec 2026, WIP, Build it yourself; the release ships no assets, the source builds from your own PS Vita copy",
   "first_release": "2026-12-30",
   "latest_release": "2026-12-30",
-  "stars": 0,
+  "stars": 2,
   "port": {
     "pid": "p01390",
     "repo": "guivillar/uncharted-golden-abyss-nx",

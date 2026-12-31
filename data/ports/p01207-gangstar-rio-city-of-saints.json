@@ -19,7 +19,7 @@
   "switch_release": "v0.1.0, 29 Dec 2026, Early; the first release ships gangstarrio_nx.nro, an experimental so loader of the Android 1.2.2b version",
   "first_release": "2026-12-29",
   "latest_release": "2026-12-29",
-  "stars": 3,
+  "stars": 4,
   "port": {
     "pid": "p01207",
     "repo": "Hellmic33/gangstarrio_nx",

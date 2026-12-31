@@ -7,7 +7,6 @@
   "genre": "Racing",
   "genre2": "Open World",
   "description": "A Switch port, a continuation of the mcdub3-nx repo, 24 commits ahead of it: v1.0.0, distributed only through its companion web installer, which builds the package from your own Xbox disc and carries the universal NRO. Per its README it holds a locked 30 fps during races on real Switch hardware, at 1280x720 handheld and 1920x1080 docked, with saves and Bink video working. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-midnight-club-3-dub-edition-remix.webp",
   "updated": "2026-12-30",
   "source_links": [
     "https://github.com/EN07Z/mc3remix-nx",

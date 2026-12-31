@@ -7,7 +7,6 @@
   "genre": "Shooter",
   "multiplayer": "online",
   "description": "A port of Call of Duty 4 for iOS, Android and Switch, based on KisakCOD. The repo is a fork of KisakCOD, but it ships its own Switch build, so it is listed on its own merits: the first Switch release (switch-R1, 18 Dec 2026) carries single-player and multiplayer NROs, with cross-play against PC. The port is still in development per its README. Your own PC copy of CoD4 (2007) is required; Modern Warfare Remastered files do not work. Found by the porter watch.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-4-modern-warfare.webp",
   "added": "2026-12-18",
   "updated": "2026-12-18",
   "source_links": [

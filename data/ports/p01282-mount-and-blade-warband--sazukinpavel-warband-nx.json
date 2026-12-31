@@ -8,7 +8,6 @@
   "genre2": "Action",
   "playable": true,
   "description": "Android (Tegra) loader wrapper for the medieval action RPG. You supply your own APK and OBB from your own copy of the game. Per its README the full campaign is playable at stock clocks, tested on a Switch Lite.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mount-and-blade-warband.webp",
   "added": "2026-12-13",
   "updated": "2026-12-20",
   "source_links": [

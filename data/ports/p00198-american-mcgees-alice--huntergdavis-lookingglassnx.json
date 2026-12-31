@@ -7,7 +7,6 @@
   "genre": "Action",
   "genre2": "Adventure",
   "description": "Port of Looking Glass, the open-source re-remaster of the game, running as a single NRO from your own copy of the 2011 remaster files. Per the README, the whole campaign's 39 visits load and run on the console, locked at 30 FPS in 35 of 39 visits at stock clocks, 576p handheld / 720p docked, with screenshots captured on a real Switch Lite.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-american-mcgees-alice.webp",
   "added": "2026-12-10",
   "updated": "2026-11-19",
   "source_links": [

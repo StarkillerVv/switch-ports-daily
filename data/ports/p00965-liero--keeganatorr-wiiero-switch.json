@@ -6,7 +6,6 @@
   "original": "PC",
   "genre": "Action",
   "description": "OpenLiero port.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-liero.webp",
   "source_links": [
     "https://github.com/keeganatorr/wiiero-switch"
   ],

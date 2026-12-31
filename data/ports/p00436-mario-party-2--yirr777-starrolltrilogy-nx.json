@@ -5,8 +5,7 @@
   "console": "n64",
   "original": "Nintendo 64, 1999",
   "genre": "Puzzle",
-  "description": "A static recompilation of Mario Party 2 for Switch, drawn by RT64 on NVK Vulkan, from the same author as the Mario Party 1 port. No release is published yet, despite the README pointing at the releases page: you build starroll2.nro yourself from your own USA ROM with devkitPro. Per the README the port was play-tested on real hardware, supports up to 4 players and GameCube controllers, and its status describes menus, six boards and minigames playing on the desktop and browser builds. The StarRollTrilogy-NX bundle below also covers this game. Repo starred. Update, v0.1.0 (30 Dec 2026): the first public release ships StarRoll2-switch.zip and a forwarder NSP, so the label flips from WIP to Early.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mario-party-2.webp",
+  "description": "A static recompilation of Mario Party 2 for Switch, drawn by RT64 on NVK Vulkan, from the same author as the Mario Party 1 port. The first public releases, v0.1.0 and v0.1.1 (30 Dec 2026), ship a prebuilt StarRoll2-switch.zip and a forwarder NSP from your own USA ROM. Per the README the port was play-tested on real hardware, supports up to 4 players and GameCube controllers, and its status describes menus, six boards and minigames playing on the desktop and browser builds. The StarRollTrilogy-NX bundle below also covers this game. Repo starred.",
   "added": "2026-12-29",
   "updated": "2026-12-30",
   "source_links": [
@@ -16,16 +15,15 @@
   "author": "Yirr777 (StarRoll2-NX)",
   "status_full": "Early",
   "method": "Static recompilation",
-  "switch_release": "v0.1.0, 30 Dec 2026, Early; the first release ships StarRoll2-switch.zip and a forwarder NSP, your own N64 ROM is required",
+  "switch_release": "v0.1.1, 30 Dec 2026, Early; the release ships StarRoll2-switch.zip and a forwarder NSP, your own N64 ROM is required",
   "latest_release": "2026-12-30",
-  "stars": 2,
+  "stars": 3,
   "port": {
     "pid": "p00436",
     "repo": "Yirr777/StarRollTrilogy-NX",
     "url": "https://github.com/Yirr777/StarRollTrilogy-NX",
     "host": "github",
     "author": "Yirr777",
-    "asset_hint": "starrolltrilogy.nro",
-    "format": "build"
+    "asset_hint": "starrolltrilogy.nro"
   }
 }

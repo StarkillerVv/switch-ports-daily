@@ -16,7 +16,8 @@
   "status_full": "WIP",
   "method": "Source port",
   "switch_release": "No releases yet, 30 Dec 2026, WIP, Build it yourself; the README documents building the NRO with devkitPro, libnx and deko3d, no prebuilt package",
-  "stars": 1,
+  "first_release": "2026-12-29",
+  "stars": 2,
   "port": {
     "pid": "p00983",
     "repo": "awangs1986/switch-Muramasa",

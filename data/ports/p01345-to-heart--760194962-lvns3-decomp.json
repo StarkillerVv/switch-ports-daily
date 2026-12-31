@@ -6,7 +6,6 @@
   "original": "PC, 1997 (Leaf)",
   "genre": "Visual Novel",
   "description": "From-scratch SDL2 reimplementation of Leaf's LVNS3 engine. The scenario already plays, backgrounds, event CGs, sprites, the script interpreter, choices and CD music/SFX, but save/load, the title screen and the album are not done yet. Needs your own PC copy or CD image.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-to-heart.webp",
   "added": "2026-12-07",
   "updated": "2026-12-27",
   "source_links": [

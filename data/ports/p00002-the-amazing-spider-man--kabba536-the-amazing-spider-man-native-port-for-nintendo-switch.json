@@ -7,7 +7,6 @@
   "genre": "Action",
   "genre2": "Open World",
   "description": "An unofficial native Switch port of the 2012 open world game by static recompilation (ReXGlue) with the reNut deko3d renderer, no emulation. Per the README it covers the whole game: story, open city and DLC challenges. Needs your own Xbox 360 disc files (title ID 415608B5), no game files are included. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-amazing-spider-man.webp",
   "added": "2026-12-22",
   "updated": "2026-12-24",
   "source_links": [

@@ -7,7 +7,6 @@
   "genre": "RPG",
   "genre2": "Shooter",
   "description": "Slow startup, fps dips, black title planet [AR]. Mass Effect 2 is pre-release (§12).",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect.webp",
   "updated": "2026-12-19",
   "source_links": [
     "https://github.com/nebadasSwifty/masseffect-nx",

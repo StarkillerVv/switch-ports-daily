@@ -6,15 +6,15 @@
   "original": "GBC",
   "genre": "RPG",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemon-gen-2.webp",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/UNDERdecoded/Gen2Recomped"
   ],
   "status_full": "Early",
   "method": "Recreation (LÖVE2D)",
-  "switch_release": "v0.8.98, 30 Dec 2026, Early",
+  "switch_release": "v0.9.1, 31 Dec 2026, Early",
   "first_release": "2026-08-08",
-  "latest_release": "2026-12-30",
+  "latest_release": "2026-12-31",
   "stars": 505,
   "port": {
     "pid": "p00468",
@@ -22,8 +22,8 @@
     "url": "https://github.com/UNDERdecoded/Gen2Recomped",
     "host": "github",
     "author": "UNDERdecoded",
-    "version": "v0.8.98",
-    "released": "2026-12-30",
+    "version": "v0.9.1",
+    "released": "2026-12-31",
     "is_main": true
   },
   "files": {

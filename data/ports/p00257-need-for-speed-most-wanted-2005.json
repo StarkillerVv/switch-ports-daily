@@ -19,7 +19,7 @@
   "switch_release": "v2.0.4, 29 Dec 2026, release ships nfsmw-nx.nro; a companion web installer can also build the SD package from your own disc",
   "first_release": "2026-09-27",
   "latest_release": "2026-12-29",
-  "stars": 312,
+  "stars": 315,
   "port": {
     "pid": "p00257",
     "repo": "StevensND/nfsmw-nx",

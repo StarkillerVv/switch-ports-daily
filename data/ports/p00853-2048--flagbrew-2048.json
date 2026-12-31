@@ -6,7 +6,6 @@
   "original": "Web, 2014",
   "genre": "Puzzle",
   "description": "Port of Gabriele Cirulli's original 2048 using nx.js; the download is hosted on GameBrew.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-2048.webp",
   "added": "2026-12-15",
   "updated": "2026-02-25",
   "source_links": [

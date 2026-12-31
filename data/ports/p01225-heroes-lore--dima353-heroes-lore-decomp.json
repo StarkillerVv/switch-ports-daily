@@ -7,7 +7,6 @@
   "genre": "RPG",
   "playable": true,
   "description": "Recompilation of the J2ME action RPG Heroes Lore: Winds of Soltia, based on the official Brazilian 240x320 release of the game. Its README badges it 100% playable with working saves, and documents a frame limiter switching between 15 FPS (the classic J2ME cadence) and 30 FPS Turbo. The release ships heroes_lore.nro. Own game files required.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-lore.webp",
   "added": "2026-12-11",
   "updated": "2026-12-17",
   "source_links": [

@@ -7,7 +7,6 @@
   "genre": "Horror",
   "genre2": "Shooter",
   "description": "Mobile “Sabotage” version.\n\nThe zqzhuhai-commits (DeadSpace-Switch) builds are diagnostic test builds (latest game build v0.3.8 test NSP, prerelease, 22 Oct 2026) and, per its README, not a playable full version.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-space-mobile.webp",
   "updated": "2026-10-27",
   "source_links": [
     "https://github.com/zqzhuhai-commits/DeadSpace-Switch",

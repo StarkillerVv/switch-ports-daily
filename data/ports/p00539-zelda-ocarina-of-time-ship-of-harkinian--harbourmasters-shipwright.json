@@ -6,7 +6,6 @@
   "original": "N64, 1998",
   "genre": "Adventure",
   "description": "Nintendo Switch port revival of Ship of Harkinian 9.x: it ports every upstream Shipwright release to Switch within days, and the current build matches upstream 9.3.2. Needs your own ROM.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zelda-ocarina-of-time-ship-of-harkinian.webp",
   "updated": "2026-12-23",
   "source_links": [
     "https://github.com/timschneeb/Shipwright-Switch",

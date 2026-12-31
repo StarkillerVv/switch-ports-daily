@@ -6,7 +6,6 @@
   "original": "Android, 2011",
   "genre": "Puzzle",
   "description": "Native AArch32 wrapper (android32 runtime + libnx32) running the game's own libAngryBirdsRio.so from Rovio's Rio 2.6.8 release. Needs your own APK.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-angry-birds-rio.webp",
   "added": "2026-12-07",
   "updated": "2026-12-28",
   "source_links": [

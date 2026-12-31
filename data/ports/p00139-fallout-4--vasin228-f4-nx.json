@@ -7,7 +7,6 @@
   "genre": "RPG",
   "genre2": "Open World",
   "description": "A native port of Fallout 4 PC 1.10.163 to Switch 1, AArch64 and libnx with Direct3D 11 translated to Vulkan through Mesa NVK, recompiled from community-decompiled C++ source, with game data read from the SD card. The README states plainly that the game does not boot yet and that no NSP will be published until it reaches the main menu and the start of gameplay. In the latest hardware test on a real Switch 1 on 26 Dec 2026, all 24,636 static constructors ran, WinMain was entered and the init chain was reached. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fallout-4.webp",
   "added": "2026-12-26",
   "updated": "2026-12-26",
   "source_links": [
@@ -18,7 +17,7 @@
   "status_full": "WIP",
   "method": "Native port",
   "switch_release": "No releases yet, 26 Dec 2026, WIP; the project does not boot the game yet",
-  "stars": 12,
+  "stars": 13,
   "port": {
     "pid": "p00139",
     "repo": "Vasin228/f4-nx",

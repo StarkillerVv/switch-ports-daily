@@ -22,7 +22,7 @@
   "switch_release": "v1.0.1, 15 Dec 2026, release ships watchdogs-nx-v1.0.1.zip",
   "first_release": "2026-11-29",
   "latest_release": "2026-12-15",
-  "stars": 67,
+  "stars": 72,
   "port": {
     "pid": "p00820",
     "repo": "BanhMi93P/watchdogs-nx",

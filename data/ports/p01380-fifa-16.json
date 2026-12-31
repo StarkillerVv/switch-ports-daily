@@ -18,7 +18,7 @@
   "switch_release": "v0.2.0-beta, 30 Dec 2026, Early, Installer; the prerelease ships FIFA16-NX-v0.2.0-Switch.zip and a web installer that builds the package from your own Xbox 360 USA copy plus Title Update 2",
   "first_release": "2026-12-30",
   "latest_release": "2026-12-30",
-  "stars": 0,
+  "stars": 3,
   "port": {
     "pid": "p01380",
     "repo": "Spawnn-7/FIFA-16-nx",

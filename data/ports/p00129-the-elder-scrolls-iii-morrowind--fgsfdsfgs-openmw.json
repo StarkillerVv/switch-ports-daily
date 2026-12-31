@@ -7,7 +7,6 @@
   "genre": "RPG",
   "genre2": "Open World",
   "description": "OpenMW port for Switch built on OpenMW 0.52.0, six major engine versions newer than the 0.46.0 base of the older Switch port below. Per the upstream engine documentation, the main quests of Morrowind, Tribunal and Bloodmoon are completable. Own copy of the game required.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-elder-scrolls-iii-morrowind.webp",
   "updated": "2026-10-15",
   "source_links": [
     "https://github.com/seamusduncmcgrath/openmw-nx",

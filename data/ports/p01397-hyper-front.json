@@ -19,7 +19,7 @@
   "switch_release": "v1.0, 30 Dec 2026, Playable; the release ships Hyper-Front-nx.nro, your own Android copy (V3.13) is required",
   "first_release": "2026-12-30",
   "latest_release": "2026-12-30",
-  "stars": 0,
+  "stars": 2,
   "port": {
     "pid": "p01397",
     "repo": "BanhMi93P/hyper-front-nx",

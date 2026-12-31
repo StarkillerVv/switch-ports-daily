@@ -7,7 +7,6 @@
   "genre": "Platformer",
   "playable": true,
   "description": "Native port. Every level plays at 60 fps handheld at stock clocks, in 16:9 Hor+ or 4:3, with a deko3d renderer and full sound. A web installer builds the SD package from your own Xbox copy.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-futurama.webp",
   "added": "2026-12-01",
   "updated": "2026-12-28",
   "source_links": [

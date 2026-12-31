@@ -6,7 +6,6 @@
   "original": "PC",
   "genre": "Rhythm",
   "description": "Fan-made from-scratch reimplementation, still pre-alpha: the engine, song playback, title/level/difficulty/options screens, lives, pause and results all work; story cutscenes and the remaining screens are still to come. Runs at 720p on stock clocks. Needs your own game files.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-beat-banger.webp",
   "added": "2026-12-07",
   "updated": "2026-12-09",
   "source_links": [

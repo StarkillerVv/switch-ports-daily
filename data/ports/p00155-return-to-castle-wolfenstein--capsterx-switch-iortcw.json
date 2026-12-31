@@ -7,7 +7,6 @@
   "genre": "Shooter",
   "playable": true,
   "description": "Native iortcw-based port of the single-player campaign, 60 FPS in handheld per its README, measured across all 26 campaign maps. Own game files required.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-return-to-castle-wolfenstein.webp",
   "updated": "2026-12-26",
   "source_links": [
     "https://github.com/g-brrzzn/return-to-castle-nx",

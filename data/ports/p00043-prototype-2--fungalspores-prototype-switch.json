@@ -7,7 +7,6 @@
   "genre": "Action",
   "genre2": "Open World",
   "description": "Static recompilation (ReXGlue) of the Xbox 360 version. The release is a ready-made build, no self-building needed: unzip Prototype2-NX.zip to the SD card, add your own Xbox 360 copy extracted as a game_root folder, and the optional forwarder NSP puts the game on the HOME menu. Secondary coverage reports roughly 25 to 30 fps with a heavy overclock. The author does not state whether the game is completable start to finish, so it carries the Released label without the playable flag.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prototype-2.webp",
   "added": "2026-12-13",
   "updated": "2026-12-10",
   "source_links": [

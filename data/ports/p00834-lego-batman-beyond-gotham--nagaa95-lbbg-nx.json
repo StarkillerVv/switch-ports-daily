@@ -6,7 +6,6 @@
   "original": "Android",
   "genre": "Action",
   "description": "A native ReXGlue static recompilation of the Xbox 360 game, a different port by another author: v0.1.0 (25 Dec 2026) ships a package with the prebuilt NRO; you extract your own Xbox 360 disc and run the package's shader tool once on a PC to make the game's shaders from your own files. Per its README the game plays on a real Switch at 30 fps in most places, dipping into the mid 20s in the heaviest scenes. Repo starred.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lego-batman-beyond-gotham.webp",
   "updated": "2026-12-30",
   "source_links": [
     "https://github.com/16bryxn/legobatman3-nx",

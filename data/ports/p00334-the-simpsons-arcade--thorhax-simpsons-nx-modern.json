@@ -7,7 +7,6 @@
   "genre": "Action",
   "multiplayer": "local",
   "description": "Source port based on the decompilation: Switch package with two .nro files (Arcade Game and Mr. Plow Edition) and an NSP option; requires your own MAME ‘simpsons’ 4-player World set 1 ROM.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-simpsons-arcade.webp",
   "updated": "2026-12-12",
   "source_links": [
     "https://github.com/cheviman/simpsons-port",

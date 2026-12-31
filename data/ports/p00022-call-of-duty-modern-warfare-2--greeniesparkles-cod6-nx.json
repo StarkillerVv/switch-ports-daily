@@ -8,7 +8,6 @@
   "multiplayer": "lan",
   "playable": true,
   "description": "mw2nx v1.0.3, 29 Nov 2026, static recompilation of the Xbox 360 version. The release ships a ready NSP plus a setup tool that builds the game files from your own Xbox 360 disc + Title Update 6. Campaign, Special Ops and Multiplayer; the campaign was played through on hardware per its README.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-call-of-duty-modern-warfare-2.webp",
   "added": "2026-11-15",
   "updated": "2026-12-25",
   "source_links": [

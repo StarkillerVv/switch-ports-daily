@@ -8,7 +8,7 @@
   "description": "A static recompilation of the Xbox 360 version of Forza Horizon 2, forked from Gabrick75’s PC and Android project and declared work in progress by its author. The game starts, and free roam and races run with sound and saving at about 22 to 30 FPS with an overclock, depending on the area. A companion web installer can build the game-files package from your own copy. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-forza-horizon-2.webp",
   "added": "2026-12-24",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source_links": [
     "https://github.com/santiagax99/fh2-recompiled-nx"
   ],
@@ -17,8 +17,8 @@
   "method": "Static recompilation",
   "switch_release": "Early, Installer; prerelease test builds nx-v0.1.0 to nx-v0.1.2, 29 Dec 2026",
   "first_release": "2026-12-23",
-  "latest_release": "2026-12-28",
-  "stars": 13,
+  "latest_release": "2026-12-29",
+  "stars": 15,
   "port": {
     "pid": "p00357",
     "repo": "santiagax99/fh2-recompiled-nx",

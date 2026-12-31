@@ -16,7 +16,7 @@
   "status_full": "WIP",
   "method": "Native port",
   "switch_release": "No releases yet, 30 Dec 2026, WIP; the source builds a native NRO from your own Steam copy",
-  "stars": 0,
+  "stars": 2,
   "port": {
     "pid": "p01396",
     "repo": "dxmxlxtxxn/undress-tournament-switch",

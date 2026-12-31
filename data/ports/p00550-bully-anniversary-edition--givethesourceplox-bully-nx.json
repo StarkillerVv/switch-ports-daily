@@ -7,7 +7,6 @@
   "genre": "Open World",
   "genre2": "Action",
   "description": "A continuation of givethesourceplox's Bully-NX, rebuilt on a Deko3d reimplementation for better graphics and stable fps. It restores the original blur, fog and colour palette (toggleable), adds native Brazilian Portuguese, extra visual options and mod support, and a 60 fps cap option in the graphics menu (30 fps by default). The author played it start to finish. Downloads are under the GitLab repo's releases, with a separate optional download bundling popular mods.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-bully-anniversary-edition.webp",
   "source_links": [
     "https://gitlab.com/wiredlainn/Bully-NX",
     "https://gbatemp.net/threads/bully-anniversary-edition-bully-nx-continued.687719/",

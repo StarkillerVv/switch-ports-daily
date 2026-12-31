@@ -7,7 +7,6 @@
   "genre": "Platformer",
   "multiplayer": "online",
   "description": "Deko3d fork of Ghostship, release switch-deko3d-3.7.0, 22 Dec 2026, shipping Ghostship-Deko3D-Switch-3.7.0.zip; status Released. deko3d renderer tuned for stock clocks, unlimited draw distance, disabled LODs, optional SM64 Reloaded HD textures; played on Switch at about 59.6 rendered FPS. Own US/JP SM64 dump required to generate sm64.o2r.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-64-sm64ex.webp",
   "updated": "2026-12-30",
   "source_links": [
     "https://github.com/Parm-1/ghostship-deko3d",

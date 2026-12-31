@@ -8,7 +8,6 @@
   "multiplayer": "online",
   "playable": true,
   "description": "Switch client for PokeMMO, the fan made Pokemon MMO. Played online with other players. Own Pokemon ROMs required, per the PokeMMO rules.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pokemmo.webp",
   "added": "2026-12-11",
   "updated": "2026-12-27",
   "source_links": [

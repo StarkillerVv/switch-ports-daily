@@ -7,7 +7,6 @@
   "genre": "Platformer",
   "multiplayer": "local",
   "description": "Early static recompilation: it boots, the menus work, and the World 1 map and Worlds 1-1 and 1-2 play at full speed on real hardware. Needs your own cartridge dump.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-3d-land.webp",
   "added": "2026-12-08",
   "updated": "2026-12-30",
   "source_links": [

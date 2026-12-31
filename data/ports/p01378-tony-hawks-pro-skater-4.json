@@ -18,7 +18,7 @@
   "switch_release": "v0.1, 30 Dec 2026, WIP, Build it yourself; the release contains no NRO or game files, you build locally with your own extracted Xbox copy",
   "first_release": "2026-12-30",
   "latest_release": "2026-12-30",
-  "stars": 0,
+  "stars": 3,
   "port": {
     "pid": "p01378",
     "repo": "Horraizer/th4_switch",

@@ -7,7 +7,6 @@
   "genre": "Action",
   "genre2": "Adventure",
   "description": "An unofficial native Switch port of the PS4 game by static recompilation, by LoLrD, the author of the catalogued gtav-nx project. Only the prologue and the beginning of Boston have been played on a real console so far, with crashes and slow moments expected; measured in handheld at stock clocks, the opening house at about 30 fps, Boston at about 25, and the heaviest city scene at about 20. Your own copy of the game is required. Repo starred. Update, v0.1.4 (30 Dec 2026): a tag-only release with no assets; still Early and build-only.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-last-of-us-remastered.webp",
   "added": "2026-12-26",
   "updated": "2026-12-30",
   "source_links": [

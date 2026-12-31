@@ -7,7 +7,6 @@
   "genre": "Simulation",
   "genre2": "Open World",
   "description": "Native port of Minecraft Pocket Edition Alpha 0.6.1; the v1.0.0 release ships minecraftcpp.nro and an NSP, install and play. (A later v0.8.4 prerelease exists on the repo; the headline stays on the v1.0.0 full release.)",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-minecraft-pe-alpha-0-6-1.webp",
   "added": "2026-12-15",
   "updated": "2026-06-03",
   "source_links": [

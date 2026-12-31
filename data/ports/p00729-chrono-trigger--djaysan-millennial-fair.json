@@ -6,7 +6,6 @@
   "original": "Android",
   "genre": "RPG",
   "description": "Android loader port, part of the Nov 2026 RPG / Square Enix wave.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-chrono-trigger.webp",
   "updated": "2026-12-30",
   "source_links": [
     "https://github.com/NaGaa95/ct_nx",

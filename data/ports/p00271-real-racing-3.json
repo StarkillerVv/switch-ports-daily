@@ -6,7 +6,7 @@
   "original": "Android, 2013",
   "genre": "Racing",
   "genre2": "Simulation",
-  "description": "A native rehost of the Android version for Switch. Install the NSP or unpack the app zip over the SD root, then supply game data volumes built from your own copy in /switch/rr3-native-rehost/data/. Per the README, car select through multi series races, controller, touchscreen and gyro input, music and SFX, resolution switching and a full lap with a working lap counter all work in v0.27.2. The cover image is a gameplay screenshot. Repo starred. Update, v0.88.0 (30 Dec 2026): a large version jump on the same repo, shipping rr3-native-rehost.nsp plus checksum files; still Early on the 0.x rule.",
+  "description": "A native rehost of the Android version for Switch. Install the NSP or unpack the app zip over the SD root, then supply game data volumes built from your own copy in /switch/rr3-native-rehost/data/. Per the README, car select through multi series races, controller, touchscreen and gyro input, music and SFX, resolution switching and a full lap with a working lap counter all work in v0.88.0. The cover image is a gameplay screenshot. Repo starred. Update, v0.88.0 (30 Dec 2026): a large version jump on the same repo, shipping rr3-native-rehost.nsp plus checksum files; still Early on the 0.x rule.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-real-racing-3.webp",
   "added": "2026-12-29",
   "updated": "2026-12-30",
@@ -19,7 +19,7 @@
   "switch_release": "v0.88.0, 30 Dec 2026, Early",
   "first_release": "2026-12-05",
   "latest_release": "2026-12-30",
-  "stars": 8,
+  "stars": 9,
   "port": {
     "pid": "p00271",
     "repo": "ArakiW/rr3-switch",
@@ -32,6 +32,6 @@
   },
   "files": {
     "hub_worthy": "worthy",
-    "hub_note": "Early v0.27.2 ships an NSP and NRO; the README works table marks car select through multi series races, controller, touch and gyro, music and SFX and a full lap with lap counter as working, with real hardware frame rate work"
+    "hub_note": "Early v0.88.0 ships an NSP and NRO; the README works table marks car select through multi series races, controller, touch and gyro, music and SFX and a full lap with lap counter as working, with real hardware frame rate work"
   }
 }

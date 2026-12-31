@@ -8,7 +8,6 @@
   "genre2": "Open World",
   "playable": true,
   "description": "Static recompilation of the Xbox 360 release with ReXGlue and the Renut deko3d renderer. Its README status table rates gameplay an unqualified “Playable”: the Capital Wasteland, Megaton, VATS and saves/loads all work, and all five DLC load, about 30 fps at around stock clocks, with some interiors nearer 20 fps. Needs your own Xbox 360 copy.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fallout-3.webp",
   "added": "2026-12-07",
   "updated": "2026-12-26",
   "source_links": [
@@ -23,7 +22,7 @@
   "switch_release": "v1.0.5, 26 Dec 2026",
   "first_release": "2026-12-07",
   "latest_release": "2026-12-26",
-  "stars": 35,
+  "stars": 36,
   "port": {
     "pid": "p00137",
     "repo": "jose-guilherme93/megaton",

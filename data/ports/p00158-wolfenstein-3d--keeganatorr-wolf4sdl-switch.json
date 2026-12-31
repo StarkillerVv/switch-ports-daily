@@ -6,7 +6,6 @@
   "original": "PC, 1992",
   "genre": "Shooter",
   "description": "Released, Wolf4SDL updated for modern devkitPro/SDL2; the release ships Wolf4SDL.nro.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-wolfenstein-3d.webp",
   "updated": "2026-12-30",
   "source_links": [
     "https://github.com/Thorhax/Wolf4SDL-NX-Modern",

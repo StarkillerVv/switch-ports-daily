@@ -6,7 +6,6 @@
   "original": "Xbox 360",
   "genre": "Fighting",
   "description": "Source-build: the release tools generate B3.nro from your own USA/Japan Xbox 360 dump of the HD Collection (2012). Battles, campaign and menus tested on a physical Switch; about 46 FPS average in the heaviest measured scenes on mildly overclocked test clocks. A second Switch port also exists, Budokai-NX by alexyt2021es (GitLab), at version 1.0 (14 Nov 2026, Budokai-NX-v1.0.zip), deko3d renderer, based on NovaPowers’ PC upstream (that upstream itself ships Windows/Linux/macOS only and is not a Switch port).",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-budokai-3-hd.webp",
   "added": "2026-11-18",
   "updated": "2026-12-26",
   "source_links": [

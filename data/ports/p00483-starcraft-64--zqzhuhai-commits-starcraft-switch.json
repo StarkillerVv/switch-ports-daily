@@ -5,7 +5,6 @@
   "console": "n64",
   "original": "N64",
   "genre": "Strategy",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-starcraft-64.webp",
   "source_links": [
     "https://github.com/zqzhuhai-commits/StarCraft-switch",
     "https://github.com/TheGabr0-AI/StarCraft64-NX"

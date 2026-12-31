@@ -7,7 +7,6 @@
   "genre": "Racing",
   "genre2": "Open World",
   "description": "Distinct from the 2012 Android loader port, which has its own card in this section.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-need-for-speed-most-wanted-2005.webp",
   "updated": "2026-12-29",
   "source_links": [
     "https://github.com/StevensND/nfsmw-nx",
@@ -19,7 +18,7 @@
   "switch_release": "v2.0.4, 29 Dec 2026, release ships nfsmw-nx.nro; a companion web installer can also build the SD package from your own disc",
   "first_release": "2026-09-27",
   "latest_release": "2026-12-29",
-  "stars": 312,
+  "stars": 315,
   "port": {
     "pid": "p01383",
     "repo": "ip-xc/razor-nx",

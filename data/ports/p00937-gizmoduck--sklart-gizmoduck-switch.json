@@ -7,7 +7,6 @@
   "genre": "Platformer",
   "playable": true,
   "description": "Switch wrapper for the Android platformer Gizmoduck, a DuckTales inspired fan favourite built in Godot. Own copy of the Android game required.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gizmoduck.webp",
   "added": "2026-12-11",
   "updated": "2026-12-04",
   "source_links": [

@@ -7,7 +7,6 @@
   "genre": "Platformer",
   "genre2": "Adventure",
   "description": "Static recompilation / native port. Needs your own Windows Steam copy of the game. Per its README, busy areas can drop below 30 FPS. A v0.5.9-test3 prerelease ran on 12 Dec 2026 before the v0.5.9 full release shipped on 14 Dec.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-psychonauts.webp",
   "added": "2026-11-29",
   "updated": "2026-12-14",
   "source_links": [

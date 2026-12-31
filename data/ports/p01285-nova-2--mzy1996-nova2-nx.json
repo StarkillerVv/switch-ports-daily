@@ -6,7 +6,6 @@
   "original": "Android, 2010",
   "genre": "Shooter",
   "description": "A native wrapper running the 32-bit Android release of N.O.V.A. 2 HD 1.0.5 on Switch, with the game code running natively in AArch32 and OpenGL ES 2 via mesa32; the README claims 60 fps. The v0.1.0 release (18 Dec 2026) ships nova2_nx.nro and a zip. Your own APK and data folder are required, no game files are included. This port is the main port since 18 Dec 2026: it ships a public build while the mzy1996 port below is still WIP with no releases.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nova-2.webp",
   "added": "2026-12-10",
   "updated": "2026-12-18",
   "source_links": [

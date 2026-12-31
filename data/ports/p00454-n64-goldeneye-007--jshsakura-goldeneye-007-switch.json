@@ -7,7 +7,6 @@
   "genre": "Shooter",
   "multiplayer": "local",
   "description": "“Project Dam”, Switch port of jkdansereau/goldeneye-pc-port (the decomp-based PC port) · early. Its repository (christphe/project-dam-nx) has since been deleted, so the stated v0.2.0 (16 Nov 2026) can no longer be verified. A surviving copy exists at christphe/project-dam-nx-old, and the project-dam-v0.1.0 release (11 Nov 2026) is there.",
-  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-goldeneye-007.webp",
   "added": "2026-11-16",
   "updated": "2026-12-01",
   "source_links": [
