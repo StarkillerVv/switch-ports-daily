@@ -3,7 +3,7 @@
  "generated": "2026-12-29",
  "cover_size": "300x450 WebP, resized down from the chosen source (never upscaled)",
  "selection": "Original cover art only, by ladder: original-600 (top-scored surviving 600x900 grid), same-art-600 (600x900 grid verified by image comparison against the reference original, the Steam library capsule for Steam games), close-alternate-600 (closest 600x900 grid to the original), original-native-size (the original at native size), no-SGDB (cover kept). Exclusions: nsfw, humor and epilepsy grids, and the blurred, white_logo and material styles. Note: the SteamGridDB API reports upvotes and downvotes as 0 for every grid through this connector, so top-scored ties are broken by PNG first, then lowest grid id.",
- "games": 1077,
+ "games": 1099,
  "covers": [
   {
    "game_id": "port-batman-arkham-origins",
