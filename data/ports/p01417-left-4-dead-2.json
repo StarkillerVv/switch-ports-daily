@@ -1,0 +1,35 @@
+{
+  "id": "port-left-4-dead-2",
+  "title": "Left 4 Dead 2",
+  "group": "Valve",
+  "console": "pc",
+  "original": "PC, 2009",
+  "genre": "Shooter",
+  "playable": true,
+  "description": "A ground-up engine rewrite in Rust that runs Left 4 Dead 2 on Switch from your own Steam PC copy of the game: all 14 campaigns (57 maps) with Campaign, Realism, Last Man, Survival, Scavenge, Versus and mutation modes, online and same-network co-op for up to four players (eight in Versus), split-screen and .vpk cosmetic mods, drawn on the GPU (deko3d) at up to 60 FPS. No game files or Valve code are included. Install runs through the port's own tools: a web page that prepares the files from your Steam folder in your browser (the menu and intro videos stay still on that route), or the Windows installer l4d2-nx-instalador.exe, which also converts the videos; later updates ship as an .nro zip for the SD root. First release v1.0 on 25 Dec 2026, updated daily since; the project lives on GitLab.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-left-4-dead-2.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/l4d2-nx"
+  ],
+  "author": "alexyt2021es",
+  "status_full": "Released",
+  "method": "PC port",
+  "switch_release": "v1.1.16, 31 Dec 2026",
+  "first_release": "2026-12-25",
+  "latest_release": "2026-12-25",
+  "port": {
+    "pid": "p01417",
+    "url": "https://gitlab.com/alexyt2021es/l4d2-nx",
+    "host": "gitlab",
+    "version": "v1.1.16",
+    "released": "2026-12-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Playable: v1.1.16 full release; the README documents all 14 campaigns and every mode running at up to 60 FPS"
+  }
+}

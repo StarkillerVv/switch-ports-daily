@@ -10,7 +10,7 @@
   "updated": "2026-10-30",
   "source_links": [
     "https://github.com/delsonazevedo/Super-Mario-World-Remastered-Plus-Switch",
-    "https://github.com/Wiredlainn-afk/wide-snes-NX"
+    "https://gitlab.com/wiredlainn/wide-snes-NX"
   ],
   "author": "Lywx/snesrev",
   "status_full": "Early",
@@ -18,7 +18,7 @@
   "switch_release": "WIP v0.1 17 Aug 2023; v1.0.2, 2 Sep 2026",
   "first_release": "2026-07-19",
   "latest_release": "2026-09-02",
-  "stars": 32,
+  "stars": 30,
   "port": {
     "pid": "p00505",
     "version": "v0.1",
@@ -28,7 +28,7 @@
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Playable: Remastered Plus Switch v1.0.2 ships smwr.nro with a fix for the crash after beating the game, and wide-snes-NX 0.1.0 states it is playable with Switch screenshots."
+    "hub_note": "Playable: Remastered Plus Switch v1.0.2 ships smwr.nro with a fix for the crash after beating the game, and wide-snes-NX v1.0.4 on GitLab is a further Playable port with Switch screenshots."
   },
   "placement": {
     "nro_name": "smwr.nro",

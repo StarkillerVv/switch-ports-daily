@@ -9,7 +9,7 @@
   "updated": "2026-10-30",
   "source_links": [
     "https://github.com/delsonazevedo/Super-Mario-World-Remastered-Plus-Switch",
-    "https://github.com/Wiredlainn-afk/wide-snes-NX"
+    "https://gitlab.com/wiredlainn/wide-snes-NX"
   ],
   "author": "Lywx/snesrev",
   "status_full": "Early",
@@ -17,14 +17,14 @@
   "switch_release": "WIP v0.1 17 Aug 2023; v1.0.2, 2 Sep 2026",
   "first_release": "2026-07-19",
   "latest_release": "2026-09-02",
-  "stars": 32,
+  "stars": 30,
   "port": {
     "pid": "p00507",
-    "repo": "Wiredlainn-afk/wide-snes-NX",
-    "url": "https://github.com/Wiredlainn-afk/wide-snes-NX",
-    "host": "github",
+    "url": "https://gitlab.com/wiredlainn/wide-snes-NX",
+    "host": "gitlab",
     "author": "Wiredlainn-afk",
-    "version": "0.1.0",
-    "released": "2026-10-30"
+    "version": "v1.0.4",
+    "label": null,
+    "released": "2026-12-05"
   }
 }

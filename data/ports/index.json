@@ -2,8 +2,8 @@
   "format": "porthubnx-port-files-index",
   "generated": "2026-12-31",
   "counts": {
-    "games": 1103,
-    "port_files": 1416
+    "games": 1105,
+    "port_files": 1418
   },
   "games": [
     {
@@ -2463,7 +2463,7 @@
       "files": [
         "p00505-super-mario-world.json",
         "p00506-super-mario-world--delsonazevedo-super-mario-world-remastered-plus-switch.json",
-        "p00507-super-mario-world--wiredlainn-afk-wide-snes-nx.json"
+        "p00507-super-mario-world--wide-snes-nx.json"
       ]
     },
     {
@@ -3995,6 +3995,12 @@
       ]
     },
     {
+      "id": "port-left-4-dead-2",
+      "files": [
+        "p01417-left-4-dead-2.json"
+      ]
+    },
+    {
       "id": "port-team-fortress-2-reclassic-source",
       "files": [
         "p00828-team-fortress-2-reclassic-source.json"
@@ -4742,6 +4748,12 @@
       "files": [
         "p00964-liero.json",
         "p00965-liero--keeganatorr-wiiero-switch.json"
+      ]
+    },
+    {
+      "id": "port-living-with-sister-monochrome-fantasy",
+      "files": [
+        "p01418-living-with-sister-monochrome-fantasy.json"
       ]
     },
     {
@@ -7858,8 +7870,8 @@
   ],
   "catalogue_about": {
     "generated": "2026-12-31",
-    "generated_at": "2026-12-31T23:15:15+00:00",
-    "page_sha256": "ce5b7cb99397b0e493272354eaf67afbdb65b7df4150ffb687fed3e6730c28aa",
+    "generated_at": "2027-01-01T01:17:09+00:00",
+    "page_sha256": "a8976cf3223faf803218b57903e321eb78ba26594db5296e5da6ff95be4fcb6f",
     "schema_version": 1
   }
 }

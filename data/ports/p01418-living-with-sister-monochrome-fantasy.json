@@ -1,0 +1,34 @@
+{
+  "id": "port-living-with-sister-monochrome-fantasy",
+  "title": "Living With Sister: Monochrome Fantasy",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2023",
+  "genre": "Simulation",
+  "genre2": "RPG",
+  "description": "A native C++23 runtime port of Inusuku's WOLF RPG life sim, built directly on libnx with deko3d rendering and hardware audio mixing: a full WOLF RPG 3.191 runtime (event VM, layered picture effects, DXA archive mounting) running the game's 1024x576 canvas at 60 FPS, with touch and controller input fused into one cursor. Engine only, no game data: copy the .wolf archives from your own legally bought Steam copy of the game (the port targets the Steam release with the official Simplified Chinese v5 patch) into sdmc:/switch/ImoutoFantasy/data/ next to the NRO, and launch through the homebrew menu with title override for full memory. First release v0.1.0 on 31 Dec 2026; the project lives on GitLab.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-living-with-sister-monochrome-fantasy.webp",
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "source_links": [
+    "https://gitlab.com/adou-nx/ImoutoFantasy-NX"
+  ],
+  "author": "adou-nx",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.1.0, 31 Dec 2026",
+  "first_release": "2026-12-31",
+  "latest_release": "2026-12-31",
+  "port": {
+    "pid": "p01418",
+    "url": "https://gitlab.com/adou-nx/ImoutoFantasy-NX",
+    "host": "gitlab",
+    "version": "v0.1.0",
+    "released": "2026-12-31",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "Early v0.1.0 release ships an NRO and the README documents the full game running; no independent playability evidence yet"
+  }
+}
