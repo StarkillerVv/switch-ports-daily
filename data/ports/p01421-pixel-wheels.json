@@ -1,0 +1,37 @@
+{
+  "id": "port-pixel-wheels",
+  "title": "Pixel Wheels",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2015",
+  "genre": "Racing",
+  "description": "A Switch build of Aurelien Hubert’s open source top-down retro racing game, through the SwitchGDX LibGDX layer. It shipped in 2022 and was missed by the catalogue until the Dec 31 audit verified it on GameBrew. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-pixel-wheels.webp",
+  "added": "2027-01-01",
+  "updated": "2025-01-13",
+  "source_links": [
+    "https://github.com/TheLogicMaster/pixelwheels-switchgdx"
+  ],
+  "author": "TheLogicMaster (pixelwheels-switchgdx)",
+  "status_full": "Early",
+  "method": "Source port",
+  "switch_release": "v0.22.0, 28 Aug 2022, Early; the release ships pixelwheels.nro",
+  "first_release": "2022-08-28",
+  "latest_release": "2022-08-28",
+  "stars": 1,
+  "port": {
+    "pid": "p01421",
+    "repo": "TheLogicMaster/pixelwheels-switchgdx",
+    "url": "https://github.com/TheLogicMaster/pixelwheels-switchgdx",
+    "host": "github",
+    "author": "TheLogicMaster",
+    "version": "v0.22.0",
+    "released": "2022-08-28",
+    "is_main": true,
+    "asset_hint": "pixelwheels.nro"
+  },
+  "files": {
+    "files_status": "unknown",
+    "hub_note": "Early v0.22.0 release ships pixelwheels.nro; no playability evidence gathered in this run"
+  }
+}

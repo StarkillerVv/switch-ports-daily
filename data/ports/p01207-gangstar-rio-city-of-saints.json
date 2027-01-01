@@ -9,7 +9,7 @@
   "description": "An unofficial so-loader port of the Android version 1.2.2b. The game is not included: you supply your own APK and the main and patch OBB files and start it through a Sphaira forwarder. The first public build shipped on 29 Dec 2026 as a prebuilt NRO. Per the README, menu, gameplay, sound, camera, braking and radio worked on the author console. A different game from Gangstar: Miami Vindication and Gangstar: West Coast Hustle, which are also in the catalogue. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gangstar-rio-city-of-saints.webp",
   "added": "2026-12-28",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/Hellmic33/gangstarrio_nx"
   ],
@@ -18,7 +18,7 @@
   "method": "Android loader",
   "switch_release": "v0.1.0, 29 Dec 2026, Early; the first release ships gangstarrio_nx.nro, an experimental so loader of the Android 1.2.2b version",
   "first_release": "2026-12-29",
-  "latest_release": "2026-12-29",
+  "latest_release": "2027-01-01",
   "stars": 4,
   "port": {
     "pid": "p01207",
@@ -26,8 +26,8 @@
     "url": "https://github.com/Hellmic33/gangstarrio_nx",
     "host": "github",
     "author": "Hellmic33",
-    "version": "v0.1.0",
-    "released": "2026-12-29",
+    "version": "v0.2.0",
+    "released": "2027-01-01",
     "is_main": true,
     "asset_hint": "gangstarrio_nx.nro"
   },

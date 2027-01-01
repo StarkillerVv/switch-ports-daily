@@ -29,22 +29,5 @@
     "version": "v2026.07.02",
     "label": "Released",
     "released": "2026-07-03"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/PvZPortable",
-    "nro_name": "pvz-portable.nro",
-    "required_files": [
-      "main.pak",
-      "properties"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/HayatoG/PvZ-Portable (README, platform data path table and game data paragraph); release asset pvz-portable.nro",
-      "scan_enrichment"
-    ]
   }
 }

@@ -8,7 +8,7 @@
   "description": "A native deko3d port of the Xbox 360 fighting game, hosted on GitLab. Per the release notes, fights run at 60 FPS; story mode and docked play are not thoroughly tested yet, so the completable flag is not set. A web preparer page builds the game data from your own USA ISO. Found by the GitLab pass.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dragon-ball-z-burst-limit.webp",
   "added": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-31",
   "source_links": [
     "https://gitlab.com/alexyt2021es/DBZBL-NX"
   ],
@@ -17,14 +17,14 @@
   "method": "Native port",
   "switch_release": "1.0.1, 21 Dec 2026, Playable; the GitLab release ships DBZBL-NX-1.0.zip and dbzbl-nx.nro",
   "first_release": "2026-12-21",
-  "latest_release": "2026-12-21",
+  "latest_release": "2026-12-31",
   "port": {
     "pid": "p00091",
     "url": "https://gitlab.com/alexyt2021es/DBZBL-NX",
     "host": "gitlab",
     "author": "alexyt2021es",
     "version": "1.0.1",
-    "released": "2026-12-21",
+    "released": "2026-12-31",
     "is_main": true,
     "asset_hint": "dbzbl-nx.nro"
   },

@@ -9,17 +9,17 @@
   "description": "A static recompilation of the Xbox 360 game, to Windows and Nintendo Switch. Per its README Switch notes, all 12 base game maps open and play at 30 fps like the original, with dynamic resolution up to 720p and 1080p docked output; the Quest for the Lost Eternia Shards DLC maps open but are not yet tried on a real console, and only a few missions are checked from start to end. Release ships DungeonDefenders-Switch-0.5.270.zip. Needs your own Xbox 360 copy. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dungeon-defenders.webp",
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/bgabrielescobar/dungeon-defenders-recomp",
     "https://github.com/Zumoly/dungeon-defenders-nx"
   ],
   "author": "bgabrielescobar (dungeon-defenders-recomp)",
-  "status_full": "Early",
+  "status_full": "Playable",
   "method": "Static recompilation · ReXGlue",
   "switch_release": "v0.5.270, 27 Dec 2026, release ships DungeonDefenders-Switch-0.5.270.zip",
   "first_release": "2026-12-03",
-  "latest_release": "2026-12-27",
+  "latest_release": "2027-01-01",
   "stars": 4,
   "port": {
     "pid": "p00907",
@@ -27,14 +27,14 @@
     "url": "https://github.com/bgabrielescobar/dungeon-defenders-recomp",
     "host": "github",
     "author": "bgabrielescobar",
-    "version": "v0.5.270",
-    "released": "2026-12-27",
+    "version": "v1.0.0",
+    "released": "2027-01-01",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "New main bgabrielescobar/dungeon-defenders-recomp v0.5.270, 27 Dec 2026, all 12 base maps play at 30 FPS per the README"
+    "hub_note": "New main bgabrielescobar/dungeon-defenders-recomp v1.0.0, 1 Jan 2027, all 12 base maps play at 30 FPS per the README"
   },
   "placement": {
     "target_folder": "sdmc:/switch/dungeon-defenders-nx",

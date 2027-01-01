@@ -7,10 +7,11 @@
   "genre": "Puzzle",
   "description": "Listed among the many XBLA/puzzle recomp titles.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-zuma.webp",
-  "updated": "2026-11-28",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/ChanseyIsTheBest/zuma-nx",
-    "https://github.com/SebastianArevalo94/CircleShoot-NX"
+    "https://github.com/SebastianArevalo94/CircleShoot-NX",
+    "https://github.com/1timewire1/CircleShootApp"
   ],
   "author": "ChanseyIsTheBest",
   "status_full": "Released",

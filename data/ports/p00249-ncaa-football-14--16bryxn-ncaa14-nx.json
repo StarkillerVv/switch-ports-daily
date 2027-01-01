@@ -28,22 +28,5 @@
     "version": "v0.1.0",
     "label": "Early",
     "released": "2026-12-12"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/ncaa14-nx",
-    "nro_name": "ncaa14-nx.nro",
-    "required_files": [
-      "game_root/default.xex",
-      "deko3d_glsl.bin"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/16bryxn/ncaa14-nx (README, Installing section; docs/release/INSTALL.txt, What goes where section)",
-      "scan_enrichment"
-    ]
   }
 }

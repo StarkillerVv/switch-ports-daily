@@ -29,24 +29,5 @@
     "version": "v1.0.2",
     "label": "Released",
     "released": "2026-08-22"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/pvzultimate",
-    "nro_name": "pvzultimate_nx.nro",
-    "required_files": [
-      "libLawn.Android.so",
-      "libc++_shared.so",
-      "libopenmpt.so",
-      "assets"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/ChanseyIsTheBest/pvz_ultimate_nx (README, Install & run section)",
-      "scan_enrichment"
-    ]
   }
 }

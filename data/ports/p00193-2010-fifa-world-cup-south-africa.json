@@ -8,14 +8,16 @@
   "description": "Native Switch port of the Xbox 360 game via static recompilation, started 16 Dec 2026. The README milestone table has milestone 0 (repository base) done and milestone 1 (clean code generation) in progress, with milestones 2 to 9 pending, so there is no buildable game yet. No game files are included; a build will need your own legal disc copy.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-2010-fifa-world-cup-south-africa.webp",
   "added": "2026-12-16",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/MisterARP/JabulaniNX"
   ],
   "author": "MisterARP (JabulaniNX)",
-  "status_full": "WIP",
+  "status_full": "Early",
   "method": "Static recompilation",
   "switch_release": "WIP, no releases yet; milestone 1 of 9 in progress, no buildable game yet",
+  "first_release": "2027-01-01",
+  "latest_release": "2027-01-01",
   "stars": 4,
   "port": {
     "pid": "p00193",
@@ -23,6 +25,8 @@
     "url": "https://github.com/MisterARP/JabulaniNX",
     "host": "github",
     "author": "MisterARP",
+    "version": "v0.9.99",
+    "released": "2027-01-01",
     "is_main": true
   },
   "files": {

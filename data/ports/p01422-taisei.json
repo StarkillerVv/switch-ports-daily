@@ -1,0 +1,37 @@
+{
+  "id": "port-taisei",
+  "title": "Taisei",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Shooter",
+  "description": "The official Switch build of Taisei Project, a free and open source Touhou Project fangame and bullet hell shooter. The Switch build rides the project’s own v1.4.6 release; it was missed by the catalogue until the Dec 31 audit verified it on GameBrew. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-taisei.webp",
+  "added": "2027-01-01",
+  "updated": "2026-12-29",
+  "source_links": [
+    "https://github.com/taisei-project/taisei"
+  ],
+  "author": "taisei-project (taisei)",
+  "status_full": "Playable",
+  "method": "Source port",
+  "switch_release": "v1.4.6, 2 Aug 2026, Playable; the official release ships Taisei-1.4.6-switch-aarch64.zip",
+  "first_release": "2026-08-02",
+  "latest_release": "2026-08-02",
+  "stars": 1697,
+  "port": {
+    "pid": "p01422",
+    "repo": "taisei-project/taisei",
+    "url": "https://github.com/taisei-project/taisei",
+    "host": "github",
+    "author": "taisei-project",
+    "version": "v1.4.6",
+    "released": "2026-08-02",
+    "is_main": true
+  },
+  "files": {
+    "files_status": "unknown",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.4.6, Playable; the official release ships a Switch aarch64 build"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "format": "porthubnx-port-files-index",
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "counts": {
-    "games": 1105,
-    "port_files": 1418
+    "games": 1110,
+    "port_files": 1424
   },
   "games": [
     {
@@ -1415,6 +1415,12 @@
       ]
     },
     {
+      "id": "port-thunder-force-vi",
+      "files": [
+        "p01419-thunder-force-vi.json"
+      ]
+    },
+    {
       "id": "port-timesplitters-future-perfect",
       "files": [
         "p00291-timesplitters-future-perfect.json"
@@ -1768,6 +1774,12 @@
       "id": "port-halo-2",
       "files": [
         "p00361-halo-2.json"
+      ]
+    },
+    {
+      "id": "port-halo-3",
+      "files": [
+        "p01420-halo-3.json"
       ]
     },
     {
@@ -4990,6 +5002,12 @@
       ]
     },
     {
+      "id": "port-pixel-wheels",
+      "files": [
+        "p01421-pixel-wheels.json"
+      ]
+    },
+    {
       "id": "port-pizza-vs-skeletons",
       "files": [
         "p01008-pizza-vs-skeletons.json"
@@ -5258,6 +5276,12 @@
       "id": "port-touhou-series",
       "files": [
         "p01057-touhou-series.json"
+      ]
+    },
+    {
+      "id": "port-taisei",
+      "files": [
+        "p01422-taisei.json"
       ]
     },
     {
@@ -6471,6 +6495,12 @@
       ]
     },
     {
+      "id": "port-ninja-gaiden-ii",
+      "files": [
+        "p01423-ninja-gaiden-ii.json"
+      ]
+    },
+    {
       "id": "port-oddworld-abes-exoddus",
       "files": [
         "p01291-oddworld-abes-exoddus.json"
@@ -6909,7 +6939,8 @@
       "id": "port-zuma",
       "files": [
         "p01370-zuma.json",
-        "p01371-zuma--sebastianarevalo94-circleshoot-nx.json"
+        "p01371-zuma--sebastianarevalo94-circleshoot-nx.json",
+        "p01424-zuma--1timewire1-circleshootapp.json"
       ]
     },
     {
@@ -7866,12 +7897,24 @@
     "port-burnout-3-takedown",
     "port-dragon-age-ii",
     "port-dragon-age-origins",
-    "port-fifa-16"
+    "port-fifa-16",
+    "port-saint-seiya-sanctuary-battle",
+    "port-fight-night-round-3",
+    "port-freekstyle",
+    "port-007-everything-or-nothing",
+    "port-007-from-russia-with-love",
+    "port-007-nightfire",
+    "port-need-for-speed-most-wanted-2012",
+    "port-real-racing-3",
+    "port-road-rash-jailbreak",
+    "port-the-sims",
+    "port-castlevania-64",
+    "port-environmental-station-alpha"
   ],
   "catalogue_about": {
-    "generated": "2026-12-31",
-    "generated_at": "2027-01-01T04:25:43+00:00",
-    "page_sha256": "356b0600ad42d0a2205c102af84111eeb020454dc9e10ae7b5cbed1ddd3f9570",
+    "generated": "2027-01-01",
+    "generated_at": "2027-01-01T10:55:13+00:00",
+    "page_sha256": "1ea017fbb2dce39cac530905a0d559f0c2b20bed31f832c02e656f77ad79a9cc",
     "schema_version": 1
   }
 }

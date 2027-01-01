@@ -28,22 +28,5 @@
     "version": "v1.0",
     "released": "2026-12-31",
     "format": "build"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/thug1nx",
-    "nro_name": "thug1nx.nro",
-    "required_files": [
-      "game/default.xbe",
-      "game/data"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/erpkar2k/thug1nx (README, Installing section)",
-      "scan_enrichment"
-    ]
   }
 }

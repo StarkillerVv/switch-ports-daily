@@ -27,24 +27,5 @@
     "author": "JohnUzoka",
     "version": "v0.1.5",
     "released": "2026-10-30"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/skate3rust",
-    "nro_name": "skate3rust.nro",
-    "required_files": [
-      "assets",
-      "maps",
-      "maps.json",
-      "settings"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/JohnUzoka/skate-3-rust-engine-nx (docs/switch/README.md, Copy the game to the SD card section)",
-      "scan_enrichment"
-    ]
   }
 }

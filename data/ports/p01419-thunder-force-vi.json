@@ -1,0 +1,37 @@
+{
+  "id": "port-thunder-force-vi",
+  "title": "Thunder Force VI",
+  "group": "Electronic Arts",
+  "console": "ps2",
+  "original": "PlayStation 2, 2008",
+  "genre": "Shooter",
+  "description": "A static recompilation of the PS2 shoot em up to Switch with deko3d rendering. The author built and audited the NRO locally, but no prebuilt build ships and console performance is unverified, so this stays WIP until a build is distributed. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-thunder-force-vi.webp",
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "source_links": [
+    "https://github.com/Horraizer/tf6_switch"
+  ],
+  "author": "Horraizer (tf6_switch)",
+  "status_full": "WIP",
+  "method": "Static recompilation",
+  "switch_release": "v0.8.0, 1 Jan 2027, WIP, Build it yourself; the releases carry no assets, the build guide produces the NRO from your own Japanese PS2 disc (SLPM-55096)",
+  "first_release": "2027-01-01",
+  "latest_release": "2027-01-01",
+  "stars": 0,
+  "port": {
+    "pid": "p01419",
+    "repo": "Horraizer/tf6_switch",
+    "url": "https://github.com/Horraizer/tf6_switch",
+    "host": "github",
+    "author": "Horraizer",
+    "version": "v0.8.0",
+    "released": "2027-01-01",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "unknown",
+    "hub_note": "Source only, no prebuilt build; the release body says the Switch NRO was built and audited locally but performance on console is unverified"
+  }
+}

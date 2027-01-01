@@ -27,22 +27,5 @@
     "host": "github",
     "author": "falk",
     "label": "WIP"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/ssx3nx",
-    "nro_name": "SSX3NX.nro",
-    "required_files": [
-      "game/default.xbe",
-      "game/data"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/falk/ssx3-nx (switch/README.txt, Installing section)",
-      "scan_enrichment"
-    ]
   }
 }

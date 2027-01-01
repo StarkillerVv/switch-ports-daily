@@ -8,7 +8,7 @@
   "genre2": "Open World",
   "description": "Decompiled code, native rendering [AR]. The newest release in the rashevskyv repo is v1.0.3-ua.1, 9 Dec 2026, a localised variant build, and it is the main port line.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-wind-waker.webp",
-  "updated": "2026-12-09",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/rashevskyv/SwitchWaker"
   ],
@@ -16,7 +16,7 @@
   "method": "Decompilation",
   "switch_release": "SwitchWaker v1.0.3-ua.1, 9 Dec 2026",
   "first_release": "2026-12-06",
-  "latest_release": "2026-12-09",
+  "latest_release": "2027-01-01",
   "stars": 4,
   "port": {
     "pid": "p00422",
@@ -24,13 +24,13 @@
     "url": "https://github.com/rashevskyv/SwitchWaker",
     "host": "github",
     "author": "rashevskyv",
-    "version": "v1.0.3-ua.1",
+    "version": "v1.0.3-ua.2",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.0.3-ua.1, Released"
+    "hub_note": "Full release v1.0.3-ua.2, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/SwitchWaker",

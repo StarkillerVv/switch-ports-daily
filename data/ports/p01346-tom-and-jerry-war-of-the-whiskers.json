@@ -8,16 +8,16 @@
   "description": "Work in progress Switch port of the arena fighter Tom and Jerry: War of the Whiskers; the release ships a Switch controls package. Own copy of the game required.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tom-and-jerry-war-of-the-whiskers.webp",
   "added": "2026-12-11",
-  "updated": "2026-11-02",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/JohnJames29/WOTW-NX"
   ],
   "author": "JohnJames29 (WOTW-NX)",
-  "status_full": "Early",
+  "status_full": "Playable",
   "method": "Native port",
   "switch_release": "v0.94.1, 2 Nov 2026",
   "first_release": "2026-10-06",
-  "latest_release": "2026-11-02",
+  "latest_release": "2027-01-01",
   "stars": 12,
   "port": {
     "pid": "p01346",
@@ -25,8 +25,8 @@
     "url": "https://github.com/JohnJames29/WOTW-NX",
     "host": "github",
     "author": "JohnJames29",
-    "version": "v0.94.1",
-    "released": "2026-11-02",
+    "version": "v1.0.0",
+    "released": "2027-01-01",
     "is_main": true,
     "format": "installer"
   },

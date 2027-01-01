@@ -8,16 +8,16 @@
   "description": "Static recompilation (DolRecomp, deko3d). Not playable yet: on a physical Switch it reaches gameplay with working controls; the GBAtemp update of 25 Nov 2026 reports GPU rendering at full 50 Hz, about 19–20 FPS in gameplay, with some geometry briefly disappearing and water not rendering correctly; the repo README's own last hardware test (22 Nov 2026) ran at about 42% speed with missing textures/effects. Needs both of your own PAL discs (GGSPA4); USA/Japanese versions do not work yet.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-solid-the-twin-snakes.webp",
   "added": "2026-11-25",
-  "updated": "2026-12-10",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/ramonDias07/MGSTTS-nx"
   ],
   "author": "ramonDias07 (MGSTTS-nx)",
-  "status_full": "WIP",
-  "status_note": "not playable yet",
+  "status_full": "Playable",
   "method": "Static recompilation · DolRecomp",
   "switch_release": "No release, work in progress",
   "first_release": "2026-11-22",
+  "latest_release": "2026-12-31",
   "stars": 10,
   "port": {
     "pid": "p00314",
@@ -25,12 +25,13 @@
     "url": "https://github.com/ramonDias07/MGSTTS-nx",
     "host": "github",
     "author": "ramonDias07",
-    "is_main": true,
-    "format": "build"
+    "version": "v1.0.0",
+    "released": "2026-12-31",
+    "is_main": true
   },
   "files": {
     "files_status": "app",
-    "hub_worthy": "not-worthy",
-    "hub_note": "stated not yet playable and runs at about 42 percent speed with missing textures"
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Playable; the release notes state the PAL version was played start to finish on a real Switch, with CPU boost relied on in heavy scenes"
   }
 }

@@ -9,7 +9,7 @@
   "description": "Xbox 360 static recompilation. The v1.0.0 release is the first public build: the GBAtemp announcement reports single player playable from the start at 30 FPS in handheld mode, and the installer builds the package from your own Xbox 360 GOTY disc. No completable statement yet, so the completable flag is not set.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-dead-island.webp",
   "added": "2026-12-13",
-  "updated": "2026-12-26",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/ramonDias07/DI-nx"
   ],
@@ -18,7 +18,7 @@
   "method": "Static recompilation",
   "switch_release": "v1.0.1, 23 Dec 2026, Playable; release ships di-nx-v1.0.1.zip plus an installer package",
   "first_release": "2026-12-13",
-  "latest_release": "2026-12-23",
+  "latest_release": "2027-01-01",
   "stars": 7,
   "port": {
     "pid": "p01165",
@@ -26,14 +26,14 @@
     "url": "https://github.com/ramonDias07/DI-nx",
     "host": "github",
     "author": "ramonDias07",
-    "version": "v1.0.1",
-    "released": "2026-12-23",
+    "version": "v1.0.2",
+    "released": "2027-01-01",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.0.1, Released"
+    "hub_note": "Full release v1.0.2, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/DI-nx",

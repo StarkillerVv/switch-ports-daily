@@ -9,7 +9,7 @@
   "description": "Static recompilation based on the rePOP PC port of the Xbox version. The author’s gameplay video shows it running natively on a Switch Lite at 60 FPS without overclock. Needs your own game files.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-prince-of-persia-the-sands-of-time.webp",
   "added": "2026-12-08",
-  "updated": "2026-12-24",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/barelyagamer/rePOP-Switch"
   ],
@@ -19,7 +19,7 @@
   "method": "Static recompilation · rePOP",
   "switch_release": "v1.2, 24 Dec 2026, release ships rePOP.nro",
   "first_release": "2026-12-02",
-  "latest_release": "2026-12-24",
+  "latest_release": "2027-01-01",
   "stars": 12,
   "port": {
     "pid": "p00800",
@@ -27,15 +27,15 @@
     "url": "https://github.com/barelyagamer/rePOP-Switch",
     "host": "github",
     "author": "barelyagamer",
-    "version": "v1.2",
-    "released": "2026-12-24",
+    "version": "v2",
+    "released": "2027-01-01",
     "is_main": true,
     "asset_hint": "rePOP.nro"
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.2, Released"
+    "hub_note": "Full release v2, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/rePOP",
