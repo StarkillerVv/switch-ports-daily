@@ -10498,7 +10498,25 @@
    "group": "Borderlands 2",
    "source_link": "https://github.com/theoui2/Simple-Trainer-BL2-SWITCH",
    "last_seen": "2027-01-01"
+  },
+  "m00087": {
+   "name": "Metroid Prime Remastered Ukrainian Translation",
+   "group": "Metroid Prime Remastered",
+   "source_link": "https://github.com/rashevskyv/MetroidPrimeRemastered-Ukrainian-translation",
+   "last_seen": "2027-01-01"
+  },
+  "m00088": {
+   "name": "BioShock Remastered Ukrainian Translation",
+   "group": "BioShock Remastered",
+   "source_link": "https://github.com/rashevskyv/BioShockRemastered-Ukrainian-translation",
+   "last_seen": "2027-01-01"
+  },
+  "m00089": {
+   "name": "Photo Mode - Free Camera",
+   "group": "Monster Hunter Generations Ultimate",
+   "source_link": "https://gamebanana.com/mods/768031",
+   "last_seen": "2027-01-01"
   }
  },
- "next_mod": 87
+ "next_mod": 90
 }
