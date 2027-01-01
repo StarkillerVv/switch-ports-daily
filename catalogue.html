@@ -463,6 +463,11 @@
         *, *::before, *::after { scroll-behavior: auto !important; }
       }
       .filter-label { font-size: 16px; font-weight: 700; line-height: 1.3; color: var(--ink-3); flex: none; }
+      /* Filter group titles in the panel take the title orange, the
+         exact --title-orange the "SWITCH" word in the h1 is painted
+         with (owner's order, 2026-12-31). The Sort label sits outside
+         the panel and keeps the quiet ink. */
+      .filters-panel .filter-label { color: var(--title-orange); }
       .sort-row { margin-top: 14px; }
       /* Sort dropdown: a custom button + popup in the layout menu's
          pattern (theme-variable colours, accent check on the active
@@ -547,7 +552,10 @@
         border: 1px solid var(--line); border-radius: 999px;
         padding: 6px 14px; cursor: pointer; min-height: 2.25rem;
       }
-      .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+      /* Selected filter bubble: the title orange with the same text
+         pairing as the selected view button (owner's order, 2026-12-31). */
+      .chip[aria-pressed="true"] { background: var(--title-orange); color: #fff; border-color: var(--title-orange); }
+      :root[data-theme="dark"] .chip[aria-pressed="true"] { color: #241100; }
       .result-count { font-size: 13.5px; color: var(--ink-3); margin: 12px 2px 0; }
       .result-count b { color: var(--ink); }
 

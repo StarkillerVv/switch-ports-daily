@@ -25,6 +25,8 @@ Fan-made homebrew ports for a modded Switch. Not official eShop releases.
 
 Site and catalogue features only. Port updates are not posted here; the daily port update post is on GBAtemp.
 
+**2026-12-31**: Filter titles in orange: the filter group titles (Category, Original system, Status, Genre) and the selected filter bubble now use the same orange as the SWITCH word in the page title.
+
 **2026-12-30**: Faster page: covers now load as separate files, only as you scroll to them, so the catalogue page itself dropped from about 40 MB to about 3 MB and refreshes much faster.
 
 **2026-12-30**: Installable web app: the catalogue can now be installed as an app on Android (Chrome menu, Install app) and added to the home screen on iPhone, with the new Switch Ports Daily logo as its icon. It opens full screen, without the browser bars.
