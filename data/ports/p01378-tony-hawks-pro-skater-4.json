@@ -15,7 +15,7 @@
   "author": "Horraizer (th4_switch)",
   "status_full": "WIP",
   "method": "Static recompilation",
-  "switch_release": "v0.17, 31 Dec 2026, WIP, Build it yourself; the release contains no NRO or game files, you build locally with your own extracted Xbox copy",
+  "switch_release": "v0.25, 1 Jan 2027, WIP, Build it yourself; the release contains no NRO or game files, you build locally with your own extracted Xbox copy",
   "first_release": "2026-12-30",
   "latest_release": "2027-01-01",
   "stars": 3,
@@ -25,14 +25,14 @@
     "url": "https://github.com/Horraizer/th4_switch",
     "host": "github",
     "author": "Horraizer",
-    "version": "v0.20",
+    "version": "v0.25",
     "released": "2027-01-01",
     "is_main": true,
     "format": "build"
   },
   "files": {
     "files_status": "unknown",
-    "hub_note": "Source only v0.20, no NRO in the releases; the developer reports the game running on real Switch hardware with original career goals working at about 60 fps with a CPU overclock, no independent testing yet"
+    "hub_note": "Source only v0.25, no NRO in the releases; the developer reports the game running on real Switch hardware with original career goals working at about 60 fps with a CPU overclock, no independent testing yet"
   },
   "placement": {
     "target_folder": "sdmc:/switch/thps4-nx",

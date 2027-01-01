@@ -2,8 +2,8 @@
   "format": "porthubnx-port-files-index",
   "generated": "2027-01-01",
   "counts": {
-    "games": 1110,
-    "port_files": 1424
+    "games": 1111,
+    "port_files": 1425
   },
   "games": [
     {
@@ -6081,6 +6081,12 @@
       ]
     },
     {
+      "id": "port-honkai-impact-3rd",
+      "files": [
+        "p01425-honkai-impact-3rd.json"
+      ]
+    },
+    {
       "id": "port-guwange",
       "files": [
         "p01212-guwange.json"
@@ -7913,8 +7919,8 @@
   ],
   "catalogue_about": {
     "generated": "2027-01-01",
-    "generated_at": "2027-01-01T12:54:36+00:00",
-    "page_sha256": "e02e5020e4e1c92249e5196bb7a2378c0714fe581e4fc9139935b11405ec3bef",
+    "generated_at": "2027-01-01T22:04:50+00:00",
+    "page_sha256": "39a6556f963584b6e0bd6561e423c69f5685e98f7e7dcba7244a4117e5341798",
     "schema_version": 1
   }
 }

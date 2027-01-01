@@ -18,7 +18,7 @@
   "switch_release": "v1.4.6, 2 Aug 2026, Playable; the official release ships Taisei-1.4.6-switch-aarch64.zip",
   "first_release": "2026-08-02",
   "latest_release": "2026-08-02",
-  "stars": 1697,
+  "stars": 1698,
   "port": {
     "pid": "p01422",
     "repo": "taisei-project/taisei",

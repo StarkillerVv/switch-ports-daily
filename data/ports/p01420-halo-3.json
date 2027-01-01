@@ -18,7 +18,7 @@
   "switch_release": "v1.0.3, 1 Jan 2027, Playable; the release ships halo3.nro, your own Xbox 360 disc image is required",
   "first_release": "2027-01-01",
   "latest_release": "2027-01-01",
-  "stars": 6,
+  "stars": 8,
   "port": {
     "pid": "p01420",
     "repo": "nx-mod/halo3-nx",

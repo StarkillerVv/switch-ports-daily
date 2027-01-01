@@ -8,32 +8,32 @@
   "description": "Static recompilation (“Red Two”). The v1.0.0 release notes report all levels running at mostly 60 FPS at 720p. Needs your own GSWE64 ISO/RVZ (USA, revision 0). The source repository was deleted in December and has since been restored; v1.0.0 is its first release back, and an optional HD texture pack is linked from the release notes. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-star-wars-rogue-squadron-ii-rogue-leader.webp",
   "added": "2026-12-08",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/digdat0/RogueLeaderNX"
   ],
   "author": "digdat0 (RogueLeaderNX)",
   "status_full": "Playable",
   "method": "Static recompilation · Red Two",
-  "switch_release": "v1.0.5, 31 Dec 2026, release ships RogueLeader-NX.nro",
+  "switch_release": "v1.0.6, 1 Jan 2027, release ships RogueLeader-NX.nro",
   "first_release": "2026-11-27",
-  "latest_release": "2026-12-31",
-  "stars": 8,
+  "latest_release": "2027-01-01",
+  "stars": 9,
   "port": {
     "pid": "p00186",
     "repo": "digdat0/RogueLeaderNX",
     "url": "https://github.com/digdat0/RogueLeaderNX",
     "host": "github",
     "author": "digdat0",
-    "version": "v1.0.5",
-    "released": "2026-12-31",
+    "version": "v1.0.6",
+    "released": "2027-01-01",
     "is_main": true,
     "asset_hint": "RogueLeader-NX.nro"
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.0.5, Playable"
+    "hub_note": "Full release v1.0.6, Playable"
   },
   "placement": {
     "target_folder": "sdmc:/switch/RogueLeader-NX",

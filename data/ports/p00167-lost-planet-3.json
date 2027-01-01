@@ -8,7 +8,7 @@
   "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). Now released: v0.1 was the first release, v0.2 was a stability update, v0.3 followed on 9 Dec 2026, and v0.4 on 13 Dec 2026. V0.5 (20 Dec 2026) turns dynamic resolution (540p to 720p) on by default, adds resolution options and upscalers, gyro aiming and a new PGO training profile. The opening missions play through to the Diaz cave area (later missions untested), at mostly 30 FPS handheld at the 30 FPS cap, dipping to about 27 FPS in heavy scenes. Saving, loading and checkpoint restart work, with no crashes in the last test sessions, and audio is OK, a big step from the 25 Nov WIP test (4–15 FPS, freezes).",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lost-planet-3.webp",
   "added": "2026-11-25",
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/ramonDias07/LP3-nx"
   ],

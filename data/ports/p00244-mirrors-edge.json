@@ -20,7 +20,7 @@
   "switch_release": "launcher-v1.5.0, 18 Dec 2026",
   "first_release": "2026-11-30",
   "latest_release": "2026-12-18",
-  "stars": 15,
+  "stars": 17,
   "port": {
     "pid": "p00244",
     "repo": "etonedemid/mirrorsedge-nx",

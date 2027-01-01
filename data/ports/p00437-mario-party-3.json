@@ -14,22 +14,24 @@
     "https://github.com/Yirr777/StarRollTrilogy-NX"
   ],
   "author": "Yirr777 (StarRoll3-NX)",
-  "status_full": "WIP",
+  "status_full": "Early",
   "method": "Static recompilation",
-  "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; switch/build.sh builds starroll3.nro from your own USA ROM",
-  "stars": 2,
+  "switch_release": "v0.1.0, 30 Dec 2026, Early; the release ships StarRoll3-switch.zip and StarRoll3-forwarder.nsp, your own USA ROM is required",
+  "latest_release": "2026-12-30",
+  "stars": 4,
   "port": {
     "pid": "p00437",
     "repo": "Yirr777/StarRoll3-NX",
     "url": "https://github.com/Yirr777/StarRoll3-NX",
     "host": "github",
     "author": "Yirr777",
+    "version": "v0.1.0",
+    "released": "2026-12-30",
     "is_main": true,
-    "asset_hint": "starroll3.nro",
-    "format": "build"
+    "asset_hint": "starroll3.nro"
   },
   "files": {
     "files_status": "unknown",
-    "hub_note": "No public build; buildable Switch source, play-tested on real hardware by a person per the README, no Switch completion report"
+    "hub_note": "v0.1.0 ships a prebuilt Switch build (30 Dec 2026), play-tested on real hardware by a person per the README, no Switch completion report"
   }
 }

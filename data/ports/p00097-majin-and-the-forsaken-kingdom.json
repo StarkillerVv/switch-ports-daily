@@ -17,7 +17,7 @@
   "method": "Static recompilation · ReXGlue",
   "switch_release": "WIP, no GitHub release; a web installer builds the Switch package from your own PAL disc",
   "first_release": "2026-12-01",
-  "stars": 3,
+  "stars": 4,
   "port": {
     "pid": "p00097",
     "repo": "kelvynzucco/majistic-nx",
@@ -25,7 +25,7 @@
     "host": "github",
     "author": "kelvynzucco",
     "is_main": true,
-    "format": "build"
+    "format": "installer"
   },
   "files": {
     "files_status": "app",

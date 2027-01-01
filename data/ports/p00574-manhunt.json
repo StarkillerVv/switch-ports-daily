@@ -6,7 +6,7 @@
   "original": "Xbox, 2003",
   "genre": "Action",
   "genre2": "Horror",
-  "description": "Experimental. The public browser installer builds the SD package (manhunt1-nx-v0.2.0.zip) from your own Xbox disc. Menu and the first mission work on a physical Switch per its README; later levels and saves are unverified. Manhunt 2 still has no Switch port, see §13.",
+  "description": "Experimental. The public browser installer builds the SD package (manhunt1-nx-v1.2.0.zip) from your own Xbox disc. Menu and the first mission work on a physical Switch per its README; later levels and saves are unverified. Manhunt 2 still has no Switch port, see §13.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-manhunt.webp",
   "added": "2026-11-19",
   "updated": "2026-12-03",

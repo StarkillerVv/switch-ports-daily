@@ -18,7 +18,7 @@
   "switch_release": "1.0, 27 Dec 2026, Playable; the release ships MagicJourney_EN.nro and the Vietnamese NRO",
   "first_release": "2026-12-27",
   "latest_release": "2026-12-27",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p00968",
     "repo": "Bonanno1234/MagicJourneyRemake-PC-Switch-Android-IOS",

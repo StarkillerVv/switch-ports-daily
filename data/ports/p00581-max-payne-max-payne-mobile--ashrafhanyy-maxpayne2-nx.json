@@ -6,7 +6,7 @@
   "original": "PC, 2001",
   "genre": "Shooter",
   "description": "V0.1.49, 10 Dec 2026 (release ships MPayne-nx.nro), a static recompilation of the original Xbox version with deko3d. Per its README it runs on a real console at 60 fps in calm play and 30–47 fps in fights at stock handheld clocks.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-11",
   "source_links": [
     "https://github.com/maafeu/MPayne-nx",
     "https://github.com/NaGaa95/max_nx_v2.1.131",
@@ -17,7 +17,7 @@
   "method": "Static recompilation",
   "first_release": "2026-06-10",
   "latest_release": "2026-12-03",
-  "stars": 25,
+  "stars": 26,
   "port": {
     "pid": "p00581",
     "repo": "AshrafHanyy/maxpayne2_nx",

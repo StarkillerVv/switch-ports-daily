@@ -18,7 +18,7 @@
   "switch_release": "v0.22.0, 28 Aug 2022, Early; the release ships pixelwheels.nro",
   "first_release": "2022-08-28",
   "latest_release": "2022-08-28",
-  "stars": 1,
+  "stars": 3,
   "port": {
     "pid": "p01421",
     "repo": "TheLogicMaster/pixelwheels-switchgdx",

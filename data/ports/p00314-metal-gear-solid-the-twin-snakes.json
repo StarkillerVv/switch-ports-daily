@@ -5,20 +5,20 @@
   "console": "gamecube",
   "original": "GameCube, 2004",
   "genre": "Action",
-  "description": "Static recompilation (DolRecomp, deko3d). Not playable yet: on a physical Switch it reaches gameplay with working controls; the GBAtemp update of 25 Nov 2026 reports GPU rendering at full 50 Hz, about 19–20 FPS in gameplay, with some geometry briefly disappearing and water not rendering correctly; the repo README's own last hardware test (22 Nov 2026) ran at about 42% speed with missing textures/effects. Needs both of your own PAL discs (GGSPA4); USA/Japanese versions do not work yet.",
+  "description": "Static recompilation (DolRecomp, deko3d). Playable at v1.0.0: on a physical Switch it reaches gameplay with working controls; the GBAtemp update of 25 Nov 2026 reports GPU rendering at full 50 Hz, about 19–20 FPS in gameplay, with some geometry briefly disappearing and water not rendering correctly; the repo README's own last hardware test (22 Nov 2026) ran at about 42% speed with missing textures/effects. Needs both of your own PAL discs (GGSPA4); USA/Japanese versions do not work yet.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metal-gear-solid-the-twin-snakes.webp",
   "added": "2026-11-25",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/ramonDias07/MGSTTS-nx"
   ],
   "author": "ramonDias07 (MGSTTS-nx)",
   "status_full": "Playable",
   "method": "Static recompilation · DolRecomp",
-  "switch_release": "No release, work in progress",
+  "switch_release": "v1.0.0, 31 Dec 2026, Playable; release ships MGSTTS.nro and prebuilt NROs, the PAL version was played start to finish on a real Switch per the release notes",
   "first_release": "2026-11-22",
   "latest_release": "2026-12-31",
-  "stars": 10,
+  "stars": 11,
   "port": {
     "pid": "p00314",
     "repo": "ramonDias07/MGSTTS-nx",
@@ -27,7 +27,8 @@
     "author": "ramonDias07",
     "version": "v1.0.0",
     "released": "2026-12-31",
-    "is_main": true
+    "is_main": true,
+    "asset_hint": "MGSTTS.nro"
   },
   "files": {
     "files_status": "app",

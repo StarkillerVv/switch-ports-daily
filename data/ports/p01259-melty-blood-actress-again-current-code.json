@@ -17,7 +17,7 @@
   "method": "Native port",
   "switch_release": "Early, Build it yourself; a v0.18 test build tag, 25 Dec 2026, ships no assets, and the build reads your own Steam copy",
   "first_release": "2026-12-20",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p01259",
     "repo": "Bread1Bekon/MBAA-native-port",

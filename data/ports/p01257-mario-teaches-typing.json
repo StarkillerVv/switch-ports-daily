@@ -18,7 +18,7 @@
   "switch_release": "v4.4.5, 29 Dec 2026, Playable; the release ships MarioTypingNX-v4.4.5-Switch-Clean.zip",
   "first_release": "2026-12-29",
   "latest_release": "2026-12-29",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p01257",
     "repo": "Bonanno1234/Mario-Teaches-Typing-NX",

@@ -19,7 +19,7 @@
   "switch_release": "v1.0.4, 25 Dec 2026, Playable; release ships megabonk_nx-v1.0.4.zip, megabonk_nx.nro and shaders",
   "first_release": "2026-12-23",
   "latest_release": "2026-12-25",
-  "stars": 30,
+  "stars": 32,
   "port": {
     "pid": "p00973",
     "repo": "falk/openbonk-nx",

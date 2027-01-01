@@ -8,7 +8,7 @@
   "description": "Mass Effect Cinnamon, an optimized build of NebadasSwifty's masseffect-nx, the Xbox 360 Mass Effect static recompilation, tuned by jvankooo for 30 fps at stock clocks. It ships masseffect-nx.nro and an NSP forwarder, with its own web installer. The underlying port is the same one listed on the Mass Effect card; Cinnamon is its tuned variant, listed on its own card. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-cinnamon.webp",
   "added": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2026-10-25",
   "source_links": [
     "https://github.com/jvankooo/masseffect-cinnamon"
   ],
@@ -18,7 +18,7 @@
   "switch_release": "v1.0.0, 25 Oct 2026, Released, Installer",
   "first_release": "2026-10-25",
   "latest_release": "2026-10-25",
-  "stars": 10,
+  "stars": 11,
   "port": {
     "pid": "p00376",
     "repo": "jvankooo/masseffect-cinnamon",

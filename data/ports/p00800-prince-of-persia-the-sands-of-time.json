@@ -17,10 +17,10 @@
   "status_full": "Released",
   "status_note": "early",
   "method": "Static recompilation · rePOP",
-  "switch_release": "v1.2, 24 Dec 2026, release ships rePOP.nro",
+  "switch_release": "v2, 1 Jan 2027, release ships rePOP.nro",
   "first_release": "2026-12-02",
   "latest_release": "2027-01-01",
-  "stars": 12,
+  "stars": 13,
   "port": {
     "pid": "p00800",
     "repo": "barelyagamer/rePOP-Switch",

@@ -18,7 +18,7 @@
   "switch_release": "v1.1.0, 9 Dec 2026, source + installer release; you build the NRO from your own game",
   "first_release": "2026-11-17",
   "latest_release": "2026-12-09",
-  "stars": 2,
+  "stars": 3,
   "port": {
     "pid": "p01252",
     "repo": "IgnacioLeivaP/m09-nx",

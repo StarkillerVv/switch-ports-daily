@@ -5,19 +5,19 @@
   "console": "xbox360",
   "original": "Xbox 360, 2008",
   "genre": "RPG",
-  "description": "Early static recompilation of Lionhead's Fable II. The prerelease builds ship a Switch package (Fable2_switch). Own copy of the Xbox 360 game required.",
+  "description": "Early static recompilation of Lionhead's Fable II. v0.1.0 ships Fable2_switch_v0.1.0.zip. Per the port notes, menus and videos run up to 60 fps, quieter areas at 20 to 35 fps and open areas at 15 to 20 fps at stock handheld clocks, with crashes and glitches possible. Own copy of the Xbox 360 game required.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-fable-ii.webp",
   "added": "2026-12-11",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/Ad0ky/Fable-2-Recomp"
   ],
   "author": "Ad0ky (Fable-2-Recomp)",
   "status_full": "Early",
   "method": "Static recompilation",
-  "switch_release": "v0.0.3 pre-alpha, 27 Nov 2026",
+  "switch_release": "v0.1.0, 1 Jan 2027",
   "first_release": "2026-11-23",
-  "latest_release": "2026-11-27",
+  "latest_release": "2027-01-01",
   "stars": 14,
   "port": {
     "pid": "p00353",
@@ -25,14 +25,14 @@
     "url": "https://github.com/Ad0ky/Fable-2-Recomp",
     "host": "github",
     "author": "Ad0ky",
-    "version": "v0.0.3",
-    "released": "2026-11-27",
+    "version": "v0.1.0",
+    "released": "2027-01-01",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Prerelease v0.0.3 (27 Nov 2026) ships Fable2_switch; README says the prologue plays through to the end without crashing, at 30 FPS in menus and light areas and 14 to 21 FPS in busy areas at stock clocks."
+    "hub_note": "v0.1.0 plays with menus and videos up to 60 fps, quieter areas at 20 to 35 fps and open areas at 15 to 20 fps at stock handheld clocks, with crashes and glitches possible"
   },
   "placement": {
     "target_folder": "sdmc:/switch/fable2-nx",

@@ -6,7 +6,7 @@
   "original": "GameCube",
   "genre": "Adventure",
   "genre2": "Open World",
-  "description": "Decompiled code, native rendering [AR]. The newest release in the rashevskyv repo is v1.0.3-ua.1, 9 Dec 2026, a localised variant build, and it is the main port line.",
+  "description": "Decompiled code, native rendering [AR]. The newest release in the rashevskyv repo is v1.0.3-ua.2, 1 Jan 2027, a localised variant build, and it is the main port line.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-the-wind-waker.webp",
   "updated": "2027-01-01",
   "source_links": [
@@ -14,10 +14,10 @@
   ],
   "status_full": "Released",
   "method": "Decompilation",
-  "switch_release": "SwitchWaker v1.0.3-ua.1, 9 Dec 2026",
+  "switch_release": "SwitchWaker v1.0.3-ua.2, 1 Jan 2027",
   "first_release": "2026-12-06",
   "latest_release": "2027-01-01",
-  "stars": 4,
+  "stars": 5,
   "port": {
     "pid": "p00422",
     "repo": "rashevskyv/SwitchWaker",

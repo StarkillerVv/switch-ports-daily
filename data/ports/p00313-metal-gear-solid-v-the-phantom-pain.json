@@ -17,7 +17,7 @@
   "method": "Static recompilation",
   "switch_release": "No GitHub release, alpha, browser installer",
   "first_release": "2026-12-09",
-  "stars": 31,
+  "stars": 38,
   "port": {
     "pid": "p00313",
     "repo": "davidwstt/mgsv-recomp",
@@ -25,7 +25,7 @@
     "host": "github",
     "author": "davidwstt",
     "is_main": true,
-    "format": "build"
+    "format": "installer"
   },
   "files": {
     "files_status": "app",

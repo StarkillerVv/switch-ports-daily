@@ -16,7 +16,7 @@
   "status_full": "Playable",
   "method": "Native port",
   "switch_release": "Playable; the web installer builds the game from your own USA disc image (GQNE5D), no GitHub release",
-  "stars": 4,
+  "stars": 6,
   "port": {
     "pid": "p00389",
     "repo": "youlaX/mkdeception-nx",

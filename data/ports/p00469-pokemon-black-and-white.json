@@ -18,7 +18,7 @@
   "switch_release": "v0.3.0, 23 Dec 2026, Early",
   "first_release": "2026-12-06",
   "latest_release": "2027-01-01",
-  "stars": 228,
+  "stars": 255,
   "port": {
     "pid": "p00469",
     "repo": "Project-Holon/eidos",
@@ -31,7 +31,7 @@
   },
   "files": {
     "files_status": "app",
-    "hub_note": "Unassessed for Switch: eidos v0.3.0 ships a Switch build and calls the main story playable on other platforms, but its README says the Switch and Vita builds are tested in emulators only, with hardware verification still unchecked."
+    "hub_note": "Unassessed for Switch: eidos v0.3.1 ships a Switch build and calls the main story playable on other platforms, but its README says the Switch and Vita builds are tested in emulators only, with hardware verification still unchecked."
   },
   "placement": {
     "target_folder": "sdmc:/switch/eidos",

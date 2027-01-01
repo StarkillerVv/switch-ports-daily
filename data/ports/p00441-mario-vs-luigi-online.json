@@ -19,7 +19,7 @@
   "switch_release": "v1.0.0, 16 Dec 2026, Playable; release ships mvlo-nx-1.0.0.zip",
   "first_release": "2026-12-16",
   "latest_release": "2026-12-16",
-  "stars": 3,
+  "stars": 4,
   "port": {
     "pid": "p00441",
     "repo": "Jonathan8520/mvlo-nx",

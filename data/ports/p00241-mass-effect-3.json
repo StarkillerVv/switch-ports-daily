@@ -9,7 +9,7 @@
   "description": "A static recompilation of the Xbox 360 version via ReXGlue, with deko3d and Vulkan rendering, by the author of the Mass Effect 2 Lazarus port. It builds from your own Xbox 360 copy plus Title Update 6, with detailed build and install docs in the repo. No public build yet, and no game files are included. Found by the porter watch. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-3.webp",
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "source_links": [
     "https://github.com/VibePorter/Palaven"
   ],
@@ -18,7 +18,7 @@
   "method": "Static recompilation",
   "switch_release": "WIP, source-build only, no releases yet",
   "first_release": "2026-12-19",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p00241",
     "repo": "VibePorter/Palaven",

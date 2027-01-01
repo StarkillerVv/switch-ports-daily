@@ -17,6 +17,7 @@
   "method": "Classic-era port",
   "first_release": "2024-11-20",
   "latest_release": "2025-03-02",
+  "stars": 11,
   "port": {
     "pid": "p00977",
     "repo": "SwitchGDX/Mindustry-SwitchGDX",

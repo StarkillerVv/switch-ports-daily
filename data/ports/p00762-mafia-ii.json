@@ -9,7 +9,7 @@
   "description": "A static recompilation of the Xbox 360 Mafia II for Switch. Per its README it is tested to the beginning of chapter 3, with heavy stuttering after that from runtime shader compilation, performance described as bad, and a CPU overclock called obligatory. No game files are included; your own Xbox 360 copy is required. Repo starred. Update, 0.3.0 (30 Dec 2026): CPU and draw-reuse optimisation, with steadier 30 fps frame timing per the notes; still Early.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mafia-ii.webp",
   "added": "2026-12-26",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/recomp-nx/mf2_nx"
   ],

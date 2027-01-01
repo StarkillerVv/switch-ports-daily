@@ -19,7 +19,7 @@
   "switch_release": "1.0, 17 Mar 2018, Playable; the release ships Meritous_v1.0.zip",
   "first_release": "2018-03-17",
   "latest_release": "2018-03-17",
-  "stars": 6,
+  "stars": 7,
   "port": {
     "pid": "p00975",
     "repo": "Nop90-Switch/Meritous-Switch",
