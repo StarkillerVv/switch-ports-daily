@@ -3,7 +3,7 @@
  "generated": "2026-12-29",
  "cover_size": "300x450 WebP, resized down from the chosen source (never upscaled)",
  "selection": "Original cover art only, by ladder: original-600 (top-scored surviving 600x900 grid), same-art-600 (600x900 grid verified by image comparison against the reference original, the Steam library capsule for Steam games), close-alternate-600 (closest 600x900 grid to the original), original-native-size (the original at native size), no-SGDB (cover kept). Exclusions: nsfw, humor and epilepsy grids, and the blurred, white_logo and material styles. Note: the SteamGridDB API reports upvotes and downvotes as 0 for every grid through this connector, so top-scored ties are broken by PNG first, then lowest grid id.",
- "games": 1110,
+ "games": 1111,
  "covers": [
   {
    "game_id": "port-batman-arkham-origins",
@@ -22440,6 +22440,26 @@
    "cover_size": "300x450",
    "bytes": 21566,
    "sha256": "a7aaafeaad9655d768b6ee5b5d070803356623c0e9ac896d5f36f257a85838a8",
+   "dimensions": "300x450"
+  },
+  {
+   "game_id": "port-honkai-impact-3rd",
+   "title": "Honkai Impact 3rd",
+   "rung": "original-native-size",
+   "source": "steam-capsule",
+   "sgdb_game_id": 5252484,
+   "matched_name": "Honkai Impact 3rd",
+   "steam_appid": 1671200,
+   "grid_id": null,
+   "style": null,
+   "score": 0,
+   "grid_url": "https://cdn.akamai.steamstatic.com/steam/apps/1671200/library_600x900.jpg",
+   "art_diff": null,
+   "note": "Official Steam library capsule for app 1671200 used as the original cover art; the capsule served at 300x450, stored without upscaling",
+   "cover_file": "assets/covers/port-honkai-impact-3rd.webp",
+   "cover_size": "300x450",
+   "bytes": 36726,
+   "sha256": "cc77b02dc89aa90a237e55cd9116094373e616f5896ed07ac7b52ef039865b7f",
    "dimensions": "300x450"
   }
  ]
