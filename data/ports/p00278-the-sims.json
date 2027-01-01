@@ -33,5 +33,24 @@
     "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.3.5, Released"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/vitasim",
+    "required_files": [
+      "GameData",
+      "UIGraphics",
+      "SoundData",
+      "Music",
+      "UserData"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Reyanon/VitaSim-NX (README, Installation section)",
+      "scan_enrichment"
+    ]
   }
 }

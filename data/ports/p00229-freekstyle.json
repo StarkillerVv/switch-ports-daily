@@ -33,5 +33,24 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.0, Playable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/freekstyle",
+    "nro_name": "freekstyle.nro",
+    "required_files": [
+      "SLES_507.53",
+      "FREEKDAT.PS2",
+      "SXDATA",
+      "MODULES"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/AlexMonroy69/Freekstyle-NX (README, install steps and folder contents table)",
+      "scan_enrichment"
+    ]
   }
 }

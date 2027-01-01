@@ -34,5 +34,23 @@
     "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Full release 1.C3, Playable; the README reports real hardware play docked and handheld with saves working"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/esa-nx",
+    "nro_name": "esa-nx.nro",
+    "required_files": [
+      "Environmental Station Alpha.exe",
+      "Assets.dat",
+      "Data"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/760194962/EnvironmentalStationAlpha-NX (README, Install section)",
+      "scan_enrichment"
+    ]
   }
 }

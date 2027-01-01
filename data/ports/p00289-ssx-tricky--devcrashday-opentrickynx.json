@@ -28,5 +28,24 @@
     "version": "v0.1.1",
     "label": "Early",
     "released": "2026-10-22"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/opentricky",
+    "nro_name": "SSX Tricky.nro",
+    "required_files": [
+      "game/default.xbe"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "accepted_extensions": [
+      ".iso",
+      ".xiso"
+    ],
+    "notes": [
+      "Placement fields filled 2027-01-01 by scan enrichment (evidence: port_readme): placement.target_folder, placement.game_file_format, placement.nro_name, placement.required_files, placement.accepted_extensions. Existing authored values were not changed."
+    ],
+    "evidence_sources": [
+      "https://github.com/DevCrashDay/OpenTrickyNX (README, install steps after the build)",
+      "scan_enrichment"
+    ]
   }
 }

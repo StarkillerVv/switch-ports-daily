@@ -26,5 +26,24 @@
     "author": "xflipperkast",
     "version": "v1.2.2",
     "released": "2026-12-02"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pvz2_rf_nx",
+    "nro_name": "pvz2_rf_nx.nro",
+    "required_files": [
+      "pvz2ref.apk"
+    ],
+    "game_file_format": "single_named_file",
+    "accepted_extensions": [
+      ".apk"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/xflipperkast/PVZ2RF_NX (README, Running section)",
+      "scan_enrichment"
+    ]
   }
 }

@@ -33,5 +33,23 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "runs at full speed with sound and saves on a V1 Switch"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/cv64recomp",
+    "nro_name": "cv64recomp.nro",
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".z64",
+      ".n64",
+      ".v64"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/FurryLilManChild/cv64-nx (README, Install on the Switch section)",
+      "scan_enrichment"
+    ]
   }
 }

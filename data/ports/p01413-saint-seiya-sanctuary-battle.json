@@ -30,5 +30,22 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Build it yourself only, no release; the README says linking the final NRO from this repo alone is untested"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/saintseiya",
+    "nro_name": "saintseiya.nro",
+    "required_files": [
+      "EBOOT.elf",
+      "jogo/PS3_GAME"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/jcdark/Saint-Seiya-PS3Recomp-BLUS31004 (README, Build for Nintendo Switch section, step 4 Prepare the SD card)",
+      "scan_enrichment"
+    ]
   }
 }

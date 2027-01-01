@@ -33,5 +33,22 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "races run at 60 FPS and the game is likely completable"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/rrj",
+    "nro_name": "rrj.nro",
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".bin",
+      ".cue"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp (README, Nintendo Switch section)",
+      "scan_enrichment"
+    ]
   }
 }

@@ -33,5 +33,26 @@
     "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Playable Early loader: v0.4.0 (15 Dec 2026) adds deko3d graphics, in-game settings, achievements and save states, and the release notes report the port has passed 2,000 downloads."
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/NFSMostWanted2012",
+    "nro_name": "NFSMostWanted2012.nro",
+    "required_files": [
+      "game/main.1003128.com.ea.games.nfs13_row.obb"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "accepted_extensions": [
+      ".apk",
+      ".obb",
+      ".xapk"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-01 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch (README, install steps and folder layout)",
+      "scan_enrichment"
+    ]
   }
 }
