@@ -25,14 +25,14 @@
     "url": "https://github.com/NaGaa95/vcmi_nx",
     "host": "github",
     "author": "NaGaa95",
-    "version": "v1.8.0",
+    "version": "v1.8.0 R2",
     "released": "2026-07-06",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.8.0, Released"
+    "hub_note": "Full release v1.8.0 R2, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/vcmi_nx",

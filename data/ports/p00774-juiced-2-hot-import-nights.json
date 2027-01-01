@@ -18,7 +18,7 @@
   "switch_release": "v1.0.0, 27 Dec 2026, Playable; the release carries juiced2-nx.nro, and the shader file is generated from your own disc by the companion installer",
   "first_release": "2026-12-27",
   "latest_release": "2026-12-27",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p00774",
     "repo": "EN07Z/juiced2-nx",

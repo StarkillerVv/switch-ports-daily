@@ -8,16 +8,16 @@
   "description": "The Jak X entry in the Jak Project Switch / OpenGOAL adaptation, with a deko3d build: the v1.0.1-JakX release (27 Dec 2026) ships jakx.nro alongside the project extractor packages, after a v1.0.0-JakX release the same day. Your own PS2 copy is required. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-jak-x-combat-racing.webp",
   "added": "2026-12-28",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source_links": [
     "https://github.com/fildicio/jak-project-nx"
   ],
   "author": "fildicio (jak-project-nx)",
   "status_full": "Playable",
   "method": "Recompilation / adaptation",
-  "switch_release": "v1.3.1, 29 Dec 2026, Playable; the release ships jakx.nro",
+  "switch_release": "v1.3.1, 30 Dec 2026, Playable; the release ships jakx.nro",
   "first_release": "2026-12-26",
-  "latest_release": "2026-12-29",
+  "latest_release": "2026-12-30",
   "stars": 43,
   "port": {
     "pid": "p00713",
@@ -26,7 +26,7 @@
     "host": "github",
     "author": "fildicio",
     "version": "v1.3.1",
-    "released": "2026-12-29",
+    "released": "2026-12-30",
     "is_main": true,
     "asset_hint": "jakx.nro"
   },

@@ -7,7 +7,7 @@
   "genre": "RPG",
   "genre2": "Action",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kingdom-hearts-chain-of-memories.webp",
-  "updated": "2026-12-15",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/MatyMeatBoy/ReKHCoM"
   ],
@@ -16,7 +16,7 @@
   "switch_release": "Switch beta since v1.9.14, 21 Oct 2026; latest Switch build in v3.0.0, 15 Dec 2026, ships ReKHCoM-v3.0.0-switch-beta.nro",
   "first_release": "2026-10-20",
   "latest_release": "2026-12-15",
-  "stars": 103,
+  "stars": 105,
   "port": {
     "pid": "p00749",
     "repo": "MatyMeatBoy/ReKHCoM",

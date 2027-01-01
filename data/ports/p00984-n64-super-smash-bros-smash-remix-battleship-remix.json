@@ -6,7 +6,7 @@
   "original": "N64 fan expansion (Smash Remix 2.0.1)",
   "genre": "Fighting",
   "multiplayer": "local",
-  "description": "a separate entry from the BattleShipNX port of the original game above · needs your own US Super Smash Bros. 64 ROM and the Smash Remix patch (desktop build generates the .o2r). Updated to v2.0.1-port.16, major fixes including backdrop-only matches, Charge Smashes, combo meter and about 150 parity fixes. GitHub scrub find, in none of the master catalogues Update, v2.0.1-port.20 (30 Dec 2026): settings persistence and Special Zoom crash fixes, then movable touch controls on Android.",
+  "description": "a separate entry from the BattleShipNX port of the original game above · needs your own US Super Smash Bros. 64 ROM and the Smash Remix patch (desktop build generates the .o2r). Updated to v2.0.1-port.16, major fixes including backdrop-only matches, Charge Smashes, combo meter and about 150 parity fixes. GitHub scrub find, in none of the master catalogues Update, v2.0.1-port.21 (31 Dec 2026): settings persistence and Special Zoom crash fixes, then movable touch controls on Android.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-n64-super-smash-bros-smash-remix-battleship-remix.webp",
   "added": "2026-11-15",
   "updated": "2026-12-31",
@@ -16,10 +16,10 @@
   "author": "lucasliet",
   "status_full": "Released",
   "method": "Decomp port built on the BattleShip port",
-  "switch_release": "v2.0.1-port.20, 30 Dec 2026, Playable",
+  "switch_release": "v2.0.1-port.21, 31 Dec 2026, Playable",
   "first_release": "2026-11-06",
-  "latest_release": "2026-12-30",
-  "stars": 35,
+  "latest_release": "2026-12-31",
+  "stars": 37,
   "port": {
     "pid": "p00984",
     "repo": "lucasliet/BattleShip-remix",
@@ -33,7 +33,7 @@
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v2.0.1-port.18, Released"
+    "hub_note": "Full release v2.0.1-port.21, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/BattleShip-remix",

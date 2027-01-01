@@ -19,7 +19,7 @@
   "switch_release": "v1.1.0, 22 Dec 2026, full release; the release ships h2nx-setup.exe, an installer",
   "first_release": "2026-12-12",
   "latest_release": "2026-12-22",
-  "stars": 25,
+  "stars": 29,
   "port": {
     "pid": "p00361",
     "repo": "dukeflywalker/h2nx",

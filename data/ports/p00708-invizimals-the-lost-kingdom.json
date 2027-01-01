@@ -19,7 +19,7 @@
   "switch_release": "v1.0.1, 27 Dec 2026, Playable, Build it yourself; the releases carry no files, you build the program from your own European disc (BLES00000) and PS3 firmware files",
   "first_release": "2026-12-27",
   "latest_release": "2026-12-27",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p00708",
     "repo": "WarriorCrystal/InvizimalsTLKNX",

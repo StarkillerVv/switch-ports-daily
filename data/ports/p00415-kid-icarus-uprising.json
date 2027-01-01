@@ -8,7 +8,7 @@
   "description": "Self-bootstrapping AOT recompilation, the NRO compiles your own decrypted US 3DS ROM (CTR-P-AKDE) on the console. Updated to v0.4.3 on 24 Dec 2026; the repo was renamed from UprisingNX to UprisingRecompiled (same project).",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kid-icarus-uprising.webp",
   "added": "2026-11-26",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/Angle-Brackets/UprisingRecompiled"
   ],
@@ -18,7 +18,7 @@
   "switch_release": "v0.4.3, 24 Dec 2026, release ships UprisingNX-v0.4.3-switch.zip and uprising_nx.nro",
   "first_release": "2026-11-24",
   "latest_release": "2026-12-24",
-  "stars": 194,
+  "stars": 201,
   "port": {
     "pid": "p00415",
     "repo": "Angle-Brackets/UprisingRecompiled",

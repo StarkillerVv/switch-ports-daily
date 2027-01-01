@@ -24,7 +24,7 @@
   "switch_release": "v1.0.4, 16 Oct 2026, full release ships gta3.nro",
   "first_release": "2026-08-22",
   "latest_release": "2026-12-31",
-  "stars": 16,
+  "stars": 21,
   "port": {
     "pid": "p00552",
     "repo": "mariob0y/gta3-nx",

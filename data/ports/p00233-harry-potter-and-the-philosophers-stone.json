@@ -19,7 +19,7 @@
   "switch_release": "v1.0.2, 25 Dec 2026, Playable; the release ships a prebuilt Flipendo-Switch.nro, you add your own PC game folder",
   "first_release": "2026-12-24",
   "latest_release": "2026-12-25",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p00233",
     "repo": "cyberpunkych/hp1-nx",

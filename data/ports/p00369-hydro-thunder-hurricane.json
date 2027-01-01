@@ -8,7 +8,7 @@
   "description": "Static recompilation of the Xbox 360 version (ReXGlue, deko3d renderer). The author does not distribute a compiled NRO, since it would contain game code; you build it yourself from your own Xbox 360 copy via Docker. The README reports menus and Lake Powell races playing on a Switch Lite on real hardware, locked at 30 fps in Quality mode at 720p.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-hydro-thunder-hurricane.webp",
   "added": "2026-12-16",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source_links": [
     "https://github.com/falk/hydro-thunder-nx"
   ],

@@ -17,7 +17,7 @@
   "status_full": "Early",
   "method": "Static recompilation",
   "switch_release": "No GitHub releases yet, 25 Dec 2026, Early, Build it yourself; you build the NRO from your own PS2 disc",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p00706",
     "repo": "thcolin/ico-nx",

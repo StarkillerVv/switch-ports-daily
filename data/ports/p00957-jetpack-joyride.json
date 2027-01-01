@@ -13,9 +13,10 @@
   ],
   "status_full": "Released",
   "method": "Android loader",
+  "switch_release": "1.0.2, 3 Nov 2026",
   "first_release": "2026-08-06",
   "latest_release": "2026-11-03",
-  "stars": 14,
+  "stars": 15,
   "port": {
     "pid": "p00957",
     "repo": "NaGaa95/jetpackjoyride_nx",

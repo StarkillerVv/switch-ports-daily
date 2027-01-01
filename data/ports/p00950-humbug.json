@@ -8,7 +8,7 @@
   "description": "Switch wrapper for the sliding puzzle game Humbug. Own copy of the Android game required.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-humbug.webp",
   "added": "2026-12-11",
-  "updated": "2026-11-06",
+  "updated": "2026-12-25",
   "source_links": [
     "https://github.com/Zumoly/Humbug-NX"
   ],

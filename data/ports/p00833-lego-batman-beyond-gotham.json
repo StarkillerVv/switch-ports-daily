@@ -17,7 +17,7 @@
   "method": "Static recompilation",
   "first_release": "2026-07-01",
   "latest_release": "2026-12-25",
-  "stars": 24,
+  "stars": 23,
   "port": {
     "pid": "p00833",
     "repo": "16bryxn/legobatman3-nx",

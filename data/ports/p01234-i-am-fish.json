@@ -8,7 +8,7 @@
   "description": "Porting and recompilation project for the Unity physics adventure I Am Fish, targeting Android first and Nintendo Switch (.nro, devkitA64 / libnx); the repo carries a switch/ directory and a Docker Switch toolchain validated with a headless Ryujinx harness. No produced NRO is published yet. You supply your own game files.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-i-am-fish.webp",
   "added": "2026-12-14",
-  "updated": "2026-12-15",
+  "updated": "2026-12-31",
   "source_links": [
     "https://github.com/samuelcaldas/iamfish-recomp"
   ],

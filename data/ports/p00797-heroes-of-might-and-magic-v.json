@@ -10,7 +10,7 @@
   "description": "Based on the pc_decomp_homm5 decompilation: the x86 code is recompiled to ARM with OpenGL ES rendering. You supply your own HoMM V 1.6 game files.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-heroes-of-might-and-magic-v.webp",
   "added": "2026-12-05",
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "source_links": [
     "https://github.com/davidka2261-ai/heroes5-switch"
   ],

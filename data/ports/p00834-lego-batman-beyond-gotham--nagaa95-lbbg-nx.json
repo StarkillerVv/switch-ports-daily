@@ -16,7 +16,7 @@
   "method": "Static recompilation",
   "first_release": "2026-07-01",
   "latest_release": "2026-12-25",
-  "stars": 24,
+  "stars": 23,
   "port": {
     "pid": "p00834",
     "repo": "NaGaa95/lbbg_nx",

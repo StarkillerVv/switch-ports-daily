@@ -9,7 +9,7 @@
   "description": "Clean-room port of the Xbox party fighter, x86 to ARM64 JIT with an OpenGL NV2A renderer. Runs at 35–40 FPS handheld at stock clocks, 55–60 FPS overclocked, with 4-player local multiplayer. Needs your own Xbox disc (Title ID 4D530031).",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-kung-fu-chaos.webp",
   "added": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "source_links": [
     "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort"
   ],

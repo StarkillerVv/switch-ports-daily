@@ -22,7 +22,7 @@
   "switch_release": "v0.4.2, 3 Dec 2026",
   "first_release": "2026-11-16",
   "latest_release": "2026-12-03",
-  "stars": 58,
+  "stars": 60,
   "port": {
     "pid": "p00524",
     "repo": "schuler-ph/nsmbw-switch",

@@ -17,7 +17,7 @@
   "method": "Static recompilation",
   "first_release": "2026-11-16",
   "latest_release": "2026-12-10",
-  "stars": 43,
+  "stars": 44,
   "port": {
     "pid": "p00841",
     "repo": "NaGaa95/lswtcs_nx",

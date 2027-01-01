@@ -18,7 +18,7 @@
   "switch_release": "v1.0.0, 24 Dec 2026, Playable, Installer; the player packages carry kirigiriso.nro",
   "first_release": "2026-12-24",
   "latest_release": "2026-12-24",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p01246",
     "repo": "Vencedo666/kirigiriso-sw",

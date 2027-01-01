@@ -8,7 +8,7 @@
   "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). A web installer builds the package from your own Xbox 360 disc. Per its README it runs at 720p handheld / 1080p docked with SMAA.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-import-tuner-challenge.webp",
   "added": "2026-11-29",
-  "updated": "2026-12-09",
+  "updated": "2026-12-26",
   "source_links": [
     "https://github.com/EN07Z/itc-nx"
   ],
@@ -18,7 +18,7 @@
   "switch_release": "v1.0.0, 9 Dec 2026, release ships itc-nx.nro",
   "first_release": "2026-11-29",
   "latest_release": "2026-12-09",
-  "stars": 9,
+  "stars": 10,
   "port": {
     "pid": "p00798",
     "repo": "EN07Z/itc-nx",

@@ -18,7 +18,7 @@
   "switch_release": "1.C3, 31 Dec 2026, Playable; the release ships esa-nx.nro, your own Steam copy is required",
   "first_release": "2026-12-31",
   "latest_release": "2026-12-31",
-  "stars": 0,
+  "stars": 1,
   "port": {
     "pid": "p01414",
     "repo": "760194962/EnvironmentalStationAlpha-NX",

@@ -17,7 +17,7 @@
   "status_full": "WIP",
   "method": "Static recompilation",
   "switch_release": "No releases yet, WIP, Build it yourself; own switch-nx branch with build instructions",
-  "stars": 1,
+  "stars": 3,
   "port": {
     "pid": "p00707",
     "repo": "4evry1/infamous2-port-NX",

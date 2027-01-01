@@ -17,7 +17,7 @@
   "status_full": "WIP",
   "method": "Static recompilation",
   "switch_release": "WIP, Build it yourself; no releases yet, the repo carries a full Switch build section (devkitPro, deko3d) and its runtime sources compile clean, but the author says linking the final NRO from this repo alone has not been tested",
-  "stars": 0,
+  "stars": 1,
   "port": {
     "pid": "p01413",
     "repo": "jcdark/Saint-Seiya-PS3Recomp-BLUS31004",

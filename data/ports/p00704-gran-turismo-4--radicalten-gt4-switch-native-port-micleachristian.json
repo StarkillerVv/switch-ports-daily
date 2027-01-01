@@ -20,7 +20,7 @@
   "switch_release": "switch-v1.1, 11 Dec 2026, release ships gt4r-switch-1.1.zip and gt4r.nro",
   "first_release": "2026-12-10",
   "latest_release": "2026-12-13",
-  "stars": 59,
+  "stars": 63,
   "port": {
     "pid": "p00704",
     "repo": "radicalten/gt4-switch-native-port-MicleaChristian",

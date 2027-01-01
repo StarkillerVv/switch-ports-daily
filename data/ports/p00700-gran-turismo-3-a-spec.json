@@ -19,7 +19,7 @@
   "switch_release": "v0.6.1-deko, 16 Dec 2026, Early; the release ships gt3r.nro",
   "first_release": "2026-11-08",
   "latest_release": "2026-12-16",
-  "stars": 43,
+  "stars": 44,
   "port": {
     "pid": "p00700",
     "repo": "tomplayer07/GT3-revisited-switch",

@@ -14,7 +14,7 @@
   "author": "teclilla18 (sonic-riders-recomp · RidersRebuilt)",
   "status_full": "Early",
   "method": "Recompilation",
-  "switch_release": "RidersRebuilt v0.16.7, 29 Dec 2026, release ships SonicRiders-Switch-Setup-v0.16.7.zip",
+  "switch_release": "RidersRebuilt v0.16.10, 31 Dec 2026, release ships SonicRiders-Switch-Setup-v0.16.10.zip",
   "first_release": "2026-11-12",
   "latest_release": "2026-12-31",
   "stars": 131,
@@ -24,7 +24,7 @@
     "url": "https://github.com/teclilla18/sonic-riders-recomp",
     "host": "github",
     "author": "teclilla18",
-    "version": "v0.16.9",
+    "version": "v0.16.10",
     "released": "2026-12-31",
     "is_main": true,
     "format": "installer"

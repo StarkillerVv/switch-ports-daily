@@ -18,7 +18,7 @@
   "switch_release": "v0.133.2960bb5, 25 Dec 2026, release ships the Switch zip",
   "first_release": "2026-10-23",
   "latest_release": "2026-12-25",
-  "stars": 25,
+  "stars": 27,
   "port": {
     "pid": "p00604",
     "repo": "rashevskyv/guardian-heroes-recomp-public",

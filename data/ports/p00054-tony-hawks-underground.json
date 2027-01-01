@@ -19,7 +19,7 @@
   "switch_release": "v1.0.0, 29 Dec 2026, Playable; the release ships thug-nx.nro, your own US GameCube ISO or RVZ goes beside it in /switch/thug-nx",
   "first_release": "2026-12-29",
   "latest_release": "2026-12-29",
-  "stars": 1,
+  "stars": 3,
   "port": {
     "pid": "p00054",
     "repo": "seaman-271/THUG-NX",

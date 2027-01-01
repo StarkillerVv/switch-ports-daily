@@ -18,6 +18,7 @@
   "method": "Source port · Xash3D",
   "switch_release": "2019–2026",
   "first_release": "2018-09-19",
+  "stars": 15,
   "port": {
     "pid": "p01213",
     "repo": "fgsfdsfgs/xash3d-fwgs",

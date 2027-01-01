@@ -16,7 +16,7 @@
   "author": "hardran3 (gunstarsNX)",
   "status_full": "Early",
   "method": "Source port",
-  "switch_release": "ws-beta, 30 Dec 2026, Early; the prerelease ships gunstarsNX-switch.zip, your own ROM is required",
+  "switch_release": "ws-beta-2, 31 Dec 2026, Early; the prerelease ships gunstarsNX-switch.zip, your own ROM is required",
   "first_release": "2026-12-30",
   "latest_release": "2026-12-31",
   "stars": 3,
@@ -31,6 +31,7 @@
   },
   "files": {
     "files_status": "own",
-    "hub_note": "Prerelease ws-beta ships gunstarsNX-switch.zip; the README reports boot, menu and gameplay on a real console at 60 fps with scalers, own ROM required"
+    "hub_worthy": "worthy",
+    "hub_note": "Prerelease ws-beta-2 ships gunstarsNX-switch.zip; the README reports boot, menu and gameplay on a real console at 60 fps with scalers, own ROM required"
   }
 }

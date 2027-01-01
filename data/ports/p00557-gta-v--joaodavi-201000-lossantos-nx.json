@@ -20,7 +20,7 @@
   "switch_release": "v0.4.0, 30 Dec 2026, source-only release, no NRO shipped; WIP, source-build only (Xbox 360 TU27 recomp)",
   "first_release": "2026-12-10",
   "latest_release": "2026-12-30",
-  "stars": 174,
+  "stars": 188,
   "port": {
     "pid": "p00557",
     "repo": "JoaoDavi-201000/lossantos-nx",

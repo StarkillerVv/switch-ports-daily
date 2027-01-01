@@ -18,7 +18,7 @@
   "method": "PC port",
   "switch_release": "v1.1.16, 31 Dec 2026",
   "first_release": "2026-12-25",
-  "latest_release": "2026-12-25",
+  "latest_release": "2026-12-31",
   "port": {
     "pid": "p01417",
     "url": "https://gitlab.com/alexyt2021es/l4d2-nx",

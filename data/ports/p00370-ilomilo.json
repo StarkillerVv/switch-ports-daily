@@ -19,7 +19,7 @@
   "switch_release": "v1.0.0, 26 Nov 2026, release ships ilomilo-nx.nro",
   "first_release": "2026-11-26",
   "latest_release": "2026-11-26",
-  "stars": 3,
+  "stars": 4,
   "port": {
     "pid": "p00370",
     "repo": "ChanseyIsTheBest/ilomilo-nx",

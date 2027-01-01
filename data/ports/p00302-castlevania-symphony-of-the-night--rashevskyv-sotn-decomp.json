@@ -19,14 +19,14 @@
   "switch_release": "v1.0.4, 3 Dec 2026",
   "first_release": "2026-06-28",
   "latest_release": "2026-12-03",
-  "stars": 50,
+  "stars": 53,
   "port": {
     "pid": "p00302",
     "repo": "rashevskyv/sotn-decomp",
     "url": "https://github.com/rashevskyv/sotn-decomp",
     "host": "github",
     "author": "rashevskyv",
-    "version": "v0.8.334",
+    "version": "v0.8.335",
     "label": "Early",
     "released": "2026-12-31",
     "asset_hint": "sotn.nro"

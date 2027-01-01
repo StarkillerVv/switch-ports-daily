@@ -16,7 +16,7 @@
   "author": "lsyymmilo (Handkerchief2000-NX)",
   "status_full": "Released",
   "method": "Static recompilation",
-  "switch_release": "v2.0, 24 Nov 2026, release provides an install package",
+  "switch_release": "v2.0, 24 Nov 2026, the v2.0 release carries no assets, you build it from source",
   "first_release": "2026-11-24",
   "latest_release": "2026-11-24",
   "stars": 4,

@@ -20,7 +20,7 @@
   "switch_release": "1.02, 23 May 2021, Playable; the release ships jumpnbump_1.02_switch.zip with jumpnbump.nro",
   "first_release": "2021-05-23",
   "latest_release": "2021-05-23",
-  "stars": 11,
+  "stars": 12,
   "port": {
     "pid": "p00960",
     "repo": "rsn8887/jumpnbump",

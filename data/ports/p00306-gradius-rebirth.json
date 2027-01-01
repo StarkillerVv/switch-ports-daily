@@ -8,7 +8,7 @@
   "description": "Static recompilation (“ReBirthNX”) to a native Switch .nro. Needs your own WAD.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-gradius-rebirth.webp",
   "added": "2026-12-08",
-  "updated": "2026-12-16",
+  "updated": "2026-12-27",
   "source_links": [
     "https://github.com/sodasoba1/gradius-rebirth-recomp"
   ],
