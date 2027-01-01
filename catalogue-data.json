@@ -3,12 +3,12 @@
     "project": "Switch Ports Daily",
     "file": "Clean data export of the Switch Ports Daily catalogue: every unofficial Switch 1 game port in the catalogue, plus the Mods and Tools list.",
     "generated": "2026-12-31",
-    "generated_at": "2026-12-31T23:15:15+00:00",
-    "page_sha256": "ce5b7cb99397b0e493272354eaf67afbdb65b7df4150ffb687fed3e6730c28aa",
+    "generated_at": "2027-01-01T01:17:09+00:00",
+    "page_sha256": "a8976cf3223faf803218b57903e321eb78ba26594db5296e5da6ff95be4fcb6f",
     "schema_version": 1,
     "source": "catalogue.html in this repository (the published catalogue page)",
     "counts": {
-      "games": 1103,
+      "games": 1105,
       "mods_and_tools": 86
     }
   },
@@ -20921,7 +20921,7 @@
       "genre": "Platformer",
       "genre2": null,
       "multiplayer": null,
-      "stars": 32,
+      "stars": 30,
       "added": null,
       "first_release": "2026-07-19",
       "latest_release": "2026-09-02",
@@ -20932,7 +20932,7 @@
       "description": "earlier build explicitly WIP",
       "source_links": [
         "https://github.com/delsonazevedo/Super-Mario-World-Remastered-Plus-Switch",
-        "https://github.com/Wiredlainn-afk/wide-snes-NX"
+        "https://gitlab.com/wiredlainn/wide-snes-NX"
       ],
       "ports": [
         {
@@ -20963,21 +20963,21 @@
         },
         {
           "pid": "p00507",
-          "repo": "Wiredlainn-afk/wide-snes-NX",
-          "version": "0.1.0",
-          "label": "Early",
+          "repo": null,
+          "version": "v1.0.4",
+          "label": null,
           "is_main": false,
-          "url": "https://github.com/Wiredlainn-afk/wide-snes-NX",
-          "host": "github",
+          "url": "https://gitlab.com/wiredlainn/wide-snes-NX",
+          "host": "gitlab",
           "author": "Wiredlainn-afk",
-          "released": "2026-10-30",
+          "released": "2026-12-05",
           "asset_hint": null,
           "format": null
         }
       ],
       "status_full": "Early",
       "hub_worthy": "worthy",
-      "hub_note": "Playable: Remastered Plus Switch v1.0.2 ships smwr.nro with a fix for the crash after beating the game, and wide-snes-NX 0.1.0 states it is playable with Switch screenshots.",
+      "hub_note": "Playable: Remastered Plus Switch v1.0.2 ships smwr.nro with a fix for the crash after beating the game, and wide-snes-NX v1.0.4 on GitLab is a further Playable port with Switch screenshots.",
       "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-super-mario-world.webp",
       "format": null,
       "version": "v0.1",
@@ -34017,6 +34017,55 @@
       "files_route_note": "Downloadable record already exists (archive.org:  / Original Disks/Half-Life 2 Disk 1.ISO)."
     },
     {
+      "id": "port-left-4-dead-2",
+      "title": "Left 4 Dead 2",
+      "group": "Valve",
+      "console": "pc",
+      "status": "released",
+      "status_label": "Released",
+      "status_note": null,
+      "method": "PC port",
+      "playable": true,
+      "genre": "Shooter",
+      "genre2": null,
+      "multiplayer": null,
+      "stars": null,
+      "added": "2026-12-31",
+      "first_release": "2026-12-25",
+      "latest_release": "2026-12-25",
+      "updated": "2026-12-31",
+      "original": "PC, 2009",
+      "author": "alexyt2021es",
+      "switch_release": "v1.1.16, 31 Dec 2026",
+      "description": "A ground-up engine rewrite in Rust that runs Left 4 Dead 2 on Switch from your own Steam PC copy of the game: all 14 campaigns (57 maps) with Campaign, Realism, Last Man, Survival, Scavenge, Versus and mutation modes, online and same-network co-op for up to four players (eight in Versus), split-screen and .vpk cosmetic mods, drawn on the GPU (deko3d) at up to 60 FPS. No game files or Valve code are included. Install runs through the port's own tools: a web page that prepares the files from your Steam folder in your browser (the menu and intro videos stay still on that route), or the Windows installer l4d2-nx-instalador.exe, which also converts the videos; later updates ship as an .nro zip for the SD root. First release v1.0 on 25 Dec 2026, updated daily since; the project lives on GitLab.",
+      "source_links": [
+        "https://gitlab.com/alexyt2021es/l4d2-nx"
+      ],
+      "ports": [
+        {
+          "pid": "p01417",
+          "repo": null,
+          "version": "v1.1.16",
+          "label": "Released",
+          "is_main": true,
+          "url": "https://gitlab.com/alexyt2021es/l4d2-nx",
+          "host": "gitlab",
+          "author": null,
+          "released": "2026-12-31",
+          "asset_hint": null,
+          "format": null
+        }
+      ],
+      "status_full": "Released",
+      "hub_worthy": "worthy",
+      "hub_note": "Playable: v1.1.16 full release; the README documents all 14 campaigns and every mode running at up to 60 FPS",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-left-4-dead-2.webp",
+      "format": null,
+      "version": "v1.1.16",
+      "files_status": null,
+      "files_route_note": null
+    },
+    {
       "id": "port-team-fortress-2-reclassic-source",
       "title": "Team Fortress 2 (ReClassic / Source)",
       "group": "Valve",
@@ -40249,6 +40298,55 @@
       "version": null,
       "files_status": "app",
       "files_route_note": "Phase 1 carryover: grey zone (Early port, not mapped). Checked this run: liero.be returns 200; Liero has been freeware from its author for decades and no store copy exists. hub_worthy is unassessed, flagged pending the owner's boundary call."
+    },
+    {
+      "id": "port-living-with-sister-monochrome-fantasy",
+      "title": "Living With Sister: Monochrome Fantasy",
+      "group": "Indie / Self-published",
+      "console": "pc",
+      "status": "early",
+      "status_label": "Early",
+      "status_note": null,
+      "method": "Source port",
+      "playable": false,
+      "genre": "Simulation",
+      "genre2": "RPG",
+      "multiplayer": null,
+      "stars": null,
+      "added": "2026-12-31",
+      "first_release": "2026-12-31",
+      "latest_release": "2026-12-31",
+      "updated": "2026-12-31",
+      "original": "PC, 2023",
+      "author": "adou-nx",
+      "switch_release": "v0.1.0, 31 Dec 2026",
+      "description": "A native C++23 runtime port of Inusuku's WOLF RPG life sim, built directly on libnx with deko3d rendering and hardware audio mixing: a full WOLF RPG 3.191 runtime (event VM, layered picture effects, DXA archive mounting) running the game's 1024x576 canvas at 60 FPS, with touch and controller input fused into one cursor. Engine only, no game data: copy the .wolf archives from your own legally bought Steam copy of the game (the port targets the Steam release with the official Simplified Chinese v5 patch) into sdmc:/switch/ImoutoFantasy/data/ next to the NRO, and launch through the homebrew menu with title override for full memory. First release v0.1.0 on 31 Dec 2026; the project lives on GitLab.",
+      "source_links": [
+        "https://gitlab.com/adou-nx/ImoutoFantasy-NX"
+      ],
+      "ports": [
+        {
+          "pid": "p01418",
+          "repo": null,
+          "version": "v0.1.0",
+          "label": "Early",
+          "is_main": true,
+          "url": "https://gitlab.com/adou-nx/ImoutoFantasy-NX",
+          "host": "gitlab",
+          "author": null,
+          "released": "2026-12-31",
+          "asset_hint": null,
+          "format": null
+        }
+      ],
+      "status_full": "Early",
+      "hub_worthy": "unassessed",
+      "hub_note": "Early v0.1.0 release ships an NRO and the README documents the full game running; no independent playability evidence yet",
+      "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-living-with-sister-monochrome-fantasy.webp",
+      "format": null,
+      "version": "v0.1.0",
+      "files_status": null,
+      "files_route_note": null
     },
     {
       "id": "port-lost-life",

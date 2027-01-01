@@ -1,5 +1,5 @@
 {
- "next": 1417,
+ "next": 1419,
  "ports": {
   "p00001": {
    "card": "port-the-amazing-spider-man",
@@ -3549,10 +3549,10 @@
   },
   "p00507": {
    "card": "port-super-mario-world",
-   "repo": "Wiredlainn-afk/wide-snes-NX",
-   "url": "https://github.com/Wiredlainn-afk/wide-snes-NX",
-   "last_seen": "2026-12-31",
-   "author": "Wiredlainn-afk"
+   "repo": null,
+   "url": "https://gitlab.com/wiredlainn/wide-snes-NX",
+   "author": "Wiredlainn-afk",
+   "last_seen": "2026-12-31"
   },
   "p00508": {
    "card": "port-super-metroid",
@@ -9923,6 +9923,20 @@
    "repo": null,
    "url": "https://gitlab.com/adou-nx/WinterMemories-NX",
    "author": "adou-nx",
+   "last_seen": "2026-12-31"
+  },
+  "p01417": {
+   "card": "port-left-4-dead-2",
+   "repo": null,
+   "url": "https://gitlab.com/alexyt2021es/l4d2-nx",
+   "author": null,
+   "last_seen": "2026-12-31"
+  },
+  "p01418": {
+   "card": "port-living-with-sister-monochrome-fantasy",
+   "repo": null,
+   "url": "https://gitlab.com/adou-nx/ImoutoFantasy-NX",
+   "author": null,
    "last_seen": "2026-12-31"
   }
  },

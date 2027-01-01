@@ -3,7 +3,7 @@
  "generated": "2026-12-29",
  "cover_size": "300x450 WebP, resized down from the chosen source (never upscaled)",
  "selection": "Original cover art only, by ladder: original-600 (top-scored surviving 600x900 grid), same-art-600 (600x900 grid verified by image comparison against the reference original, the Steam library capsule for Steam games), close-alternate-600 (closest 600x900 grid to the original), original-native-size (the original at native size), no-SGDB (cover kept). Exclusions: nsfw, humor and epilepsy grids, and the blurred, white_logo and material styles. Note: the SteamGridDB API reports upvotes and downvotes as 0 for every grid through this connector, so top-scored ties are broken by PNG first, then lowest grid id.",
- "games": 1103,
+ "games": 1105,
  "covers": [
   {
    "game_id": "port-batman-arkham-origins",
@@ -22300,6 +22300,46 @@
    "cover_size": "300x450",
    "bytes": 17432,
    "sha256": "211386b0d67684a62d6f21a440ee552e311e788442328bd8924e96003ddb5c64",
+   "dimensions": "300x450"
+  },
+  {
+   "game_id": "port-left-4-dead-2",
+   "title": "Left 4 Dead 2",
+   "rung": "original-600",
+   "source": "steam-capsule",
+   "sgdb_game_id": 14988,
+   "matched_name": "Left 4 Dead 2",
+   "steam_appid": 550,
+   "grid_id": null,
+   "style": null,
+   "score": 0,
+   "grid_url": "https://cdn.akamai.steamstatic.com/steam/apps/550/library_600x900.jpg",
+   "art_diff": null,
+   "note": "Official Steam library capsule for app 550, the game's original key art with the logo and no console banner, viewed and verified; chosen over the surviving SGDB grids, which carry alternate compositions",
+   "cover_file": "assets/covers/port-left-4-dead-2.webp",
+   "cover_size": "300x450",
+   "bytes": 45316,
+   "sha256": "4d5eeb6e312df6b4e5c7f474d8e0bc1c280bf370385faf3637c32807ab5c603c",
+   "dimensions": "300x450"
+  },
+  {
+   "game_id": "port-living-with-sister-monochrome-fantasy",
+   "title": "Living With Sister: Monochrome Fantasy",
+   "rung": "original-native-size",
+   "source": "steam-capsule",
+   "sgdb_game_id": 5412821,
+   "matched_name": "Living With Sister: Monochrome Fantasy",
+   "steam_appid": 2429860,
+   "grid_id": null,
+   "style": null,
+   "score": 0,
+   "grid_url": "https://cdn.akamai.steamstatic.com/steam/apps/2429860/library_600x900.jpg",
+   "art_diff": null,
+   "note": "Official Steam library capsule for app 2429860 at its native 300x450, the game's original art with the English logo and no console banner, viewed and verified; no surviving SGDB 600x900 grid carries the capsule art",
+   "cover_file": "assets/covers/port-living-with-sister-monochrome-fantasy.webp",
+   "cover_size": "300x450",
+   "bytes": 35996,
+   "sha256": "baebb304715f9579aa30f8ec671a7295e827ef4b67b5ccb8ecddee105af82622",
    "dimensions": "300x450"
   }
  ]
