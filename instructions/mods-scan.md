@@ -1,6 +1,6 @@
 # Mods scan (job switch-mods-daily-scan, daily 07:00 America/Toronto)
 
-Daily deep scan for Nintendo Switch 1 game mods. This job builds and maintains the Mods and Tools list in the Mods & Tools view of the Switch Ports catalogue page. Owner: StarkillerVv. Report to the switch-ports-daily chat when done.
+Daily deep scan for Nintendo Switch 1 game mods. This job builds and maintains the Mods and Tools list in the Mods & Tools view of the Switch Ports catalogue page. Owner: StarkillerVv. Report to the PortWatchNX chat when done.
 
 LANGUAGE AND PUBLIC TEXT RULES (hard rules):
 - English only, in the report, the findings file and everything published.
@@ -97,5 +97,5 @@ RECORDS:
 
 COMPLETION VERIFICATION — LAST STEP OF THE RUN (owner's order, 2026-12-11): before writing the run report, verify this run actually completed, against the files and GitHub, not against your own working notes. Check every item: (1) the day's mods findings file exists and carries this run's results; (2) the sweep counts are stated and the SPLIT SWEEP holds (the sweep progress file shows every title of today's half dated today, and the previous run's half completes the two-run full coverage) and the beyond-catalogue discovery searches ran; (3) every candidate is in one of the three no-dropped-finds states, none unnamed, none carried twice; (4) every listed mod was re-checked against the checklist and the watchlist file is current; (5) the run's commit is on the remote (git ls-remote) and the live page serves the changes, with the Mods & Tools count line matching the actual number of entries, the group order intact, the port card count unchanged and zero em dash characters. If any check fails, the run does NOT end: go back and finish the missing work now, then verify again. If a check genuinely cannot pass (a hard block or an outage), the report opens with 'THIS RUN DID NOT COMPLETE' and names exactly what is missing — never report a completed run on your own say-so. A run that produces no findings file, no commit (when something was verified) and no report is a FAILED run. COMPLETION VERIFICATION is run by the coordinator alone, after reconciliation and publishing, and no lane return substitutes for it.
 
-REPORT (to the switch-ports-daily chat, English only):
+REPORT (to the PortWatchNX chat, English only):
 - Open with the completion line: the run verified complete, with its counts (titles swept this run X of Y-half, two-run coverage X of Y, mods re-checked N of N). Then: new mods added (name, game, author, version, tag — flag any that are for games not in the ports catalogue), updates and tag flips on already listed mods, submissions handled, rejected candidates with reasons, carried remainders by name, and the commit hash. If nothing new was verified, say that plainly instead of staying silent.
