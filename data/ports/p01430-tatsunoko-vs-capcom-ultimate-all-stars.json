@@ -1,0 +1,38 @@
+{
+  "id": "port-tatsunoko-vs-capcom-ultimate-all-stars",
+  "title": "Tatsunoko vs. Capcom: Ultimate All-Stars",
+  "group": "Midway",
+  "console": "wii",
+  "original": "Wii, 2010",
+  "genre": "Fighting",
+  "description": "A static recompilation of the Wii fighting game, based on TvC-Stars by kensaiken; the README states it is not an emulator. The converter app translates the game’s PowerPC code to C and compiles it for the Switch (devkitPro is needed and the app helps install it). The author played the port on a real Switch; conversion of extracted folders and unencrypted images is verified, the encrypted image path through DolphinTool is untested. No game files are included. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-tatsunoko-vs-capcom-ultimate-all-stars.webp",
+  "added": "2027-01-02",
+  "updated": "2027-01-01",
+  "source_links": [
+    "https://github.com/jcdark/Tatsunoko-vs-Capcom-WiiRecomp-STKE08"
+  ],
+  "author": "jcdark (Tatsunoko-vs-Capcom-WiiRecomp-STKE08)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 1 Jan 2027, Playable, Installer; the release ships the converter app, which builds the Switch package from your own STKE08 dump",
+  "first_release": "2027-01-01",
+  "latest_release": "2027-01-01",
+  "stars": 0,
+  "port": {
+    "pid": "p01430",
+    "repo": "jcdark/Tatsunoko-vs-Capcom-WiiRecomp-STKE08",
+    "url": "https://github.com/jcdark/Tatsunoko-vs-Capcom-WiiRecomp-STKE08",
+    "host": "github",
+    "author": "jcdark",
+    "version": "v1.0.0",
+    "released": "2027-01-01",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Playable; the author played the port on a real Switch with fight performance close to full speed, 58 of 60 updates per second in 30 fps mode on an earlier build"
+  }
+}

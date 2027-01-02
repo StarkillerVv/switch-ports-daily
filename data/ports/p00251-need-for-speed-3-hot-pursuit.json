@@ -33,7 +33,7 @@
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "The same v1.0.1-nx prerelease ships nfs3hp.nro alongside the NFS II build, with release notes saying everything should be working."
+    "hub_note": "The same v1.0.1-nx-pr1 prerelease ships nfs3hp.nro alongside the NFS II build, with release notes saying everything should be working."
   },
   "placement": {
     "target_folder": "sdmc:/switch/nfs3hp",

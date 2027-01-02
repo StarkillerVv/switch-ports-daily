@@ -33,7 +33,7 @@
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "v1.0.1-nx prerelease ships nfs2se.nro; release notes say everything should be working apart from a framerate quirk in non-interlaced graphics mode."
+    "hub_note": "v1.0.1-nx-pr1 prerelease ships nfs2se.nro; release notes say everything should be working apart from a framerate quirk in non-interlaced graphics mode."
   },
   "placement": {
     "target_folder": "sdmc:/switch/nfs2se",

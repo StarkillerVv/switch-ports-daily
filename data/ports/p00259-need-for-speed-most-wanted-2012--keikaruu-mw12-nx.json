@@ -17,7 +17,7 @@
   "switch_release": "v0.4.0, 15 Dec 2026",
   "first_release": "2026-10-10",
   "latest_release": "2026-12-15",
-  "stars": 59,
+  "stars": 58,
   "port": {
     "pid": "p00259",
     "repo": "keikaruu/mw12-nx",

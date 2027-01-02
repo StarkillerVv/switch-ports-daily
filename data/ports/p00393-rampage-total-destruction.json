@@ -6,15 +6,15 @@
   "original": "PS2",
   "genre": "Action",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-rampage-total-destruction.webp",
-  "updated": "2026-12-24",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/jjmhalew/RampageRE"
   ],
   "status_full": "Released",
   "method": "Recompilation / adaptation",
-  "switch_release": "RampageRE v1.2.10, 24 Dec 2026",
+  "switch_release": "RampageRE v1.2.12, 24 Dec 2026",
   "first_release": "2026-10-07",
-  "latest_release": "2026-12-24",
+  "latest_release": "2027-01-01",
   "stars": 77,
   "port": {
     "pid": "p00393",
@@ -22,14 +22,14 @@
     "url": "https://github.com/jjmhalew/RampageRE",
     "host": "github",
     "author": "jjmhalew",
-    "version": "v1.2.10",
+    "version": "v1.2.12",
     "released": "2026-12-24",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.2.10, Released"
+    "hub_note": "Full release v1.2.12, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/RampageRE",

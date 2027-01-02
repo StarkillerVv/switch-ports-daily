@@ -1,0 +1,33 @@
+{
+  "id": "port-mass-effect-2",
+  "title": "Mass Effect 2",
+  "group": "Electronic Arts",
+  "console": "xbox360",
+  "original": "Xbox 360 (TU2)",
+  "genre": "RPG",
+  "genre2": "Shooter",
+  "description": "Mass Effect 2 (Xbox 360, TU2) statically recompiled (ReXGlue) with a native deko3d renderer. Per its README it runs on real Switch hardware, median ~29.4 FPS on the fidelity profile in overclocked logs, Nov 2026. Own game files required.",
+  "updated": "2027-01-01",
+  "source_links": [
+    "https://github.com/VibePorter/Lazarus",
+    "https://github.com/Chazq2023/ME2-NX"
+  ],
+  "author": "VibePorter (Lazarus)",
+  "status_full": "WIP",
+  "status_note": "source-build only",
+  "method": "ReXGlue recomp · Xbox 360",
+  "switch_release": "WIP, source-build only, no releases",
+  "first_release": "2026-11-04",
+  "stars": 41,
+  "port": {
+    "pid": "p01428",
+    "repo": "Chazq2023/ME2-NX",
+    "url": "https://github.com/Chazq2023/ME2-NX",
+    "host": "github",
+    "author": "Chazq2023",
+    "version": "v0.1.0",
+    "label": "Early",
+    "released": "2027-01-01",
+    "format": "build"
+  }
+}

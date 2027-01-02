@@ -1,0 +1,35 @@
+{
+  "id": "port-saorin-to-issho",
+  "title": "Saorin to Issho",
+  "group": "Other publishers",
+  "console": "pc",
+  "original": "PC, 1996",
+  "genre": "Visual Novel",
+  "description": "A byte exact matching decompilation of Leaf’s 1996 fan disc Saorin to Issho!! and of the bundled Kizuato side story LVNSX, with a Switch port built from the decompiled C. The web packer page is live and builds an SD package from the reader’s own game folder or disc image, installing to /switch/saorin-nx/; documented play testing so far is on Linux, so Switch play is unverified and the port is listed as WIP. No game files are included. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-saorin-to-issho.webp",
+  "added": "2027-01-02",
+  "updated": "2027-01-02",
+  "source_links": [
+    "https://github.com/760194962/saorin-decomp"
+  ],
+  "author": "760194962 (saorin-decomp)",
+  "status_full": "WIP",
+  "method": "Decompilation",
+  "switch_release": "No releases, WIP, Installer; the live web packer builds the Switch package (saorin-nx.nro and lvnsx-nx.nro) from your own game files",
+  "stars": 0,
+  "port": {
+    "pid": "p01439",
+    "repo": "760194962/saorin-decomp",
+    "url": "https://github.com/760194962/saorin-decomp",
+    "host": "github",
+    "author": "760194962",
+    "released": "2027-01-02",
+    "is_main": true,
+    "asset_hint": "saorin-nx.nro",
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_note": "No releases and no Switch hardware play evidence in the repo; the decompilation is byte exact and the ports are documented working on Linux only, so Switch playability is unassessed"
+  }
+}

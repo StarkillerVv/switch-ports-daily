@@ -1,0 +1,38 @@
+{
+  "id": "port-touhou-13-ten-desires",
+  "title": "Touhou 13: Ten Desires",
+  "group": "Indie / Self-published",
+  "console": "pc",
+  "original": "PC, 2011",
+  "genre": "Shooter",
+  "description": "A native Switch build of the th13 reconstruction of Team Shanghai Alice’s bullet hell shooter, by the author of the other Touhou Switch ports. It reads th13.dat directly and streams music from thbgm.dat, with full controls including Trance. Known issue: saving a replay over an existing one closes the game, and later stages, Extra and docked play have had little testing on Switch. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-touhou-13-ten-desires.webp",
+  "added": "2027-01-02",
+  "updated": "2027-01-01",
+  "source_links": [
+    "https://github.com/saekaze/th13-switch"
+  ],
+  "author": "saekaze (th13-switch)",
+  "status_full": "Playable",
+  "method": "Source port",
+  "switch_release": "v1.00c-r1, 1 Jan 2027, Playable; the release ships touhou13.nro, your own th13.dat and thbgm.dat from the PC game are required",
+  "first_release": "2027-01-01",
+  "latest_release": "2027-01-01",
+  "stars": 1,
+  "port": {
+    "pid": "p01438",
+    "repo": "saekaze/th13-switch",
+    "url": "https://github.com/saekaze/th13-switch",
+    "host": "github",
+    "author": "saekaze",
+    "version": "v1.00c-r1",
+    "released": "2027-01-01",
+    "is_main": true,
+    "asset_hint": "touhou13.nro"
+  },
+  "files": {
+    "files_status": "unknown",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.00c-r1, Playable; the release ships a prebuilt touhou13.nro and the README badges the port Playable, with one known crash when overwriting an existing replay"
+  }
+}

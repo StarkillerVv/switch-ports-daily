@@ -17,10 +17,10 @@
   "author": "Petit-Prince-dev (PokeMMO-NX)",
   "status_full": "Released",
   "method": "Native client port",
-  "switch_release": "v1.1.11, 10 Nov 2026",
+  "switch_release": "v1.1.11, 27 Dec 2026",
   "first_release": "2026-10-05",
-  "latest_release": "2026-12-29",
-  "stars": 101,
+  "latest_release": "2026-12-27",
+  "stars": 104,
   "port": {
     "pid": "p00464",
     "repo": "TomSellecksMustache/PokeMMO-NXpanded",

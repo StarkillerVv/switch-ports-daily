@@ -7,10 +7,11 @@
   "genre": "Puzzle",
   "description": "A static recompilation of Mario Party 2 for Switch, drawn by RT64 on NVK Vulkan, from the same author as the Mario Party 1 port. The first public releases, v0.1.0 and v0.1.1 (30 Dec 2026), ship a prebuilt StarRoll2-switch.zip and a forwarder NSP from your own USA ROM. Per the README the port was play-tested on real hardware, supports up to 4 players and GameCube controllers, and its status describes menus, six boards and minigames playing on the desktop and browser builds. The StarRollTrilogy-NX bundle below also covers this game. Repo starred.",
   "added": "2026-12-29",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/Yirr777/StarRoll2-NX",
-    "https://github.com/Yirr777/StarRollTrilogy-NX"
+    "https://github.com/Yirr777/StarRollTrilogy-NX",
+    "https://github.com/belacmu/mario-party-trinity-nx"
   ],
   "author": "Yirr777 (StarRoll2-NX)",
   "status_full": "Early",

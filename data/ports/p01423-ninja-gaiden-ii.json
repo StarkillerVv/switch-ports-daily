@@ -8,16 +8,16 @@
   "description": "A Switch branch of the ng2recomp static recompilation of the Xbox 360 action game, with its own releases since 22 Dec 2026. The latest release notes report real Switch testing at about 58.5 fps average in combat at overclocked clocks, with drops still noted in specific fights. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ninja-gaiden-ii.webp",
   "added": "2027-01-01",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/aniikiki/ng2recomp-nx"
   ],
   "author": "aniikiki (ng2recomp-nx)",
   "status_full": "Early",
   "method": "Static recompilation",
-  "switch_release": "v0.1.230, 1 Jan 2027, Early; the release ships ng2-startup.nro, your own game files are required",
+  "switch_release": "v0.1.265, 2 Jan 2027, Early; the release ships ng2-startup.nro, your own game files are required",
   "first_release": "2026-12-22",
-  "latest_release": "2027-01-01",
+  "latest_release": "2027-01-02",
   "stars": 9,
   "port": {
     "pid": "p01423",
@@ -25,8 +25,8 @@
     "url": "https://github.com/aniikiki/ng2recomp-nx",
     "host": "github",
     "author": "aniikiki",
-    "version": "v0.1.230",
-    "released": "2027-01-01",
+    "version": "v0.1.265",
+    "released": "2027-01-02",
     "is_main": true,
     "asset_hint": "ng2-startup.nro"
   },

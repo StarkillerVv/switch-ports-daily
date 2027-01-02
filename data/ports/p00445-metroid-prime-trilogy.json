@@ -5,19 +5,19 @@
   "console": "wii",
   "original": "Wii, 2009",
   "genre": "Action",
-  "description": "From the author of the Metroid Prime 3: Corruption port in this catalogue. The kit builds a Nintendo Switch homebrew version of Metroid Prime: Trilogy from your own Wii disc. Per the README, Prime 1 and 2 aim for 60 fps with a widescreen HUD and Prime 3 for 30 fps. The v1.0 release (28 Dec 2026) brought the three games together, and v1.0.1 (29 Dec 2026) fixes two swapped boss defeat messages in Prime 1; per the v1.0 notes the menu, all three games, saves, difficulties, credits and extras work together. Repo starred.",
+  "description": "From the author of the Metroid Prime 3: Corruption port in this catalogue. The kit builds a Nintendo Switch homebrew version of Metroid Prime: Trilogy from your own Wii disc. Per the README, Prime 1 and 2 aim for 60 fps with a widescreen HUD and Prime 3 for 30 fps. The v1.0 release (28 Dec 2026) brought the three games together, and v1.0.2 (2 Jan 2027) fixes two swapped boss defeat messages in Prime 1; per the v1.0 notes the menu, all three games, saves, difficulties, credits and extras work together. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-metroid-prime-trilogy.webp",
   "added": "2026-12-27",
-  "updated": "2026-12-29",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/jrigdon1/PrimeTrilogyNX"
   ],
   "author": "jrigdon1 (PrimeTrilogyNX)",
   "status_full": "Playable",
   "method": "Static recompilation",
-  "switch_release": "v1.0.1, 29 Dec 2026, Playable, Installer; the kit builds the Switch homebrew from your own Wii disc",
+  "switch_release": "v1.0.2, 2 Jan 2027, Playable, Installer; the kit builds the Switch homebrew from your own Wii disc",
   "first_release": "2026-12-27",
-  "latest_release": "2026-12-29",
+  "latest_release": "2027-01-02",
   "stars": 6,
   "port": {
     "pid": "p00445",
@@ -25,14 +25,14 @@
     "url": "https://github.com/jrigdon1/PrimeTrilogyNX",
     "host": "github",
     "author": "jrigdon1",
-    "version": "v1.0.1",
-    "released": "2026-12-29",
+    "version": "v1.0.2",
+    "released": "2027-01-02",
     "is_main": true,
     "format": "installer"
   },
   "files": {
     "files_status": "unknown",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.0.1, Playable; the v1.0 notes say the menu, all three games, saves, difficulties, credits and extras work together"
+    "hub_note": "Full release v1.0.2, Playable; the v1.0 notes say the menu, all three games, saves, difficulties, credits and extras work together"
   }
 }

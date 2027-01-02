@@ -6,24 +6,24 @@
   "original": "3DS",
   "genre": "Adventure",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-ocarina-of-time-3d.webp",
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/JohnUzoka/TriAevum-Switch"
   ],
   "status_full": "Early",
   "method": "Recompilation",
-  "switch_release": "TriAevum-Switch v0.4.0, 24 Dec 2026",
+  "switch_release": "TriAevum-Switch v0.4.2, 2 Jan 2027",
   "first_release": "2026-11-05",
-  "latest_release": "2026-12-24",
-  "stars": 77,
+  "latest_release": "2027-01-02",
+  "stars": 79,
   "port": {
     "pid": "p00420",
     "repo": "JohnUzoka/TriAevum-Switch",
     "url": "https://github.com/JohnUzoka/TriAevum-Switch",
     "host": "github",
     "author": "JohnUzoka",
-    "version": "v0.4.0",
-    "released": "2026-12-24",
+    "version": "v0.4.2",
+    "released": "2027-01-02",
     "is_main": true
   },
   "files": {

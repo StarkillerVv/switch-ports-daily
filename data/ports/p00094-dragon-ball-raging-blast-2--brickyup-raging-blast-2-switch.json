@@ -1,0 +1,34 @@
+{
+  "id": "port-dragon-ball-raging-blast-2",
+  "title": "Dragon Ball: Raging Blast 2",
+  "group": "Bandai Namco",
+  "console": "xbox360",
+  "original": "Xbox 360",
+  "genre": "Fighting",
+  "description": "A native port of the Xbox 360 fighting game hosted on GitLab, by the author of the Burst Limit, Budokai and Tenkaichi ports. The 1.0.1 release ships a prebuilt rb2-nx.nro; a web preparer page prepares the game data from your own unmodified Xbox 360 USA Rev 1 copy, no game files are included. Per the release notes, handheld fights average 60.0 fps with no 10 second stretch below 59.5 fps; story mode and docked play are not thoroughly tested, so the completable flag is not set. It becomes the main port in this run: a full Playable release ahead of the Early installer port below. Found by the GitLab pass.",
+  "added": "2026-11-23",
+  "updated": "2027-01-01",
+  "source_links": [
+    "https://gitlab.com/alexyt2021es/DBZ-RB2",
+    "https://github.com/brickyup/raging-blast-2-switch"
+  ],
+  "author": "alexyt2021es (DBZ-RB2)",
+  "status_full": "Playable",
+  "method": "Static recompilation · Vulkan",
+  "switch_release": "1.0.1, 1 Jan 2027, Playable; the GitLab release ships rb2-nx.nro, your own Xbox 360 USA Rev 1 copy is required. Earlier port: brickyup v0.2.0, Early, Installer",
+  "first_release": "2026-11-02",
+  "latest_release": "2027-01-01",
+  "stars": 6,
+  "port": {
+    "pid": "p00094",
+    "repo": "brickyup/raging-blast-2-switch",
+    "url": "https://github.com/brickyup/raging-blast-2-switch",
+    "host": "github",
+    "author": "brickyup",
+    "version": "v0.2.0",
+    "label": "Early",
+    "released": "2026-11-02",
+    "asset_hint": "rb2.nro",
+    "format": "installer"
+  }
+}

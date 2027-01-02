@@ -1,0 +1,39 @@
+{
+  "id": "port-power-rangers-super-legends",
+  "title": "Power Rangers: Super Legends",
+  "group": "Bandai Namco",
+  "console": "ps2",
+  "original": "PlayStation 2, 2007",
+  "genre": "Action",
+  "genre2": "Adventure",
+  "description": "A native Switch port of the PS2 action game: the game code is translated to C++ and compiled for the Switch on the ps2-native-recomp base, not emulated. Handheld performance is reported at about 60 fps in most of the game, 50 to 57 fps on average in the giant robot battles; all 16 levels have been started and played, but the story has not been played from start to end and two player mode is untested. No game files are included. Submitted through a catalogue issue and verified against its repo. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-power-rangers-super-legends.webp",
+  "added": "2027-01-02",
+  "updated": "2027-01-02",
+  "source_links": [
+    "https://github.com/Orpheus-byte/prsl-nx"
+  ],
+  "author": "Orpheus (prsl-nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v1.0.0, 2 Jan 2027, Playable, Installer; the web installer or the tool in the release zip builds the game from your own USA disc image (SLUS-21679)",
+  "first_release": "2027-01-02",
+  "latest_release": "2027-01-02",
+  "stars": 0,
+  "port": {
+    "pid": "p01427",
+    "repo": "Orpheus-byte/prsl-nx",
+    "url": "https://github.com/Orpheus-byte/prsl-nx",
+    "host": "github",
+    "author": "Orpheus-byte",
+    "version": "v1.0.0",
+    "released": "2027-01-02",
+    "is_main": true,
+    "format": "installer"
+  },
+  "files": {
+    "files_status": "own",
+    "hub_worthy": "worthy",
+    "hub_note": "Full release v1.0.0, Playable; the README and release notes report about 60 fps in most of the game in handheld mode, all 16 levels started and played; story end to end and two player mode untested"
+  }
+}

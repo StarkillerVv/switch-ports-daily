@@ -28,20 +28,5 @@
     "version": "v0.3.0-switch.2",
     "released": "2026-10-19",
     "asset_hint": "yfm-redecomp-v0.3.0-switch.2-switch.nro"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/yfm-redecomp",
-    "game_file_format": "single_disc_image",
-    "accepted_extensions": [
-      ".bin"
-    ],
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/hitaloose/Yu-Gi-Oh-Forbidden-Memories-Recompiled (README, Install section)",
-      "scan_enrichment"
-    ]
   }
 }

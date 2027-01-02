@@ -1,9 +1,9 @@
 {
   "format": "porthubnx-port-files-index",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "counts": {
-    "games": 1111,
-    "port_files": 1425
+    "games": 1116,
+    "port_files": 1439
   },
   "games": [
     {
@@ -451,7 +451,14 @@
     {
       "id": "port-dragon-ball-raging-blast-2",
       "files": [
-        "p00094-dragon-ball-raging-blast-2.json"
+        "p01426-dragon-ball-raging-blast-2.json",
+        "p00094-dragon-ball-raging-blast-2--brickyup-raging-blast-2-switch.json"
+      ]
+    },
+    {
+      "id": "port-power-rangers-super-legends",
+      "files": [
+        "p01427-power-rangers-super-legends.json"
       ]
     },
     {
@@ -1150,7 +1157,8 @@
     {
       "id": "port-mass-effect-2",
       "files": [
-        "p00240-mass-effect-2.json"
+        "p00240-mass-effect-2.json",
+        "p01428-mass-effect-2--chazq2023-me2-nx.json"
       ]
     },
     {
@@ -1484,7 +1492,7 @@
       "id": "port-castlevania-symphony-of-the-night",
       "files": [
         "p00301-castlevania-symphony-of-the-night.json",
-        "p00302-castlevania-symphony-of-the-night--rashevskyv-sotn-decomp.json",
+        "p00302-castlevania-symphony-of-the-night--rashevskyv-sotn-reborn.json",
         "p00303-castlevania-symphony-of-the-night--surmavanick-castlevania-nx.json"
       ]
     },
@@ -1598,7 +1606,8 @@
     {
       "id": "port-silent-hill-2",
       "files": [
-        "p00326-silent-hill-2.json"
+        "p00326-silent-hill-2.json",
+        "p01429-silent-hill-2--r4lix-sh2-nx.json"
       ]
     },
     {
@@ -1924,6 +1933,12 @@
       ]
     },
     {
+      "id": "port-tatsunoko-vs-capcom-ultimate-all-stars",
+      "files": [
+        "p01430-tatsunoko-vs-capcom-ultimate-all-stars.json"
+      ]
+    },
+    {
       "id": "port-mortal-kombat-shaolin-monks",
       "files": [
         "p00390-mortal-kombat-shaolin-monks.json",
@@ -2103,6 +2118,12 @@
       ]
     },
     {
+      "id": "port-lost-kingdoms-ii",
+      "files": [
+        "p01431-lost-kingdoms-ii.json"
+      ]
+    },
+    {
       "id": "port-twilight-princess",
       "files": [
         "p00423-twilight-princess.json",
@@ -2151,21 +2172,24 @@
       "id": "port-mario-party",
       "files": [
         "p00433-mario-party.json",
-        "p00434-mario-party--yirr777-starrolltrilogy-nx.json"
+        "p00434-mario-party--yirr777-starrolltrilogy-nx.json",
+        "p01432-mario-party--belacmu-mario-party-trinity-nx.json"
       ]
     },
     {
       "id": "port-mario-party-2",
       "files": [
         "p00435-mario-party-2.json",
-        "p00436-mario-party-2--yirr777-starrolltrilogy-nx.json"
+        "p00436-mario-party-2--yirr777-starrolltrilogy-nx.json",
+        "p01433-mario-party-2--belacmu-mario-party-trinity-nx.json"
       ]
     },
     {
       "id": "port-mario-party-3",
       "files": [
         "p00437-mario-party-3.json",
-        "p00438-mario-party-3--yirr777-starrolltrilogy-nx.json"
+        "p00438-mario-party-3--yirr777-starrolltrilogy-nx.json",
+        "p01434-mario-party-3--belacmu-mario-party-trinity-nx.json"
       ]
     },
     {
@@ -2695,7 +2719,8 @@
         "p00566-gta-iv--lijeuki-gta4nx-switch-perf.json",
         "p00567-gta-iv--iy26adchak-projecttm.json",
         "p00568-gta-iv--windy-windward-liberty-auto-4-deko3d.json",
-        "p01388-gta-iv--penettrator-gta4-nx.json"
+        "p01388-gta-iv--penettrator-gta4-nx.json",
+        "p01435-gta-iv--seaman-271-gtaiv-nx.json"
       ]
     },
     {
@@ -2854,8 +2879,9 @@
     {
       "id": "port-sonic-advance",
       "files": [
-        "p00602-sonic-advance.json",
-        "p00603-sonic-advance--furrylilmanchild-sonadvance-nx.json"
+        "p01436-sonic-advance.json",
+        "p00603-sonic-advance--furrylilmanchild-sonadvance-nx.json",
+        "p00602-sonic-advance--niecks90-sonicadvance-nx.json"
       ]
     },
     {
@@ -4815,7 +4841,8 @@
       "files": [
         "p00972-megabonk.json",
         "p00973-megabonk--falk-openbonk-nx.json",
-        "p00974-megabonk--megakip-megabonk-port.json"
+        "p00974-megabonk--megakip-megabonk-port.json",
+        "p01437-megabonk--ip-xc-megabonk-nx.json"
       ]
     },
     {
@@ -5276,6 +5303,12 @@
       "id": "port-touhou-series",
       "files": [
         "p01057-touhou-series.json"
+      ]
+    },
+    {
+      "id": "port-touhou-13-ten-desires",
+      "files": [
+        "p01438-touhou-13-ten-desires.json"
       ]
     },
     {
@@ -5772,6 +5805,12 @@
       "id": "port-clannad",
       "files": [
         "p01150-clannad.json"
+      ]
+    },
+    {
+      "id": "port-saorin-to-issho",
+      "files": [
+        "p01439-saorin-to-issho.json"
       ]
     },
     {
@@ -7915,12 +7954,24 @@
     "port-road-rash-jailbreak",
     "port-the-sims",
     "port-castlevania-64",
-    "port-environmental-station-alpha"
+    "port-environmental-station-alpha",
+    "port-thunder-force-vi",
+    "port-metal-gear-solid-the-twin-snakes",
+    "port-pro-evolution-soccer-2018",
+    "port-yu-gi-oh-the-falsebound-kingdom",
+    "port-conker-live-and-reloaded",
+    "port-fable-anniversary",
+    "port-fable-the-lost-chapters",
+    "port-halo-3",
+    "port-mass-effect-cinnamon",
+    "port-pixel-wheels",
+    "port-honkai-impact-3rd",
+    "port-ninja-gaiden-ii"
   ],
   "catalogue_about": {
-    "generated": "2027-01-01",
-    "generated_at": "2027-01-01T22:04:50+00:00",
-    "page_sha256": "39a6556f963584b6e0bd6561e423c69f5685e98f7e7dcba7244a4117e5341798",
+    "generated": "2027-01-02",
+    "generated_at": "2027-01-02T11:09:08+00:00",
+    "page_sha256": "b60a13901c708583193fb44ebd1ab1544839125fd389338cfd4809a7f0deeb37",
     "schema_version": 1
   }
 }

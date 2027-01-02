@@ -5,7 +5,7 @@
   "console": "xbox360",
   "original": "Xbox 360, 2010",
   "genre": "Sports",
-  "description": "Native Switch port of the Xbox 360 game via static recompilation, started 16 Dec 2026. The README milestone table has milestone 0 (repository base) done and milestone 1 (clean code generation) in progress, with milestones 2 to 9 pending, so there is no buildable game yet. No game files are included; a build will need your own legal disc copy.",
+  "description": "Native Switch port of the Xbox 360 game via static recompilation, started 16 Dec 2026. The 1.0 release (1 Jan 2027) ships 2010.FWC.South.Africa.-.1.0.NX.rar and its notes report matches at 60 FPS. No game files are included; you need your own legal disc copy.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-2010-fifa-world-cup-south-africa.webp",
   "added": "2026-12-16",
   "updated": "2027-01-01",
@@ -32,7 +32,7 @@
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "README Beta 1 (25 Dec 2026) reports menus, walk-outs and matches running on a real Switch at stock clocks, averaging 54.3 FPS in matches on a Switch OLED in handheld mode."
+    "hub_note": "Full release 1.0 (1 Jan 2027) reports matches at 60 FPS; the earlier README Beta 1 hardware report (25 Dec 2026) averaged 54.3 FPS in matches on a Switch OLED in handheld mode at stock clocks."
   },
   "placement": {
     "target_folder": "sdmc:/switch/JabulaniNX",

@@ -8,16 +8,16 @@
   "description": "A static recompilation of the Xbox 360 shooter built on ReXGlue and deko3d, submitted to SwitchPorts the day it was listed. Menus, cutscenes and levels render with sound, but the README reports 10 to 21 fps at stock handheld clocks in the first level and 15 to 29 fps at docked clocks, with some effects missing or wrong, so it is early in practice despite the 1.0 version line. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-halo-3.webp",
   "added": "2027-01-01",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/nx-mod/halo3-nx"
   ],
   "author": "nx-mod (halo3-nx)",
   "status_full": "Playable",
   "method": "Static recompilation",
-  "switch_release": "v1.0.3, 1 Jan 2027, Playable; the release ships halo3.nro, your own Xbox 360 disc image is required",
+  "switch_release": "v1.0.4, 1 Jan 2027, Playable; the release ships halo3.nro, your own Xbox 360 disc image is required",
   "first_release": "2027-01-01",
-  "latest_release": "2027-01-01",
+  "latest_release": "2027-01-02",
   "stars": 8,
   "port": {
     "pid": "p01420",
@@ -25,7 +25,7 @@
     "url": "https://github.com/nx-mod/halo3-nx",
     "host": "github",
     "author": "nx-mod",
-    "version": "v1.0.3",
+    "version": "v1.0.4",
     "released": "2027-01-01",
     "is_main": true,
     "asset_hint": "halo3.nro"

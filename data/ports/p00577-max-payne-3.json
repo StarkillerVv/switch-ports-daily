@@ -5,9 +5,9 @@
   "console": "ps3 xbox360",
   "original": "PS3/Xbox 360, 2012, Xbox 360 version",
   "genre": "Shooter",
-  "description": "Static recompilation of the Xbox 360 game (both discs) with ReXGlue and the reNut renderer on deko3d, by the author of the catalogued Max Payne 1 and 2 ports. Per its README the whole story is present (20 levels across two discs, saves and disc change working), with checkpoint frame rates measured on a first-model Switch mostly at the 30 fps target; nobody has played it start to end yet. It becomes the main port this run: the former main, VasilkovND/mp3-nx, is WIP with no public build, while this port is Early with a public release and hardware measurements. Repo starred. Update, v0.2.2 (30 Dec 2026): a rare crash is fixed and the 8 to 19 percent frame-prep slowdown from 0.2.1 is won back; the game is locked to 30 fps per the notes. Delivery stays through the web installer.",
+  "description": "Static recompilation of the Xbox 360 game (both discs) with ReXGlue and the reNut renderer on deko3d, by the author of the catalogued Max Payne 1 and 2 ports. Per its README the whole story is present (20 levels across two discs, saves and disc change working), with checkpoint frame rates measured on a first-model Switch mostly at the 30 fps target; nobody has played it start to end yet. It becomes the main port this run: the former main, VasilkovND/mp3-nx, is WIP with no public build, while this port is Early with a public release and hardware measurements. Repo starred. Update, v0.2.3 (30 Dec 2026): a rare crash is fixed and the 8 to 19 percent frame-prep slowdown from 0.2.1 is won back; the game is locked to 30 fps per the notes. Delivery stays through the web installer.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-max-payne-3.webp",
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/maafeu/MPayne3-nx",
     "https://github.com/VasilkovND/mp3-nx"
@@ -15,9 +15,9 @@
   "author": "maafeu (MPayne3-nx)",
   "status_full": "Early",
   "method": "Static recompilation · ReXGlue",
-  "switch_release": "v0.2.2, 30 Dec 2026, Early, Installer",
+  "switch_release": "v0.2.3, 30 Dec 2026, Early, Installer",
   "first_release": "2026-10-29",
-  "latest_release": "2026-12-30",
+  "latest_release": "2027-01-02",
   "stars": 42,
   "port": {
     "pid": "p00577",
@@ -25,7 +25,7 @@
     "url": "https://github.com/maafeu/MPayne3-nx",
     "host": "github",
     "author": "maafeu",
-    "version": "v0.2.2",
+    "version": "v0.2.3",
     "released": "2026-12-30",
     "is_main": true,
     "format": "installer"

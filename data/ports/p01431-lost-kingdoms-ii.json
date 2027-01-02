@@ -1,0 +1,39 @@
+{
+  "id": "port-lost-kingdoms-ii",
+  "title": "Lost Kingdoms II",
+  "group": "Nintendo",
+  "console": "gamecube",
+  "original": "GameCube, 2003",
+  "genre": "RPG",
+  "genre2": "Action",
+  "description": "A static recompilation of the GameCube card action RPG: the PowerPC code is translated to C and compiled for the Switch, with deko3d graphics. The README documents every game feature working on real hardware, the full campaign and 3D gameplay at 30 FPS (29.1 FPS average measured at 2x internal resolution), with native cutscenes, audio, real saves and versus mode. The NRO is not distributed because it contains translated game code, so the reader builds it from their own dump. Found by the porter watch. Repo starred.",
+  "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-lost-kingdoms-ii.webp",
+  "added": "2027-01-02",
+  "updated": "2027-01-02",
+  "source_links": [
+    "https://github.com/bgabrielescobar/ltk2-nx"
+  ],
+  "author": "bgabrielescobar (ltk2-nx)",
+  "status_full": "Playable",
+  "method": "Static recompilation",
+  "switch_release": "v0.8.45, 2 Jan 2027, Playable, Build it yourself; the reader builds the NRO from their own USA rev0 dump (game.rvz), the release ships only the precompiled shader pack",
+  "first_release": "2027-01-02",
+  "latest_release": "2027-01-02",
+  "stars": 0,
+  "port": {
+    "pid": "p01431",
+    "repo": "bgabrielescobar/ltk2-nx",
+    "url": "https://github.com/bgabrielescobar/ltk2-nx",
+    "host": "github",
+    "author": "bgabrielescobar",
+    "version": "v0.8.45",
+    "released": "2027-01-02",
+    "is_main": true,
+    "format": "build"
+  },
+  "files": {
+    "files_status": "unknown",
+    "hub_worthy": "worthy",
+    "hub_note": "Build only v0.8.45, Playable under the documented playability rule; the README documents the full campaign, boot and 3D gameplay working on real hardware at 30 FPS, with saves, cutscenes and versus mode working"
+  }
+}

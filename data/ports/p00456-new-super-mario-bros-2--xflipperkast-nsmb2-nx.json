@@ -5,9 +5,9 @@
   "console": "3ds",
   "original": "Nintendo 3DS, 2012",
   "genre": "Platformer",
-  "description": "A native Switch recompilation of the 3DS platformer. The v0.1.1 release ships nsmb2.nro as a loose asset next to the desktop builds. Per the README it runs at a locked native 60 fps at 1080p docked and 720p handheld on stock clocks via deko3d, with the full game, 2 player co-op and Coin Rush; those are author claims for now. Repo starred. Update, v0.1.2 (30 Dec 2026): two quick bumps the same day the port was listed (v0.1.1, then v0.1.2), each shipping nsmb2.nro. Update, v0.1.3 (31 Dec 2026): ships nsmb2.nro.",
+  "description": "A native Switch recompilation of the 3DS platformer. The v0.1.1 release ships nsmb2.nro as a loose asset next to the desktop builds. Per the README it runs at a locked native 60 fps at 1080p docked and 720p handheld on stock clocks via deko3d, with the full game, 2 player co-op and Coin Rush; those are author claims for now. Repo starred. Update, v0.1.2 (30 Dec 2026): two quick bumps the same day the port was listed (v0.1.1, then v0.1.2), each shipping nsmb2.nro. Update, v0.1.3 (31 Dec 2026): ships nsmb2.nro. Update, v0.1.4 (2 Jan 2027): ships nsmb2.nro.",
   "added": "2026-12-30",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/starboard-nx/nsmb2-switch",
     "https://github.com/xflipperkast/nsmb2_nx"
@@ -15,10 +15,10 @@
   "author": "starboard-nx (nsmb2-switch)",
   "status_full": "Early",
   "method": "Static recompilation",
-  "switch_release": "v0.1.3, 31 Dec 2026, Early; the release ships nsmb2.nro alongside the desktop builds, your own decrypted 3DS dump is required",
+  "switch_release": "v0.1.4, 2 Jan 2027, Early; the release ships nsmb2.nro alongside the desktop builds, your own decrypted 3DS dump is required",
   "first_release": "2026-12-30",
-  "latest_release": "2026-12-31",
-  "stars": 8,
+  "latest_release": "2027-01-02",
+  "stars": 10,
   "port": {
     "pid": "p00456",
     "repo": "xflipperkast/nsmb2_nx",

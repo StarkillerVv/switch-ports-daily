@@ -20,7 +20,7 @@
   "switch_release": "v1.0.3, 16 Dec 2026, release ships warband_nx.nro",
   "first_release": "2026-12-11",
   "latest_release": "2026-12-16",
-  "stars": 11,
+  "stars": 15,
   "port": {
     "pid": "p01282",
     "repo": "SazukinPavel/warband-nx",

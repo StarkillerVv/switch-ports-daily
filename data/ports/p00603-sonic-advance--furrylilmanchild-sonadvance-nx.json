@@ -5,20 +5,21 @@
   "console": "gba",
   "original": "GBA, 2001",
   "genre": "Platformer",
-  "description": "Release ships sonic_advance_nx.nro · 60 FPS per its README · own USA ROM + GBA BIOS required.",
+  "description": "Sonic ReAdvance, a static recompilation of the GBA game on gba-recomp with deko3d rendering. The 1.0.0 release ships sonicreadvance.nro and documents up to 120 fps at game speed or 60 fps, expanded 16:9, 720p handheld and 1080p docked at stock clocks, save states and cheats. It becomes the main port in this run: a full Playable 1.0.0 release ahead of the two Early ports below. Your own European ROM is required. Found by the porter watch. Repo starred.",
   "added": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2027-01-01",
   "source_links": [
-    "https://github.com/Niecks90/sonicadvance-nx",
-    "https://github.com/FurryLilManChild/SonAdvance-nx"
+    "https://github.com/lemasterxar5/sonic_readvance",
+    "https://github.com/FurryLilManChild/SonAdvance-nx",
+    "https://github.com/Niecks90/sonicadvance-nx"
   ],
-  "author": "Niecks90 (sonicadvance-nx)",
-  "status_full": "Early",
+  "author": "lemasterxar5 (sonic_readvance)",
+  "status_full": "Playable",
   "method": "Static recompilation (GBARecomp)",
-  "switch_release": "v0.1.3; second port (FurryLilManChild) 0.5.0, 21 Nov 2026",
+  "switch_release": "1.0.0, 1 Jan 2027, Playable; the release ships sonicreadvance.nro, your own European GBA ROM is required. Earlier ports: Niecks90 v0.1.3 and FurryLilManChild v0.5.0",
   "first_release": "2026-11-19",
-  "latest_release": "2026-11-19",
-  "stars": 6,
+  "latest_release": "2027-01-01",
+  "stars": 7,
   "port": {
     "pid": "p00603",
     "repo": "FurryLilManChild/SonAdvance-nx",
@@ -26,6 +27,7 @@
     "host": "github",
     "author": "FurryLilManChild",
     "version": "v0.5.0",
+    "label": "Early",
     "released": "2026-11-21"
   }
 }

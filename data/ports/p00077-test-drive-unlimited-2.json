@@ -9,16 +9,16 @@
   "description": "Eden Games’ open-world racer (Ibiza and Oahu) recompiled from the Xbox 360 version with ReXGlue and drawn with deko3d. The README documents open-world play with saves and loads working, at 25.3 to 28.6 fps on stock clocks; your own Xbox 360 copy is required for the game data. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-test-drive-unlimited-2.webp",
   "added": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/YottaImoto/TDU2-NX"
   ],
   "author": "YottaImoto (TDU2-NX)",
   "status_full": "Released",
   "method": "Static recompilation",
-  "switch_release": "v1.0.0, 25 Dec 2026, Playable; full release ships TDU2-NX-1.0.0.zip with a prebuilt NRO",
+  "switch_release": "v1.1.1, 25 Dec 2026, Playable; full release ships TDU2-NX-1.0.0.zip with a prebuilt NRO",
   "first_release": "2026-12-25",
-  "latest_release": "2026-12-25",
+  "latest_release": "2027-01-01",
   "stars": 6,
   "port": {
     "pid": "p00077",
@@ -26,14 +26,14 @@
     "url": "https://github.com/YottaImoto/TDU2-NX",
     "host": "github",
     "author": "YottaImoto",
-    "version": "v1.0.0",
+    "version": "v1.1.1",
     "released": "2026-12-25",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.0.0, Released"
+    "hub_note": "Full release v1.1.1, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/TDU2-NX",

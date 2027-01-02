@@ -29,21 +29,5 @@
     "label": "Released",
     "released": "2026-12-16",
     "format": "build"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/pes13-nx",
-    "nro_name": "pes13-nx.nro",
-    "required_files": [
-      "game_root"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/Erikssen04/pes13-nx (README, Installing on the Switch section)",
-      "scan_enrichment"
-    ]
   }
 }

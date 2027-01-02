@@ -26,25 +26,5 @@
     "version": "v0.01",
     "released": "2026-10-22",
     "asset_hint": "sh4-nx.nro"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/sh4-nx",
-    "nro_name": "sh4-nx.nro",
-    "required_files": [
-      "SILENT HILL 4.exe",
-      "data",
-      "demo",
-      "movie",
-      "sound"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/cutarev/sh4-nx (README, How to install section)",
-      "scan_enrichment"
-    ]
   }
 }

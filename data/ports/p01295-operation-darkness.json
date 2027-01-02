@@ -9,7 +9,7 @@
   "description": "Early.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-operation-darkness.webp",
   "added": "2026-11-17",
-  "updated": "2026-11-16",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/liartes/operation-darkness-nx"
   ],
@@ -17,9 +17,9 @@
   "status_full": "Released",
   "status_note": "early",
   "method": "Static recompilation · ReXGlue",
-  "switch_release": "v1.0.0, 13 Nov 2026",
+  "switch_release": "v1.1.0, 1 Jan 2027",
   "first_release": "2026-11-13",
-  "latest_release": "2026-11-13",
+  "latest_release": "2027-01-01",
   "stars": 3,
   "port": {
     "pid": "p01295",
@@ -27,8 +27,8 @@
     "url": "https://github.com/liartes/operation-darkness-nx",
     "host": "github",
     "author": "liartes",
-    "version": "v1.0.0",
-    "released": "2026-11-13",
+    "version": "v1.1.0",
+    "released": "2027-01-01",
     "is_main": true
   },
   "files": {

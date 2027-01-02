@@ -1,0 +1,29 @@
+{
+  "id": "port-silent-hill-2",
+  "title": "Silent Hill 2",
+  "group": "Konami",
+  "console": "pc",
+  "original": "PC",
+  "genre": "Horror",
+  "genre2": "Adventure",
+  "updated": "2026-10-06",
+  "source_links": [
+    "https://github.com/cutarev/sh2-nx",
+    "https://github.com/r4lix/sh2-nx"
+  ],
+  "status_full": "Released",
+  "method": "Recomp / source port",
+  "switch_release": "sh2-nx v1.03, PC exe recomp [AR]",
+  "first_release": "2026-10-05",
+  "latest_release": "2026-11-09",
+  "stars": 70,
+  "port": {
+    "pid": "p01429",
+    "repo": "r4lix/sh2-nx",
+    "url": "https://github.com/r4lix/sh2-nx",
+    "host": "github",
+    "author": "r4lix",
+    "label": "WIP",
+    "format": "build"
+  }
+}

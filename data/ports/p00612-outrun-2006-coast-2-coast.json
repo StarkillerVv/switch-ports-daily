@@ -18,7 +18,7 @@
   "switch_release": "v0.9, 1 Dec 2026",
   "first_release": "2026-10-07",
   "latest_release": "2026-12-01",
-  "stars": 88,
+  "stars": 91,
   "port": {
     "pid": "p00612",
     "repo": "r4dius/outrun2-decomp",

@@ -5,19 +5,19 @@
   "console": "xbox360",
   "original": "Xbox 360, 2006",
   "genre": "Racing",
-  "description": "Static recompilation of the Xbox 360 version with ReXGlue and the reNut renderer on deko3d. The latest release (release-0.1.1, 19 Dec 2026) ships burnout-nx.nro, and the README badges the port beta. Your own Xbox 360 copy is required, no game files are included. A different game from Burnout 3: Takedown, listed separately. Found by the porter watch.",
+  "description": "Static recompilation of the Xbox 360 version with ReXGlue and the reNut renderer on deko3d. The latest release (release-0.2.0, 1 Jan 2027) ships burnout-nx.nro, and the README badges the port beta. Your own Xbox 360 copy is required, no game files are included. A different game from Burnout 3: Takedown, listed separately. Found by the porter watch.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-burnout-revenge.webp",
   "added": "2026-12-18",
-  "updated": "2026-12-20",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/JediSolar1/burnout-nx"
   ],
   "author": "JediSolar1 (burnout-nx)",
   "status_full": "Early",
   "method": "Static recompilation",
-  "switch_release": "release-0.1.1, 19 Dec 2026, Early; the release ships burnout-nx.nro",
+  "switch_release": "release-0.2.0, 1 Jan 2027, Early; the release ships burnout-nx.nro",
   "first_release": "2026-12-18",
-  "latest_release": "2026-12-19",
+  "latest_release": "2027-01-01",
   "stars": 10,
   "port": {
     "pid": "p00206",
@@ -25,7 +25,7 @@
     "url": "https://github.com/JediSolar1/burnout-nx",
     "host": "github",
     "author": "JediSolar1",
-    "released": "2026-12-19",
+    "released": "2027-01-01",
     "is_main": true,
     "asset_hint": "burnout-nx.nro"
   },

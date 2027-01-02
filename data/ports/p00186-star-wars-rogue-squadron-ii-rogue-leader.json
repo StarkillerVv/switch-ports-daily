@@ -18,7 +18,7 @@
   "switch_release": "v1.0.6, 1 Jan 2027, release ships RogueLeader-NX.nro",
   "first_release": "2026-11-27",
   "latest_release": "2027-01-01",
-  "stars": 9,
+  "stars": 10,
   "port": {
     "pid": "p00186",
     "repo": "digdat0/RogueLeaderNX",

@@ -18,7 +18,7 @@
   "switch_release": "PaperBoat-NX-Modern v1.0.2, 1 Oct 2026",
   "first_release": "2026-09-17",
   "latest_release": "2026-10-01",
-  "stars": 32,
+  "stars": 33,
   "port": {
     "pid": "p00460",
     "repo": "Angle-Brackets/PaperBoat-Switch-Port",

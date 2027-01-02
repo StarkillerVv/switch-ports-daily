@@ -7,11 +7,12 @@
   "genre": "Action",
   "description": "Runs Megabonk on Switch through OpenBonk 0.1.45, an Android Unity IL2CPP compatibility loader. The release ships megabonk_nx.nro. Needs your own game files, no game files are included. Found by the porter watch. Repo starred.",
   "added": "2026-12-23",
-  "updated": "2026-12-28",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/BanhMi93P/megabonk-nx",
     "https://github.com/falk/openbonk-nx",
-    "https://github.com/megakip/megabonk-port"
+    "https://github.com/megakip/megabonk-port",
+    "https://github.com/ip-xc/megabonk-nx"
   ],
   "author": "BanhMi93P (megabonk-nx)",
   "status_full": "Released",

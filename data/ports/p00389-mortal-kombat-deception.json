@@ -8,14 +8,15 @@
   "description": "The GameCube game's code is translated ahead of time to C++ and drawn with deko3d, not an emulator. The web installer builds the game in your browser from your own USA disc image. Per the README, play was measured at 59.8 fps on average over ten minutes on one Switch. No game files are included. Found by the porter watch. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mortal-kombat-deception.webp",
   "added": "2026-12-23",
-  "updated": "2026-12-23",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/youlaX/mkdeception-nx"
   ],
   "author": "youlaX (mkdeception-nx)",
   "status_full": "Playable",
   "method": "Native port",
-  "switch_release": "Playable; the web installer builds the game from your own USA disc image (GQNE5D), no GitHub release",
+  "switch_release": "Playable; the web installer builds the game from your own USA disc image (GQNE5D), and the first GitHub release v0.1.1 shipped 2 Jan 2027 with fight freeze fixes",
+  "latest_release": "2027-01-02",
   "stars": 6,
   "port": {
     "pid": "p00389",
@@ -23,7 +24,8 @@
     "url": "https://github.com/youlaX/mkdeception-nx",
     "host": "github",
     "author": "youlaX",
-    "released": "2026-12-23",
+    "version": "v0.1.1",
+    "released": "2027-01-02",
     "is_main": true,
     "format": "installer"
   },

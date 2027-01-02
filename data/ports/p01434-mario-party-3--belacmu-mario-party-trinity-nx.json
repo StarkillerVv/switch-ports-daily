@@ -1,0 +1,31 @@
+{
+  "id": "port-mario-party-3",
+  "title": "Mario Party 3",
+  "group": "Nintendo",
+  "console": "n64",
+  "original": "Nintendo 64, 2000",
+  "genre": "Puzzle",
+  "description": "A static recompilation of Mario Party 3 for Switch, drawn by RT64 on NVK Vulkan, from the same author as the Mario Party 1 and 2 ports. No release is published yet: you build starroll3.nro yourself from your own USA ROM with devkitPro. Per the README the port was play-tested on real hardware and supports up to 4 players and GameCube controllers, with no Switch completion report yet. The StarRollTrilogy-NX bundle below also covers this game. Repo starred.",
+  "added": "2026-12-29",
+  "updated": "2027-01-01",
+  "source_links": [
+    "https://github.com/Yirr777/StarRoll3-NX",
+    "https://github.com/Yirr777/StarRollTrilogy-NX",
+    "https://github.com/belacmu/mario-party-trinity-nx"
+  ],
+  "author": "Yirr777 (StarRoll3-NX)",
+  "status_full": "Early",
+  "method": "Static recompilation",
+  "switch_release": "v0.1.0, 30 Dec 2026, Early; the release ships StarRoll3-switch.zip and StarRoll3-forwarder.nsp, your own USA ROM is required",
+  "latest_release": "2026-12-30",
+  "stars": 4,
+  "port": {
+    "pid": "p01434",
+    "repo": "belacmu/mario-party-trinity-nx",
+    "url": "https://github.com/belacmu/mario-party-trinity-nx",
+    "host": "github",
+    "author": "belacmu",
+    "version": "v0.2.42",
+    "released": "2027-01-01"
+  }
+}

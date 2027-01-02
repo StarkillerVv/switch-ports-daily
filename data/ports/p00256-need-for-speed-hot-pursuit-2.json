@@ -17,8 +17,8 @@
   "method": "Native decompilation port",
   "switch_release": "v2.0, 24 Dec 2026, release ships the Switch 1 NRO",
   "first_release": "2026-11-18",
-  "latest_release": "2026-11-18",
-  "stars": 8,
+  "latest_release": "2026-12-24",
+  "stars": 9,
   "port": {
     "pid": "p00256",
     "repo": "HDErick/NFSHP2_Switch_Port",

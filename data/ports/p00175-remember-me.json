@@ -5,18 +5,19 @@
   "console": "xbox360",
   "original": "Xbox 360, 2013",
   "genre": "Action",
-  "description": "Native port of the Xbox 360 version by static recompilation (ReXGlue) with a deko3d renderer (Renut). No game files are included, your own Xbox 360 copy is required. There is no downloadable build yet, the port is built from source. Every episode, 0 to 8, starts and plays, tested mostly in Ryujinx with Episode 1 also run on a real console, at about 30 fps in Episode 1 on overclocked clocks and slower at stock clocks; not every episode has been played to the end.",
+  "description": "Native port of the Xbox 360 version by static recompilation (ReXGlue) with a deko3d renderer (Renut). No game files are included, your own Xbox 360 copy is required. There is no downloadable build, the port is built from source. The January 2027 README status documents every episode, 0 to 8, playable: handheld 960x540 at about 51 to 59 fps on charger and about 28 to 34 fps on battery, 720p docked at 38 to 46 fps, with known frame dips in certain scenes. Under the build-only documented playability rule the card flips from WIP to Playable in this run.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-remember-me.webp",
   "added": "2026-12-14",
-  "updated": "2026-12-18",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/mcmxi/remember-me-nx"
   ],
   "author": "mcmxi (remember-me-nx)",
-  "status_full": "WIP",
+  "status_full": "Playable",
   "method": "Static recompilation · ReXGlue",
-  "switch_release": "Source release v0.3.0, 18 Dec 2026, with no assets; work in progress, build from source, repo created 14 Dec 2026",
+  "switch_release": "Source release v0.4.0, 2 Jan 2027, Playable, Build it yourself; the README documents every episode playable, build from your own Xbox 360 copy",
   "first_release": "2026-12-14",
+  "latest_release": "2027-01-02",
   "stars": 6,
   "port": {
     "pid": "p00175",
@@ -24,14 +25,15 @@
     "url": "https://github.com/mcmxi/remember-me-nx",
     "host": "github",
     "author": "mcmxi",
-    "released": "2026-12-14",
+    "version": "v0.4.0",
+    "released": "2027-01-02",
     "is_main": true,
     "format": "build"
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "every episode starts and plays, about 30 FPS in Episode 1"
+    "hub_note": "Source release v0.4.0, Playable under the documented playability rule; the README documents every episode 0 to 8 playable with measured frame rates, about 51 to 59 fps on charger at 540p and 38 to 46 fps docked at 720p"
   },
   "placement": {
     "target_folder": "sdmc:/switch/remember-me-nx",

@@ -27,21 +27,5 @@
     "label": "WIP",
     "released": "2026-12-29",
     "format": "build"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/conkerlnr",
-    "nro_name": "conkerlnr.nro",
-    "required_files": [
-      "game/default.xbe"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/ip-xc/conkerlr-nx (README, Installing section)",
-      "scan_enrichment"
-    ]
   }
 }

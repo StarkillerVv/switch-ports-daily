@@ -28,16 +28,5 @@
     "label": "Early",
     "released": "2026-10-23",
     "asset_hint": "mgr.nro"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/mgr-nx-deko",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/tuancapoo/mgr-nx-deko (README, Installing section)",
-      "scan_enrichment"
-    ]
   }
 }

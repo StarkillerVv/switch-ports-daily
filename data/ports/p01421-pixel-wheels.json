@@ -10,7 +10,7 @@
   "added": "2027-01-01",
   "updated": "2025-01-13",
   "source_links": [
-    "https://github.com/TheLogicMaster/pixelwheels-switchgdx"
+    "https://github.com/SwitchGDX/pixelwheels-switchgdx"
   ],
   "author": "TheLogicMaster (pixelwheels-switchgdx)",
   "status_full": "Early",
@@ -21,8 +21,8 @@
   "stars": 3,
   "port": {
     "pid": "p01421",
-    "repo": "TheLogicMaster/pixelwheels-switchgdx",
-    "url": "https://github.com/TheLogicMaster/pixelwheels-switchgdx",
+    "repo": "SwitchGDX/pixelwheels-switchgdx",
+    "url": "https://github.com/SwitchGDX/pixelwheels-switchgdx",
     "host": "github",
     "author": "TheLogicMaster",
     "version": "v0.22.0",

@@ -27,25 +27,5 @@
     "author": "The1Day",
     "version": "v0.1.2.1",
     "released": "2026-12-19"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/meinfiltrator_nx",
-    "nro_name": "meinfiltrator_nx.nro",
-    "required_files": [
-      "assets.zip"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "accepted_extensions": [
-      ".apk",
-      ".zip"
-    ],
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/The1Day/meinfiltrator_nx (README, Installing section)",
-      "scan_enrichment"
-    ]
   }
 }

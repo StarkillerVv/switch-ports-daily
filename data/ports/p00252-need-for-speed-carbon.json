@@ -20,7 +20,7 @@
   "switch_release": "Kaays v2.0.0, 25 Dec 2026 (10 regional edition zips plus a forwarder NSP; new deko3d renderer, about 30 fps at 720p on stock clocks) · zofo007 v1.1.0, 30 Oct 2026",
   "first_release": "2026-10-16",
   "latest_release": "2026-12-25",
-  "stars": 117,
+  "stars": 120,
   "port": {
     "pid": "p00252",
     "repo": "Kaays/nfscarbon-nx",

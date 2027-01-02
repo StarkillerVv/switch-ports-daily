@@ -19,7 +19,7 @@
   "method": "Native port",
   "switch_release": "Built oni_nx.nro committed in the repo, no tagged release",
   "first_release": "2026-12-12",
-  "stars": 5,
+  "stars": 6,
   "port": {
     "pid": "p00764",
     "repo": "unsupported-transceiver/oni-pc-game-on-nintendo-switch",

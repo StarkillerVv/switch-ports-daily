@@ -8,17 +8,17 @@
   "description": "Persona 3 Reload on the first Switch, from your own dump of the Switch 2 version (1.0.3, update 262144; DLC in the dump is used). The Windows builder takes your .nup dump or an exefs and romfs folder and produces an NSP you install with DBI; no game files are included and no prod.keys are needed. It runs at 30 fps at stock clocks with dynamic resolution (704 to 1268 wide, scaled to 1280x720), and frame generation to a stable 60 is included as a beta, off by default. PC saves can be imported. The runtime is forked from Ounce2NX by traumzip. The author has not played it start to finish yet; a short hitch when a shader first appears and small visual bugs with frame generation on are known. Added from catalogue issue 24. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-persona-3-reload.webp",
   "added": "2026-12-29",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source_links": [
     "https://github.com/kirukayu/p3r"
   ],
   "author": "kirukayu (p3r)",
   "status_full": "Playable",
   "method": "Ounce2NX runtime",
-  "switch_release": "v7.31.1, 28 Dec 2026, Playable; the release ships 0x1A-P3R.zip, a Windows builder that makes the NSP from your own Switch 2 dump",
+  "switch_release": "v7.31.1, 30 Dec 2026, Playable; the release ships 0x1A-P3R.zip, a Windows builder that makes the NSP from your own Switch 2 dump",
   "first_release": "2026-12-28",
-  "latest_release": "2026-12-29",
-  "stars": 19,
+  "latest_release": "2026-12-30",
+  "stars": 59,
   "port": {
     "pid": "p01302",
     "repo": "kirukayu/p3r",
@@ -26,7 +26,7 @@
     "host": "github",
     "author": "kirukayu",
     "version": "v7.31.1",
-    "released": "2026-12-28",
+    "released": "2026-12-30",
     "is_main": true,
     "format": "installer"
   },

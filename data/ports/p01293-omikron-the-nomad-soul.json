@@ -9,7 +9,7 @@
   "description": "Engine port with a real Switch backend; the author's docs record the full engine compiling 168 of 168 files under devkitA64/libnx and linking to omk.nro, launched from sdmc:/switch/omk/; nothing has run on console yet per the author.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-omikron-the-nomad-soul.webp",
   "added": "2026-12-15",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "source_links": [
     "https://github.com/sosso33/omikron-tns-omk-engine"
   ],
@@ -18,7 +18,7 @@
   "method": "Engine port",
   "switch_release": "WIP, no release yet",
   "first_release": "2026-09-03",
-  "stars": 18,
+  "stars": 19,
   "port": {
     "pid": "p01293",
     "repo": "sosso33/omikron-tns-omk-engine",

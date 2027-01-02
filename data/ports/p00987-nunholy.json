@@ -16,7 +16,7 @@
   "status_full": "WIP",
   "method": "Source port",
   "switch_release": "No releases yet, 29 Dec 2026, WIP, Build it yourself; a native NRO via nx-unity, built from your own Steam copy (app 2854740)",
-  "stars": 2,
+  "stars": 4,
   "port": {
     "pid": "p00987",
     "repo": "dxmxlxtxxn/nunholy-switch",

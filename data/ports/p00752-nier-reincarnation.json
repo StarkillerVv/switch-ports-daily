@@ -8,7 +8,7 @@
   "description": "An Android loader style native port that runs the original Android ARM64 client directly on Horizon OS, with an integrated offline Bunker server. The README reports hardware testing on a Switch Lite reaching the first playable 3D area with touch controls; a complete playthrough is not verified. Build instructions are in the repo (libnx toolchain). The first public release (v0.5.2, 19 Dec 2026) is a prerelease Development Preview shipping rein-nx.nro, so the label is now Early. A different game from NieR Gestalt above.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-nier-reincarnation.webp",
   "added": "2026-12-17",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source_links": [
     "https://github.com/Vichrov/ReinNX"
   ],
@@ -18,7 +18,7 @@
   "switch_release": "v0.6.2, 25 Dec 2026, Early; a development preview release shipping rein-nx.nro, with translation tools and runtime fixes",
   "first_release": "2026-12-19",
   "latest_release": "2026-12-25",
-  "stars": 5,
+  "stars": 6,
   "port": {
     "pid": "p00752",
     "repo": "Vichrov/ReinNX",

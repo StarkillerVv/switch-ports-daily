@@ -6,16 +6,16 @@
   "original": "Xbox 360",
   "genre": "RPG",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-blue-dragon.webp",
-  "updated": "2026-11-15",
+  "updated": "2027-01-01",
   "source_links": [
     "https://github.com/Ad0ky/reblue"
   ],
   "status_full": "Released",
   "status_note": "playable",
   "method": "Static recompilation · ReXGlue",
-  "switch_release": "v1.3.6, 15 Nov 2026",
+  "switch_release": "v1.4.0, 1 Jan 2027",
   "first_release": "2026-10-17",
-  "latest_release": "2026-11-15",
+  "latest_release": "2027-01-01",
   "stars": 16,
   "port": {
     "pid": "p00346",
@@ -23,14 +23,14 @@
     "url": "https://github.com/Ad0ky/reblue",
     "host": "github",
     "author": "Ad0ky",
-    "version": "v1.3.6",
-    "released": "2026-11-15",
+    "version": "v1.4.0",
+    "released": "2027-01-01",
     "is_main": true
   },
   "files": {
     "files_status": "app",
     "hub_worthy": "worthy",
-    "hub_note": "Full release v1.3.6, Released"
+    "hub_note": "Full release v1.4.0, Released"
   },
   "placement": {
     "target_folder": "sdmc:/switch/reblue",

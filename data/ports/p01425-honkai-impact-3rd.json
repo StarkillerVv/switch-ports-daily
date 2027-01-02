@@ -6,10 +6,11 @@
   "original": "Android, 2016",
   "genre": "Action",
   "genre2": "RPG",
+  "playable": true,
   "description": "An unofficial Android loader port of the v7.0 Global Offline build, running natively with a deko3d renderer and an embedded offline server. The repo contains only the loader: you supply your own copy of the Android game. Per the README, it plays on real Switch hardware at 32 to 58 fps, with the title, bridge, dialogue and story stages working. Repo starred.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-honkai-impact-3rd.webp",
   "added": "2027-01-01",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/BanhMi93P/honkai-impact-3rd-nx"
   ],
@@ -19,7 +20,7 @@
   "switch_release": "v1.0, 1 Jan 2027, Playable; the release ships Honkai-Impact-3rd-nx.nro plus a shader pack, and a web installer is also offered",
   "first_release": "2027-01-01",
   "latest_release": "2027-01-01",
-  "stars": 2,
+  "stars": 4,
   "port": {
     "pid": "p01425",
     "repo": "BanhMi93P/honkai-impact-3rd-nx",

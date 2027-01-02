@@ -28,22 +28,5 @@
     "version": "v0.06",
     "label": "Early",
     "released": "2026-10-22"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/sh3-nx",
-    "nro_name": "sh3-nx.nro",
-    "required_files": [
-      "sh3.exe",
-      "data"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/cutarev/sh3-nx (README, How to install section)",
-      "scan_enrichment"
-    ]
   }
 }

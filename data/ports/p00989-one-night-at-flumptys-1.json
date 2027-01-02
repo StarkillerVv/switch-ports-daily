@@ -16,7 +16,7 @@
   "status_full": "WIP",
   "method": "Android loader",
   "switch_release": "No releases yet, 1 Nov 2026, WIP, Build it yourself; one launcher repo covers the three games on the android32 runtime, this game is Android v1.1.6",
-  "stars": 1,
+  "stars": 2,
   "port": {
     "pid": "p00989",
     "repo": "hazevauks/onaftrilogy_nx",

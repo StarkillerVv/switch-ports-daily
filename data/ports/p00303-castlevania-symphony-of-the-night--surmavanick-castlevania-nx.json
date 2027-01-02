@@ -7,10 +7,10 @@
   "genre": "Action",
   "genre2": "RPG",
   "description": "Android loader port, part of the Nov 2026 RPG wave.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/NaGaa95/sotn_nx",
-    "https://github.com/rashevskyv/sotn-decomp",
+    "https://github.com/rashevskyv/sotn-reborn",
     "https://github.com/Surmavanick/castlevania-nx"
   ],
   "author": "NaGaa95",
@@ -19,7 +19,7 @@
   "switch_release": "v1.0.4, 3 Dec 2026",
   "first_release": "2026-06-28",
   "latest_release": "2026-12-03",
-  "stars": 53,
+  "stars": 55,
   "port": {
     "pid": "p00303",
     "repo": "Surmavanick/castlevania-nx",
@@ -28,21 +28,5 @@
     "author": "Surmavanick",
     "released": "2026-10-04",
     "asset_hint": "castlevania-nx.nro"
-  },
-  "placement": {
-    "target_folder": "sdmc:/switch/castlevania-nx",
-    "nro_name": "castlevania-nx.nro",
-    "required_files": [
-      "game/default.xex"
-    ],
-    "game_file_format": "folder_of_extracted_files",
-    "confidence": "medium",
-    "notes": [
-      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
-    ],
-    "evidence_sources": [
-      "https://github.com/Surmavanick/castlevania-nx (README, Install section)",
-      "scan_enrichment"
-    ]
   }
 }

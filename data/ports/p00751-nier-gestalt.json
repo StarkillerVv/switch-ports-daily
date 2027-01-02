@@ -19,7 +19,7 @@
   "switch_release": "v1.0.4, 15 Dec 2026, release ships nier-nx.nro",
   "first_release": "2026-12-08",
   "latest_release": "2026-12-15",
-  "stars": 19,
+  "stars": 22,
   "port": {
     "pid": "p00751",
     "repo": "LoLrD/nier-nx",

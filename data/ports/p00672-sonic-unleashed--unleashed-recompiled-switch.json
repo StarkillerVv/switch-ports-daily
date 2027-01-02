@@ -6,16 +6,16 @@
   "original": "Xbox 360",
   "genre": "Platformer",
   "description": "Listed in the 2026 Sega recomps.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/ChanseyIsTheBest/UnleashedRecomp-NX",
     "https://www.gamebrew.org/wiki/Unleashed_Recompiled_Switch"
   ],
   "status_full": "Released",
   "method": "Static recompilation",
-  "switch_release": "v2.0.0",
+  "switch_release": "v2.0.1",
   "first_release": "2026-09-30",
-  "latest_release": "2026-12-31",
+  "latest_release": "2027-01-02",
   "stars": 30,
   "port": {
     "pid": "p00672",

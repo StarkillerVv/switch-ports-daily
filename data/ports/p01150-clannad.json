@@ -8,16 +8,16 @@
   "description": "Fan remake of the CLANNAD visual novel with redrawn art, built natively for Switch. The latest release tag is switch-fixed32, which is not a 1.0 version tag, so the port is labelled Early.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-clannad.webp",
   "added": "2026-12-13",
-  "updated": "2026-12-29",
+  "updated": "2027-01-02",
   "source_links": [
     "https://github.com/niceboat0/CLANNAD-remake-Switch"
   ],
   "author": "niceboat0 (CLANNAD-remake-Switch)",
   "status_full": "Early",
   "method": "Fan remake",
-  "switch_release": "v2.2.0-switch.20261217, 16 Dec 2026, release ships CLANNAD.nsp and the CLANNAD data zips",
+  "switch_release": "v2.2.2-switch.20270102, 1 Jan 2027, release ships CLANNAD.nsp and the CLANNAD data zips",
   "first_release": "2026-12-03",
-  "latest_release": "2026-12-16",
+  "latest_release": "2027-01-01",
   "stars": 4,
   "port": {
     "pid": "p01150",
@@ -25,7 +25,7 @@
     "url": "https://github.com/niceboat0/CLANNAD-remake-Switch",
     "host": "github",
     "author": "niceboat0",
-    "version": "v2.2.0-switch.20261217, 16 Dec 2026",
+    "version": "v2.2.2-switch.20270102, 1 Jan 2027",
     "is_main": true
   },
   "files": {

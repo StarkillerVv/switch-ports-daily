@@ -8,9 +8,10 @@
   "genre2": "Shooter",
   "description": "Mass Effect 2 (Xbox 360, TU2) statically recompiled (ReXGlue) with a native deko3d renderer. Per its README it runs on real Switch hardware, median ~29.4 FPS on the fidelity profile in overclocked logs, Nov 2026. Own game files required.",
   "cover_url": "https://starkillervv.github.io/switch-ports-daily/assets/covers/port-mass-effect-2.webp",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "source_links": [
-    "https://github.com/VibePorter/Lazarus"
+    "https://github.com/VibePorter/Lazarus",
+    "https://github.com/Chazq2023/ME2-NX"
   ],
   "author": "VibePorter (Lazarus)",
   "status_full": "WIP",
