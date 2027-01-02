@@ -33,5 +33,16 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Early v0.22.0 release ships pixelwheels.nro; no playability evidence gathered in this run"
+  },
+  "placement": {
+    "nro_name": "pixelwheels.nro",
+    "confidence": "low",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: release_listing): generated, not yet verified, confidence low. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/TheLogicMaster/pixelwheels-switchgdx/releases (v0.22.0 release asset pixelwheels.nro)",
+      "scan_enrichment"
+    ]
   }
 }

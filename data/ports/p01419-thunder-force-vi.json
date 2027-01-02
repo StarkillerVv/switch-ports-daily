@@ -33,5 +33,17 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Source only, no prebuilt build; the release body says the Switch NRO was built and audited locally but performance on console is unverified"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ps22switch/thunder-force-vi",
+    "nro_name": "thunder-force-vi.nro",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Horraizer/tf6_switch (README, Install your own build section)",
+      "scan_enrichment"
+    ]
   }
 }

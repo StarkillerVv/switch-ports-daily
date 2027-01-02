@@ -23,5 +23,22 @@
     "author": "minhthien711",
     "label": "WIP",
     "format": "build"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pes6-switch",
+    "nro_name": "pes6-switch.nro",
+    "required_files": [
+      "drive_c/PES6/pes6.exe",
+      "drive_c/PES6/dat"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/minhthien711/PES6-NX (README, Setup section and expected SD layout)",
+      "scan_enrichment"
+    ]
   }
 }

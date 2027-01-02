@@ -34,5 +34,22 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "docked test match on a Switch OLED averaged 59.9 fps in play at stock clocks"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/pes18-nx",
+    "nro_name": "pes18.nro",
+    "required_files": [
+      "game_root/default.xex",
+      "deko3d_glsl.bin"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/JohnJames29/PES18-NX (README, Installation, SD Card Folder Structure section)",
+      "scan_enrichment"
+    ]
   }
 }

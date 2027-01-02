@@ -31,5 +31,24 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "README says menus, War Campaign and Challenge battles run at the 30 fps target on Switch V1 and OLED"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/falsebound",
+    "nro_name": "falsebound-switch.nro",
+    "required_files": [
+      "game.rvz"
+    ],
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".rvz"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/bgabrielescobar/fbk-nx (README, Install section)",
+      "scan_enrichment"
+    ]
   }
 }

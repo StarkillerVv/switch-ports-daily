@@ -5,6 +5,26 @@
   "console": "xbox",
   "original": "Xbox",
   "genre": "Shooter",
+  "placement": {
+    "target_folder": "sdmc:/switch/halo",
+    "nro_name": "halo.nro",
+    "required_files": [
+      "halo.iso"
+    ],
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso",
+      ".xiso"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/thelinkin3000/SlipstreamCE (README, Install, Nintendo Switch section)",
+      "scan_enrichment"
+    ]
+  },
   "multiplayer": "online",
   "description": "[AR] notes deko3d, controller + documented multiplayer.\n\nShips OpenCE.nro.",
   "updated": "2026-10-10",

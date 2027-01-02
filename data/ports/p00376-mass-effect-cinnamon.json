@@ -34,5 +34,22 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Added 30 Dec 2026 under the owner's variant ruling; a tuned build of the main Mass Effect port, no independent hardware report yet"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/masseffect-nx",
+    "nro_name": "masseffect-nx.nro",
+    "required_files": [
+      "game_root/default.xex",
+      "masseffect_shaders.mesp"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/jvankooo/masseffect-cinnamon (README, SD card layout section)",
+      "scan_enrichment"
+    ]
   }
 }

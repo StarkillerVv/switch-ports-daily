@@ -5,6 +5,25 @@
   "console": "arcade",
   "original": "Arcade (Konami, 1991)",
   "genre": "Action",
+  "placement": {
+    "target_folder": "sdmc:/switch/simpsons-arcade",
+    "nro_name": "simpsons.nro",
+    "required_files": [
+      "roms/simpsons.zip"
+    ],
+    "game_file_format": "single_rom_file",
+    "accepted_extensions": [
+      ".zip"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Thorhax/Simpsons-NX-Modern (README, Required ROM Set and Installation sections)",
+      "scan_enrichment"
+    ]
+  },
   "multiplayer": "local",
   "description": "Source port based on the decompilation: Switch package with two .nro files (Arcade Game and Mr. Plow Edition) and an NSP option; requires your own MAME ‘simpsons’ 4-player World set 1 ROM.",
   "updated": "2026-12-12",

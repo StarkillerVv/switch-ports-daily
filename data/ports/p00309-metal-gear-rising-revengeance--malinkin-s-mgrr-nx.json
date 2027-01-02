@@ -25,5 +25,22 @@
     "host": "github",
     "author": "malinkin-s",
     "label": "WIP"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/mgrr",
+    "nro_name": "mgrr_clang.nro",
+    "required_files": [
+      "game/default.xex",
+      "mgrr_shaders.mgsl"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/malinkin-s/mgrr-nx (README, Running on a Switch section)",
+      "scan_enrichment"
+    ]
   }
 }

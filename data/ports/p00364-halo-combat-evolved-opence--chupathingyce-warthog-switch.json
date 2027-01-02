@@ -30,5 +30,20 @@
     "author": "ChupathingyCE",
     "version": "build-7",
     "released": "2026-11-15"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ChupaThingyCE",
+    "nro_name": "halo.nro",
+    "required_files": [
+      "maps"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "notes": [
+      "Placement fields filled 2027-01-02 by scan enrichment (evidence: port_readme): placement.target_folder, placement.game_file_format, placement.nro_name, placement.required_files. Existing authored values were not changed."
+    ],
+    "evidence_sources": [
+      "https://github.com/ChupathingyCE/warthog-switch (README, Getting started, Install section)",
+      "scan_enrichment"
+    ]
   }
 }

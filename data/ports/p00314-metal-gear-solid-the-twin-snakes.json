@@ -34,5 +34,18 @@
     "files_status": "app",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0.0, Playable; the release notes state the PAL version was played start to finish on a real Switch, with CPU boost relied on in heavy scenes"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/MGSTTS",
+    "nro_name": "MGSTTS.nro",
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/ramonDias07/MGSTTS-nx (README, Install section and version folders note)",
+      "scan_enrichment"
+    ]
   }
 }

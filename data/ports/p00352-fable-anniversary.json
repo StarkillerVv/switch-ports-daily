@@ -33,5 +33,21 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Prerelease source only; the README reports the early areas playable at about 30 FPS overclocked, and BUILDING.md says a complete build from this repo is not verified end to end yet"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/fable-nx",
+    "nro_name": "fable-nx.nro",
+    "required_files": [
+      "game/default.xex"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Fishnoop/Fable-Anniversary-NX (README, Installation section)",
+      "scan_enrichment"
+    ]
   }
 }

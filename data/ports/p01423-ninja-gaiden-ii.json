@@ -34,5 +34,22 @@
     "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Early v0.1.230 ships ng2-startup.nro; the release notes report real Switch testing at about 58.5 fps average in combat at overclocked clocks, with drops in specific fights"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/ng2-runtime",
+    "nro_name": "ng2-startup.nro",
+    "required_files": [
+      "disc/default.xex",
+      "disc/default.xexp"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/aniikiki/ng2recomp-nx (README, install section with SD card layout)",
+      "scan_enrichment"
+    ]
   }
 }

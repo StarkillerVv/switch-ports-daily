@@ -35,5 +35,27 @@
     "files_status": "own",
     "hub_worthy": "worthy",
     "hub_note": "Full release v1.0 reports playable end to end on real hardware at 32 to 58 fps with a native deko3d renderer"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/Honkai-Impact-3rd-nx",
+    "nro_name": "Honkai-Impact-3rd-nx.nro",
+    "required_files": [
+      "base.apk",
+      "shaders.dkpack",
+      "config.txt"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "accepted_extensions": [
+      ".apk",
+      ".zip"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/BanhMi93P/honkai-impact-3rd-nx (README, sections 1 Preparing Required Game Files and 2 Nintendo Switch SD Card Directory Structure)",
+      "scan_enrichment"
+    ]
   }
 }

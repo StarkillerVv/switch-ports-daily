@@ -28,5 +28,21 @@
     "author": "Surmavanick",
     "released": "2026-10-04",
     "asset_hint": "castlevania-nx.nro"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/castlevania-nx",
+    "nro_name": "castlevania-nx.nro",
+    "required_files": [
+      "game/default.xex"
+    ],
+    "game_file_format": "folder_of_extracted_files",
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/Surmavanick/castlevania-nx (README, Install section)",
+      "scan_enrichment"
+    ]
   }
 }

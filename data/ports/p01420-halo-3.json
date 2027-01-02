@@ -33,5 +33,24 @@
   "files": {
     "files_status": "unknown",
     "hub_note": "Full 1.0 releases ship halo3.nro, but the README reports 10 to 21 fps at stock handheld clocks in the first level, with some effects missing or wrong; performance is a boundary call for the owner"
+  },
+  "placement": {
+    "target_folder": "sdmc:/switch/halo3-nx",
+    "nro_name": "halo3.nro",
+    "required_files": [
+      "Halo 3.iso"
+    ],
+    "game_file_format": "single_disc_image",
+    "accepted_extensions": [
+      ".iso"
+    ],
+    "confidence": "medium",
+    "notes": [
+      "Placement candidate recorded 2027-01-02 by scan enrichment (evidence: port_readme): generated, not yet verified, confidence medium. No authored rule existed for this port."
+    ],
+    "evidence_sources": [
+      "https://github.com/nx-mod/halo3-nx (README, Install section)",
+      "scan_enrichment"
+    ]
   }
 }
