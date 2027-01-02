@@ -10621,7 +10621,31 @@
    "group": "Monster Hunter Generations Ultimate",
    "source_link": "https://gamebanana.com/mods/768031",
    "last_seen": "2027-01-02"
+  },
+  "m00090": {
+   "name": "Shinobi no Satori",
+   "group": "The Legend of Zelda: Tears of the Kingdom",
+   "source_link": "https://gamebanana.com/mods/641335",
+   "last_seen": "2027-01-02"
+  },
+  "m00091": {
+   "name": "Hyrule Warriors: Age of Calamity Ukrainian Translation",
+   "group": "Hyrule Warriors: Age of Calamity",
+   "source_link": "https://github.com/rashevskyv/HyruleWarriorsAoC-Ukrainian-translation",
+   "last_seen": "2027-01-02"
+  },
+  "m00092": {
+   "name": "Hyrule Warriors: Definitive Edition Ukrainian Translation",
+   "group": "Hyrule Warriors: Definitive Edition",
+   "source_link": "https://github.com/rashevskyv/HyruleWarriorsDE-Ukrainian-translation",
+   "last_seen": "2027-01-02"
+  },
+  "m00093": {
+   "name": "Star Ocean: Second Story R Unburger",
+   "group": "Star Ocean: Second Story R",
+   "source_link": "https://github.com/rsc-pl/Star-Ocean-Second-Story-R-Unburger",
+   "last_seen": "2027-01-02"
   }
  },
- "next_mod": 90
+ "next_mod": 94
 }
